@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-18 16:03">
+<yml_catalog date="2026-12-18 16:18">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -12837,7 +12837,7 @@ Super Soft 2 см&lt;br /&gt;
       </offer>
       <offer id="2851" available="true">
         <url>https://doctorson.com.ua/catalog/podushki/podushka-travel-mini-memory</url>
-        <price>1479</price>
+        <price>1590</price>
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
@@ -14304,6 +14304,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер GEL MEMORY TOPPER 160 х 190</name>
+        <vendor>BRN</vendor>
         <vendor_code>GEL MEMORY TOPPER 160 х 190</vendor_code>
         <description>&lt;p&gt;Матрац-топер BRN Gel Memory&amp;nbsp; &amp;mdash; м&amp;#39;якість та комфорт щодня&lt;/p&gt;
 
@@ -14939,6 +14940,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац ZEN 140×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code> 140 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см.&lt;/p&gt;&lt;p&gt;Матрац JBM ZEN 25 см &amp;mdash; комфорт і надійна підтримка для здорового сну&lt;/p&gt;
 
@@ -14981,6 +14983,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац ZEN 160×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code> 160 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см.&lt;/p&gt;&lt;p&gt;Матрац JBM ZEN 25 см &amp;mdash; комфорт і надійна підтримка для здорового сну&lt;/p&gt;
 
@@ -15023,6 +15026,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац ZEN 180×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code> 180 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см.&lt;/p&gt;&lt;p&gt;Матрац JBM ZEN 25 см &amp;mdash; комфорт і надійна підтримка для здорового сну&lt;/p&gt;
 
@@ -15065,6 +15069,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Empire 140×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>Empire 140 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 28 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Empire &amp;mdash; преміальний комфорт із латексом та 5-зональною підтримкою&lt;/p&gt;
 
@@ -15114,6 +15119,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Empire 160×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>Empire 160 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 28 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Empire &amp;mdash; преміальний комфорт із латексом та 5-зональною підтримкою&lt;/p&gt;
 
@@ -15163,6 +15169,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Empire 180×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>Empire 180 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 28 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Empire &amp;mdash; преміальний комфорт із латексом та 5-зональною підтримкою&lt;/p&gt;
 
@@ -15213,6 +15220,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Samurai 140×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>Samurai 140 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Samurai &amp;mdash; сучасні технології комфортного сну&lt;/p&gt;
 
@@ -15254,6 +15262,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Samurai 160×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>Samurai 160 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Samurai &amp;mdash; сучасні технології комфортного сну&lt;/p&gt;
 
@@ -15295,6 +15304,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Samurai 180×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>Samurai 180 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Samurai &amp;mdash; сучасні технології комфортного сну&lt;/p&gt;
 
@@ -15336,6 +15346,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац TAO 90×190 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>ТАО 90 х 190</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 20 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Tao (Тао) &amp;mdash; комфортний сон із сучасними технологіями піни&lt;/p&gt;
 
@@ -15374,6 +15385,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац TAO 140×200 см</name>
+        <vendor>JBM</vendor>
         <vendor_code>ТАО 140 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 20 см; жорсткість середня.&lt;/p&gt;&lt;p&gt;Матрац Tao (Тао) &amp;mdash; комфортний сон із сучасними технологіями піни&lt;/p&gt;
 
