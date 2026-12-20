@@ -1,0 +1,69 @@
+"""Ціни й залишки для Monomarket (JSON offers) з живого фіду Prom сайту.
+
+Каталог Monomarket (список товарів) — статичний XML на сайті; беремо з нього коди.
+Продаємо тільки те, що є в наявності: усе інше — availability=false, stock=0.
+"""
+import json
+import sys
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+
+WAREHOUSE = "7322706"
+DELIVERY = [{"method": m, "price": 0} for m in
+            ("nova-post:branch", "nova-post:cargo_branch", "nova-post:postomat", "courier:nova-post")]
+
+
+def catalog_codes(path):
+    return [o.findtext("id") for o in ET.parse(path).getroot().iter("offer")]
+
+
+def site_offers(path):
+    out = {}
+    for o in ET.parse(path).getroot().iter("offer"):
+        price = o.findtext("price")
+        if not price:
+            continue
+        old = o.findtext("price_old") or o.findtext("oldprice")
+        stock = int(float(o.findtext("stock_quantity") or 0))
+        if o.get("available") != "true":
+            stock = 0
+        out[o.get("id")] = (round(float(price)), round(float(old)) if old else None, stock)
+    return out
+
+
+def build(catalog_path, prom_path, base_json, out_path):
+    site = site_offers(prom_path)
+    # запасна ціна для товарів, яких уже немає у фіді сайту (Monomarket не любить ціну 0)
+    base = {x["code"]: x["price"] for x in json.load(open(base_json, encoding="utf-8"))["data"]}
+    data, instock = [], 0
+    for code in catalog_codes(catalog_path):
+        price, old, stock = site.get(code, (None, None, 0))
+        if price is None:
+            price = base.get(code) or 0
+        if old is not None and old <= price:
+            old = None
+        avail = stock > 0 and price > 0
+        instock += avail
+        data.append({
+            "code": code,
+            "price": price,
+            "old_price": old if avail else None,
+            "availability": avail,
+            "stock": stock if avail else 0,
+            "warehouses": [{"id": WAREHOUSE, "stock": stock if avail else 0}],
+            "warranty_type": "no",
+            "warranty_period": 0,
+            "max_pay_in_parts": 8,
+            "days_to_dispatch": 3,
+            "delivery_methods": DELIVERY,
+        })
+    doc = {"total": len(data),
+           "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "data": data}
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=2)
+    return len(data), instock
+
+
+if __name__ == "__main__":
+    print(build(*sys.argv[1:5]))
