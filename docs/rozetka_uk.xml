@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-20 23:36">
+<yml_catalog date="2026-12-21 00:05">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -3943,10 +3943,10 @@ Waterform має відкриту пористу структуру, що заб
         <param name="Розмір матраца" unit="см">90 x 200</param>
         <param name="Жорсткість матраца">жорсткий</param>
       </offer>
-      <offer id="1384" available="false">
+      <offer id="1384" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-kenzo-120-x-200</url>
-        <price>23744</price>
-        <stock_quantity>0</stock_quantity>
+        <price>25599</price>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/d7kenzo.jpg</picture>
@@ -10538,10 +10538,10 @@ Super Soft 16 мм, пінопласт&lt;br /&gt;
         <param name="Жорсткість матраца">жорсткий</param>
         <param name="Ценовая категория">Premium</param>
       </offer>
-      <offer id="2777" available="false">
+      <offer id="2777" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matarc-solid-firm-180-x-200</url>
         <price>65402</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/eematarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
@@ -10581,10 +10581,10 @@ Super Soft 16 мм, пінопласт&lt;br /&gt;
         <param name="Жорсткість матраца">жорсткий</param>
         <param name="Ценовая категория">Premium</param>
       </offer>
-      <offer id="2778" available="false">
+      <offer id="2778" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matarc-solid-firm-200-x-200</url>
         <price>72398</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/n3matarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
@@ -15517,7 +15517,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <picture>https://doctorson.com.ua/storage/market/small/jl547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
-        <name>Ковдра пухова Dorelan CLIO CLASSICO 220 x 155 м</name>
+        <name>Ковдра пухова Dorelan CLIO CLASSICO 220 x 155</name>
         <vendor>Dorelan</vendor>
         <vendor_code>220 х 155 см</vendor_code>
         <description>&lt;h2&gt;Чому варто обрати Ковдра пухова Dorelan CLIO CLASSICO?&lt;/h2&gt;&lt;p&gt;Хороший текстиль працює тихо: приємний до тіла, доречний у спальні та не створює зайвих складнощів у догляді. Льон — цінують за природну фактуру та комфортний мікроклімат. Тут доплата має сенс тоді, коли матеріал і якість виконання важливі вам щоночі.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає текстиль за матеріалом, відчуттям до тіла та практичністю у щоденному догляді.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Льон — цінують за природну фактуру та комфортний мікроклімат.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріал, якість виконання та комфорт, який ви відчуваєте у щоденному використанні.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Матеріали та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Набивка CLASSICO (зимова) 160 г/м&lt;sup&gt;2&lt;/sup&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -15539,7 +15539,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <picture>https://doctorson.com.ua/storage/market/small/c95y547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
-        <name>Ковдра гіпоалергенна Dorelan Myo 200 x 135 м</name>
+        <name>Ковдра гіпоалергенна Dorelan Myo 200 x 135</name>
         <vendor>Dorelan</vendor>
         <vendor_code>200 х 135 см</vendor_code>
         <description>&lt;h2&gt;Чому варто обрати Ковдра гіпоалергенна Dorelan Myo?&lt;/h2&gt;&lt;p&gt;Тут важливі не гучні обіцянки, а те, що ви відчуваєте щодня: тканина, тактильність, практичність і догляд. Льон — цінують за природну фактуру та комфортний мікроклімат. Тут доплата має сенс тоді, коли матеріал і якість виконання важливі вам щоночі.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає текстиль за матеріалом, відчуттям до тіла та практичністю у щоденному догляді.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Льон — цінують за природну фактуру та комфортний мікроклімат.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріал, якість виконання та комфорт, який ви відчуваєте у щоденному використанні.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Матеріали та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Набивка LEGGERO (літня) 80 г/м&lt;sup&gt;2&lt;/sup&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -15574,7 +15574,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <picture>https://doctorson.com.ua/storage/market/small/z85y547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
-        <name>Ковдра гіпоалергенна Dorelan Myo 220 x 155 м</name>
+        <name>Ковдра гіпоалергенна Dorelan Myo 220 x 155</name>
         <vendor>Dorelan</vendor>
         <vendor_code>220 х 155 см</vendor_code>
         <description>&lt;h2&gt;Чому варто обрати Ковдра гіпоалергенна Dorelan Myo?&lt;/h2&gt;&lt;p&gt;Тут важливі не гучні обіцянки, а те, що ви відчуваєте щодня: тканина, тактильність, практичність і догляд. Льон — цінують за природну фактуру та комфортний мікроклімат. Тут доплата має сенс тоді, коли матеріал і якість виконання важливі вам щоночі.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає текстиль за матеріалом, відчуттям до тіла та практичністю у щоденному догляді.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Льон — цінують за природну фактуру та комфортний мікроклімат.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріал, якість виконання та комфорт, який ви відчуваєте у щоденному використанні.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Матеріали та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Набивка LEGGERO (літня) 80 г/м&lt;sup&gt;2&lt;/sup&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -15599,6 +15599,236 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
 &lt;/ul&gt;
 
 &lt;p&gt;Країна-виробник: Італія&lt;/p&gt;</description>
+      </offer>
+      <offer id="2967" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-kenzo-90190</url>
+        <price>19663</price>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/utkenzo.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Karibian Descanso Kenzo 90×190 см</name>
+        <vendor>Karibian Descanso</vendor>
+        <vendor_code> 90×190</vendor_code>
+        <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 23 см.&lt;/p&gt;&lt;h2&gt;Чому варто обрати Kenzo?&lt;/h2&gt;&lt;p&gt;Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск.  Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. .&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Kenzo - Матрац з Колекції Juvenil&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Матрац Kenzo розроблений, щоб надати вам кращий сон і комфорт протягом всієї ночі. Застосовані технології і матеріали гарантують оптимальну підтримку для вашого тіла та забезпечують затишок у будь-яку пору року.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Основні Особливості та Матеріали:&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ol&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Еластична піна Memory Therm:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Розроблена для правильного розподілу тиску і підтримки анатомічного положення тіла.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Система мікроклімату Coooler:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Надає тепло та затишок взимку, а влітку забезпечує прохолоду.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Матеріал Fibra Soft:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Вирівнює температуру та регулює циркуляцію повітря.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Тканина - Стрейч:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Забезпечує м&amp;#39;якість та еластичність.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Пружинний блок Pocket Spring 2.0 мм:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Незалежний, забезпечує додаткову підтримку та адаптацію до контуру тіла.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Бічне посилення:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Забезпечує додаткову міцність та стійкість.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;&lt;strong&gt;Характеристики:&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;&lt;strong&gt;Висота:&lt;/strong&gt; 23 см&lt;/li&gt;
+	&lt;li&gt;&lt;strong&gt;Гарантія:&lt;/strong&gt; 2 роки&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Технології:&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Незалежний та 5 Зон Відпочинку:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Забезпечує рівномірний тиск і комфорт в різних зонах тіла.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Антибактеріальний та Екологічний:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Гарантує безпеку від бактерій та забезпечує екологічність матрацу.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Теплорегулюючий:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Забезпечує комфортну температуру під час сну.&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+	&lt;p&gt;&lt;strong&gt;Жорсткість:&lt;/strong&gt;&lt;/p&gt;
+
+	&lt;ul&gt;
+		&lt;li&gt;Спроектована для оптимальної підтримки, враховуючи фізіологію тіла 95кг&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;button&gt;&lt;/button&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;button&gt;&lt;/button&gt;&lt;button&gt;&lt;/button&gt;&lt;/p&gt;</description>
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Тип товару">Матрац</param>
+        <param name="Висота матраца" unit="см">23</param>
+      </offer>
+      <offer id="2969" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-evolution-ambition-160200-sm</url>
+        <price>22156</price>
+        <price_old>36926</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-ambition-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM Evolution AMBITION 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_l4</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Evolution AMBITION висотою 21 см. Склад: піна Relax Foam, комфортна піна, ортопедична піна Ergoflex високої щільності. Жорсткість 4 за 5-бальною шкалою, навантаження без обмеження ваги. Чохол знімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 36 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2970" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-takego-big-roll-160200-sm</url>
+        <price>16388</price>
+        <price_old>25213</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-takego-big-roll-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM Take&amp;Go BIG ROLL 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_Qj</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Take&amp;Go BIG ROLL висотою 20 см. Склад: натуральна бавовна, комфортна піна високої щільності, ортопедична піна Ergoflex високої щільності, натуральна вовна. Жорсткість 5 за 5-бальною шкалою, навантаження без обмеження ваги. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 36 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2972" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-emm-geometry-160200-sm</url>
+        <price>16113</price>
+        <price_old>21483</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-geometry-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM EMM GEOMETRY 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_Bo</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM EMM GEOMETRY висотою 20 см. Склад: memory Foam, ortho Foam. Жорсткість 4/5 за 5-бальною шкалою, навантаження до 160 кг на спальне місце. Чохол знімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2973" available="true">
+        <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/prughinniy-matrac-emm-melange-2-v-1-160200-sm</url>
+        <price>12631</price>
+        <price_old>16404</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-emm-melange-2-v-1-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Пружинний матрац EMM Melange 2 в 1 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_Cd</vendor_code>
+        <description>&lt;p&gt;Пружинний ортопедичний матрац EMM Melange 2 в 1 висотою 20 см. Склад: ортопедична піна, латексована кокосова койра, пружинна система «Pocket Spring». Жорсткість 5/4 за 5-бальною шкалою, навантаження до 140 кг на спальне місце. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2974" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-melange-balance-160200-sm</url>
+        <price>12672</price>
+        <price_old>19495</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-balance-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM Melange BALANCE 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_EJ</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Melange BALANCE висотою 19 см. Склад: піна Flexy Foam, ортопедична піна. Жорсткість 4/5 за 5-бальною шкалою, навантаження до 130 кг на спальне місце. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2975" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-melange-kokos-160200-sm</url>
+        <price>14639</price>
+        <price_old>20332</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-kokos-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM Melange KOKOS 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_qX</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Melange KOKOS висотою 20 см. Склад: піна Flexy Foam, латексована кокосова койра, ортопедична піна. Жорсткість 5/4 за 5-бальною шкалою, навантаження до 130 кг на спальне місце. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2976" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-melange-memory-160200-sm</url>
+        <price>13971</price>
+        <price_old>19958</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-memory-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM Melange MEMORY 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_Dz</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Melange MEMORY висотою 20 см. Склад: піна Memory Foam, ортопедична піна. Жорсткість 4/5 за 5-бальною шкалою, навантаження до 130 кг на спальне місце. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2977" available="true">
+        <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/prughinniy-matrac-emm-melange-pocket-160200-sm</url>
+        <price>11240</price>
+        <price_old>14986</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-emm-melange-pocket-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Пружинний матрац EMM Melange POCKET 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_5R</vendor_code>
+        <description>&lt;p&gt;Пружинний ортопедичний матрац EMM Melange POCKET висотою 20 см. Склад: ортопедична піна, пружинна система «Pocket Spring». Жорсткість 4/4 за 5-бальною шкалою, навантаження до 130 кг на спальне місце. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
       </offer>
     </offers>
   </shop>
