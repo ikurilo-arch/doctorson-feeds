@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-20 13:00">
+<yml_catalog date="2026-12-20 23:36">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -999,13 +999,13 @@
 &lt;p&gt;Ідеально поєднується З ПОДУШКАМИ З ВОВНИ PREMIUM того ж кольору.&lt;/p&gt;</description>
         <param name="Склад">80% вовна, 20% нейлон</param>
       </offer>
-      <offer id="1132" available="false">
+      <offer id="1132" available="true">
         <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-classico-220-h-200-sm</url>
-        <price>34756</price>
-        <stock_quantity>0</stock_quantity>
+        <price>36236</price>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bz547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/xb547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра пухова Dorelan CLIO CLASSICO  220 х 200 см</name>
@@ -1022,13 +1022,13 @@
 &lt;p&gt;&lt;strong&gt;Прання:&lt;/strong&gt; машинне прання при 30&amp;deg; на делікатному циклі.&lt;/p&gt;</description>
         <param name="Розмір">220 х 200</param>
       </offer>
-      <offer id="1133" available="false">
+      <offer id="1133" available="true">
         <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-classico-220-h-250-sm</url>
-        <price>42743</price>
-        <stock_quantity>0</stock_quantity>
+        <price>42891</price>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/le547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/hj547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра пухова Dorelan CLIO CLASSICO  220 х 250 см</name>
@@ -1051,7 +1051,7 @@
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/7k5y547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/985y547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра гіпоалергенна Dorelan Myo  220 х 200 см</name>
@@ -1081,13 +1081,13 @@
 &lt;p&gt;Країна-виробник: Італія&lt;/p&gt;</description>
         <param name="Розмір">220 х 200</param>
       </offer>
-      <offer id="1135" available="false">
+      <offer id="1135" available="true">
         <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-leggero-220-h-250-sm</url>
         <price>13755</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dk5y547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/sw5y547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра гіпоалергенна Dorelan Myo 220 х 250 см</name>
@@ -15507,6 +15507,98 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <param name="Товщина" unit="см">15</param>
         <param name="Розмір подушки">40 х 60</param>
         <param name="Тип товару">Подушки</param>
+      </offer>
+      <offer id="2960" available="true">
+        <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-classico-220-x-155</url>
+        <price>28840</price>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>25</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/jl547750.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Ковдра пухова Dorelan CLIO CLASSICO 220 x 155 м</name>
+        <vendor>Dorelan</vendor>
+        <vendor_code>220 х 155 см</vendor_code>
+        <description>&lt;h2&gt;Чому варто обрати Ковдра пухова Dorelan CLIO CLASSICO?&lt;/h2&gt;&lt;p&gt;Хороший текстиль працює тихо: приємний до тіла, доречний у спальні та не створює зайвих складнощів у догляді. Льон — цінують за природну фактуру та комфортний мікроклімат. Тут доплата має сенс тоді, коли матеріал і якість виконання важливі вам щоночі.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає текстиль за матеріалом, відчуттям до тіла та практичністю у щоденному догляді.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Льон — цінують за природну фактуру та комфортний мікроклімат.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріал, якість виконання та комфорт, який ви відчуваєте у щоденному використанні.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Матеріали та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Набивка CLASSICO (зимова) 160 г/м&lt;sup&gt;2&lt;/sup&gt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Ковдра Clio виготовляється з 100% гусячого пуху високої якості, який виконує важливу теплорегулюючу функцію, підтримуючи комфортну температуру під час відпочинку.&lt;/p&gt;
+
+&lt;p&gt;Простьобана в клітинку тканина&amp;nbsp;забезпечує правильний розподіл пуху навіть під час прання.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Ковдра Clio випускається в двох варіантах:&lt;/strong&gt; класичному і легкому. Обидві версії можна з&amp;#39;єднати між собою за допомогою кнопок, що додаються в комплекті.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Прання:&lt;/strong&gt; машинне прання при 30&amp;deg; на делікатному циклі.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2965" available="true">
+        <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-leggero-200-x-135</url>
+        <price>9318</price>
+        <stock_quantity>3</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>25</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/c95y547750.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Ковдра гіпоалергенна Dorelan Myo 200 x 135 м</name>
+        <vendor>Dorelan</vendor>
+        <vendor_code>200 х 135 см</vendor_code>
+        <description>&lt;h2&gt;Чому варто обрати Ковдра гіпоалергенна Dorelan Myo?&lt;/h2&gt;&lt;p&gt;Тут важливі не гучні обіцянки, а те, що ви відчуваєте щодня: тканина, тактильність, практичність і догляд. Льон — цінують за природну фактуру та комфортний мікроклімат. Тут доплата має сенс тоді, коли матеріал і якість виконання важливі вам щоночі.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає текстиль за матеріалом, відчуттям до тіла та практичністю у щоденному догляді.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Льон — цінують за природну фактуру та комфортний мікроклімат.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріал, якість виконання та комфорт, який ви відчуваєте у щоденному використанні.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Матеріали та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Набивка LEGGERO (літня) 80 г/м&lt;sup&gt;2&lt;/sup&gt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2&gt;Ковдра Dorelan Myo Leggero&lt;/h2&gt;
+
+&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;
+
+&lt;p&gt;Зовнішня оббивка зроблена з м&amp;#39;якого та практичного поліестеру, внутрішнє набивання складається з фібри з поліестеру, що робить ковдру дуже м&amp;#39;якою та теплою. Стегана окремими рівними квадратами, що забезпечує оптимальний розподіл наповнювача навіть під час прання.&lt;/p&gt;
+
+&lt;p&gt;Ковдра Myo доступна у двох варіаціях: Classic та Light.&lt;/p&gt;
+
+&lt;h3&gt;особливості:&lt;/h3&gt;
+
+&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Гіпоалергенна&lt;/li&gt;
+	&lt;li&gt;Швидке висихання&lt;/li&gt;
+	&lt;li&gt;Прання за 95&amp;deg;C&lt;/li&gt;
+	&lt;li&gt;Набивка: 100% мікрофібри з поліестеру 175 г/м&amp;sup2;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Країна-виробник: Італія&lt;/p&gt;</description>
+      </offer>
+      <offer id="2966" available="true">
+        <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-leggero-220-x-155</url>
+        <price>10057</price>
+        <stock_quantity>3</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>25</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/z85y547750.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Ковдра гіпоалергенна Dorelan Myo 220 x 155 м</name>
+        <vendor>Dorelan</vendor>
+        <vendor_code>220 х 155 см</vendor_code>
+        <description>&lt;h2&gt;Чому варто обрати Ковдра гіпоалергенна Dorelan Myo?&lt;/h2&gt;&lt;p&gt;Тут важливі не гучні обіцянки, а те, що ви відчуваєте щодня: тканина, тактильність, практичність і догляд. Льон — цінують за природну фактуру та комфортний мікроклімат. Тут доплата має сенс тоді, коли матеріал і якість виконання важливі вам щоночі.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає текстиль за матеріалом, відчуттям до тіла та практичністю у щоденному догляді.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Льон — цінують за природну фактуру та комфортний мікроклімат.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріал, якість виконання та комфорт, який ви відчуваєте у щоденному використанні.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Матеріали та характеристики&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Набивка LEGGERO (літня) 80 г/м&lt;sup&gt;2&lt;/sup&gt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2&gt;Ковдра Dorelan Myo Leggero&lt;/h2&gt;
+
+&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;
+
+&lt;p&gt;Зовнішня оббивка зроблена з м&amp;#39;якого та практичного поліестеру, внутрішнє набивання складається з фібри з поліестеру, що робить ковдру дуже м&amp;#39;якою та теплою. Стегана окремими рівними квадратами, що забезпечує оптимальний розподіл наповнювача навіть під час прання.&lt;/p&gt;
+
+&lt;p&gt;Ковдра Myo доступна у двох варіаціях: Classic та Light.&lt;/p&gt;
+
+&lt;h3&gt;особливості:&lt;/h3&gt;
+
+&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Гіпоалергенна&lt;/li&gt;
+	&lt;li&gt;Швидке висихання&lt;/li&gt;
+	&lt;li&gt;Прання за 95&amp;deg;C&lt;/li&gt;
+	&lt;li&gt;Набивка: 100% мікрофібри з поліестеру 175 г/м&amp;sup2;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Країна-виробник: Італія&lt;/p&gt;</description>
       </offer>
     </offers>
   </shop>
