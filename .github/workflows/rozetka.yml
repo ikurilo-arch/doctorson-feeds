@@ -20,12 +20,13 @@ jobs:
           curl -fsSL --retry 3 -o src/rozetka_uk.xml https://doctorson.com.ua/export/rozetka_uk.xml
           curl -fsSL --retry 3 -o src/prom_uk.xml    https://doctorson.com.ua/export/prom_uk.xml
           curl -fsSL --retry 3 -o src/mono_catalog.xml https://doctorson.com.ua/storage/files/monomarketfeeduk1.xml
+          curl -fsSL --retry 3 -o src/mono_live.xml    https://doctorson.com.ua/monomarket_feed_uk.xml
           curl -fsSL --retry 3 -o src/mono_base.json   https://doctorson.com.ua/storage/files/monomarketoffers8.json
 
       - name: Зібрати виправлений фід
         run: |
           python3 build_rozetka.py src/rozetka_uk.xml src/prom_uk.xml docs/rozetka_uk.xml
-          python3 build_monomarket.py src/mono_catalog.xml src/prom_uk.xml src/mono_base.json docs/monomarket_offers.json
+          python3 build_monomarket.py src/mono_catalog.xml,src/mono_live.xml src/prom_uk.xml src/mono_base.json docs/monomarket_offers.json
 
       - name: Перевірка (не публікуємо зламаний фід)
         run: |

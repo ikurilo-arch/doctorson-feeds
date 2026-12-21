@@ -1,6 +1,6 @@
 """Ціни й залишки для Monomarket (JSON offers) з живого фіду Prom сайту.
 
-Каталог Monomarket (список товарів) — статичний XML на сайті; беремо з нього коди.
+Каталог Monomarket — статичний XML на сайті і/або живий фід /monomarket_feed_uk.xml; коди беремо з обох.
 Продаємо тільки те, що є в наявності: усе інше — availability=false, stock=0.
 """
 import json
@@ -13,8 +13,15 @@ DELIVERY = [{"method": m, "price": 0} for m in
             ("nova-post:branch", "nova-post:cargo_branch", "nova-post:postomat", "courier:nova-post")]
 
 
-def catalog_codes(path):
-    return [o.findtext("id") for o in ET.parse(path).getroot().iter("offer")]
+def catalog_codes(paths):
+    """Коди з одного або кількох каталогів (через кому), без повторів, у порядку появи."""
+    seen = []
+    for path in paths.split(","):
+        for o in ET.parse(path).getroot().iter("offer"):
+            c = o.findtext("id")
+            if c and c not in seen:
+                seen.append(c)
+    return seen
 
 
 def site_offers(path):
