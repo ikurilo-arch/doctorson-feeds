@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-21 16:25">
+<Market date="2026-12-21 17:41">
  <offers>
   <offer>
    <id>38</id>
@@ -4787,6 +4787,286 @@
     <param name="Тип матраца">Безпружинний</param>
     <param name="Висота матраца">28</param>
     <param name="Жорсткість матраца">середня</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3011</id>
+   <code>3011</code>
+   <vendor_code>Karibian Descanso Пружинний THE UNIQUE FR 160 x 200 см</vendor_code>
+   <title>Karibian Descanso Пружинний матрац THE UNIQUE FR 160 x 200 см Doctorson</title>
+   <category>Пружинні матраци</category>
+   <category_id>3</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>25.0</height>
+   <width>160.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Пружинний матрац Karibian Descanso THE UNIQUE FR 160×200 см на незалежних пружинах (Pocket Spring), висота 25 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; незалежний пружинний блок Multi Pocket Spring (Німеччина) у поєднанні з надміцною іспанською HR-піною; надійні бокові посилення по периметру; чохол із віскози.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; новинка колекції Gold від Karibian Descanso. Двостороння модель середньої жорсткості, 5 зон комфорту, навантаження до 110 кг на спальне місце. Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-karibian-descanso-the-unique-fr-160200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 160 x 25 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3016</id>
+   <code>3016</code>
+   <vendor_code>Karibian Descanso Безпружинний BOTANIC V7 160 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац BOTANIC V7 160 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>30.0</height>
+   <width>160.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso BOTANIC V7 160×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 30 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; основа з високоякісної HR-піни з боковими посиленнями; верхній шар піни з пам’яттю форми Visco Therm; чохол на основі вовни мериноса.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; Visco Therm підлаштовується під контури тіла та знижує тиск на судини й нервові закінчення; вовна мериноса відштовхує запахи, добре випаровує вологу й регулює температуру. 7 зон комфорту, одностороння модель, помірна жорсткість, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-botanic-v7-160200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 160 x 30 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3017</id>
+   <code>3017</code>
+   <vendor_code>Karibian Descanso Безпружинний BOTANIC V7 180 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац BOTANIC V7 180 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>30.0</height>
+   <width>180.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso BOTANIC V7 180×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 30 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; основа з високоякісної HR-піни з боковими посиленнями; верхній шар піни з пам’яттю форми Visco Therm; чохол на основі вовни мериноса.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; Visco Therm підлаштовується під контури тіла та знижує тиск на судини й нервові закінчення; вовна мериноса відштовхує запахи, добре випаровує вологу й регулює температуру. 7 зон комфорту, одностороння модель, помірна жорсткість, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-botanic-v7-180200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 180 x 30 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3018</id>
+   <code>3018</code>
+   <vendor_code>Karibian Descanso Безпружинний BOTANIC V7 200 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац BOTANIC V7 200 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>30.0</height>
+   <width>200.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso BOTANIC V7 200×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 30 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; основа з високоякісної HR-піни з боковими посиленнями; верхній шар піни з пам’яттю форми Visco Therm; чохол на основі вовни мериноса.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; Visco Therm підлаштовується під контури тіла та знижує тиск на судини й нервові закінчення; вовна мериноса відштовхує запахи, добре випаровує вологу й регулює температуру. 7 зон комфорту, одностороння модель, помірна жорсткість, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-botanic-v7-200200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 200 x 30 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3019</id>
+   <code>3019</code>
+   <vendor_code>Karibian Descanso Безпружинний CONTINENTAL V5 180 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац CONTINENTAL V5 180 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>28.0</height>
+   <width>180.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso CONTINENTAL V5 180×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 28 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; 5 см піни з ефектом пам’яті щільністю 50 кг/м³; жорсткі бокові посилення з піни HR 28 кг/м³ та D40 для міцності й стійкості; чохол зі стрейч-тканини.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; модель середньої жорсткості, 5 зон комфорту, одностороння, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-continental-v5-180200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 180 x 28 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3020</id>
+   <code>3020</code>
+   <vendor_code>Karibian Descanso Безпружинний CONTINENTAL V5 200 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац CONTINENTAL V5 200 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>28.0</height>
+   <width>200.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso CONTINENTAL V5 200×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 28 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; 5 см піни з ефектом пам’яті щільністю 50 кг/м³; жорсткі бокові посилення з піни HR 28 кг/м³ та D40 для міцності й стійкості; чохол зі стрейч-тканини.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; модель середньої жорсткості, 5 зон комфорту, одностороння, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-continental-v5-200200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 200 x 28 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3021</id>
+   <code>3021</code>
+   <vendor_code>Karibian Descanso Безпружинний ETERNA V4 180 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац ETERNA V4 180 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>26.0</height>
+   <width>180.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso ETERNA V4 180×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 26 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; ядро з високоеластичної піни HR; терморегулювальний шар Visco Therm з ефектом пам’яті; чохол із тканини кашемір.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; Visco Therm знижує зворотний тиск на тіло й допомагає розслабити м’язи; кашемір м’який, дихаючий, регулює температуру та вологість. Жорсткість — вище середньої, 5 зон комфорту, одностороння модель, навантаження до 95 кг на спальне місце. Колекція Silver, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-eterna-v4-180200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 180 x 26 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3022</id>
+   <code>3022</code>
+   <vendor_code>Karibian Descanso Пружинний INNOVA 160 x 200 см</vendor_code>
+   <title>Karibian Descanso Пружинний матрац INNOVA 160 x 200 см Doctorson</title>
+   <category>Пружинні матраци</category>
+   <category_id>3</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>30.0</height>
+   <width>160.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Пружинний матрац Karibian Descanso INNOVA 160×200 см на незалежних пружинах (Pocket Spring), висота 30 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; незалежний пружинний блок Pocket Spring (Німеччина) у поєднанні з надміцною іспанською HR-піною; бокові посилення по всьому периметру; верхні шари Gel Therm і Visco Therm; чохол із віскози.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; гелевий і пам’ятний шари підтримують температурний баланс і кровообіг, знижують тиск на м’язи; віскоза добре вбирає вологу. Жорсткість — вище середньої, 7 зон комфорту, одностороння модель, без обмежень навантаження. Колекція Platinum, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-karibian-descanso-innova-160200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 160 x 30 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3023</id>
+   <code>3023</code>
+   <vendor_code>Karibian Descanso Пружинний INNOVA 180 x 200 см</vendor_code>
+   <title>Karibian Descanso Пружинний матрац INNOVA 180 x 200 см Doctorson</title>
+   <category>Пружинні матраци</category>
+   <category_id>3</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>30.0</height>
+   <width>180.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Пружинний матрац Karibian Descanso INNOVA 180×200 см на незалежних пружинах (Pocket Spring), висота 30 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; незалежний пружинний блок Pocket Spring (Німеччина) у поєднанні з надміцною іспанською HR-піною; бокові посилення по всьому периметру; верхні шари Gel Therm і Visco Therm; чохол із віскози.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; гелевий і пам’ятний шари підтримують температурний баланс і кровообіг, знижують тиск на м’язи; віскоза добре вбирає вологу. Жорсткість — вище середньої, 7 зон комфорту, одностороння модель, без обмежень навантаження. Колекція Platinum, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-karibian-descanso-innova-180200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 180 x 30 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3024</id>
+   <code>3024</code>
+   <vendor_code>Karibian Descanso Безпружинний MAISON 160 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац MAISON 160 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>29.0</height>
+   <width>160.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso MAISON 160×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 29 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; основа з високотехнологічної HR-піни з боковими посиленнями; анатомічна піна Visco Therm; чохол із Tencel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; хороша ортопедична підтримка; Visco Therm знижує зворотний тиск і сприяє кровообігу; Tencel регулює температуру, вбирає вологу та є природним бар’єром для бактерій, пилових кліщів і грибків. Помірна жорсткість, 7 зон комфорту, одностороння модель, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-maison-160200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 160 x 29 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3025</id>
+   <code>3025</code>
+   <vendor_code>Karibian Descanso Безпружинний MAISON 180 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац MAISON 180 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>29.0</height>
+   <width>180.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso MAISON 180×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 29 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; основа з високотехнологічної HR-піни з боковими посиленнями; анатомічна піна Visco Therm; чохол із Tencel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; хороша ортопедична підтримка; Visco Therm знижує зворотний тиск і сприяє кровообігу; Tencel регулює температуру, вбирає вологу та є природним бар’єром для бактерій, пилових кліщів і грибків. Помірна жорсткість, 7 зон комфорту, одностороння модель, навантаження до 110 кг на спальне місце. Колекція Gold, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-maison-180200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 180 x 29 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3028</id>
+   <code>3028</code>
+   <vendor_code>Karibian Descanso Безпружинний TRIBAL V1 120 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац TRIBAL V1 120 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>25.0</height>
+   <width>120.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso TRIBAL V1 120×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 25 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; ортопедична піна HR; шар анатомічної піни Visco Therm; чохол на основі бавовни; борт прошитий міцною тканиною.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; HR-піна підтримує хребет, Visco Therm знижує зворотний тиск і рівномірно розподіляє навантаження; бавовняний чохол гігроскопічний і дихаючий, мінімізує ризик алергії; борт менше брудниться й затирається. Жорсткість — вище середньої, 5 зон комфорту, одностороння модель, навантаження до 95 кг на спальне місце. Колекція Silver, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-tribal-v1-120200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 120 x 25 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3029</id>
+   <code>3029</code>
+   <vendor_code>Karibian Descanso Безпружинний TRIBAL V1 160 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац TRIBAL V1 160 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>25.0</height>
+   <width>160.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso TRIBAL V1 160×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 25 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; ортопедична піна HR; шар анатомічної піни Visco Therm; чохол на основі бавовни; борт прошитий міцною тканиною.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; HR-піна підтримує хребет, Visco Therm знижує зворотний тиск і рівномірно розподіляє навантаження; бавовняний чохол гігроскопічний і дихаючий, мінімізує ризик алергії; борт менше брудниться й затирається. Жорсткість — вище середньої, 5 зон комфорту, одностороння модель, навантаження до 95 кг на спальне місце. Колекція Silver, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-tribal-v1-160200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 160 x 25 cm</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>3030</id>
+   <code>3030</code>
+   <vendor_code>Karibian Descanso Безпружинний TRIBAL V1 180 x 200 см</vendor_code>
+   <title>Karibian Descanso Безпружинний матрац TRIBAL V1 180 x 200 см Doctorson</title>
+   <category>Безпружинні матраци</category>
+   <category_id>4</category_id>
+   <brand>Karibian Descanso</brand>
+   <availability>Є в наявності</availability>
+   <height>25.0</height>
+   <width>180.0</width>
+   <length>200.0</length>
+   <description>&lt;p&gt;Безпружинний матрац Karibian Descanso TRIBAL V1 180×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 25 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; ортопедична піна HR; шар анатомічної піни Visco Therm; чохол на основі бавовни; борт прошитий міцною тканиною.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; HR-піна підтримує хребет, Visco Therm знижує зворотний тиск і рівномірно розподіляє навантаження; бавовняний чохол гігроскопічний і дихаючий, мінімізує ризик алергії; борт менше брудниться й затирається. Жорсткість — вище середньої, 5 зон комфорту, одностороння модель, навантаження до 95 кг на спальне місце. Колекція Silver, Іспанія. .&lt;/p&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-tribal-v1-180200-sm-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розміри товару в упаковці">200 x 180 x 25 cm</param>
    </tags>
   </offer>
  </offers>
