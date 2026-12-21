@@ -1,0 +1,19 @@
+name: np-test (temporary)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for k in ""; do
+          curl -s -D h1.txt -H 'Origin: https://doctordeco.com.ua' -H 'Content-Type: application/json' \
+            -d '{"apiKey":"","modelName":"Address","calledMethod":"searchSettlements","methodProperties":{"CityName":"київ","Limit":"3","Page":"1"}}' \
+            https://api.novaposhta.ua/v2.0/json/ | head -c 1500; echo; grep -i 'access-control' h1.txt
+          curl -s -X OPTIONS -D h2.txt -H 'Origin: https://doctordeco.com.ua' -H 'Access-Control-Request-Method: POST' -H 'Access-Control-Request-Headers: content-type' https://api.novaposhta.ua/v2.0/json/ -o /dev/null; echo PREFLIGHT; cat h2.txt
+          curl -s -H 'Content-Type: application/json' \
+            -d '{"apiKey":"","modelName":"Address","calledMethod":"getWarehouses","methodProperties":{"CityName":"Біла Церква","Limit":"3","Page":"1"}}' \
+            https://api.novaposhta.ua/v2.0/json/ | head -c 1500; echo
+          curl -s -H 'Content-Type: application/json' \
+            -d '{"apiKey":"","modelName":"Address","calledMethod":"getWarehouses","methodProperties":{"Limit":"1","Page":"1"}}' \
+            https://api.novaposhta.ua/v2.0/json/ | python3 -c "import json,sys;d=json.load(sys.stdin);print(d['success'],d.get('info'),d.get('errors'))"
+          done
