@@ -1,0 +1,36 @@
+"""Власний фід Prom: фід сайту prom_uk.xml, але лише товари в наявності.
+
+Товари «під замовлення» / без залишку з фіду прибираємо — так не потрібні галочки «Вигрузка Prom» на сайті.
+У кабінеті Prom для товарів, яких немає у файлі, має стояти «Немає в наявності» (або «Приховати»).
+Запуск: python3 build_prom.py prom_uk.xml out.xml
+"""
+import sys
+import xml.etree.ElementTree as ET
+
+
+def in_stock(o):
+    try:
+        q = float(o.findtext("stock_quantity") or 0)
+    except ValueError:
+        q = 0
+    return o.get("available") == "true" and q > 0 and float(o.findtext("price") or 0) > 0
+
+
+def build(src, out):
+    tree = ET.parse(src)
+    kept = dropped = 0
+    for offers in tree.getroot().iter("offers"):
+        for o in list(offers):
+            if o.tag != "offer":
+                continue
+            if in_stock(o):
+                kept += 1
+            else:
+                offers.remove(o)
+                dropped += 1
+    tree.write(out, encoding="UTF-8", xml_declaration=True)
+    return kept, dropped
+
+
+if __name__ == "__main__":
+    print(build(*sys.argv[1:3]))

@@ -3,6 +3,7 @@
 У фіді MiruMir <price> для товарів у євро — число в євро без перерахунку, акційної ціни немає.
 Правильні гривневі ціни беремо з фіду Prom того ж сайту (там <price> = ціна продажу з урахуванням акції,
 <oldprice>/<price_old> = основна).
+Товари не в наявності з фіду прибираємо (рішення 2026-12-18: на Rozetka лише наявне).
 Запуск: python3 build_rozetka.py rozetka_uk.xml prom_uk.xml out.xml
 """
 import sys
@@ -36,6 +37,10 @@ def build(roz_path, prom_path, out_path):
     offers = root.find("shop").find("offers")
     for o in list(offers):
         oid = o.get("id")
+        # правило Ігоря (А): на Rozetka лише те, що є в наявності — інше не вивантажуємо
+        if o.get("available") != "true" or not float(o.findtext("stock_quantity") or 0) > 0:
+            offers.remove(o)
+            continue
         p = o.find("price")
         old = o.find("price_old")
         if oid in prices:

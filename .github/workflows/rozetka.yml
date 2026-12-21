@@ -1,4 +1,4 @@
-name: Фіди Rozetka і Monomarket
+name: Фіди Rozetka, Prom і Monomarket
 
 on:
   schedule:
@@ -27,18 +27,22 @@ jobs:
         run: |
           python3 build_rozetka.py src/rozetka_uk.xml src/prom_uk.xml docs/rozetka_uk.xml
           python3 build_monomarket.py src/mono_catalog.xml,src/mono_live.xml src/prom_uk.xml src/mono_base.json docs/monomarket_offers.json
+          python3 build_prom.py src/prom_uk.xml docs/prom_uk.xml
+          python3 build_mono_catalog.py src/mono_live.xml src/prom_uk.xml docs/monomarket_catalog.xml
 
       - name: Перевірка (не публікуємо зламаний фід)
         run: |
           n=$(grep -c "<offer " docs/rozetka_uk.xml)
           echo "Товарів у фіді: $n"
-          test "$n" -gt 300
+          test "$n" -gt 150
+          p=$(grep -c "<offer " docs/prom_uk.xml); echo "Prom: $p"; test "$p" -gt 150
+          m=$(grep -c "<offer>" docs/monomarket_catalog.xml); echo "Monomarket каталог: $m"; test "$m" -gt 150
           python3 -c "import json; d=json.load(open('docs/monomarket_offers.json')); a=sum(x['availability'] for x in d['data']); print('Monomarket в наявності:', a); assert a > 100"
 
       - name: Опублікувати
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push
