@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-21 00:05">
+<yml_catalog date="2026-12-21 10:28">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -7427,7 +7427,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2581" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-prestige-160-x-200</url>
-        <price>27195</price>
+        <price>28963</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -7446,7 +7446,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2582" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-prestige-180-x-200</url>
-        <price>30357</price>
+        <price>32584</price>
         <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -7465,7 +7465,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2588" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/silence-velvet-ultra-soft-160-x-200</url>
-        <price>27564</price>
+        <price>29769</price>
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -7534,7 +7534,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2594" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-140-x-200</url>
-        <price>22143</price>
+        <price>23503</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -7556,7 +7556,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2595" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-160-x-200</url>
-        <price>25104</price>
+        <price>26861</price>
         <stock_quantity>18</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -7578,7 +7578,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2596" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-180-x-200</url>
-        <price>28072</price>
+        <price>31125</price>
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -7622,8 +7622,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2601" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-140-x-200</url>
-        <price>21203</price>
-        <price_old>22318</price_old>
+        <price>22680</price>
+        <price_old>25200</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7646,8 +7646,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2602" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-160-x-200</url>
-        <price>23889</price>
-        <price_old>25146</price_old>
+        <price>25920</price>
+        <price_old>28800</price_old>
         <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7670,8 +7670,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2603" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-180-x-200</url>
-        <price>26907</price>
-        <price_old>28322</price_old>
+        <price>30035</price>
+        <price_old>33372</price_old>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7694,8 +7694,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2604" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-200-x-200</url>
-        <price>32351</price>
-        <price_old>35387</price_old>
+        <price>32354</price>
+        <price_old>35948</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7719,7 +7719,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2606" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-90-x-200</url>
         <price>12558</price>
-        <price_old>14187</price_old>
+        <price_old>13954</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7742,8 +7742,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2607" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-120-x-200</url>
-        <price>14625</price>
-        <price_old>16250</price_old>
+        <price>16432</price>
+        <price_old>18257</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7766,8 +7766,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2608" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-140-x-200</url>
-        <price>17064</price>
-        <price_old>18960</price_old>
+        <price>18259</price>
+        <price_old>20287</price_old>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7790,8 +7790,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2609" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-160-x-200</url>
-        <price>19500</price>
-        <price_old>21666</price_old>
+        <price>20865</price>
+        <price_old>23183</price_old>
         <stock_quantity>35</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7814,8 +7814,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2610" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-180-x-200</url>
-        <price>21937</price>
-        <price_old>24374</price_old>
+        <price>23473</price>
+        <price_old>26081</price_old>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7838,8 +7838,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2611" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-200-x-200</url>
-        <price>24375</price>
-        <price_old>27083</price_old>
+        <price>26081</price>
+        <price_old>28979</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7910,8 +7910,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2623" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-90-x-200</url>
-        <price>10186</price>
-        <price_old>11708</price_old>
+        <price>11650</price>
+        <price_old>13391</price_old>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7934,8 +7934,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2624" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-120-x-200</url>
-        <price>13380</price>
-        <price_old>15379</price_old>
+        <price>15243</price>
+        <price_old>17521</price_old>
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7958,8 +7958,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2625" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-140-x-200</url>
-        <price>15542</price>
-        <price_old>17864</price_old>
+        <price>17096</price>
+        <price_old>19651</price_old>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -7982,8 +7982,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2626" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-160-x-200</url>
-        <price>17597</price>
-        <price_old>20226</price_old>
+        <price>19357</price>
+        <price_old>22249</price_old>
         <stock_quantity>40</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8006,8 +8006,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2627" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-180-x-200</url>
-        <price>19760</price>
-        <price_old>22712</price_old>
+        <price>21736</price>
+        <price_old>24983</price_old>
         <stock_quantity>21</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8030,8 +8030,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2628" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-200-x-200</url>
-        <price>22030</price>
-        <price_old>25321</price_old>
+        <price>24233</price>
+        <price_old>27854</price_old>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8054,8 +8054,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2633" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-solar-ultra-quality-160-x-200</url>
-        <price>19985</price>
-        <price_old>20811</price_old>
+        <price>18811</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -8078,8 +8077,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2640" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-140-x-200</url>
-        <price>19632</price>
-        <price_old>21110</price_old>
+        <price>21628</price>
+        <price_old>23255</price_old>
         <stock_quantity>17</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -8106,8 +8105,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2641" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-160-x-200</url>
-        <price>22427</price>
-        <price_old>24116</price_old>
+        <price>23997</price>
+        <price_old>25803</price_old>
         <stock_quantity>34</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -8134,8 +8133,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2642" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-180-x-200</url>
-        <price>25278</price>
-        <price_old>27181</price_old>
+        <price>27047</price>
+        <price_old>29083</price_old>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -8162,8 +8161,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2645" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-90-x-200</url>
-        <price>11981</price>
-        <price_old>13312</price_old>
+        <price>13179</price>
+        <price_old>14643</price_old>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8186,8 +8185,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2646" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-120-x-200</url>
-        <price>15675</price>
-        <price_old>17417</price_old>
+        <price>17243</price>
+        <price_old>19159</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8210,8 +8209,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2647" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-140-x-200</url>
-        <price>17419</price>
-        <price_old>19355</price_old>
+        <price>19161</price>
+        <price_old>21290</price_old>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8234,8 +8233,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2648" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-160-x-200</url>
-        <price>19907</price>
-        <price_old>22118</price_old>
+        <price>21897</price>
+        <price_old>24330</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8258,8 +8257,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2649" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-180-x-200</url>
-        <price>22405</price>
-        <price_old>24894</price_old>
+        <price>24645</price>
+        <price_old>27383</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8282,8 +8281,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2650" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-200-x-200</url>
-        <price>25789</price>
-        <price_old>28654</price_old>
+        <price>27919</price>
+        <price_old>31021</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8378,8 +8377,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2667" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-120-x-200-c1</url>
-        <price>14174</price>
-        <price_old>15748</price_old>
+        <price>15591</price>
+        <price_old>17324</price_old>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8402,8 +8401,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2668" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-140-x-200-m0</url>
-        <price>15752</price>
-        <price_old>17502</price_old>
+        <price>17325</price>
+        <price_old>19250</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8426,8 +8425,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2669" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-160-x-200-lf</url>
-        <price>17993</price>
-        <price_old>19992</price_old>
+        <price>19799</price>
+        <price_old>21999</price_old>
         <stock_quantity>52</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8450,8 +8449,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2670" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-180-x-200-an</url>
-        <price>20302</price>
-        <price_old>22558</price_old>
+        <price>22332</price>
+        <price_old>24813</price_old>
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8475,7 +8474,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2671" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-200-x-200-rl</url>
         <price>24814</price>
-        <price_old>25068</price_old>
+        <price_old>27571</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8498,8 +8497,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2673" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-90-x-200</url>
-        <price>9485</price>
-        <price_old>10902</price_old>
+        <price>10196</price>
+        <price_old>11719</price_old>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8522,8 +8521,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2674" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-120-x-200</url>
-        <price>12410</price>
-        <price_old>14264</price_old>
+        <price>13339</price>
+        <price_old>15332</price_old>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8546,8 +8545,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2675" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-140-x-200</url>
-        <price>13854</price>
-        <price_old>15924</price_old>
+        <price>14893</price>
+        <price_old>17118</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8570,8 +8569,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2676" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-160-x-200</url>
-        <price>15759</price>
-        <price_old>18113</price_old>
+        <price>16941</price>
+        <price_old>19472</price_old>
         <stock_quantity>17</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8594,8 +8593,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2677" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-180-x-200</url>
-        <price>17816</price>
-        <price_old>20478</price_old>
+        <price>19152</price>
+        <price_old>22014</price_old>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8619,7 +8618,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2678" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-200-x-200</url>
         <price>21175</price>
-        <price_old>22640</price_old>
+        <price_old>24339</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8643,7 +8642,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2680" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-90-x-200</url>
         <price>7168</price>
-        <price_old>8048</price_old>
+        <price_old>7965</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8666,8 +8665,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2681" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-120-x-200</url>
-        <price>8301</price>
-        <price_old>9223</price_old>
+        <price>9379</price>
+        <price_old>10422</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8690,8 +8689,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2682" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-140-x-200</url>
-        <price>9499</price>
-        <price_old>10554</price_old>
+        <price>10734</price>
+        <price_old>11926</price_old>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8714,8 +8713,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2683" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-160-x-200</url>
-        <price>10540</price>
-        <price_old>11711</price_old>
+        <price>11911</price>
+        <price_old>13234</price_old>
         <stock_quantity>24</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8738,8 +8737,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2684" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-180-x-200</url>
-        <price>11857</price>
-        <price_old>13175</price_old>
+        <price>13399</price>
+        <price_old>14887</price_old>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8763,7 +8762,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2685" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-200-x-200</url>
         <price>14888</price>
-        <price_old>15639</price_old>
+        <price_old>16542</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8786,8 +8785,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2689" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-120-x-200</url>
-        <price>7872</price>
-        <price_old>9261</price_old>
+        <price>8659</price>
+        <price_old>10187</price_old>
         <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8810,8 +8809,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2690" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-140-x-200</url>
-        <price>8746</price>
-        <price_old>10290</price_old>
+        <price>9621</price>
+        <price_old>11318</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8834,8 +8833,8 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       </offer>
       <offer id="2691" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-160-x-200</url>
-        <price>9996</price>
-        <price_old>11760</price_old>
+        <price>10996</price>
+        <price_old>12936</price_old>
         <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8859,7 +8858,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2692" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-180-x-200</url>
         <price>12371</price>
-        <price_old>13231</price_old>
+        <price_old>14554</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -8883,7 +8882,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2693" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-200-x-200</url>
         <price>13744</price>
-        <price_old>14701</price_old>
+        <price_old>16170</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -13781,8 +13780,8 @@ Super Soft 2 см&lt;br /&gt;
       </offer>
       <offer id="2904" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-diora-160-x-200</url>
-        <price>18854</price>
-        <price_old>23568</price_old>
+        <price>19985</price>
+        <price_old>24982</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -13828,8 +13827,8 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
       </offer>
       <offer id="2905" available="false">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-diora-180-x-200</url>
-        <price>20524</price>
-        <price_old>25655</price_old>
+        <price>22484</price>
+        <price_old>28105</price_old>
         <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -13875,6 +13874,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
       <offer id="2907" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-bliss-160-x-200</url>
         <price>27473</price>
+        <price_old>30525</price_old>
         <stock_quantity>20</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -13948,6 +13948,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
       <offer id="2908" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-bliss-180-x-200</url>
         <price>30943</price>
+        <price_old>34381</price_old>
         <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -15710,6 +15711,20 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <param name="Тип товару">Матрац</param>
         <param name="Висота матраца" unit="см">23</param>
       </offer>
+      <offer id="2968" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-evolution-advance-160200-sm</url>
+        <price>22284</price>
+        <price_old>37139</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM Evolution ADVANCE 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_3N</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Evolution ADVANCE висотою 21 см. Склад: піна Memory Foam, комфортна піна, ортопедична піна Ergoflex високої щільності. Жорсткість 4 за 5-бальною шкалою, навантаження до 150 кг на спальне місце. Чохол знімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 36 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
       <offer id="2969" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-evolution-ambition-160200-sm</url>
         <price>22156</price>
@@ -15740,6 +15755,21 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <vendor_code>160 x 200_Qj</vendor_code>
         <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM Take&amp;Go BIG ROLL висотою 20 см. Склад: натуральна бавовна, комфортна піна високої щільності, ортопедична піна Ergoflex високої щільності, натуральна вовна. Жорсткість 5 за 5-бальною шкалою, навантаження без обмеження ваги. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 36 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
       </offer>
+      <offer id="2971" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-emm-diamond-160200-sm</url>
+        <price>14201</price>
+        <price_old>18935</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-diamond-160200-sm-doctorson-com-ua-cover.png</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац EMM DIAMOND 160×200 см</name>
+        <vendor>EMM Ukraine</vendor>
+        <vendor_code>160 x 200_Vb</vendor_code>
+        <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM EMM DIAMOND висотою 18 см. Склад: smart Foam, ortho Foam. Жорсткість 4/5 за 5-бальною шкалою, навантаження до 160 кг на спальне місце. Чохол знімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
       <offer id="2972" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-emm-geometry-160200-sm</url>
         <price>16113</price>
@@ -15750,7 +15780,7 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-geometry-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
-        <name>Безпружинний матрац EMM EMM GEOMETRY 160×200 см</name>
+        <name>Безпружинний матрац EMM GEOMETRY 160×200 см</name>
         <vendor>EMM Ukraine</vendor>
         <vendor_code>160 x 200_Bo</vendor_code>
         <description>&lt;p&gt;Безпружинний ортопедичний матрац EMM EMM GEOMETRY висотою 20 см. Склад: memory Foam, ortho Foam. Жорсткість 4/5 за 5-бальною шкалою, навантаження до 160 кг на спальне місце. Чохол знімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
@@ -15829,6 +15859,62 @@ DIORA &amp;mdash; вибір для тих, хто шукає матрац се�
         <vendor>EMM Ukraine</vendor>
         <vendor_code>160 x 200_5R</vendor_code>
         <description>&lt;p&gt;Пружинний ортопедичний матрац EMM Melange POCKET висотою 20 см. Склад: ортопедична піна, пружинна система «Pocket Spring». Жорсткість 4/4 за 5-бальною шкалою, навантаження до 130 кг на спальне місце. Чохол незнімний. Постачається скрученим у вакуумному пакуванні — легко занести в квартиру; після розпакування матрац набуває форми за 24–72 години. Гарантія виробника — 18 місяців. Виробник — EMM, Україна.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2979" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-120200-sm</url>
+        <price>26394</price>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-120200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 120×200 см</name>
+        <vendor>Karibian Descanso</vendor>
+        <vendor_code>120 x 200_P8</vendor_code>
+        <description>&lt;p&gt;Безпружинний матрац Karibian Descanso GRAND PALACE V1 (Іспанія, серія Silver) висотою 28 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад (зверху вниз):&lt;/b&gt; стрейч-тканина з об'ємним стьобанням; піна з пам'яттю форми Visco Therm 50 кг/м³ — 1 см; м'яка піна Super Soft — 2 см; порожниста фібра Soft; основа з високоеластичної піни HR 25 кг/м³ — 24 см; порожниста фібра; дихаюча 3D-тканина по периметру.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; 5 зон комфорту, незалежність спальних місць, середня жорсткість, підходить для будь-якої основи, дихаючий 3D-борт, ручки для перевертання. Сертифікат OEKO-TEX Standard 100. Гарантія виробника — 3 роки.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2980" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-160200-sm</url>
+        <price>29945</price>
+        <stock_quantity>4</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 160×200 см</name>
+        <vendor>Karibian Descanso</vendor>
+        <vendor_code>160 x 200_w6</vendor_code>
+        <description>&lt;p&gt;Безпружинний матрац Karibian Descanso GRAND PALACE V1 (Іспанія, серія Silver) висотою 28 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад (зверху вниз):&lt;/b&gt; стрейч-тканина з об'ємним стьобанням; піна з пам'яттю форми Visco Therm 50 кг/м³ — 1 см; м'яка піна Super Soft — 2 см; порожниста фібра Soft; основа з високоеластичної піни HR 25 кг/м³ — 24 см; порожниста фібра; дихаюча 3D-тканина по периметру.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; 5 зон комфорту, незалежність спальних місць, середня жорсткість, підходить для будь-якої основи, дихаючий 3D-борт, ручки для перевертання. Сертифікат OEKO-TEX Standard 100. Гарантія виробника — 3 роки.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2981" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-180200-sm</url>
+        <price>33920</price>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 180×200 см</name>
+        <vendor>Karibian Descanso</vendor>
+        <vendor_code>180 x 200_MM</vendor_code>
+        <description>&lt;p&gt;Безпружинний матрац Karibian Descanso GRAND PALACE V1 (Іспанія, серія Silver) висотою 28 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад (зверху вниз):&lt;/b&gt; стрейч-тканина з об'ємним стьобанням; піна з пам'яттю форми Visco Therm 50 кг/м³ — 1 см; м'яка піна Super Soft — 2 см; порожниста фібра Soft; основа з високоеластичної піни HR 25 кг/м³ — 24 см; порожниста фібра; дихаюча 3D-тканина по периметру.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; 5 зон комфорту, незалежність спальних місць, середня жорсткість, підходить для будь-якої основи, дихаючий 3D-борт, ручки для перевертання. Сертифікат OEKO-TEX Standard 100. Гарантія виробника — 3 роки.&lt;/p&gt;</description>
+      </offer>
+      <offer id="2982" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-200200-sm</url>
+        <price>40121</price>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-200200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 200×200 см</name>
+        <vendor>Karibian Descanso</vendor>
+        <vendor_code>200 x 200_XQ</vendor_code>
+        <description>&lt;p&gt;Безпружинний матрац Karibian Descanso GRAND PALACE V1 (Іспанія, серія Silver) висотою 28 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад (зверху вниз):&lt;/b&gt; стрейч-тканина з об'ємним стьобанням; піна з пам'яттю форми Visco Therm 50 кг/м³ — 1 см; м'яка піна Super Soft — 2 см; порожниста фібра Soft; основа з високоеластичної піни HR 25 кг/м³ — 24 см; порожниста фібра; дихаюча 3D-тканина по периметру.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; 5 зон комфорту, незалежність спальних місць, середня жорсткість, підходить для будь-якої основи, дихаючий 3D-борт, ручки для перевертання. Сертифікат OEKO-TEX Standard 100. Гарантія виробника — 3 роки.&lt;/p&gt;</description>
       </offer>
     </offers>
   </shop>
