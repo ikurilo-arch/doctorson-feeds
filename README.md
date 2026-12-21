@@ -16,3 +16,13 @@
 | Prom | https://ikurilo-arch.github.io/doctorson-feeds/prom_uk.xml | лише товари в наявності |
 | Monomarket — товари | https://ikurilo-arch.github.io/doctorson-feeds/monomarket_catalog.xml | каталог сайту з виправленими габаритами й назвами |
 | Monomarket — ціни | https://ikurilo-arch.github.io/doctorson-feeds/monomarket_offers.json | ціни/залишки, в наявності — лише наявне |
+
+## DoctorDeco (doctordeco.com.ua)
+
+Збираються з фіду Rozetka сайту (товари, фото, залишки) і фіду Google сайту (ціни в грн з акціями).
+Лише товари в наявності. Сайт оновлює свої фіди раз на добу (~13:00), наші — кожні 3 години.
+
+| Майданчик | Посилання |
+|---|---|
+| Rozetka | https://ikurilo-arch.github.io/doctorson-feeds/deco/rozetka_uk.xml |
+| Prom | https://ikurilo-arch.github.io/doctorson-feeds/deco/prom_uk.xml |

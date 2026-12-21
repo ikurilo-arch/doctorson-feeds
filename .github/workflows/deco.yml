@@ -1,0 +1,43 @@
+name: Фіди DoctorDeco (Rozetka, Prom)
+
+on:
+  schedule:
+    - cron: "47 */3 * * *"   # кожні 3 години (сайт оновлює свої фіди раз на добу ~13:00)
+  workflow_dispatch:          # ручний запуск кнопкою «Run workflow»
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feeds-push
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Завантажити фіди сайту
+        run: |
+          mkdir -p src docs/deco
+          curl -fsSL --retry 3 --max-time 300 -o src/deco_rozetka.xml https://doctordeco.com.ua/export/rozetka_uk.xml
+          curl -fsSL --retry 3 --max-time 300 -o src/deco_google.xml  https://doctordeco.com.ua/google_feed_uk.xml
+
+      - name: Зібрати фіди
+        run: python3 build_deco.py src/deco_rozetka.xml src/deco_google.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml
+
+      - name: Перевірка (не публікуємо зламаний фід)
+        run: |
+          n=$(grep -c "<offer " docs/deco/rozetka_uk.xml); echo "Rozetka: $n"; test "$n" -gt 300
+          p=$(grep -c "<offer " docs/deco/prom_uk.xml);    echo "Prom: $p";    test "$p" -gt 300
+
+      - name: Опублікувати
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "Оновлення фідів DoctorDeco"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
