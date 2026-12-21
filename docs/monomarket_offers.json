@@ -1,6 +1,6 @@
 {
-  "total": 327,
-  "updatedAt": "2026-12-21T10:37:54Z",
+  "total": 350,
+  "updatedAt": "2026-12-21T10:48:07Z",
   "data": [
     {
       "code": "38",
@@ -11422,6 +11422,811 @@
         {
           "id": "7322706",
           "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "1892",
+      "price": 7839,
+      "old_price": null,
+      "availability": true,
+      "stock": 1,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 1
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "1950",
+      "price": 0,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "1970",
+      "price": 20540,
+      "old_price": null,
+      "availability": true,
+      "stock": 4,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 4
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2655",
+      "price": 19428,
+      "old_price": 22858,
+      "availability": true,
+      "stock": 4,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 4
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2917",
+      "price": 0,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2960",
+      "price": 28840,
+      "old_price": null,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2965",
+      "price": 9318,
+      "old_price": null,
+      "availability": true,
+      "stock": 3,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 3
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2966",
+      "price": 10057,
+      "old_price": null,
+      "availability": true,
+      "stock": 3,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 3
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2967",
+      "price": 19663,
+      "old_price": null,
+      "availability": true,
+      "stock": 1,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 1
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2968",
+      "price": 22284,
+      "old_price": 37139,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2969",
+      "price": 22156,
+      "old_price": 36926,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2970",
+      "price": 16388,
+      "old_price": 25213,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2971",
+      "price": 14201,
+      "old_price": 18935,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2972",
+      "price": 16113,
+      "old_price": 21483,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2973",
+      "price": 12631,
+      "old_price": 16404,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2974",
+      "price": 12672,
+      "old_price": 19495,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2975",
+      "price": 14639,
+      "old_price": 20332,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2976",
+      "price": 13971,
+      "old_price": 19958,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2977",
+      "price": 11240,
+      "old_price": 14986,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2979",
+      "price": 26394,
+      "old_price": null,
+      "availability": true,
+      "stock": 1,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 1
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2980",
+      "price": 29945,
+      "old_price": null,
+      "availability": true,
+      "stock": 4,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 4
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2981",
+      "price": 33920,
+      "old_price": null,
+      "availability": true,
+      "stock": 5,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 5
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 8,
+      "days_to_dispatch": 3,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "2982",
+      "price": 40121,
+      "old_price": null,
+      "availability": true,
+      "stock": 1,
+      "warehouses": [
+        {
+          "id": "7322706",
+          "stock": 1
         }
       ],
       "warranty_type": "no",
