@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 17:41">
+<yml_catalog date="2026-12-21 18:42">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -4215,7 +4215,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2581" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-prestige-160-x-200</url>
         <price>28963</price>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/ermatrac-prestige-doctorson-com-ua-cover.jpg</picture>
@@ -4234,7 +4234,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2582" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-prestige-180-x-200</url>
         <price>32584</price>
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>17</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/cimatrac-prestige-doctorson-com-ua-cover.jpg</picture>
@@ -4298,7 +4298,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2595" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-160-x-200</url>
         <price>26861</price>
-        <stock_quantity>18</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/2dmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
@@ -4320,7 +4320,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2596" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-180-x-200</url>
         <price>31125</price>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/tnmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
@@ -4343,7 +4343,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-160-x-200</url>
         <price>25920</price>
         <price_old>28800</price_old>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/vdmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
@@ -4415,7 +4415,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-160-x-200</url>
         <price>20865</price>
         <price_old>23183</price_old>
-        <stock_quantity>35</stock_quantity>
+        <stock_quantity>28</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/8hmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
@@ -4431,30 +4431,6 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
 &lt;p&gt;Ви отримаєте надійний матрац із відчутною підтримкою, але без надмірної жорсткості. Це хороший вибір для тих, кому потрібен комфортний сон, правильне положення тіла та відчуття стабільності на кожну ніч.&lt;/p&gt;</description>
         <param name="Тип матраца">Безпружинний</param>
         <param name="Розмір матраца" unit="см">160 x 200</param>
-        <param name="Висота матраца" unit="см">24</param>
-        <param name="Жорсткість матраца">середня</param>
-        <param name="Ценовая категория">Недорогие</param>
-      </offer>
-      <offer id="2610" available="true">
-        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-180-x-200</url>
-        <price>23473</price>
-        <price_old>26081</price_old>
-        <stock_quantity>6</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rfmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
-        <pickup>true</pickup>
-        <delivery>true</delivery>
-        <name>Безпружинний матрац Silence Lavina Natural Comfort 180×200 см</name>
-        <vendor>Silence</vendor>
-        <vendor_code>180 x 200</vendor_code>
-        <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 24 см; жорсткість середня.&lt;/p&gt;&lt;h2&gt;Чому варто обрати Silence Lavina Natural Comfort?&lt;/h2&gt;&lt;p&gt;Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск.  Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. .&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;&lt;p&gt;Silence Lavina Natural Comfort - це збалансований матрац для тих, хто хоче натуральні матеріали, помірну жорсткість і комфортну підтримку щодня. Висота 24 см, жорсткість 4/5, Soft PU Foam, високоеластична піна та Memory Foam допомагають тілу зручно розташуватися й зменшують тиск під час сну.&lt;/p&gt;
-
-&lt;p&gt;Ви отримаєте матрац із навантаженням до 150 кг, приємною трикотажною тканиною, стабільною підтримкою спини та комфортною адаптацією до тіла. Матеріали працюють на поєднання пружності, м&amp;rsquo;якості й довговічності.&lt;/p&gt;
-
-&lt;p&gt;Ви отримаєте надійний матрац із відчутною підтримкою, але без надмірної жорсткості. Це хороший вибір для тих, кому потрібен комфортний сон, правильне положення тіла та відчуття стабільності на кожну ніч.&lt;/p&gt;</description>
-        <param name="Тип матраца">Безпружинний</param>
-        <param name="Розмір матраца" unit="см">180 x 200</param>
         <param name="Висота матраца" unit="см">24</param>
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
@@ -4487,7 +4463,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-90-x-200</url>
         <price>11650</price>
         <price_old>13391</price_old>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-90-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -4511,7 +4487,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-120-x-200</url>
         <price>15243</price>
         <price_old>17521</price_old>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-120-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -4535,7 +4511,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-140-x-200</url>
         <price>17096</price>
         <price_old>19651</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-140-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -4559,7 +4535,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-160-x-200</url>
         <price>19357</price>
         <price_old>22249</price_old>
-        <stock_quantity>40</stock_quantity>
+        <stock_quantity>32</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-160-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -4583,7 +4559,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-180-x-200</url>
         <price>21736</price>
         <price_old>24983</price_old>
-        <stock_quantity>21</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-180-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -4600,30 +4576,6 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <param name="Тип матраца">Безпружинний</param>
         <param name="Висота матраца" unit="см">22</param>
         <param name="Розмір матраца" unit="см">180 x 200</param>
-        <param name="Жорсткість матраца">середня</param>
-        <param name="Ценовая категория">Недорогие</param>
-      </offer>
-      <offer id="2628" available="true">
-        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-200-x-200</url>
-        <price>24233</price>
-        <price_old>27854</price_old>
-        <stock_quantity>2</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-200-x-200-doctorson-com-ua-cover.jpg</picture>
-        <pickup>true</pickup>
-        <delivery>true</delivery>
-        <name>Безпружинний матрац Silence Elara Ultra Calm 200×200 см</name>
-        <vendor>Silence</vendor>
-        <vendor_code>200 x 200</vendor_code>
-        <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 22 см; жорсткість середня.&lt;/p&gt;&lt;h2&gt;Чому варто обрати Silence Elara Ultra Calm?&lt;/h2&gt;&lt;p&gt;Цю модель варто розглядати, якщо ви хочете зрозумілу підтримку без пружин і цінуєте передбачуване відчуття поверхні. Бавовна працює на комфортний мікроклімат спального місця. Також: вовна — додає природного теплового комфорту. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Бавовна працює на комфортний мікроклімат спального місця. Вовна — додає природного теплового комфорту.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;&lt;p&gt;Silence Elara Ultra Calm - це універсальна модель для тих, хто хоче спокійний, комфортний сон без зайвої м&amp;rsquo;якості чи надмірної жорсткості. Висота 22 см, жорсткість 3,5/5, еластична піна, вовна з бавовни та піна з аргановою олією забезпечують приємну підтримку й комфортний мікроклімат.&lt;/p&gt;
-
-&lt;p&gt;Ви отримаєте матрац із навантаженням до 140 кг, комфортною поверхнею, стабільною підтримкою тіла та матеріалами, які допомагають зберігати зручність під час сну.&lt;/p&gt;
-
-&lt;p&gt;Ви отримаєте надійний матрац для щоденного сну, який поєднує комфорт, підтримку та відчуття затишку. Це хороший вибір, якщо потрібен практичний матрац із м&amp;rsquo;якою адаптацією до тіла та стабільною основою.&lt;/p&gt;</description>
-        <param name="Тип матраца">Безпружинний</param>
-        <param name="Висота матраца" unit="см">22</param>
-        <param name="Розмір матраца" unit="см">200 x 200</param>
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
       </offer>
@@ -4682,7 +4634,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-160-x-200</url>
         <price>23997</price>
         <price_old>25803</price_old>
-        <stock_quantity>34</stock_quantity>
+        <stock_quantity>33</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/6cmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
@@ -4734,26 +4686,26 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
       </offer>
-      <offer id="2645" available="true">
-        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-90-x-200</url>
-        <price>13179</price>
-        <price_old>14643</price_old>
+      <offer id="2646" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-120-x-200</url>
+        <price>17243</price>
+        <price_old>19159</price_old>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wfmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/u9matrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
-        <name>Безпружинний матрац FDM Fortuna 90×200 см</name>
+        <name>Безпружинний матрац FDM Fortuna 120×200 см</name>
         <vendor>FDM</vendor>
-        <vendor_code>90 x 200</vendor_code>
+        <vendor_code>120 x 200</vendor_code>
         <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 25 см; жорсткість середня.&lt;/p&gt;&lt;h2&gt;Чому варто обрати Fortuna?&lt;/h2&gt;&lt;p&gt;Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;&lt;p&gt;Fortuna&amp;nbsp;- це безпружинний матрац для тих, хто шукає щільну підтримку, натуральні матеріали та комфорт без ефекту &amp;laquo;провалювання&amp;raquo;. Висота 25 см, навантаження до 150 кг, Memory Blue Gel Foam, High Resilience Foam, Aloe Vera Foam і кашемірове полотно створюють стабільну основу та приємну адаптацію до тіла.&lt;/p&gt;
 
 &lt;p&gt;Ви отримаєте двосторонній матрац із різною жорсткістю сторін, комфортною поверхнею, якісною підтримкою спини та матеріалами, які допомагають зберігати свіжість і зручність під час сну.&lt;/p&gt;
 
 &lt;p&gt;Щоб отримати матрац без пружин, який добре тримає тіло, не створює зайвих коливань і підходить для спокійного, стабільного сну щодня.&lt;/p&gt;</description>
         <param name="Тип матраца">Безпружинний</param>
-        <param name="Розмір матраца" unit="см">90 x 200</param>
+        <param name="Розмір матраца" unit="см">120 x 200</param>
         <param name="Висота матраца" unit="см">25</param>
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
@@ -4786,7 +4738,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-star-160-x-200</url>
         <price>19428</price>
         <price_old>22858</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/fmmatrac-star-doctorson-com-ua-cover.jpg</picture>
@@ -4802,30 +4754,6 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
 &lt;p&gt;Щоб мати універсальний матрац, який можна перевертати залежно від бажаного рівня комфорту. Він підійде тим, хто хоче спати на стабільній поверхні, але без відчуття жорсткої основи.&lt;/p&gt;</description>
         <param name="Тип матраца">Безпружинний</param>
         <param name="Розмір матраца" unit="см">160 x 200</param>
-        <param name="Висота матраца" unit="см">24</param>
-        <param name="Жорсткість матраца">середня</param>
-        <param name="Ценовая категория">Недорогие</param>
-      </offer>
-      <offer id="2656" available="true">
-        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-star-180-x-200</url>
-        <price>21859</price>
-        <price_old>25717</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/tqmatrac-star-doctorson-com-ua-cover.jpg</picture>
-        <pickup>true</pickup>
-        <delivery>true</delivery>
-        <name>Безпружинний матрац FDM Star 180×200 см</name>
-        <vendor>FDM</vendor>
-        <vendor_code>180 x 200</vendor_code>
-        <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 24 см; жорсткість середня.&lt;/p&gt;&lt;h2&gt;Чому варто обрати Star?&lt;/h2&gt;&lt;p&gt;Цю модель варто розглядати, якщо ви хочете зрозумілу підтримку без пружин і цінуєте передбачуване відчуття поверхні. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;&lt;p&gt;Star&amp;nbsp;- це безпружинний матрац для тих, хто хоче сучасний комфорт із різною жорсткістю сторін. Завдяки Memory Blue Gel Foam, Argan Oil Foam та еластичній піні він поєднує м&amp;rsquo;яку адаптацію до тіла, стабільну підтримку та приємне відчуття свіжості під час сну.&lt;/p&gt;
-
-&lt;p&gt;Ви отримаєте матрац висотою 24 см із навантаженням до 150 кг, двома сторонами жорсткості, зручною трикотажною тканиною та багатошаровою безпружинною основою, яка рівномірно підтримує тіло.&lt;/p&gt;
-
-&lt;p&gt;Щоб мати універсальний матрац, який можна перевертати залежно від бажаного рівня комфорту. Він підійде тим, хто хоче спати на стабільній поверхні, але без відчуття жорсткої основи.&lt;/p&gt;</description>
-        <param name="Тип матраца">Безпружинний</param>
-        <param name="Розмір матраца" unit="см">180 x 200</param>
         <param name="Висота матраца" unit="см">24</param>
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
@@ -4858,7 +4786,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-160-x-200-lf</url>
         <price>19799</price>
         <price_old>21999</price_old>
-        <stock_quantity>52</stock_quantity>
+        <stock_quantity>48</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/a6matrac-brize-doctorson-com-ua-cover.jpg</picture>
@@ -4882,7 +4810,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-180-x-200-an</url>
         <price>22332</price>
         <price_old>24813</price_old>
-        <stock_quantity>12</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/3pmatrac-brize-doctorson-com-ua-cover.jpg</picture>
@@ -4906,7 +4834,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-90-x-200</url>
         <price>10196</price>
         <price_old>11719</price_old>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/agmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
@@ -4930,7 +4858,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-120-x-200</url>
         <price>13339</price>
         <price_old>15332</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/3ymatrac-sirius-doctorson-com-ua-cover.jpg</picture>
@@ -4954,7 +4882,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-160-x-200</url>
         <price>16941</price>
         <price_old>19472</price_old>
-        <stock_quantity>17</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/mzmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
@@ -5002,7 +4930,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-140-x-200</url>
         <price>10734</price>
         <price_old>11926</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/gzmatrac-desire-doctorson-com-ua-cover.jpg</picture>
@@ -5050,7 +4978,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-180-x-200</url>
         <price>13399</price>
         <price_old>14887</price_old>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/rcmatrac-desire-doctorson-com-ua-cover.jpg</picture>
@@ -5074,7 +5002,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-120-x-200</url>
         <price>8659</price>
         <price_old>10187</price_old>
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/zbmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
@@ -5190,7 +5118,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/topperi/fdm-visco-top-120-h-200</url>
         <price>4480</price>
         <price_old>5600</price_old>
-        <stock_quantity>47</stock_quantity>
+        <stock_quantity>46</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/jffdm-visco-top-doctorson-com-ua-cover.jpg</picture>
@@ -5230,7 +5158,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/topperi/fdm-visco-top-140-h-200</url>
         <price>5443</price>
         <price_old>6804</price_old>
-        <stock_quantity>72</stock_quantity>
+        <stock_quantity>71</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/7cfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
@@ -5250,7 +5178,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
         <url>https://doctorson.com.ua/catalog/topperi/fdm-visco-top-160-h-200</url>
         <price>5974</price>
         <price_old>7468</price_old>
-        <stock_quantity>171</stock_quantity>
+        <stock_quantity>172</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/dmfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
@@ -5368,7 +5296,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2728" available="true">
         <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-120-h-200</url>
         <price>1190</price>
-        <stock_quantity>31</stock_quantity>
+        <stock_quantity>28</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/6jfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -5387,7 +5315,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2729" available="true">
         <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-140-h-200</url>
         <price>1361</price>
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/wtfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -5406,7 +5334,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2730" available="true">
         <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-160-h-200</url>
         <price>1483</price>
-        <stock_quantity>55</stock_quantity>
+        <stock_quantity>44</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/p6fdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -5425,7 +5353,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2731" available="true">
         <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-180-h-200</url>
         <price>1774</price>
-        <stock_quantity>35</stock_quantity>
+        <stock_quantity>32</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/9qfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -5444,7 +5372,7 @@ Tencel &amp;mdash; натуральне антибактеріальне вол�
       <offer id="2735" available="true">
         <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-desert-touch-200-x-200</url>
         <price>2746</price>
-        <stock_quantity>57</stock_quantity>
+        <stock_quantity>58</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/wqfdm-protector-desert-touch-doctorson-com-ua-cover.jpg</picture>
@@ -7560,7 +7488,7 @@ Super Soft 2 см&lt;br /&gt;
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-bliss-180-x-200</url>
         <price>30943</price>
         <price_old>34381</price_old>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/fjmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
@@ -7680,7 +7608,7 @@ Super Soft 2 см&lt;br /&gt;
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-laguna-160-x-200</url>
         <price>19986</price>
         <price_old>24983</price_old>
-        <stock_quantity>12</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://doctorson.com.ua/storage/market/small/anmatrac-laguna-doctorson-com-ua-cover.png</picture>
@@ -9545,6 +9473,36 @@ Super Soft 2 см&lt;br /&gt;
         <vendor>Karibian Descanso</vendor>
         <vendor_code>180 x 200_1s</vendor_code>
         <description>&lt;p&gt;Безпружинний матрац Karibian Descanso TRIBAL V1 180×200 см з піни з пам’яттю форми та високоеластичної піни HR, висота 25 см.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Склад:&lt;/b&gt; ортопедична піна HR; шар анатомічної піни Visco Therm; чохол на основі бавовни; борт прошитий міцною тканиною.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt; HR-піна підтримує хребет, Visco Therm знижує зворотний тиск і рівномірно розподіляє навантаження; бавовняний чохол гігроскопічний і дихаючий, мінімізує ризик алергії; борт менше брудниться й затирається. Жорсткість — вище середньої, 5 зон комфорту, одностороння модель, навантаження до 95 кг на спальне місце. Колекція Silver, Іспанія. Гарантія — 2 роки.&lt;/p&gt;</description>
+      </offer>
+      <offer id="3035" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-riviera-prime-160200-sm</url>
+        <price>19985</price>
+        <price_old>24982</price_old>
+        <stock_quantity>30</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Riviera Prime 160×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code>160 x 200_MW</vendor_code>
+        <description>&lt;p&gt;Безпружинний матрац Silence Riviera Prime 160×200 см з піни, постачається у пресованому рулоні, висота 23 см.&lt;/p&gt;</description>
+      </offer>
+      <offer id="3036" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-riviera-prime-180200-sm</url>
+        <price>22484</price>
+        <price_old>28105</price_old>
+        <stock_quantity>8</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Riviera Prime 180×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code>180 x 200_S3</vendor_code>
+        <description>&lt;p&gt;Безпружинний матрац Silence Riviera Prime 180×200 см з піни, постачається у пресованому рулоні, висота 23 см.&lt;/p&gt;</description>
       </offer>
     </offers>
   </shop>
