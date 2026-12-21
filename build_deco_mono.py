@@ -1,0 +1,126 @@
+"""Monomarket для кабінету DoctorDeco: власний каталог (XML) і ціни/залишки (JSON).
+
+Сайт віддає Monomarket лише товари з позначкою «Monomarket» у картці (Ideal Lux, EGLO туди не потрапляють).
+Тут:
+- каталог = каталог сайту (/monomarket_feed_uk.xml) + усі інші товари в наявності з фіду Rozetka сайту
+  у тому самому форматі; плюс дописані характеристики, яких вимагає Monomarket (EXTRA_TAGS);
+- ціни = фід Google сайту (гривні, акційна ціна), залишки = фід Rozetka сайту; продаємо лише наявне.
+Запуск: python3 build_deco_mono.py mono_feed.xml deco_rozetka.xml google_feed.xml mono_offers.json out_catalog.xml out_offers.json
+"""
+import json
+import sys
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+
+from build_deco import google_prices, in_stock, uah
+
+WAREHOUSE = "7322706"
+
+# характеристики, яких Monomarket вимагає, а на сайті їх немає (code → {назва: значення})
+EXTRA_TAGS = {
+    "9609": {"Кількість дверцят": "0", "Кількість полиць": "0", "Кількість ящиків": "2",
+             "Тип монтажу": "Підвісна"},  # Actona Avignon — підвісна тумба з 2 ящиками
+}
+
+
+def write_xml(root, path):
+    ET.indent(root)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="unicode"))
+
+
+def add_tags(offer, code):
+    extra = EXTRA_TAGS.get(code)
+    if not extra:
+        return
+    tags = offer.find("tags")
+    if tags is None:
+        tags = ET.SubElement(offer, "tags")
+    have = {p.get("name") for p in tags.findall("param")}
+    for name, value in extra.items():
+        if name not in have:
+            ET.SubElement(tags, "param", name=name).text = value
+
+
+def new_offer(o, cats):
+    """Товар із фіду Rozetka сайту → формат каталогу Monomarket, як його робить сайт."""
+    code = o.get("id")
+    brand = (o.findtext("vendor") or "").strip().replace("Сelesti", "Celesti")
+    name = (o.findtext("name") or "").strip()
+    x = ET.Element("offer")
+    for tag, val in (("id", code), ("code", code), ("vendor_code", f"{brand} {name}".strip()),
+                     ("title", f"{brand} {name} Doctordeco".strip()),
+                     ("category", cats.get(o.findtext("categoryId"), "")),
+                     ("category_id", o.findtext("categoryId") or ""),
+                     ("brand", brand), ("availability", "Є в наявності"),
+                     ("description", o.findtext("description") or "")):
+        ET.SubElement(x, tag).text = val
+    imgs = ET.SubElement(x, "image_link")
+    for p in o.findall("picture"):
+        if p.text:
+            ET.SubElement(imgs, "picture").text = p.text.replace("/storage/market/small/", "/storage/market/big/")
+    tags = ET.SubElement(x, "tags")
+    for p in o.findall("param"):
+        if p.text:
+            ET.SubElement(tags, "param", name=p.get("name")).text = p.text
+    return x
+
+
+def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers):
+    prices = google_prices(google_path)
+    roz = ET.parse(roz_path).getroot().find("shop")
+    cats = {c.get("id"): c.text for c in roz.find("categories")}
+    stock = {}
+    for o in roz.find("offers"):
+        stock[o.get("id")] = (int(float(o.findtext("stock_quantity") or 0)) if in_stock(o) else 0, o)
+
+    cat_root = ET.parse(mono_path).getroot()
+    offers_el = cat_root.find("offers")
+    codes = []
+    for o in offers_el.findall("offer"):
+        code = o.findtext("code")
+        codes.append(code)
+        add_tags(o, code)
+    added = 0
+    for code, (q, o) in stock.items():
+        if q > 0 and code not in codes:
+            x = new_offer(o, cats)
+            add_tags(x, code)
+            offers_el.append(x)
+            codes.append(code)
+            added += 1
+    cat_root.set("date", datetime.now().strftime("%Y-%m-%d %H:%M"))
+    write_xml(cat_root, out_catalog)
+
+    tmpl = json.load(open(offers_json, encoding="utf-8"))["data"][0]
+    data, avail_n = [], 0
+    for code in codes:
+        q, o = stock.get(code, (0, None))
+        base, sale = prices.get(code, (None, None))
+        if base is None and o is not None:
+            base = uah(o.findtext("price_old"))
+        price = round(sale or base or 0)
+        avail = q > 0 and price > 0
+        avail_n += avail
+        data.append({
+            "code": code,
+            "price": price,
+            "old_price": round(base) if (avail and sale) else None,
+            "availability": avail,
+            "stock": q if avail else 0,
+            "warehouses": [{"id": WAREHOUSE, "stock": q if avail else 0}],
+            "warranty_type": tmpl.get("warranty_type", "no"),
+            "warranty_period": tmpl.get("warranty_period", 0),
+            "max_pay_in_parts": tmpl.get("max_pay_in_parts", 3),
+            "days_to_dispatch": tmpl.get("days_to_dispatch", 3),
+            "delivery_methods": tmpl.get("delivery_methods", []),
+        })
+    doc = {"total": len(data), "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "data": data}
+    with open(out_offers, "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=2)
+    return len(codes), added, avail_n
+
+
+if __name__ == "__main__":
+    print(build(*sys.argv[1:7]))

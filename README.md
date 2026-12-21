@@ -29,3 +29,7 @@
 |---|---|
 | Rozetka | https://ikurilo-arch.github.io/doctorson-feeds/deco/rozetka_uk.xml |
 | Prom | https://ikurilo-arch.github.io/doctorson-feeds/deco/prom_uk.xml |
+| Monomarket DoctorDeco — товари | https://ikurilo-arch.github.io/doctorson-feeds/deco/monomarket_catalog.xml |
+| Monomarket DoctorDeco — ціни | https://ikurilo-arch.github.io/doctorson-feeds/deco/monomarket_offers.json |
+
+Monomarket DoctorDeco: каталог сайту + усі інші товари в наявності (Ideal Lux, EGLO…), дописані характеристики — у `EXTRA_TAGS` у build_deco_mono.py.
