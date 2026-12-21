@@ -137,29 +137,11 @@ def build(roz_path, google_path, out_rozetka, out_prom):
         for n, v in d["params"]:
             ET.SubElement(o, "param", name=n).text = v
     write_xml(root, out_rozetka)
+    root = ET.parse(out_rozetka).getroot()
 
-    # ---- Prom (YML Prom: oldprice, quantity_in_stock, vendorCode) ----
-    root, shop = shop_header("yml_catalog", src_shop, date)
-    offers = ET.SubElement(shop, "offers")
-    for d in items:
-        o = ET.SubElement(offers, "offer", id=d["id"], available="true")
-        ET.SubElement(o, "url").text = d["url"]
-        ET.SubElement(o, "price").text = fmt(d["price"])
-        if d["old"]:
-            ET.SubElement(o, "oldprice").text = fmt(d["old"])
-        ET.SubElement(o, "currencyId").text = "UAH"
-        ET.SubElement(o, "categoryId").text = d["cat"]
-        for p in d["pics"]:
-            ET.SubElement(o, "picture").text = p
-        ET.SubElement(o, "name").text = d["name"]
-        ET.SubElement(o, "name_ua").text = d["name"]
-        ET.SubElement(o, "vendor").text = d["vendor"]
-        ET.SubElement(o, "vendorCode").text = d["code"] or d["id"]
-        ET.SubElement(o, "quantity_in_stock").text = str(d["stock"])
-        ET.SubElement(o, "description").text = d["desc"]
-        for n, v in d["params"]:
-            ET.SubElement(o, "param", name=n).text = v
+    # ---- Prom: той самий формат, що й фід Prom doctorson (price_old, stock_quantity) ----
     write_xml(root, out_prom)
+
 
     with_sale = sum(1 for d in items if d["old"])
     return len(items), with_sale, sum(1 for d in items if d["id"] not in prices)

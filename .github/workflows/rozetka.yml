@@ -1,4 +1,4 @@
-name: Фіди Rozetka, Prom і Monomarket
+name: Фіди Rozetka, Prom і Monomarket (doctorson + DoctorDeco)
 
 on:
   schedule:
@@ -22,6 +22,9 @@ jobs:
           curl -fsSL --retry 3 -o src/mono_catalog.xml https://doctorson.com.ua/storage/files/monomarketfeeduk1.xml
           curl -fsSL --retry 3 -o src/mono_live.xml    https://doctorson.com.ua/monomarket_feed_uk.xml
           curl -fsSL --retry 3 -o src/mono_base.json   https://doctorson.com.ua/storage/files/monomarketoffers8.json
+          # DoctorDeco: якщо сайт не відповів — doctorson однаково оновлюється, а DoctorDeco лишається з минулого разу
+          curl -fsSL --retry 3 --max-time 300 -o src/deco_rozetka.xml https://doctordeco.com.ua/export/rozetka_uk.xml || rm -f src/deco_rozetka.xml
+          curl -fsSL --retry 3 --max-time 300 -o src/deco_google.xml  https://doctordeco.com.ua/google_feed_uk.xml  || rm -f src/deco_google.xml
 
       - name: Зібрати виправлений фід
         run: |
@@ -29,6 +32,13 @@ jobs:
           python3 build_monomarket.py src/mono_catalog.xml,src/mono_live.xml src/prom_uk.xml src/mono_base.json docs/monomarket_offers.json
           python3 build_prom.py src/prom_uk.xml docs/prom_uk.xml
           python3 build_mono_catalog.py src/mono_live.xml src/prom_uk.xml docs/monomarket_catalog.xml
+          # DoctorDeco: окремі фіди + додаємо до фідів doctorson (один магазин на Rozetka і Prom)
+          mkdir -p docs/deco
+          if [ -s src/deco_rozetka.xml ] && [ -s src/deco_google.xml ]; then
+            python3 build_deco.py src/deco_rozetka.xml src/deco_google.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml
+          fi
+          python3 merge_feeds.py docs/rozetka_uk.xml docs/deco/rozetka_uk.xml docs/rozetka_uk.xml
+          python3 merge_feeds.py docs/prom_uk.xml docs/deco/prom_uk.xml docs/prom_uk.xml
 
       - name: Перевірка (не публікуємо зламаний фід)
         run: |
@@ -43,6 +53,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push
