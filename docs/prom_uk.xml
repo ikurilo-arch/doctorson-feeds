@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 18:42">
+<yml_catalog date="2026-12-21 18:45">
  <shop>
   <name>doctorson.com.ua</name>
   <company>doctorson.com.ua</company>
@@ -1801,6 +1801,26 @@
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
+   <offer id="2639" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-120-x-200</url>
+    <price>18897</price>
+    <price_old>20320</price_old>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/pmmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Пружинний матрац FDM Absoli 120×200 см</name>
+    <vendor>FDM</vendor>
+    <vendor_code>120 x 200</vendor_code>
+    <description />
+    <param name="Тип матраца">Пружинний</param>
+    <param name="Висота матраца" unit="см">26</param>
+    <param name="Розмір матраца" unit="см">120 x 200</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
    <offer id="2640" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-140-x-200</url>
     <price>21628</price>
@@ -1858,6 +1878,26 @@
     <param name="Тип матраца">Пружинний</param>
     <param name="Висота матраца" unit="см">26</param>
     <param name="Розмір матраца" unit="см">180 x 200</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
+   <offer id="2643" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-200-x-200</url>
+    <price>30149</price>
+    <price_old>32419</price_old>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/rnmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Пружинний матрац FDM Absoli 200×200 см</name>
+    <vendor>FDM</vendor>
+    <vendor_code>200 x 200</vendor_code>
+    <description />
+    <param name="Тип матраца">Пружинний</param>
+    <param name="Висота матраца" unit="см">26</param>
+    <param name="Розмір матраца" unit="см">200 x 200</param>
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
@@ -2118,6 +2158,46 @@
     <param name="Тип матраца">Безпружинний</param>
     <param name="Висота матраца" unit="см">19</param>
     <param name="Розмір матраца" unit="см">180 x 200</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
+   <offer id="2687" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-80-h-190</url>
+    <price>5882</price>
+    <price_old>6920</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/dymatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац FDM Alfa 80×190 см</name>
+    <vendor>FDM</vendor>
+    <vendor_code>80 х 190</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Висота матраца" unit="см">16</param>
+    <param name="Розмір матраца" unit="см">80 х 190</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
+   <offer id="2688" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-90-x-200</url>
+    <price>6620</price>
+    <price_old>7789</price_old>
+    <stock_quantity>7</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/o5matrac-alfa-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац FDM Alfa 90×200 см</name>
+    <vendor>FDM</vendor>
+    <vendor_code>90 x 200</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Висота матраца" unit="см">16</param>
+    <param name="Розмір матраца" unit="см">90 x 200</param>
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
