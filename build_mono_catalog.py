@@ -14,6 +14,13 @@ import xml.etree.ElementTree as ET
 SIZE_RE = re.compile(r"(\d{2,3})\s*[×xх]\s*(\d{2,3})")
 
 
+
+def write_xml(tree, path):
+    """Як у фідах сайту: декларація з подвійними лапками (деякі майданчики не приймають одинарні)."""
+    body = ET.tostring(tree.getroot(), encoding="unicode")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n' + body)
+
 def prom_sizes(path):
     out = {}
     for o in ET.parse(path).getroot().iter("offer"):
@@ -86,7 +93,7 @@ def build(live_path, prom_path, out_path):
             if p.get("name") == "Розміри товару в упаковці" and w and l:
                 p.text = f"{l} x {w} x {int(h) if h else 0} cm"
         fixed += before != ET.tostring(o)
-    tree.write(out_path, encoding="UTF-8", xml_declaration=True)
+    write_xml(tree, out_path)
     return sum(1 for _ in tree.getroot().iter("offer")), fixed
 
 

@@ -10,6 +10,13 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+
+def write_xml(tree, path):
+    """Як у фідах сайту: декларація з подвійними лапками (деякі майданчики не приймають одинарні)."""
+    body = ET.tostring(tree.getroot(), encoding="unicode")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n' + body)
+
 def prom_prices(path):
     out = {}
     for o in ET.parse(path).getroot().iter("offer"):
@@ -63,7 +70,7 @@ def build(roz_path, prom_path, out_path):
         if c is not None:
             c.text = "UAH"
     ET.indent(tree)
-    tree.write(out_path, encoding="UTF-8", xml_declaration=True)
+    write_xml(tree, out_path)
     return fixed, missing
 
 

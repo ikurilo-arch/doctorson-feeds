@@ -8,6 +8,13 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+
+def write_xml(tree, path):
+    """Як у фідах сайту: декларація з подвійними лапками (деякі майданчики не приймають одинарні)."""
+    body = ET.tostring(tree.getroot(), encoding="unicode")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n' + body)
+
 def in_stock(o):
     try:
         q = float(o.findtext("stock_quantity") or 0)
@@ -28,7 +35,7 @@ def build(src, out):
             else:
                 offers.remove(o)
                 dropped += 1
-    tree.write(out, encoding="UTF-8", xml_declaration=True)
+    write_xml(tree, out)
     return kept, dropped
 
 
