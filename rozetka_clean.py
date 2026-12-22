@@ -154,6 +154,34 @@ UPHOLSTERY = [("екошкір", "Екошкіра"), ("велюр", "Велюр
               ("шкір", "Шкіра"), ("тканин", "Тканина")]
 
 
+# DoctorDeco: сайт кладе всі обідні столи в «Круглі» — визначаємо реальний тип з назви/опису
+CAT_IDS = {"oval": "100052", "round": "100053", "square": "100121", "rect": "100050", "ext": "100051",
+           "garden": "100012", "console": "100119", "armchair": "100010", "table": "100007"}
+
+
+def table_kind(name, low):
+    n = (name or "").lower()
+    if "консоль" in n:
+        return "console", None, None
+    if re.search(r"outdoor|садов|для саду|погодних умов|уф-|алюміні|із пластику|з пластику", low):
+        return "garden", None, None
+    ext = bool(re.search(r"розкладн|розсувн|трансформер|розкладк|розклада|розклас|розсун|регульован\w* довжин|додатков\w* панел|вставк\w* (з )?мдф", low))
+    if "oval" in n or re.search(r"(?<!з)оваль", low):
+        shape = "oval"
+    elif re.search(r"(?<!за)кругл(а|ий|у|ої|ого)\b", n + " " + low):
+        shape = "round"
+    elif "квадрат" in low:
+        shape = "square"
+    elif "прямокутн" in low:
+        shape = "rect"
+    else:
+        shape = None
+    return (shape or ("ext" if ext else "table")), shape, ext
+
+
+SHAPE_UA = {"oval": "Овальна", "round": "Кругла", "square": "Квадратна", "rect": "Прямокутна"}
+
+
 def build(src, dst):
     tree = ET.parse(src)
     root = tree.getroot()
@@ -220,6 +248,23 @@ def build(src, dst):
                     add_param(o, "Матеріал ніжок", "Метал")
                 elif "дерев" in low and "ніж" in low:
                     add_param(o, "Матеріал ніжок", "Дерево")
+            ch = " ".join(chain)
+            if "Обідні столи" in ch:
+                kind, shape, ext = table_kind(nm.text if nm is not None else "", low)
+                if kind:
+                    o.find("categoryId").text = CAT_IDS[kind]
+                    stats["table_" + kind] += 1
+                else:
+                    stats["table_unknown"] += 1
+                if shape:
+                    add_param(o, "Форма стільниці", SHAPE_UA[shape])
+                if kind not in ("garden", "console"):
+                    add_param(o, "Розкладний", "Так" if ext else "Ні")
+                chain = cat_chain(o.findtext("categoryId"))
+            elif "Без підлокітників" in ch and re.search(r"(?i)крісло", nm.text or ""):
+                o.find("categoryId").text = CAT_IDS["armchair"]
+                stats["armchair_moved"] += 1
+                chain = cat_chain(o.findtext("categoryId"))
             last = (nm.text or "").split()[-1] if nm is not None and nm.text else ""
             if re.fullmatch(r"[а-яїієґ'-]+", last) and len(last) > 3:
                 add_param(o, "Колір", last)
