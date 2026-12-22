@@ -66,6 +66,31 @@ def new_offer(o, cats):
     return x
 
 
+def fill_dims(offers_el):
+    """Дублікати карток (той самий товар/колір) без розмірів: беремо розміри з картки-«близнюка»."""
+    donors = {}
+    for o in offers_el.findall("offer"):
+        if o.findtext("height") and o.findtext("width"):
+            donors.setdefault(o.findtext("vendor_code"), o)
+    for o in offers_el.findall("offer"):
+        if o.findtext("height") and o.findtext("width"):
+            continue
+        d = donors.get(o.findtext("vendor_code"))
+        if d is None:
+            continue
+        for tag in ("height", "width", "length"):
+            if d.findtext(tag) and o.find(tag) is None:
+                el = ET.Element(tag); el.text = d.findtext(tag)
+                o.insert(list(o).index(o.find("availability")) + 1, el)
+        tags = o.find("tags")
+        if tags is None:
+            tags = ET.SubElement(o, "tags")
+        have = {p.get("name") for p in tags.findall("param")}
+        for p in d.find("tags").findall("param"):
+            if p.get("name") not in have:
+                ET.SubElement(tags, "param", name=p.get("name")).text = p.text
+
+
 def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers):
     prices = google_prices(google_path)
     roz = ET.parse(roz_path).getroot().find("shop")
@@ -89,6 +114,7 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
             offers_el.append(x)
             codes.append(code)
             added += 1
+    fill_dims(offers_el)
     cat_root.set("date", datetime.now().strftime("%Y-%m-%d %H:%M"))
     write_xml(cat_root, out_catalog)
 

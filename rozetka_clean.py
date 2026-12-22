@@ -268,6 +268,10 @@ def build(src, dst):
             last = (nm.text or "").split()[-1] if nm is not None and nm.text else ""
             if re.fullmatch(r"[а-яїієґ'-]+", last) and len(last) > 3:
                 add_param(o, "Колір", last)
+        if nm is not None and re.search(r"(?i)підматрацник", nm.text or "") and "lordflex" in (o.findtext("vendor") or "").lower():
+            for p in [p for p in o.findall("param") if (p.get("name") or "").lower().startswith("колір")]:
+                o.remove(p)
+            add_param(o, "Колір", "Айворі")  # модератор Rozetka: на фото колір айворі
         if nm is not None:
             new = build_name(nm.text, o.findtext("vendor"), chain)
             if new != nm.text:

@@ -690,11 +690,21 @@
     }
     var DESC = null, waiting = [];
     function fill(box, t) {
-      try { var path = new URL(t.href).pathname; if (DESC && DESC[path]) box.textContent = DESC[path]; } catch (e) {}
+      try { var path = new URL(t.href).pathname; if (DESC && DESC[path]) { box.textContent = DESC[path]; box.removeAttribute('data-npw-clean'); clean(box); } } catch (e) {}
+    }
+    // шаблонні фрази, що повторюються в десятках карток, — прибираємо, лишаємо конкретику про товар
+    var GENERIC = /^(Ця модель має сенс|Подушку варто обирати|Тут варто платити|Тут головне|Тут важливо не просто|Головне питання тут|У цієї моделі є конкретна логіка|Якщо порівнюєте|Цей матрац має сенс|Хороший вибір для тих|Цю модель варто розглядати|Також: під час вибору|Орієнтуйтеся на форму)/;
+    function clean(box) {
+      if (box.getAttribute('data-npw-clean')) return;
+      box.setAttribute('data-npw-clean', '1');
+      var parts = box.textContent.replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+/);
+      var keep = parts.filter(function (x) { return !GENERIC.test(x); });
+      if (keep.length && keep.length < parts.length) box.textContent = keep.join(' ');
     }
     function fix(root) {
       (root.querySelectorAll ? root : document).querySelectorAll('.good .good__info').forEach(function (inf) {
-        if (inf.querySelector('.good__desk')) return;
+        var ex = inf.querySelector('.good__desk');
+        if (ex) { clean(ex); return; }
         var t = inf.querySelector('.good__title');
         if (!t) return;
         var box = el('div', 'good__desk'); t.after(box);
@@ -709,6 +719,59 @@
       .observe(document.body, { childList: true, subtree: true });
   }
 
+
+
+  /* ---------- doctorson: дрібні правки сторінок (зірки, розмір, порядок блоків, 0 грн) ---------- */
+  function initSonPolish() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    // швидкість (CLS): на екранах < 1536px тема після завантаження переносить верхню смужку в мобільне меню,
+    // і вся сторінка стрибає. Ховаємо смужку одразу, поки вона ще в шапці (у меню вона показується як і раніше).
+    if (!document.getElementById('npw-cls')) {
+      var cs = el('style'); cs.id = 'npw-cls';
+      cs.textContent = '@media (max-width:1535px){.js_header>.js_header-top{display:none !important}}';
+      document.head.appendChild(cs);
+    }
+    if (!document.getElementById('npw-polish')) {
+      var st = el('style'); st.id = 'npw-polish';
+      st.textContent =
+        '.good .good__rating{cursor:pointer}' +
+        '.good .good__rating:hover .good__rating-num{text-decoration:underline}' +
+        '#company_reviews .global__title{font-size:clamp(22px,2.6vw,32px) !important;line-height:1.2}' +
+        '#company_reviews .form__name{font-size:15px !important;margin-bottom:6px}' +
+        '#company_reviews .form__input,#company_reviews textarea{font-size:15px !important}' +
+        '#company_reviews .form__agree,#company_reviews label{font-size:14px}';
+      document.head.appendChild(st);
+    }
+    // зірки рейтингу в картці ведуть до відгуків товару
+    document.addEventListener('click', function (ev) {
+      var r = ev.target && ev.target.closest && ev.target.closest('.good .good__rating');
+      if (!r) return;
+      var a = r.closest('.good').querySelector('a.good__title, a.good__img');
+      if (a) { ev.preventDefault(); location.href = a.href.split('#')[0] + '#company_reviews'; }
+    });
+    // «Оберіть розмір» замість назви моделі в списку розмірів
+    var si = document.querySelector('.good-page__sizes .js_good_variants_select');
+    if (si && !/\d/.test(si.textContent)) si.textContent = 'Оберіть розмір';
+    // на сторінці товару: спочатку популярні / інші товари, потім форма відгуку
+    var rev = document.getElementById('company_reviews');
+    var pops = document.querySelectorAll('section.js_popular__wrapper');
+    if (rev && pops.length) {
+      var last = pops[pops.length - 1];
+      if (rev.compareDocumentPosition(last) & Node.DOCUMENT_POSITION_FOLLOWING) last.after(rev);
+    }
+    // товари без ціни (0 грн) не показуємо в каталозі та добірках
+    function hideZero(root) {
+      (root.querySelectorAll ? root : document).querySelectorAll('.good .good__price').forEach(function (p) {
+        if (/^\s*(від\s*)?0\s*грн/i.test(p.textContent.replace(/\s+/g, ' '))) {
+          var g = p.closest('.good'), box = g.closest('.swiper-slide') || (g.parentElement && g.parentElement.children.length === 1 ? g.parentElement : g);
+          box.style.display = 'none';
+        }
+      });
+    }
+    hideZero(document);
+    new MutationObserver(function (m) { m.forEach(function (r) { r.addedNodes.forEach(function (n) { if (n.nodeType === 1) hideZero(n); }); }); })
+      .observe(document.body, { childList: true, subtree: true });
+  }
 
   /* ---------- Сповіщення про кожне замовлення в Telegram ----------
    * При натисканні «Оформити» запамʼятовуємо дані замовлення, а на сторінці «Дякуємо»
@@ -798,7 +861,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
