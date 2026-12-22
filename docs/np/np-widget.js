@@ -138,9 +138,9 @@
       '.npw input{width:100%;box-sizing:border-box}' +
       '.npw-list{position:absolute;left:0;right:0;top:100%;z-index:50;background:#fff;border:1px solid #C5B584;' +
       'max-height:280px;overflow-y:auto;display:none;box-shadow:0 6px 18px rgba(0,0,0,.12)}' +
-      '.npw-list div{padding:9px 12px;cursor:pointer;font-size:14px;line-height:1.35;border-bottom:1px solid #f1ede2}' +
+      '.npw-list div{color:#111 !important;opacity:1 !important;padding:9px 12px;cursor:pointer;font-size:14px;line-height:1.35;border-bottom:1px solid #f1ede2}' +
       '.npw-list div:hover,.npw-list div.act{background:#f6f2e6}' +
-      '.npw-list .npw-empty{cursor:default;color:#888}' +
+      '.npw-list .npw-empty{cursor:default;color:#666 !important}' +
       '.npw-err{color:#d33;font-size:13px;margin-top:6px;display:none}' +
       '.npw-done{font-size:13px;color:#4a7d3a;margin-top:6px;display:none}' +
       /* doctorson */
