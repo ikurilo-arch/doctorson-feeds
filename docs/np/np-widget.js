@@ -708,9 +708,69 @@
       .observe(document.body, { childList: true, subtree: true });
   }
 
+
+  /* ---------- Сповіщення про кожне замовлення в Telegram ----------
+   * При натисканні «Оформити» запамʼятовуємо дані замовлення, а на сторінці «Дякуємо»
+   * надсилаємо їх посереднику (він пише в Telegram). Так приходять лише замовлення, що пройшли. */
+  var ORDER_KEY = 'npw_pending_order';
+  function txt(n) { return n ? n.textContent.replace(/\s+/g, ' ').trim() : ''; }
+  function val(form, sel) { var i = form.querySelector(sel); return i ? String(i.value || '').trim() : ''; }
+  function radioText(form, name) {
+    var r = form.querySelector('input[name="' + name + '"]:checked');
+    if (!r) return '';
+    var l = r.closest('label') || (r.id && document.querySelector('label[for="' + r.id + '"]'));
+    return txt(l || r.parentElement);
+  }
+  function collectSon() {
+    var form = document.querySelector('form.js_form[data-form="order"]');
+    if (!form) return null;
+    var items = [].map.call(document.querySelectorAll('.order__info .modal__goods-values'), function (g) {
+      return { name: txt(g.querySelector('.modal__goods-title')), count: txt(g.querySelector('.modal__goods-num')).replace(/\D/g, '') || '1',
+        sum: txt(g.querySelector('.modal__goods-prices')) };
+    });
+    return { site: 'son', name: val(form, 'input[name="name"]'), phone: val(form, 'input[name="phone"]'), email: val(form, 'input[name="email"]'),
+      details: val(form, 'input[name="content"]'), items: items, total: txt(document.querySelector('.order__all-value')) };
+  }
+  function collectDeco() {
+    var form = document.getElementById('order_form');
+    if (!form) return null;
+    var items = [].map.call(document.querySelectorAll('.cart-edit-item'), function (g) {
+      return { name: txt(g.querySelector('.cart_tile__name')), count: txt(g.querySelector('.count-goods')) || '1', sum: txt(g.querySelector('.cart-edit-price')) };
+    });
+    var lines = [];
+    var d = radioText(form, 'delivery'); if (d) lines.push('Доставка: ' + d + (val(form, 'input[name="city"]') ? ' — ' + val(form, 'input[name="city"]') : ''));
+    var pm = radioText(form, 'payment'); if (pm) lines.push('Оплата: ' + pm);
+    var c = val(form, '#order_comment'); if (c) lines.push('Коментар: ' + c);
+    return { site: 'deco', name: [val(form, 'input[name="firstname"]'), val(form, 'input[name="lastname"]')].filter(Boolean).join(' '),
+      phone: val(form, 'input[name="phone"]'), email: val(form, 'input[name="email"]'), details: lines.join('\n'), items: items,
+      total: txt(document.querySelector('.cart-edit-all-sum-price')) };
+  }
+  function initOrderNotify() {
+    if (!MONO_API) return;
+    if (/order_confirmed|success-purchase/.test(location.pathname)) {
+      var raw = null;
+      try { raw = sessionStorage.getItem(ORDER_KEY); sessionStorage.removeItem(ORDER_KEY); } catch (e) {}
+      if (!raw) return;
+      var o; try { o = JSON.parse(raw); } catch (e) { return; }
+      if (!o || Date.now() - (o.at || 0) > 30 * 60 * 1000) return;
+      fetch(MONO_API + '/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o), keepalive: true }).catch(function () {});
+      return;
+    }
+    document.addEventListener('click', function (ev) {
+      var t = ev.target;
+      if (!t || !t.closest) return;
+      var o = null;
+      if (t.closest('#do_order_btn')) o = collectDeco();
+      else if (t.closest('form.js_form[data-form="order"] .js_form__submit')) o = collectSon();
+      if (!o) return;
+      o.at = Date.now();
+      try { sessionStorage.setItem(ORDER_KEY, JSON.stringify(o)); } catch (e) {}
+    }, true);
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

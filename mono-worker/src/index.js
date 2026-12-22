@@ -198,6 +198,26 @@ async function tgSetup(req, env) {
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
 
+
+/* Кожне замовлення з сайтів -> Telegram */
+async function order(req, env, origin) {
+  let b;
+  try { b = await req.json(); } catch (e) { return json({ ok: false }, 400, origin); }
+  const site = (origin || '').replace('https://', '').replace('www.', '');
+  const L = (v, n) => esc(clean(v, n));
+  const items = (Array.isArray(b.items) ? b.items : []).slice(0, 30)
+    .map((i) => '• ' + L(i.name, 150) + ' × ' + L(i.count, 5) + ' — ' + L(i.sum, 30)).join('\n');
+  const lines = [
+    '🧾 <b>Нове замовлення</b> — ' + esc(site),
+    '👤 ' + L(b.name, 80) + (b.phone ? ', ' + L(b.phone, 30) : '') + (b.email ? ', ' + L(b.email, 80) : ''),
+    items,
+    b.total ? '💰 Разом: <b>' + L(b.total, 30) + '</b>' : '',
+    String(b.details || '').split(/\r?\n/).slice(0, 10).map((x) => L(x, 300)).filter(Boolean).join('\n'),
+  ].filter(Boolean);
+  await tg(env, lines.join('\n'));
+  return json({ ok: true }, 200, origin);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -214,6 +234,7 @@ export default {
     if (!env.MONO_STORE_ID || !env.MONO_SECRET) return json({ ok: false, error: 'not_configured' }, 503, origin);
     if (url.pathname === '/create') return create(req, env, origin);
     if (url.pathname === '/state') return state(req, env, origin);
+    if (url.pathname === '/order') return order(req, env, origin);
     return json({ ok: false, error: 'not_found' }, 404, origin);
   },
 };
