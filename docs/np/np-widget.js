@@ -32,6 +32,92 @@
     return e;
   }
 
+  /* ---------- monobank «Покупка частинами» ----------
+   * MONO_API — адреса нашого посередника (Cloudflare Worker), де зберігається секрет mono.
+   * Поки адреса порожня, оплата частинами на сайтах не показується. */
+  var MONO_API = '';
+  var MONO_PARTS = [3, 4, 5, 6];
+  var MONO_MIN = 300;
+  function monoOn() { return !!MONO_API; }
+  function parseSum(t) {
+    t = String(t || '').replace(/[\s\u00a0]/g, '').replace(',', '.');
+    var m = t.match(/\d+(\.\d+)?/);
+    return m ? +m[0] : 0;
+  }
+  function fmtUAH(x) { return Math.ceil(x).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+  function monoCreate(phone, total, parts) {
+    return fetch(MONO_API + '/create', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ phone: phone, total: total, parts: parts })
+    }).then(function (r) { return r.json(); });
+  }
+  var MONO_SUB = {
+    CLIENT_NOT_FOUND: 'Цей номер не знайдено в monobank. Вкажіть номер, до якого привʼязаний ваш monobank.',
+    EXCEEDED_SUM_LIMIT: 'Сума перевищує ваш ліміт «Покупки частинами» в monobank. Оберіть менше товарів або інший спосіб оплати.',
+    EXISTS_OTHER_OPEN_ORDER: 'У вас уже є незавершена заявка в monobank. Підтвердіть або скасуйте її в застосунку і спробуйте ще раз.',
+    PAY_PARTS_ARE_NOT_ACCEPTABLE: 'Така кількість платежів недоступна. Оберіть іншу.',
+    NOT_ENOUGH_MONEY_FOR_INIT_DEBIT: 'На картці monobank недостатньо коштів для першого платежу.',
+    REJECTED_BY_CLIENT: 'Заявку відхилено в застосунку monobank.',
+    CLIENT_PUSH_TIMEOUT: 'Час на підтвердження в застосунку минув. Спробуйте ще раз.',
+    RESTRICTED_BY_RISKS: 'monobank не схвалив покупку частинами. Оберіть інший спосіб оплати.',
+    FRAUD_REJECTED: 'monobank не схвалив покупку частинами. Оберіть інший спосіб оплати.'
+  };
+  /* Чекаємо кілька секунд: якщо mono одразу відмовив — не оформлюємо замовлення */
+  function monoWait(orderId) {
+    var tries = 0;
+    return new Promise(function (resolve) {
+      (function poll() {
+        fetch(MONO_API + '/state', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ order_id: orderId }) })
+          .then(function (r) { return r.json(); })
+          .then(function (r) {
+            if (r && r.state === 'FAIL') return resolve({ fail: true, sub: r.sub_state });
+            if (r && (r.state === 'SUCCESS' || r.sub_state === 'WAITING_FOR_CLIENT' || r.sub_state === 'WAITING_FOR_STORE_CONFIRM')) return resolve({ fail: false });
+            if (++tries >= 6) return resolve({ fail: false });
+            setTimeout(poll, 1500);
+          })
+          .catch(function () { resolve({ fail: false }); });
+      })();
+    });
+  }
+  function monoErrText(r) {
+    if (r && r.sub && MONO_SUB[r.sub]) return MONO_SUB[r.sub];
+    if (r && r.message) { for (var k in MONO_SUB) if (r.message.indexOf(k) >= 0) return MONO_SUB[k]; }
+    if (!r) return 'Не вдалося звʼязатися з monobank. Спробуйте ще раз або оберіть інший спосіб оплати.';
+    if (r.error === 'bad_phone') return 'Вкажіть номер телефону, до якого привʼязаний ваш monobank.';
+    if (r.error === 'bad_total') return 'Сума замовлення не підходить для оплати частинами.';
+    return 'monobank не прийняв заявку' + (r.message ? ': ' + r.message : '') + '. Оберіть інший спосіб оплати або напишіть нам.';
+  }
+  /* Блок вибору кількості платежів. getTotal() — сума кошика. */
+  function makeMonoBox(getTotal, onChange) {
+    var box = el('div', 'npw-mono');
+    var title = el('div', 'npw-mono-t', 'Кількість платежів:');
+    var row = el('div', 'npw-mono-row');
+    var info = el('div', 'npw-mono-i', 'Після оформлення підтвердіть покупку в застосунку monobank — прийде повідомлення.');
+    var status = el('div', 'npw-mono-s');
+    box.appendChild(title); box.appendChild(row); box.appendChild(info); box.appendChild(status);
+    var sel = MONO_PARTS[MONO_PARTS.length - 1];
+    var btns = MONO_PARTS.map(function (n) {
+      var b = el('button', 'npw-mono-b'); b.type = 'button';
+      b.addEventListener('click', function () { sel = n; refresh(); if (onChange) onChange(); });
+      row.appendChild(b);
+      return { n: n, b: b };
+    });
+    function refresh() {
+      var t = getTotal();
+      btns.forEach(function (x) {
+        x.b.textContent = x.n + ' × ' + fmtUAH(t / x.n) + ' ₴';
+        x.b.classList.toggle('on', x.n === sel);
+      });
+    }
+    refresh();
+    return {
+      box: box, refresh: refresh,
+      parts: function () { return sel; },
+      perMonth: function () { return fmtUAH(getTotal() / sel); },
+      status: function (t, err) { status.textContent = t || ''; status.style.color = err ? '#d33' : ''; status.style.display = t ? 'block' : 'none'; }
+    };
+  }
+
   function css() {
     if (document.getElementById('npw-style')) return;
     var st = el('style');
@@ -57,7 +143,13 @@
       'border:1px solid #d6d6d6;border-radius:6px;font-size:15px;font-family:inherit;background:#fff}' +
       '.npw-son textarea{min-height:80px;resize:vertical}' +
       '.npw-son .npw-list{border-color:#1f3c88}.npw-son .npw-list div:hover,.npw-son .npw-list div.act{background:#eef2fb}' +
-      '.npw-son .npw-err{font-size:14px}';
+      '.npw-son .npw-err{font-size:14px}' +
+      '.npw-mono{margin:6px 0 16px 28px}.npw-mono-t{font-size:14px;margin-bottom:8px}' +
+      '.npw-mono-row{display:flex;flex-wrap:wrap;gap:8px}' +
+      '.npw-mono-b{padding:9px 12px;border:1px solid #c9c9c9;border-radius:6px;background:#fff;color:#111;font-size:14px;cursor:pointer;font-family:inherit}' +
+      '.npw-mono-b.on{border-color:#111;background:#111;color:#fff}.npw-son .npw-mono-b.on{border-color:#1f3c88;background:#1f3c88}' +
+      '.npw-mono-i{font-size:13px;color:#888;margin-top:8px}.npw-mono-s{font-size:14px;margin-top:8px;display:none}' +
+      '.npw-mono-badge{font-size:14px;margin:6px 0 4px;color:#555}.npw-mono-badge b{color:#111}';
     document.head.appendChild(st);
   }
 
@@ -272,7 +364,16 @@
     SON_DELIVERY[1].wrap.after(doorSub);
 
     sec.appendChild(el('div', 'order__form-title', 'Оплата'));
+    if (monoOn() && !SON_PAYMENT.some(function (x) { return x.id === 'mono'; })) {
+      SON_PAYMENT.push({ id: 'mono', label: 'Покупка частинами monobank', note: 'Від 3 до 6 платежів, оформлення в застосунку monobank' });
+    }
     sec.appendChild(radioGroup('payment', SON_PAYMENT, 'cod'));
+    var totEl = form.querySelector('.js_order__result-val');
+    var monoBox = null, monoRef = '';
+    if (monoOn()) {
+      monoBox = makeMonoBox(function () { return parseSum(totEl && totEl.textContent); }, function () { sync(); });
+      SON_PAYMENT[SON_PAYMENT.length - 1].wrap.after(monoBox.box);
+    }
 
     var cBox = el('div', 'npw');
     var comment = el('textarea'); comment.placeholder = 'Коментар до замовлення (необовʼязково)';
@@ -302,7 +403,12 @@
       if (d.id === 'np') where = npP.text();
       else if (d.id === 'door') where = [doorP.text(), addr.value.trim()].filter(Boolean).join(', ');
       hCity.value = where;
-      var lines = ['Доставка: ' + d.label + (where ? ' — ' + where : ''), 'Оплата: ' + pay.label];
+      var payText = pay.label;
+      if (pay.id === 'mono' && monoBox) {
+        payText += ' — ' + monoBox.parts() + ' платежів по ' + monoBox.perMonth() + ' грн' + (monoRef ? '; заявка mono ' + monoRef : '');
+      }
+      if (monoBox) monoBox.box.style.display = pay.id === 'mono' ? 'block' : 'none';
+      var lines = ['Доставка: ' + d.label + (where ? ' — ' + where : ''), 'Оплата: ' + payText];
       if (comment.value.trim()) lines.push('Коментар: ' + comment.value.trim());
       hContent.value = lines.join('\n');
       npP.showDone(d.id === 'np' && npP.state.wh ? '✓ ' + where : '');
@@ -329,6 +435,32 @@
       if (!bad && tot && (+tot.textContent.replace(/\D/g, '') || 0) === 0) {
         bad = true; zeroErr.style.display = 'block';
         zeroErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      if (!bad && monoBox && chosen(SON_PAYMENT).id === 'mono' && !monoRef) {
+        ev.preventDefault(); ev.stopImmediatePropagation();
+        var ph = (form.querySelector('input[name="phone"]') || {}).value || '';
+        var nm = ((form.querySelector('input[name="name"]') || {}).value || '').trim();
+        if (ph.replace(/\D/g, '').length !== 12 || !nm) {
+          monoBox.status('Спочатку вкажіть імʼя та номер телефону, до якого привʼязаний monobank.', true);
+          return;
+        }
+        if (form.__npwBusy) return;
+        form.__npwBusy = true;
+        monoBox.status('Створюємо заявку в monobank…');
+        monoCreate(ph, parseSum(totEl && totEl.textContent), [monoBox.parts()]).then(function (r) {
+          form.__npwBusy = false;
+          if (!r || !r.ok) { monoBox.status(monoErrText(r), true); return; }
+          form.__npwBusy = true;
+          monoBox.status('Надсилаємо запит у застосунок monobank…');
+          monoWait(r.order_id).then(function (w) {
+            form.__npwBusy = false;
+            if (w.fail) { monoBox.status(monoErrText(w), true); return; }
+            monoRef = r.store_order_id; sync();
+            monoBox.status('✓ Заявку надіслано. Підтвердіть покупку в застосунку monobank.');
+            var b = form.querySelector('.js_form__submit'); if (b) b.click();
+          });
+        }).catch(function () { form.__npwBusy = false; monoBox.status(monoErrText(null), true); });
+        return;
       }
       if (bad) { ev.preventDefault(); ev.stopImmediatePropagation(); }
     }, true);
@@ -376,7 +508,89 @@
     }, true);
   }
 
-  function init() { initDeco(); initSon(); initSonProduct(); }
+  /* ---------- DoctorDeco: оплата частинами в кошику ---------- */
+  function initDecoMono() {
+    var form = document.getElementById('order_form');
+    if (!form || !monoOn() || document.getElementById('mono_parts')) return;
+    var radios = form.querySelectorAll('input[name="payment"]');
+    if (!radios.length) return;
+    css();
+    var lastWrap = radios[radios.length - 1].closest('.form-radio-wrap');
+    var wrap = el('div', 'form-radio-wrap');
+    wrap.innerHTML = '<input class="form-radio-input input-hidden radio_butt payment_radio" name="payment" type="radio" ' +
+      'data-payment="mono" id="mono_parts" value="2"><label for="mono_parts" class="radio-label"><span class="radio-border"></span>' +
+      '<span class="form-radio-name">Покупка частинами monobank (3–6 платежів)</span></label>';
+    lastWrap.after(wrap);
+    var radio = wrap.querySelector('input');
+    var totEl = document.querySelector('.cart-edit-all-sum-price');
+    var box = makeMonoBox(function () { return parseSum(totEl && totEl.textContent); });
+    box.box.style.marginLeft = '0';
+    wrap.after(box.box);
+    function show() { box.box.style.display = radio.checked ? 'block' : 'none'; box.refresh(); }
+    form.addEventListener('change', function (ev) { if (ev.target.name === 'payment') show(); });
+    show();
+    var done = false;
+    document.addEventListener('click', function (ev) {
+      if (!(ev.target.closest && ev.target.closest('#do_order_btn'))) return;
+      if (!radio.checked || done) return;
+      var $ = window.jQuery;
+      if ($ && $.fn.valid && !$(form).valid()) return; /* сайт сам покаже помилки */
+      ev.preventDefault(); ev.stopImmediatePropagation();
+      if (form.__npwBusy) return;
+      var ph = (form.querySelector('input[name="phone"]') || {}).value || '';
+      form.__npwBusy = true;
+      box.status('Створюємо заявку в monobank…');
+      monoCreate(ph, parseSum(totEl && totEl.textContent), [box.parts()]).then(function (r) {
+        form.__npwBusy = false;
+        if (!r || !r.ok) { box.status(monoErrText(r), true); return; }
+        form.__npwBusy = true;
+        box.status('Надсилаємо запит у застосунок monobank…');
+        monoWait(r.order_id).then(function (w) {
+        form.__npwBusy = false;
+        if (w.fail) { box.status(monoErrText(w), true); return; }
+        done = true;
+        var c = document.getElementById('order_comment');
+        var note = 'Покупка частинами monobank: ' + box.parts() + ' платежів по ' + box.perMonth() + ' грн; заявка mono ' + r.store_order_id;
+        if (c) c.value = note + (c.value.trim() ? '\n' + c.value : '');
+        box.status('✓ Заявку надіслано. Підтвердіть покупку в застосунку monobank.');
+        document.getElementById('do_order_btn').click();
+        });
+      }).catch(function () { form.__npwBusy = false; box.status(monoErrText(null), true); });
+    }, true);
+  }
+
+  /* ---------- «6 × X ₴» біля ціни на картці товару ---------- */
+  function initPriceBadges() {
+    if (!monoOn() || window.__npwBadges) return;
+    window.__npwBadges = true;
+    css();
+    var n = MONO_PARTS[MONO_PARTS.length - 1];
+    function badge(host, price) {
+      if (!host || price < MONO_MIN || (host.nextElementSibling && host.nextElementSibling.classList.contains('npw-mono-badge'))) return;
+      var d = el('div', 'npw-mono-badge');
+      d.innerHTML = 'або <b>' + n + ' × ' + fmtUAH(price / n) + ' ₴</b> — Покупка частинами monobank';
+      host.after(d);
+    }
+    document.querySelectorAll('.good-page-new-price').forEach(function (h) {     /* DoctorDeco */
+      var a = h.querySelector('.action-price') || h.querySelector('.price');
+      badge(h, parseSum(a && a.textContent));
+    });
+    var sp = document.querySelector('.good-page__price');                          /* doctorson */
+    if (sp) {
+      var upd = function () {
+        var old = sp.nextElementSibling;
+        if (old && old.classList.contains('npw-mono-badge')) old.remove();
+        var act = sp.querySelector('.action');
+        badge(sp, parseSum((act || sp).textContent));
+      };
+      upd();
+      document.addEventListener('click', function (ev) {
+        if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) setTimeout(upd, 50);
+      });
+    }
+  }
+
+  function init() { initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

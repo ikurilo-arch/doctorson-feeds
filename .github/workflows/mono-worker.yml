@@ -1,0 +1,32 @@
+name: Розгортання посередника monobank (Cloudflare Worker)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["mono-worker/**", ".github/workflows/mono-worker.yml"]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      MONO_STORE_ID: ${{ secrets.MONO_STORE_ID }}
+      MONO_SECRET: ${{ secrets.MONO_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Перевірка секретів
+        run: |
+          for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID MONO_STORE_ID MONO_SECRET; do
+            if [ -z "${!v}" ]; then echo "::error::Не задано секрет $v у Settings → Secrets and variables → Actions"; exit 1; fi
+          done
+      - name: Розгортання
+        working-directory: mono-worker
+        run: npx --yes wrangler@4 deploy
+      - name: Секрети mono у Worker
+        working-directory: mono-worker
+        run: |
+          printf '%s' "$MONO_STORE_ID" | npx --yes wrangler@4 secret put MONO_STORE_ID
+          printf '%s' "$MONO_SECRET"   | npx --yes wrangler@4 secret put MONO_SECRET
