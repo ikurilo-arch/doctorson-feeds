@@ -668,7 +668,9 @@
     }
   }
 
-  function init() { initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); }
+  function init() {
+    if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
