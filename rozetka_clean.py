@@ -150,6 +150,10 @@ PARAM_MAP = {
 
 BLOCK_VENDORS = {"moyha"}
 
+PICS_BASE = "https://ikurilo-arch.github.io/doctorson-feeds/img/"
+KARIBIAN_PROTECTOR_PICS = ["karibian-protector/1_bed.jpg", "karibian-protector/2_hand.jpg", "karibian-protector/3_fabric.jpg",
+                           "karibian-protector/4_pack.jpg", "karibian-protector/5_boxes.jpg"]
+
 UPHOLSTERY = [("екошкір", "Екошкіра"), ("велюр", "Велюр"), ("букле", "Букле"), ("рогожк", "Рогожка"),
               ("шкір", "Шкіра"), ("тканин", "Тканина")]
 
@@ -268,6 +272,14 @@ def build(src, dst):
             last = (nm.text or "").split()[-1] if nm is not None and nm.text else ""
             if re.fullmatch(r"[а-яїієґ'-]+", last) and len(last) > 3:
                 add_param(o, "Колір", last)
+        if nm is not None and re.search(r"(?i)захисні наматрацники", nm.text or ""):
+            # модератор Rozetka: потрібні фото, де добре видно товар (фото імпортера ohra.ua, GK000062)
+            for p in o.findall("picture"):
+                o.remove(p)
+            pos = list(o).index(o.find("categoryId")) + 1 if o.find("categoryId") is not None else 0
+            for i, f in enumerate(KARIBIAN_PROTECTOR_PICS):
+                el = ET.Element("picture"); el.text = PICS_BASE + f
+                o.insert(pos + i, el)
         if nm is not None and re.search(r"(?i)підматрацник", nm.text or "") and "lordflex" in (o.findtext("vendor") or "").lower():
             for p in [p for p in o.findall("param") if (p.get("name") or "").lower().startswith("колір")]:
                 o.remove(p)
