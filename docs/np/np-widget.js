@@ -276,6 +276,15 @@
 
     return {
       city: city, wh: wh, state: state,
+      restore: function (st, typed) {
+        if (st && st.city && st.city.ref) {
+          state.city = st.city; city.input.value = st.city.label;
+          if (wh) {
+            wh.input.disabled = false; wh.input.placeholder = 'Номер відділення або вулиця';
+            if (st.wh && st.wh.ref) { state.wh = st.wh; wh.input.value = st.wh.label; }
+          }
+        } else if (typed) city.input.value = typed;
+      },
       text: function () {
         var v = state.city ? state.city.label : city.input.value.trim();
         if (state.wh) v += '; Нова пошта: ' + state.wh.label;
@@ -413,6 +422,7 @@
     var btn = form.querySelector('.js_form__submit');
     if (btn) btn.after(zeroErr); else sec.appendChild(zeroErr);
 
+    var restoring = true;
     function chosen(list) {
       for (var i = 0; i < list.length; i++) if (list[i].radio.checked) return list[i];
       return list[0];
@@ -435,8 +445,38 @@
       hContent.value = lines.join('\n');
       npP.showDone(d.id === 'np' && npP.state.wh ? '✓ ' + where : '');
       if (addr.value.trim()) addrErr.style.display = 'none';
+      save();
     }
     sec.addEventListener('change', function (ev) { if (ev.target.getAttribute('data-npw')) sync(); });
+
+    /* Запамʼятовуємо введене, щоб після редагування кошика нічого не зникало */
+    var KEY = 'npw_son_form';
+    restoring = true;
+    function siteInput(n) { return form.querySelector('input[name="' + n + '"]'); }
+    function save() {
+      if (restoring) return;
+      try {
+        var o = { d: chosen(SON_DELIVERY).id, pay: chosen(SON_PAYMENT).id, np: npP.state, door: doorP.state,
+          doorTyped: doorP.city.input.value, addr: addr.value, comment: comment.value };
+        ['name', 'email', 'phone'].forEach(function (n) { var i = siteInput(n); if (i) o[n] = i.value; });
+        sessionStorage.setItem(KEY, JSON.stringify(o));
+      } catch (e) {}
+    }
+    try {
+      var sv = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+      if (sv) {
+        ['name', 'email', 'phone'].forEach(function (n) {
+          var i = siteInput(n);
+          if (i && sv[n] && !i.value) { i.value = sv[n]; i.dispatchEvent(new Event('input', { bubbles: true })); }
+        });
+        SON_DELIVERY.forEach(function (x) { if (x.id === sv.d) x.radio.checked = true; });
+        SON_PAYMENT.forEach(function (x) { if (x.id === sv.pay) x.radio.checked = true; });
+        npP.restore(sv.np); doorP.restore(sv.door, sv.doorTyped);
+        addr.value = sv.addr || ''; comment.value = sv.comment || '';
+      }
+    } catch (e) {}
+    restoring = false;
+    form.addEventListener('input', function () { setTimeout(save, 0); });
     sync();
 
     /* Перевірка перед відправкою */
