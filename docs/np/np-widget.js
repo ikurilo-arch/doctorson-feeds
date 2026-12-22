@@ -160,6 +160,7 @@
       '.npw-mono-b{padding:9px 12px;border:1px solid #c9c9c9;border-radius:6px;background:#fff;color:#111;font-size:14px;cursor:pointer;font-family:inherit}' +
       '.npw-mono-b.on{border-color:#111;background:#111;color:#fff}.npw-son .npw-mono-b.on{border-color:#1f3c88;background:#1f3c88}' +
       '.npw-mono-i{font-size:13px;color:#888;margin-top:8px}.npw-mono-s{font-size:14px;margin-top:8px;display:none}' +
+      '.npw-phone-note{font-size:12px;opacity:.65;margin:-4px 0 12px;line-height:1.35}' +
       '.npw-mono-badge{clear:both;float:none;width:fit-content;max-width:100%;box-sizing:border-box;margin:12px 0 14px;padding:14px 18px;' +
       'border-radius:16px;line-height:1.2;font-family:inherit;background:#f4f4f4;border:1px solid #e3e3e3;color:#111}' +
       '.npw-mb-top{display:flex;align-items:center;gap:14px}.npw-mb-paw{width:34px;height:34px;flex:0 0 34px;fill:#111}' +
@@ -756,16 +757,43 @@
       fetch(MONO_API + '/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o), keepalive: true }).catch(function () {});
       return;
     }
+    var submitted = false, leavingOk = false;
     document.addEventListener('click', function (ev) {
       var t = ev.target;
       if (!t || !t.closest) return;
+      if (t.closest('.order__info-link, a[href*="/catalog/cart"]')) leavingOk = true;   /* пішов редагувати кошик */
       var o = null;
       if (t.closest('#do_order_btn')) o = collectDeco();
       else if (t.closest('form.js_form[data-form="order"] .js_form__submit')) o = collectSon();
       if (!o) return;
+      submitted = true;
       o.at = Date.now();
       try { sessionStorage.setItem(ORDER_KEY, JSON.stringify(o)); } catch (e) {}
     }, true);
+
+    /* Незавершене замовлення: телефон введено, але «Оформити» не натиснули і пішли зі сторінки */
+    var collect = document.getElementById('order_form') ? collectDeco : (document.querySelector('form.js_form[data-form="order"]') ? collectSon : null);
+    if (!collect) return;
+    var phoneEl = document.querySelector('#order_form input[name="phone"], form.js_form[data-form="order"] input[name="phone"]');
+    if (phoneEl && !document.querySelector('.npw-phone-note')) {
+      var note = el('div', 'npw-phone-note', 'Якщо не завершите оформлення, менеджер може зателефонувати, щоб допомогти із замовленням.');
+      (phoneEl.closest('.form__item, .cart-input-wrap') || phoneEl).after(note);
+    }
+    function maybeAbandoned() {
+      if (submitted || leavingOk) return;
+      var o = collect();
+      if (!o || String(o.phone).replace(/\D/g, '').length < 10 || !o.items.length) return;
+      var sig = o.phone.replace(/\D/g, '') + '|' + o.total;
+      try { if (sessionStorage.getItem('npw_abandoned') === sig) return; sessionStorage.setItem('npw_abandoned', sig); } catch (e) {}
+      o.abandoned = true;
+      var body = JSON.stringify(o);
+      if (!(navigator.sendBeacon && navigator.sendBeacon(MONO_API + '/order', new Blob([body], { type: 'text/plain' })))) {
+        fetch(MONO_API + '/order', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: body, keepalive: true }).catch(function () {});
+      }
+    }
+    window.addEventListener('pagehide', maybeAbandoned);
+    var idle;
+    document.addEventListener('input', function () { clearTimeout(idle); idle = setTimeout(maybeAbandoned, 10 * 60 * 1000); }, true);
   }
 
   function init() {

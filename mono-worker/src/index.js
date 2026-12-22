@@ -208,7 +208,7 @@ async function order(req, env, origin) {
   const items = (Array.isArray(b.items) ? b.items : []).slice(0, 30)
     .map((i) => '• ' + L(i.name, 150) + ' × ' + L(i.count, 5) + ' — ' + L(i.sum, 30)).join('\n');
   const lines = [
-    '🧾 <b>Нове замовлення</b> — ' + esc(site),
+    (b.abandoned ? '🛒 <b>Незавершене замовлення</b> (клієнт не натиснув «Оформити») — ' : '🧾 <b>Нове замовлення</b> — ') + esc(site),
     '👤 ' + L(b.name, 80) + (b.phone ? ', ' + L(b.phone, 30) : '') + (b.email ? ', ' + L(b.email, 80) : ''),
     items,
     b.total ? '💰 Разом: <b>' + L(b.total, 30) + '</b>' : '',
