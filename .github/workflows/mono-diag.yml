@@ -1,0 +1,11 @@
+name: mono-diag
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          W=https://broad-shape-c597doctor-mono-parts.i-kurilo.workers.dev
+          echo HEALTH; curl -s $W/health; echo
+          echo ORDER; curl -s -X POST -H 'Origin: https://doctorson.com.ua' -H 'Content-Type: text/plain' \
+            -d '{"site":"son","name":"ТЕСТ перевірки сповіщень","phone":"","items":[{"name":"Тест","count":"1","sum":"1 грн"}],"total":"1 грн","details":"Це тестове повідомлення, ігноруйте"}' $W/order; echo
