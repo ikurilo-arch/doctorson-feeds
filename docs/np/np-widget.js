@@ -286,6 +286,9 @@
     sec.appendChild(hCity); sec.appendChild(hContent);
 
     host.appendChild(sec);
+    var zeroErr = el('div', 'npw-err', 'У кошику є товар без ціни (0 грн). Поверніться в кошик, видаліть його та додайте товар із вибраним розміром.');
+    var btn = form.querySelector('.js_form__submit');
+    if (btn) btn.after(zeroErr); else sec.appendChild(zeroErr);
 
     function chosen(list) {
       for (var i = 0; i < list.length; i++) if (list[i].radio.checked) return list[i];
@@ -322,11 +325,58 @@
           bad = true; addrErr.textContent = 'Вкажіть адресу доставки'; addrErr.style.display = 'block'; addr.focus();
         }
       }
+      var tot = form.querySelector('.js_order__result-val');
+      if (!bad && tot && (+tot.textContent.replace(/\D/g, '') || 0) === 0) {
+        bad = true; zeroErr.style.display = 'block';
+        zeroErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
       if (bad) { ev.preventDefault(); ev.stopImmediatePropagation(); }
     }, true);
   }
 
-  function init() { initDeco(); initSon(); }
+
+  /* ---------- doctorson: картка товару з розмірами ----------
+   * На «загальній» картці (ціна «Від … до …») кнопка «Купити» сайту додає в кошик
+   * саму загальну картку з ціною 0, навіть після вибору розміру. Виправляємо:
+   * при виборі розміру підставляємо id вибраного варіанта, а без розміру не даємо купити. */
+  function initSonProduct() {
+    var sizes = document.querySelector('.good-page__sizes');
+    var priceBox = document.querySelector('.good-page__price');
+    if (!sizes || !priceBox || window.__npwSizes) return;
+    window.__npwSizes = true;
+    css();
+    var first = document.querySelector('input[name="good_id"]');
+    if (!first) return;
+    var currentId = first.value;
+    var isParent = !!priceBox.querySelector('.price_range');
+    var chosen = !isParent;
+    var msg = el('div', 'npw-err', 'Оберіть розмір, щоб додати товар у кошик');
+    msg.style.fontSize = '15px';
+    sizes.appendChild(msg);
+
+    document.addEventListener('click', function (ev) {
+      var t = ev.target && ev.target.closest ? ev.target : null;
+      if (!t) return;
+      var v = t.closest('.js_variaty_good_input');
+      if (v) {
+        var id = v.getAttribute('data-good_id');
+        if (id) {
+          document.querySelectorAll('input[name="good_id"]').forEach(function (i) { if (i.value === currentId) i.value = id; });
+          currentId = id; chosen = true; msg.style.display = 'none';
+        }
+        return;
+      }
+      if (t.closest('.js_buy-good') && !chosen) {
+        ev.preventDefault(); ev.stopImmediatePropagation();
+        msg.style.display = 'block';
+        sizes.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        var sel = sizes.querySelector('.global__select-input');
+        if (sel) setTimeout(function () { sel.click(); }, 300);
+      }
+    }, true);
+  }
+
+  function init() { initDeco(); initSon(); initSonProduct(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
