@@ -35,7 +35,7 @@
   /* ---------- monobank «Покупка частинами» ----------
    * MONO_API — адреса нашого посередника (Cloudflare Worker), де зберігається секрет mono.
    * Поки адреса порожня, оплата частинами на сайтах не показується. */
-  var MONO_API = '';
+  var MONO_API = 'https://broad-shape-c597doctor-mono-parts.i-kurilo.workers.dev';
   var MONO_PARTS = [3, 4, 5, 6];
   var MONO_MIN = 300;
   function monoOn() { return !!MONO_API; }
