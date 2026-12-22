@@ -1,0 +1,24 @@
+name: Описи карток doctorson
+
+on:
+  schedule:
+    - cron: "23 3 * * *"   # щодня вночі
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Зібрати описи для карток без опису
+        run: python3 build_son_desc.py docs/np/son-desc.json
+      - name: Зберегти
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add docs/np/son-desc.json
+          git diff --cached --quiet || git commit -m "Оновлення описів карток doctorson"
+          git pull --rebase -q && git push -q

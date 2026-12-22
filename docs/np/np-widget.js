@@ -37,6 +37,7 @@
    * Поки адреса порожня, оплата частинами на сайтах не показується. */
   var MONO_API = 'https://broad-shape-c597doctor-mono-parts.i-kurilo.workers.dev';
   var MONO_PARTS = [3, 4, 5, 6];
+  var NPW_BASE = 'https://ikurilo-arch.github.io/doctorson-feeds/np/';
   var MONO_MIN = 300;
   function monoOn() { return !!MONO_API; }
   function parseSum(t) {
@@ -686,13 +687,22 @@
         '.good .good__btn{margin-top:14px}';
       document.head.appendChild(st);
     }
+    var DESC = null, waiting = [];
+    function fill(box, t) {
+      try { var path = new URL(t.href).pathname; if (DESC && DESC[path]) box.textContent = DESC[path]; } catch (e) {}
+    }
     function fix(root) {
       (root.querySelectorAll ? root : document).querySelectorAll('.good .good__info').forEach(function (inf) {
         if (inf.querySelector('.good__desk')) return;
         var t = inf.querySelector('.good__title');
-        if (t) t.after(el('div', 'good__desk'));
+        if (!t) return;
+        var box = el('div', 'good__desk'); t.after(box);
+        if (DESC) fill(box, t); else waiting.push([box, t]);
       });
     }
+    fetch(NPW_BASE + 'son-desc.json?d=' + new Date().toISOString().slice(0, 13)).then(function (r) { return r.json(); })
+      .then(function (j) { DESC = j || {}; waiting.forEach(function (x) { fill(x[0], x[1]); }); waiting = []; })
+      .catch(function () { DESC = {}; });
     fix(document);
     new MutationObserver(function (m) { m.forEach(function (r) { r.addedNodes.forEach(function (n) { if (n.nodeType === 1) fix(n); }); }); })
       .observe(document.body, { childList: true, subtree: true });
