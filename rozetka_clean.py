@@ -148,6 +148,8 @@ PARAM_MAP = {
     "тип матраца": "Тип", "тип": "Тип", "прошивка": "Прошивка",
 }
 
+BLOCK_VENDORS = {"moyha"}
+
 UPHOLSTERY = [("екошкір", "Екошкіра"), ("велюр", "Велюр"), ("букле", "Букле"), ("рогожк", "Рогожка"),
               ("шкір", "Шкіра"), ("тканин", "Тканина")]
 
@@ -165,6 +167,12 @@ def build(src, dst):
         return out
 
     stats = collections.Counter()
+    # бренди, яких немає в продажу (рішення Ігоря 22.12.2026: MOYHA не продаємо)
+    for parent in root.iter("offers"):
+        for o in list(parent):
+            if norm_vendor(o.findtext("vendor")).lower() in BLOCK_VENDORS:
+                parent.remove(o)
+                stats["blocked_vendor"] += 1
     offers = list(root.iter("offer"))
     for o in offers:
         v = o.find("vendor")
