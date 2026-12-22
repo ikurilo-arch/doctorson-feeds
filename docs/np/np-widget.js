@@ -149,7 +149,10 @@
       '.npw-mono-b{padding:9px 12px;border:1px solid #c9c9c9;border-radius:6px;background:#fff;color:#111;font-size:14px;cursor:pointer;font-family:inherit}' +
       '.npw-mono-b.on{border-color:#111;background:#111;color:#fff}.npw-son .npw-mono-b.on{border-color:#1f3c88;background:#1f3c88}' +
       '.npw-mono-i{font-size:13px;color:#888;margin-top:8px}.npw-mono-s{font-size:14px;margin-top:8px;display:none}' +
-      '.npw-mono-badge{font-size:14px;margin:6px 0 4px;color:#555}.npw-mono-badge b{color:#111}';
+      '.npw-mono-badge{display:flex;align-items:center;gap:16px;clear:both;float:none;width:fit-content;max-width:100%;box-sizing:border-box;' +
+      'margin:12px 0 14px;padding:12px 20px;border-radius:16px;background:linear-gradient(120deg,#2b2f3b,#5b4753);color:#fff;line-height:1.2;font-family:inherit}' +
+      '.npw-mc-sum{font-size:26px;font-weight:700;white-space:nowrap;color:#fff}.npw-mc-n{font-size:15px;color:#e8e8e8;white-space:nowrap}' +
+      '.npw-mc-l{font-size:13px;color:#cbb8ff;border-left:1px solid rgba(255,255,255,.25);padding-left:16px}';
     document.head.appendChild(st);
   }
 
@@ -568,7 +571,8 @@
     function badge(host, price) {
       if (!host || price < MONO_MIN || (host.nextElementSibling && host.nextElementSibling.classList.contains('npw-mono-badge'))) return;
       var d = el('div', 'npw-mono-badge');
-      d.innerHTML = 'або <b>' + n + ' × ' + fmtUAH(price / n) + ' ₴</b> — Покупка частинами monobank';
+      d.innerHTML = '<div><div class="npw-mc-sum">' + fmtUAH(price / n) + ' ₴</div><div class="npw-mc-n">× ' + n + ' платежів</div></div>' +
+        '<div class="npw-mc-l">Покупка частинами<br>monobank</div>';
       host.after(d);
     }
     document.querySelectorAll('.good-page-new-price').forEach(function (h) {     /* DoctorDeco */
@@ -577,11 +581,12 @@
     });
     var sp = document.querySelector('.good-page__price');                          /* doctorson */
     if (sp) {
+      var anchorEl = sp.parentElement.querySelector('.good-page__stock') || sp;
       var upd = function () {
-        var old = sp.nextElementSibling;
+        var old = anchorEl.nextElementSibling;
         if (old && old.classList.contains('npw-mono-badge')) old.remove();
         var act = sp.querySelector('.action');
-        badge(sp, parseSum((act || sp).textContent));
+        badge(anchorEl, parseSum((act || sp).textContent));
       };
       upd();
       document.addEventListener('click', function (ev) {
