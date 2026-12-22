@@ -10,6 +10,8 @@
  */
 (function () {
   'use strict';
+  if (window.__npwLoaded) return;  // скрипт підключено двічі — працюємо лише один раз
+  window.__npwLoaded = true;
   var API = 'https://api.novaposhta.ua/v2.0/json/';
 
   function np(method, props) {
