@@ -18,14 +18,19 @@ jobs:
         with:
           node-version: 22
       - name: Перевірка секретів
+        id: chk
         run: |
+          ok=true
           for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID MONO_STORE_ID MONO_SECRET; do
-            if [ -z "${!v}" ]; then echo "::error::Не задано секрет $v у Settings → Secrets and variables → Actions"; exit 1; fi
+            if [ -z "${!v}" ]; then echo "::warning::Не задано секрет $v (Settings → Secrets and variables → Actions) — розгортання пропущено"; ok=false; fi
           done
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
       - name: Розгортання
+        if: steps.chk.outputs.ok == 'true'
         working-directory: mono-worker
         run: npx --yes wrangler@4 deploy
       - name: Секрети mono у Worker
+        if: steps.chk.outputs.ok == 'true'
         working-directory: mono-worker
         run: |
           printf '%s' "$MONO_STORE_ID" | npx --yes wrangler@4 secret put MONO_STORE_ID
