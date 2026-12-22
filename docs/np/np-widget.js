@@ -668,9 +668,39 @@
     }
   }
 
+
+  /* ---------- doctorson: однаковий вигляд карток у каталозі ---------- */
+  function initSonCards() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    if (!document.getElementById('npw-cards')) {
+      var st = el('style'); st.id = 'npw-cards';
+      st.textContent =
+        '.good{display:flex !important;flex-direction:column;height:100%;box-sizing:border-box}' +
+        '.good .good__img{display:block;aspect-ratio:4/3;background:#fff;overflow:hidden}' +
+        '.good .good__img picture,.good .good__img img{display:block;width:100% !important;height:100% !important;object-fit:contain}' +
+        '.good .good__info{display:flex;flex-direction:column;flex:1 1 auto}' +
+        '.good .good__rating{min-height:26px}' +
+        '.good .good__title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em;line-height:1.3}' +
+        '.good .good__desk{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;height:4.2em;line-height:1.4;margin-bottom:10px}' +
+        '.good .good__price{margin-top:auto;white-space:nowrap;min-height:1.6em}' +
+        '.good .good__btn{margin-top:14px}';
+      document.head.appendChild(st);
+    }
+    function fix(root) {
+      (root.querySelectorAll ? root : document).querySelectorAll('.good .good__info').forEach(function (inf) {
+        if (inf.querySelector('.good__desk')) return;
+        var t = inf.querySelector('.good__title');
+        if (t) t.after(el('div', 'good__desk'));
+      });
+    }
+    fix(document);
+    new MutationObserver(function (m) { m.forEach(function (r) { r.addedNodes.forEach(function (n) { if (n.nodeType === 1) fix(n); }); }); })
+      .observe(document.body, { childList: true, subtree: true });
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
