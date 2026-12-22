@@ -43,6 +43,7 @@ jobs:
             fi
           fi
           python3 merge_feeds.py docs/rozetka_uk.xml docs/deco/rozetka_uk.xml docs/rozetka_uk.xml
+          python3 rozetka_clean.py docs/rozetka_uk.xml docs/rozetka_uk.xml
           python3 merge_feeds.py docs/prom_uk.xml docs/deco/prom_uk.xml docs/prom_uk.xml
 
       - name: Перевірка (не публікуємо зламаний фід)
