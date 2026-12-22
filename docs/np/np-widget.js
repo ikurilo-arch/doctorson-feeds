@@ -88,17 +88,27 @@
     return 'monobank не прийняв заявку' + (r.message ? ': ' + r.message : '') + '. Оберіть інший спосіб оплати або напишіть нам.';
   }
   /* Блок вибору кількості платежів. getTotal() — сума кошика. */
+  function monoSaved() {
+    var v = 0; try { v = parseInt(localStorage.getItem('npw_mono_parts'), 10); } catch (e) {}
+    return MONO_PARTS.indexOf(v) >= 0 ? v : MONO_PARTS[MONO_PARTS.length - 1];
+  }
+  function plat(n) { return n + (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? ' платежі' : ' платежів'); }
+  function monoSave(n) { try { localStorage.setItem('npw_mono_parts', String(n)); } catch (e) {} }
+  var PAW = '<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="27" rx="6" ry="8" transform="rotate(-20 14 27)"/>' +
+    '<ellipse cx="25" cy="15" rx="6.5" ry="8.5"/><ellipse cx="39" cy="15" rx="6.5" ry="8.5"/>' +
+    '<ellipse cx="50" cy="27" rx="6" ry="8" transform="rotate(20 50 27)"/>' +
+    '<path d="M32 30c-8 0-17 10-17 18 0 6 5 9 10 8 3-.6 5-2 7-2s4 1.4 7 2c5 1 10-2 10-8 0-8-9-18-17-18z"/></svg>';
   function makeMonoBox(getTotal, onChange) {
     var box = el('div', 'npw-mono');
-    var title = el('div', 'npw-mono-t', 'Кількість платежів:');
+    var title = el('div', 'npw-mono-t'); title.innerHTML = PAW + 'Кількість платежів:';
     var row = el('div', 'npw-mono-row');
     var info = el('div', 'npw-mono-i', 'Після оформлення підтвердіть покупку в застосунку monobank — прийде повідомлення.');
     var status = el('div', 'npw-mono-s');
     box.appendChild(title); box.appendChild(row); box.appendChild(info); box.appendChild(status);
-    var sel = MONO_PARTS[MONO_PARTS.length - 1];
+    var sel = monoSaved();
     var btns = MONO_PARTS.map(function (n) {
       var b = el('button', 'npw-mono-b'); b.type = 'button';
-      b.addEventListener('click', function () { sel = n; refresh(); if (onChange) onChange(); });
+      b.addEventListener('click', function () { sel = n; monoSave(n); refresh(); if (onChange) onChange(); });
       row.appendChild(b);
       return { n: n, b: b };
     });
@@ -149,10 +159,19 @@
       '.npw-mono-b{padding:9px 12px;border:1px solid #c9c9c9;border-radius:6px;background:#fff;color:#111;font-size:14px;cursor:pointer;font-family:inherit}' +
       '.npw-mono-b.on{border-color:#111;background:#111;color:#fff}.npw-son .npw-mono-b.on{border-color:#1f3c88;background:#1f3c88}' +
       '.npw-mono-i{font-size:13px;color:#888;margin-top:8px}.npw-mono-s{font-size:14px;margin-top:8px;display:none}' +
-      '.npw-mono-badge{display:flex;align-items:center;gap:16px;clear:both;float:none;width:fit-content;max-width:100%;box-sizing:border-box;' +
-      'margin:12px 0 14px;padding:12px 20px;border-radius:16px;background:linear-gradient(120deg,#2b2f3b,#5b4753);color:#fff;line-height:1.2;font-family:inherit}' +
-      '.npw-mc-sum{font-size:26px;font-weight:700;white-space:nowrap;color:#fff}.npw-mc-n{font-size:15px;color:#e8e8e8;white-space:nowrap}' +
-      '.npw-mc-l{font-size:13px;color:#cbb8ff;border-left:1px solid rgba(255,255,255,.25);padding-left:16px}';
+      '.npw-mono-badge{clear:both;float:none;width:fit-content;max-width:100%;box-sizing:border-box;margin:12px 0 14px;padding:14px 18px;' +
+      'border-radius:16px;line-height:1.2;font-family:inherit;background:#f4f4f4;border:1px solid #e3e3e3;color:#111}' +
+      '.npw-mb-top{display:flex;align-items:center;gap:14px}.npw-mb-paw{width:34px;height:34px;flex:0 0 34px;fill:#111}' +
+      '.npw-mc-sum{font-size:26px;font-weight:700;white-space:nowrap}.npw-mc-n{font-size:14px;opacity:.75;white-space:nowrap}' +
+      '.npw-mc-l{font-size:13px;color:#666;border-left:1px solid rgba(0,0,0,.15);padding-left:14px}' +
+      '.npw-mb-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}' +
+      '.npw-mb-c{padding:6px 12px;border-radius:20px;border:1px solid #c9c9c9;background:transparent;color:inherit;font:inherit;font-size:13px;cursor:pointer;line-height:1.2}' +
+      '.npw-mb-c:hover{border-color:#111}.npw-mb-c.on{background:#111;border-color:#111;color:#fff}' +
+      '.npw-mono-badge.son{background:#121212;border-color:#C5B584;color:#fff}.npw-mono-badge.son .npw-mb-paw{fill:#C5B584}' +
+      '.npw-mono-badge.son .npw-mc-l{color:#C5B584;border-left-color:rgba(197,181,132,.4)}' +
+      '.npw-mono-badge.son .npw-mb-c{border-color:#555;color:#ddd}.npw-mono-badge.son .npw-mb-c:hover{border-color:#C5B584}' +
+      '.npw-mono-badge.son .npw-mb-c.on{background:#C5B584;border-color:#C5B584;color:#0a0a0a}' +
+      '.npw-mono .npw-mono-t svg{width:18px;height:18px;vertical-align:-3px;margin-right:6px;fill:currentColor}';
     document.head.appendChild(st);
   }
 
@@ -567,12 +586,26 @@
     if (!monoOn() || window.__npwBadges) return;
     window.__npwBadges = true;
     css();
-    var n = MONO_PARTS[MONO_PARTS.length - 1];
-    function badge(host, price) {
+    function badge(host, price, son) {
       if (!host || price < MONO_MIN || (host.nextElementSibling && host.nextElementSibling.classList.contains('npw-mono-badge'))) return;
-      var d = el('div', 'npw-mono-badge');
-      d.innerHTML = '<div><div class="npw-mc-sum">' + fmtUAH(price / n) + ' ₴</div><div class="npw-mc-n">× ' + n + ' платежів</div></div>' +
-        '<div class="npw-mc-l">Покупка частинами<br>monobank</div>';
+      var d = el('div', 'npw-mono-badge' + (son ? ' son' : ''));
+      d.innerHTML = '<div class="npw-mb-top"><span class="npw-mb-paw">' + PAW + '</span>' +
+        '<div><div class="npw-mc-sum"></div><div class="npw-mc-n"></div></div>' +
+        '<div class="npw-mc-l">Покупка частинами<br>monobank</div></div><div class="npw-mb-row"></div>';
+      d.querySelector('.npw-mb-paw svg').setAttribute('class', 'npw-mb-paw');
+      var row = d.querySelector('.npw-mb-row');
+      var chips = MONO_PARTS.map(function (k) {
+        var c = el('button', 'npw-mb-c', plat(k)); c.type = 'button';
+        c.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); monoSave(k); draw(); });
+        row.appendChild(c); return { k: k, c: c };
+      });
+      function draw() {
+        var n = monoSaved();
+        d.querySelector('.npw-mc-sum').textContent = fmtUAH(price / n) + ' ₴';
+        d.querySelector('.npw-mc-n').textContent = '× ' + plat(n);
+        chips.forEach(function (x) { x.c.classList.toggle('on', x.k === n); });
+      }
+      draw();
       host.after(d);
     }
     document.querySelectorAll('.good-page-new-price').forEach(function (h) {     /* DoctorDeco */
@@ -586,7 +619,7 @@
         var old = anchorEl.nextElementSibling;
         if (old && old.classList.contains('npw-mono-badge')) old.remove();
         var act = sp.querySelector('.action');
-        badge(anchorEl, parseSum((act || sp).textContent));
+        badge(anchorEl, parseSum((act || sp).textContent), true);
       };
       upd();
       document.addEventListener('click', function (ev) {
