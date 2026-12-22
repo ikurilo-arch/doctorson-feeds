@@ -608,7 +608,7 @@
       draw();
       host.after(d);
     }
-    document.querySelectorAll('.good-page-new-price').forEach(function (h) {     /* DoctorDeco */
+    document.querySelectorAll('.good-page-title-price .good-page-new-price, .good-page-title-price .good-page-price').forEach(function (h) {     /* DoctorDeco */
       var a = h.querySelector('.action-price') || h.querySelector('.price');
       badge(h, parseSum(a && a.textContent));
     });
