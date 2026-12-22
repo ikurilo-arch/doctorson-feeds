@@ -218,8 +218,7 @@
   /* ---------- doctorson ---------- */
   var SON_DELIVERY = [
     { id: 'np', label: 'Нова пошта — відділення або поштомат' },
-    { id: 'door', label: 'Адресна доставка до дверей', note: 'Безкоштовно по всій Україні' },
-    { id: 'pickup', label: 'Самовивіз із салону', note: 'Київ, вул. Глибочицька, 13 (ЖК «Львівський Квартал»), пн–сб 10:00–19:00' }
+    { id: 'door', label: 'Адресна доставка до дверей', note: 'Безкоштовно по всій Україні' }
   ];
   var SON_PAYMENT = [
     { id: 'cod', label: 'Оплата при отриманні', note: 'Готівкою або карткою' },
@@ -299,7 +298,6 @@
       var where = '';
       if (d.id === 'np') where = npP.text();
       else if (d.id === 'door') where = [doorP.text(), addr.value.trim()].filter(Boolean).join(', ');
-      else where = 'Самовивіз: Київ, вул. Глибочицька, 13';
       hCity.value = where;
       var lines = ['Доставка: ' + d.label + (where ? ' — ' + where : ''), 'Оплата: ' + pay.label];
       if (comment.value.trim()) lines.push('Коментар: ' + comment.value.trim());
