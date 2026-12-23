@@ -202,10 +202,12 @@ def enrich_params(o, chars):
     """Характеристики зі сторінки DoctorDeco (deco_enrich.py). Світильники на сайті мають розміри
     в мм з підписом «cm» (висота 2400 cm) — значення понад 300 вважаємо міліметрами."""
     for name, val in chars:
-        m = re.fullmatch(r"([\d.,]+)\s*(cm|kg|см|кг)", val)
+        m = re.fullmatch(r"([\d.,]+)\s*(cm|kg|см|кг|mm|мм)", val)
         if m:
             num = float(m.group(1).replace(",", "."))
-            if m.group(2) in ("cm", "см"):
+            if m.group(2) in ("mm", "мм"):
+                add_param(o, name, f"{num / 10:g}", "см")
+            elif m.group(2) in ("cm", "см"):
                 if name.lower() in DIM_NAMES and num > 300:
                     num /= 10
                 add_param(o, name, f"{num:g}", "см")

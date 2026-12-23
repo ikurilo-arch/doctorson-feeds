@@ -23,6 +23,16 @@ def write_xml(root, path):
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n' + body)
 
 
+def fix_url(u):
+    """Посилання з двома сегментами (/uk/108/alma, /uk/629a0819f0c6a/up-ap2) сайт відкриває як 404,
+    а та сама сторінка працює за /uk/<alias>. Залишаємо лише останній сегмент."""
+    u = (u or "").strip()
+    m = re.match(r"(https?://[^/]+)/(?:uk/|ru/)?(.+)$", u)
+    if not m:
+        return u
+    return f"{m.group(1)}/uk/{m.group(2).rstrip('/').rsplit('/', 1)[-1]}"
+
+
 def uah(text):
     """«34 304 UAH» → 34304.0"""
     if not text:
@@ -80,8 +90,7 @@ def offer_data(o, prices):
             for p in o.findall("picture") if p.text]
     return {
         "id": oid,
-        "url": (o.findtext("url") or "").replace("doctordeco.com.ua/", "doctordeco.com.ua/uk/", 1)
-        if "/uk/" not in (o.findtext("url") or "") else o.findtext("url"),
+        "url": fix_url(o.findtext("url")),
         "price": sale or base,
         "old": base if sale else None,
         "stock": int(float(o.findtext("stock_quantity"))),
