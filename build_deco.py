@@ -62,7 +62,17 @@ def google_prices(path):
     return out
 
 
+# Ігор 23.12.2026: лампочки (E14, E27, G9…) продаємо лише на сайті, на маркетплейси не виставляємо
+BULB_RE = re.compile(r"(?i)^\s*(світлодіодна лампа|лампа\s+(напівпровідник|галоген|розжар|світлодіод|енергозбер|led|e\d|е\d|g\d|gu\d|r7s))|лампочк|lampadina")
+
+
+def is_bulb(o):
+    return bool(BULB_RE.search(o.findtext("name") or ""))
+
+
 def in_stock(o):
+    if is_bulb(o):
+        return False
     try:
         q = float(o.findtext("stock_quantity") or 0)
     except ValueError:
