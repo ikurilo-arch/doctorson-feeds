@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 13:00">
+<yml_catalog date="2026-12-23 13:00">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -3700,7 +3700,7 @@
         <stock_quantity>20</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rpmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/dwmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Bliss 160×200 см</name>
@@ -3708,8 +3708,8 @@
         <vendor_code>Bliss 160 x 200</vendor_code>
         <description />
         <param name="Тип матраца">Безпружинний</param>
-        <param name="Висота матраца" unit="см">26</param>
         <param name="Розмір матраца" unit="см">160 x 200</param>
+        <param name="Висота матраца" unit="см">26</param>
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
       </offer>
@@ -3720,7 +3720,7 @@
         <stock_quantity>14</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/fjmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/small/ghmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Bliss 180×200 см</name>
@@ -3728,8 +3728,8 @@
         <vendor_code>Bliss 180 x 200</vendor_code>
         <description />
         <param name="Тип матраца">Безпружинний</param>
-        <param name="Висота матраца" unit="см">26</param>
         <param name="Розмір матраца" unit="см">180 x 200</param>
+        <param name="Висота матраца" unit="см">26</param>
         <param name="Жорсткість матраца">середня</param>
         <param name="Ценовая категория">Недорогие</param>
       </offer>
@@ -4696,6 +4696,360 @@
         <vendor_code>180 x 200_S3</vendor_code>
         <description />
       </offer>
+      <offer id="3066" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-bliss-140-x-200</url>
+        <price>24038</price>
+        <price_old>26709</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bwmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Bliss 140×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code>Bliss 140 x 200</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">26</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3067" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-diora-140x200</url>
+        <price>17630</price>
+        <price_old>22038</price_old>
+        <stock_quantity>4</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/cwmatrac-diora-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence DIORA 140×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code>DIORA 140x200</vendor_code>
+        <description />
+        <param name="Тип матраца">Пружинний</param>
+        <param name="Висота матраца" unit="см">25</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3068" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-80x200</url>
+        <price>15601</price>
+        <price_old>17335</price_old>
+        <stock_quantity>2</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/fzmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Serenity Ultra Lightness 80×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code> 80x200</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">28</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3069" available="true">
+        <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-160x190</url>
+        <price>23997</price>
+        <price_old>25803</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/hmmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Пружинний матрац FDM Absoli 160×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Пружинний</param>
+        <param name="Висота матраца" unit="см">26</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3070" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-160x190</url>
+        <price>19799</price>
+        <price_old>21999</price_old>
+        <stock_quantity>7</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/gjmatrac-brize-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Brize 160×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">22</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3071" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-160x190</url>
+        <price>16941</price>
+        <price_old>19472</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/famatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Sirius 160×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">22</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3072" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-160x190</url>
+        <price>19357</price>
+        <price_old>22249</price_old>
+        <stock_quantity>2</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/rgmatrac-silence-elara-ultra-calm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Elara Ultra Calm 160×190 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">22</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3073" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-160x190</url>
+        <price>11911</price>
+        <price_old>13234</price_old>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/frmatrac-desire-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Desire 160×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">19</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3074" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-120x190</url>
+        <price>17243</price>
+        <price_old>19159</price_old>
+        <stock_quantity>3</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/4zmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Fortuna 120×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 120x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">25</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3075" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-160x190</url>
+        <price>21897</price>
+        <price_old>24330</price_old>
+        <stock_quantity>2</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/9cmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Fortuna 160×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">25</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3076" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-180x190</url>
+        <price>24645</price>
+        <price_old>27383</price_old>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/j3matrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Fortuna 180×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 180x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">25</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3077" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-150x195</url>
+        <price>21897</price>
+        <price_old>24330</price_old>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/vwmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Fortuna 150×195 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 150x195</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">25</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3078" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-140x190</url>
+        <price>9621</price>
+        <price_old>11318</price_old>
+        <stock_quantity>5</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/9jmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Alfa 140×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 140x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">16</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3079" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-160x190</url>
+        <price>10996</price>
+        <price_old>12936</price_old>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/csmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Alfa 160×190 см</name>
+        <vendor>FDM</vendor>
+        <vendor_code> 160x190</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">16</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3080" available="true">
+        <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-190x200</url>
+        <price>33576</price>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/ikmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Пружинний матрац Silence Imperium Ultra Premium 190×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code> 190x200</vendor_code>
+        <description />
+        <param name="Тип матраца">Пружинний</param>
+        <param name="Висота матраца" unit="см">30</param>
+        <param name="Жорсткість матраца">середня</param>
+      </offer>
+      <offer id="3082" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-190x200</url>
+        <price>26081</price>
+        <price_old>28979</price_old>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/vsmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Lavina Natural Comfort 190×200 см</name>
+        <vendor>Silence</vendor>
+        <vendor_code> 190x200</vendor_code>
+        <description />
+        <param name="Тип матраца">Безпружинний</param>
+        <param name="Висота матраца" unit="см">24</param>
+        <param name="Жорсткість матраца">середня</param>
+        <param name="Ценовая категория">Недорогие</param>
+      </offer>
+      <offer id="3083" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-vellure-160200-sm</url>
+        <price>34375</price>
+        <stock_quantity>14</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Vellure 160×200 см</name>
+        <vendor>Silence</vendor>
+        <description />
+      </offer>
+      <offer id="3084" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-vellure-180200-sm</url>
+        <price>38709</price>
+        <stock_quantity>15</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац Silence Vellure 180×200 см</name>
+        <vendor>Silence</vendor>
+        <description />
+      </offer>
+      <offer id="3085" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-fdm-aveline-140200-sm</url>
+        <price>17469</price>
+        <price_old>21836</price_old>
+        <stock_quantity>6</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-fdm-aveline-140200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Aveline 140×200 см</name>
+        <vendor>FDM</vendor>
+        <description />
+      </offer>
+      <offer id="3086" available="true">
+        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-fdm-aveline-160200-sm</url>
+        <price>19964</price>
+        <price_old>24955</price_old>
+        <stock_quantity>1</stock_quantity>
+        <currencyId>UAH</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-fdm-aveline-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <name>Безпружинний матрац FDM Aveline 160×200 см</name>
+        <vendor>FDM</vendor>
+        <description />
+      </offer>
       <offer id="D39" available="true">
         <url>https://doctordeco.com.ua/uk/look-sp1-d06-prozoriy</url>
         <price>4059</price>
@@ -4791,7 +5145,7 @@
       </offer>
       <offer id="D1496" available="true">
         <url>https://doctordeco.com.ua/uk/embla-steel-170240</url>
-        <price>73037</price>
+        <price>72765</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100005</categoryId>
@@ -4809,7 +5163,7 @@
       </offer>
       <offer id="D1848" available="true">
         <url>https://doctordeco.com.ua/uk/combination-jade-200300</url>
-        <price>105212</price>
+        <price>115830</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100005</categoryId>
@@ -4844,7 +5198,7 @@
       </offer>
       <offer id="D2119" available="true">
         <url>https://doctordeco.com.ua/uk/logmar-ivory-200300</url>
-        <price>48263</price>
+        <price>51975</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100005</categoryId>
@@ -4862,7 +5216,7 @@
       </offer>
       <offer id="D2308" available="true">
         <url>https://doctordeco.com.ua/uk/rainbow-sand-140200</url>
-        <price>11583</price>
+        <price>14553</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100005</categoryId>
@@ -4886,7 +5240,7 @@
       </offer>
       <offer id="D3423" available="true">
         <url>https://doctordeco.com.ua/uk/metri-dkgreen-gg</url>
-        <price>31210</price>
+        <price>34155</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100005</categoryId>
@@ -9108,7 +9462,7 @@
       </offer>
       <offer id="D16290" available="true">
         <url>https://doctordeco.com.ua/uk/edge-0n-200300</url>
-        <price>104544</price>
+        <price>115533</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100005</categoryId>

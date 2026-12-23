@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 12:02">
+<yml_catalog date="2026-12-23 13:16">
   <shop>
     <name>DoctorDeco</name>
     <company>DoctorDeco</company>
@@ -236,7 +236,7 @@
       </offer>
       <offer id="1496" available="true">
         <url>https://doctordeco.com.ua/uk/embla-steel-170240</url>
-        <price>73037</price>
+        <price>72765</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>5</categoryId>
@@ -254,7 +254,7 @@
       </offer>
       <offer id="1848" available="true">
         <url>https://doctordeco.com.ua/uk/combination-jade-200300</url>
-        <price>105212</price>
+        <price>115830</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>5</categoryId>
@@ -289,7 +289,7 @@
       </offer>
       <offer id="2119" available="true">
         <url>https://doctordeco.com.ua/uk/logmar-ivory-200300</url>
-        <price>48263</price>
+        <price>51975</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>5</categoryId>
@@ -307,7 +307,7 @@
       </offer>
       <offer id="2308" available="true">
         <url>https://doctordeco.com.ua/uk/rainbow-sand-140200</url>
-        <price>11583</price>
+        <price>14553</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>5</categoryId>
@@ -331,7 +331,7 @@
       </offer>
       <offer id="3423" available="true">
         <url>https://doctordeco.com.ua/uk/metri-dkgreen-gg</url>
-        <price>31210</price>
+        <price>34155</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>5</categoryId>
@@ -4553,7 +4553,7 @@
       </offer>
       <offer id="16290" available="true">
         <url>https://doctordeco.com.ua/uk/edge-0n-200300</url>
-        <price>104544</price>
+        <price>115533</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>5</categoryId>

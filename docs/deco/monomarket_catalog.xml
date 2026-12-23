@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-23 10:02">
+<Market date="2026-12-23 11:16">
   <offers>
     <offer>
       <id>48</id>
@@ -357,37 +357,6 @@
         <param name="Діаметр">50 cm</param>
         <param name="Механізм">кварцевый UTS (Германия)</param>
         <param name="Тип годинника">Настінні</param>
-      </tags>
-    </offer>
-    <offer>
-      <id>9609</id>
-      <code>9609</code>
-      <vendor_code>Actona Group Avignon</vendor_code>
-      <title>Actona Group Avignon Doctordeco</title>
-      <category>Тумбочка</category>
-      <category_id>65</category_id>
-      <brand>Actona Group</brand>
-      <availability>Є в наявності</availability>
-      <height>25.0</height>
-      <width>37.0</width>
-      <description>&lt;p&gt;Компактна квадратна тумба Avignon з білим покриттям МДФ.&lt;/p&gt; &lt;p&gt;Основні характеристики:&lt;br /&gt; &amp;bull; Матеріал: МДФ з УФ-покриттям&lt;br /&gt; &amp;bull; Колір: білий&lt;br /&gt; &amp;bull; Розміри: 37x32x25 см&lt;br /&gt; &amp;bull; 2 висувні ящики з металевими напрямними&lt;br /&gt; &amp;bull; Настінне кріплення для економії простору&lt;/p&gt; &lt;p&gt;Ідеальне рішення для спальні або вітальні. Надійні металеві напрямні забезпечують плавне відкривання ящиків. УФ-покриття захищає поверхню від вигорання та подряпин.&lt;/p&gt; &lt;p&gt;Підходить як прикроватна тумба або додаткове місце зберігання в будь-якій кімнаті.&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-cover.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-1.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-2.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-3.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-4.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-5.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-6.jpg</picture>
-      </image_link>
-      <tags>
-        <param name="Глибина">32 cm</param>
-        <param name="Група кольорів">Білий</param>
-        <param name="Матеріал столешниці">МДФ</param>
-        <param name="Кількість дверцят">0</param>
-        <param name="Кількість полиць">0</param>
-        <param name="Кількість ящиків">2</param>
-        <param name="Тип монтажу">Підвісна</param>
       </tags>
     </offer>
     <offer>
@@ -15365,6 +15334,46 @@
         <param name="Кольорова температура">3000</param>
         <param name="Світловий потік">1750</param>
         <param name="3D модель">Є</param>
+      </tags>
+    </offer>
+    <offer>
+      <id>9609</id>
+      <code>9609</code>
+      <vendor_code>Actona Group Avignon</vendor_code>
+      <title>Actona Group Avignon Doctordeco</title>
+      <category>Тумбочка</category>
+      <category_id>65</category_id>
+      <brand>Actona Group</brand>
+      <availability>Є в наявності</availability>
+      <description>&lt;p&gt;Компактна квадратна тумба Avignon з білим покриттям МДФ.&lt;/p&gt;
+
+&lt;p&gt;Основні характеристики:&lt;br /&gt;
+&amp;bull; Матеріал: МДФ з УФ-покриттям&lt;br /&gt;
+&amp;bull; Колір: білий&lt;br /&gt;
+&amp;bull; Розміри: 37x32x25 см&lt;br /&gt;
+&amp;bull; 2 висувні ящики з металевими напрямними&lt;br /&gt;
+&amp;bull; Настінне кріплення для економії простору&lt;/p&gt;
+
+&lt;p&gt;Ідеальне рішення для спальні або вітальні. Надійні металеві напрямні забезпечують плавне відкривання ящиків. УФ-покриття захищає поверхню від вигорання та подряпин.&lt;/p&gt;
+
+&lt;p&gt;Підходить як прикроватна тумба або додаткове місце зберігання в будь-якій кімнаті.&lt;/p&gt;</description>
+      <image_link>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-cover.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/fqavignon-c2-doctordeco-com-ua-6.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-1.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-2.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-3.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-4.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-5.jpg</picture>
+        <picture>https://doctordeco.com.ua/storage/market/big/avignon-c2-doctordeco-com-ua-6.jpg</picture>
+      </image_link>
+      <tags>
+        <param name="Група кольорів">Білий</param>
+        <param name="Матеріал столешниці">МДФ</param>
+        <param name="Кількість дверцят">0</param>
+        <param name="Кількість полиць">0</param>
+        <param name="Кількість ящиків">2</param>
+        <param name="Тип монтажу">Підвісна</param>
       </tags>
     </offer>
     <offer>
