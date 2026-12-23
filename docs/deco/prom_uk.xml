@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 13:16">
+<yml_catalog date="2026-12-23 13:49">
   <shop>
     <name>DoctorDeco</name>
     <company>DoctorDeco</company>
@@ -2471,7 +2471,7 @@
         <param name="Світловий потік">1150</param>
       </offer>
       <offer id="9830" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1</url>
         <price>2475</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2486,7 +2486,7 @@
         <param name="Джерело світла">GU10 max 1 x 28W</param>
       </offer>
       <offer id="9831" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-alyuminiy</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-alyuminiy</url>
         <price>2673</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2504,7 +2504,7 @@
         <param name="Колір">Алюміній</param>
       </offer>
       <offer id="9833" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-white</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-white</url>
         <price>2475</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2520,7 +2520,7 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="9834" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-kava</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-kava</url>
         <price>2475</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2536,7 +2536,7 @@
         <param name="Колір">Кава</param>
       </offer>
       <offer id="9836" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-black</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-black</url>
         <price>2475</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2650,7 +2650,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="9855" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/xeno-ap1</url>
+        <url>https://doctordeco.com.ua/uk/xeno-ap1</url>
         <price>2079</price>
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2699,7 +2699,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="9866" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/urano-pl1-small-antracit</url>
+        <url>https://doctordeco.com.ua/uk/urano-pl1-small-antracit</url>
         <price>3465</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2717,7 +2717,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="9983" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/terra-ap1-big</url>
+        <url>https://doctordeco.com.ua/uk/terra-ap1-big</url>
         <price>4208</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2734,7 +2734,7 @@
         <param name="Джерело світла">E27 max 1 x 42W</param>
       </offer>
       <offer id="10008" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a17f01/minitommy-pr-4000k</url>
+        <url>https://doctordeco.com.ua/uk/minitommy-pr-4000k</url>
         <price>4059</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2750,7 +2750,7 @@
         <param name="Джерело світла">GU10 max 1 x 6W</param>
       </offer>
       <offer id="10010" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a17f01/minitommy-pr-4000k-black</url>
+        <url>https://doctordeco.com.ua/uk/minitommy-pr-4000k-black</url>
         <price>4059</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2769,7 +2769,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10138" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/tronco-pt1-h80</url>
+        <url>https://doctordeco.com.ua/uk/tronco-pt1-h80</url>
         <price>7920</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2785,7 +2785,7 @@
         <param name="Джерело світла">E27 max 1 x 42W</param>
       </offer>
       <offer id="10139" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/tronco-pt1-h80-antracit</url>
+        <url>https://doctordeco.com.ua/uk/tronco-pt1-h80-antracit</url>
         <price>7920</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2854,7 +2854,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10172" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/snif-ap1-round-chorniy</url>
+        <url>https://doctordeco.com.ua/uk/snif-ap1-round-chorniy</url>
         <price>3267</price>
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2870,7 +2870,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10188" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/base-ap2</url>
+        <url>https://doctordeco.com.ua/uk/base-ap2</url>
         <price>1980</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2885,7 +2885,7 @@
         <param name="Джерело світла">GU10 max 2 x 28W</param>
       </offer>
       <offer id="10189" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/base-ap2-white</url>
+        <url>https://doctordeco.com.ua/uk/base-ap2-white</url>
         <price>1980</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2901,7 +2901,7 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="10191" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/base-ap2-black</url>
+        <url>https://doctordeco.com.ua/uk/base-ap2-black</url>
         <price>1980</price>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2919,7 +2919,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10196" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2</url>
         <price>2871</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2934,7 +2934,7 @@
         <param name="Джерело світла">G9 max 2 x 15W</param>
       </offer>
       <offer id="10197" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2-antracit</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2-antracit</url>
         <price>2871</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2950,7 +2950,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10199" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2-kava</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2-kava</url>
         <price>2871</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2966,7 +2966,7 @@
         <param name="Колір">Кава</param>
       </offer>
       <offer id="10200" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2-black</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2-black</url>
         <price>2871</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2984,7 +2984,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10201" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap1</url>
+        <url>https://doctordeco.com.ua/uk/up-ap1</url>
         <price>1881</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -2999,7 +2999,7 @@
         <param name="Джерело світла">G9 max 1 x 15W</param>
       </offer>
       <offer id="10204" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap1-kava</url>
+        <url>https://doctordeco.com.ua/uk/up-ap1-kava</url>
         <price>1881</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3015,7 +3015,7 @@
         <param name="Колір">Кава</param>
       </offer>
       <offer id="10225" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/tetris-1-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/tetris-1-ap1-antracit</url>
         <price>4059</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3031,7 +3031,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10239" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/twin-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/twin-ap1-antracit</url>
         <price>2525</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3047,7 +3047,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10241" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/twin-ap1-kava</url>
+        <url>https://doctordeco.com.ua/uk/twin-ap1-kava</url>
         <price>2525</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3063,7 +3063,7 @@
         <param name="Колір">Кава</param>
       </offer>
       <offer id="10242" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/twin-ap1-black</url>
+        <url>https://doctordeco.com.ua/uk/twin-ap1-black</url>
         <price>2525</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3081,7 +3081,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10243" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2</url>
         <price>4208</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3096,7 +3096,7 @@
         <param name="Джерело світла">E27 max 2 x 60W</param>
       </offer>
       <offer id="10244" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-antracit</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-antracit</url>
         <price>4208</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3112,7 +3112,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10245" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-white</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-white</url>
         <price>4208</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3128,7 +3128,7 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="10246" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-kava</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-kava</url>
         <price>4208</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3144,7 +3144,7 @@
         <param name="Колір">Кава</param>
       </offer>
       <offer id="10247" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-grey</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-grey</url>
         <price>4208</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3160,7 +3160,7 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="10249" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1</url>
         <price>2723</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3175,7 +3175,7 @@
         <param name="Джерело світла">E27 max 1 x 60W</param>
       </offer>
       <offer id="10250" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-antracit</url>
         <price>2723</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3194,7 +3194,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10251" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-white</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-white</url>
         <price>2723</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3210,7 +3210,7 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="10252" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-kava</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-kava</url>
         <price>2723</price>
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3226,7 +3226,7 @@
         <param name="Колір">Кава</param>
       </offer>
       <offer id="10253" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-grey</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-grey</url>
         <price>2723</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3242,7 +3242,7 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="10254" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-black</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-black</url>
         <price>2723</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3258,7 +3258,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10255" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/giove-ap1</url>
+        <url>https://doctordeco.com.ua/uk/giove-ap1</url>
         <price>3465</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3403,7 +3403,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10736" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/down-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/down-ap1-antracit</url>
         <price>1485</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3419,7 +3419,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10743" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/wire-15w-white</url>
+        <url>https://doctordeco.com.ua/uk/wire-15w-white</url>
         <price>1881</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3437,7 +3437,7 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="10765" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/leti-fi-round-black</url>
+        <url>https://doctordeco.com.ua/uk/leti-fi-round-black</url>
         <price>1832</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3454,7 +3454,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10769" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/leti-fi-square-black</url>
+        <url>https://doctordeco.com.ua/uk/leti-fi-square-black</url>
         <price>1832</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3471,7 +3471,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10774" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/floor-pt-d14</url>
+        <url>https://doctordeco.com.ua/uk/floor-pt-d14</url>
         <price>5693</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3488,7 +3488,7 @@
         <param name="Джерело світла">LED 12W</param>
       </offer>
       <offer id="10778" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/park-pt-round-medium</url>
+        <url>https://doctordeco.com.ua/uk/park-pt-round-medium</url>
         <price>4208</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3505,7 +3505,7 @@
         <param name="Джерело світла">E27 max 1 x 60W</param>
       </offer>
       <offer id="10779" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/park-pt-round-small</url>
+        <url>https://doctordeco.com.ua/uk/park-pt-round-small</url>
         <price>2822</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3522,7 +3522,7 @@
         <param name="Джерело світла">GU10 max 1 x 20W</param>
       </offer>
       <offer id="10783" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/ceci-pt-square-big</url>
+        <url>https://doctordeco.com.ua/uk/ceci-pt-square-big</url>
         <price>4208</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3538,7 +3538,7 @@
         <param name="Джерело світла">GX53 max 1 x 10W</param>
       </offer>
       <offer id="10788" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/cecilia-pt-small</url>
+        <url>https://doctordeco.com.ua/uk/cecilia-pt-small</url>
         <price>4208</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3556,7 +3556,7 @@
         <param name="Джерело світла">GU10 max 1 x 6W</param>
       </offer>
       <offer id="10795" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-one-side-4000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-one-side-4000k</url>
         <price>1535</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3572,7 +3572,7 @@
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
       </offer>
       <offer id="10796" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-one-side-3000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-one-side-3000k</url>
         <price>1584</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3590,7 +3590,7 @@
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
       </offer>
       <offer id="10797" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-two-sides-4000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-two-sides-4000k</url>
         <price>1535</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3606,7 +3606,7 @@
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
       </offer>
       <offer id="10798" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-two-sides-3000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-two-sides-3000k</url>
         <price>1584</price>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3726,7 +3726,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10845" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/tesla-pt4-small</url>
+        <url>https://doctordeco.com.ua/uk/tesla-pt4-small</url>
         <price>7178</price>
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3760,7 +3760,7 @@
         <param name="Колір">Антрацит</param>
       </offer>
       <offer id="10867" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/amelia-pt1-grey</url>
+        <url>https://doctordeco.com.ua/uk/amelia-pt1-grey</url>
         <price>4109</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3776,7 +3776,7 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="10868" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/amelia-pt1-black</url>
+        <url>https://doctordeco.com.ua/uk/amelia-pt1-black</url>
         <price>4109</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3792,7 +3792,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="10870" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/venus-pt1-big-antracit</url>
+        <url>https://doctordeco.com.ua/uk/venus-pt1-big-antracit</url>
         <price>5198</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3891,7 +3891,7 @@
         <param name="3D модель">Є</param>
       </offer>
       <offer id="10893" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/elisa-pt1-grey</url>
+        <url>https://doctordeco.com.ua/uk/elisa-pt1-grey</url>
         <price>4554</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -3908,7 +3908,7 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="10894" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/elisa-pt1-black</url>
+        <url>https://doctordeco.com.ua/uk/elisa-pt1-black</url>
         <price>4554</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -4439,7 +4439,7 @@
         <param name="Колір">Срібло</param>
       </offer>
       <offer id="12514" available="true">
-        <url>https://doctordeco.com.ua/uk/108/alma</url>
+        <url>https://doctordeco.com.ua/uk/alma</url>
         <price>8316</price>
         <price_old>11880</price_old>
         <stock_quantity>1</stock_quantity>
@@ -4511,7 +4511,7 @@
         <param name="Глибина сидіння">46</param>
       </offer>
       <offer id="15042" available="true">
-        <url>https://doctordeco.com.ua/uk/629a08ffa46e9/pasaje</url>
+        <url>https://doctordeco.com.ua/uk/pasaje</url>
         <price>10098</price>
         <price_old>12623</price_old>
         <stock_quantity>1</stock_quantity>
@@ -7021,7 +7021,7 @@
         <description />
       </offer>
       <offer id="17208" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-325x425-roberval-nj</url>
+        <url>https://doctordeco.com.ua/uk/bild-325x425-roberval-nj</url>
         <price>1383</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -7039,7 +7039,7 @@
         <description />
       </offer>
       <offer id="17225" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-330x430-roberval-8i</url>
+        <url>https://doctordeco.com.ua/uk/bild-330x430-roberval-8i</url>
         <price>1121</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -7057,7 +7057,7 @@
         <description />
       </offer>
       <offer id="17234" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-322x422-roberval</url>
+        <url>https://doctordeco.com.ua/uk/bild-322x422-roberval</url>
         <price>1104</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -7075,7 +7075,7 @@
         <description />
       </offer>
       <offer id="17245" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-330x430-roberval-yz</url>
+        <url>https://doctordeco.com.ua/uk/bild-330x430-roberval-yz</url>
         <price>1180</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -7093,7 +7093,7 @@
         <description />
       </offer>
       <offer id="17271" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-900x1200-alaminos-2w</url>
+        <url>https://doctordeco.com.ua/uk/bild-900x1200-alaminos-2w</url>
         <price>12290</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -7111,7 +7111,7 @@
         <description />
       </offer>
       <offer id="17273" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-900x1200-alaminos-tz</url>
+        <url>https://doctordeco.com.ua/uk/bild-900x1200-alaminos-tz</url>
         <price>12245</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -7227,7 +7227,7 @@
         <description />
       </offer>
       <offer id="17293" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bilderrahmen-315x415-weiss-renabie</url>
+        <url>https://doctordeco.com.ua/uk/bilderrahmen-315x415-weiss-renabie</url>
         <price>714</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>

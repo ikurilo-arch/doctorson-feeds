@@ -8289,7 +8289,7 @@
         <param name="Вага" unit="кг">0.37</param>
       </offer>
       <offer id="D9830" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1</url>
         <price>2475</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8302,9 +8302,13 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 28W</param>
+        <param name="Серія">Gun collection</param>
+        <param name="Діаметр" unit="см">11</param>
+        <param name="Висота" unit="см">11.5</param>
+        <param name="Вага" unit="кг">0.49</param>
       </offer>
       <offer id="D9831" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-alyuminiy</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-alyuminiy</url>
         <price>2673</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8318,9 +8322,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 28W</param>
         <param name="Колір">Алюміній</param>
+        <param name="Серія">Gun collection</param>
+        <param name="Діаметр" unit="см">11</param>
+        <param name="Висота" unit="см">11.5</param>
+        <param name="Вага" unit="кг">0.49</param>
       </offer>
       <offer id="D9833" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-white</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-white</url>
         <price>2475</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8334,9 +8342,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 28W</param>
         <param name="Колір">Білий</param>
+        <param name="Серія">Gun collection</param>
+        <param name="Діаметр" unit="см">11</param>
+        <param name="Висота" unit="см">11.5</param>
+        <param name="Вага" unit="кг">0.49</param>
       </offer>
       <offer id="D9834" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-kava</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-kava</url>
         <price>2475</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8350,9 +8362,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 28W</param>
         <param name="Колір">Кава</param>
+        <param name="Серія">Gun collection</param>
+        <param name="Діаметр" unit="см">11</param>
+        <param name="Висота" unit="см">11.5</param>
+        <param name="Вага" unit="кг">0.49</param>
       </offer>
       <offer id="D9836" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/gun-pl1-black</url>
+        <url>https://doctordeco.com.ua/uk/gun-pl1-black</url>
         <price>2475</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8366,6 +8382,10 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 28W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Gun collection</param>
+        <param name="Діаметр" unit="см">11</param>
+        <param name="Висота" unit="см">11.5</param>
+        <param name="Вага" unit="кг">0.49</param>
       </offer>
       <offer id="D9840" available="true">
         <url>https://doctordeco.com.ua/uk/gun-ap2-big-white</url>
@@ -8494,7 +8514,7 @@
         <param name="Вага" unit="кг">0.72</param>
       </offer>
       <offer id="D9855" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/xeno-ap1</url>
+        <url>https://doctordeco.com.ua/uk/xeno-ap1</url>
         <price>2079</price>
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8507,6 +8527,11 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 28W</param>
+        <param name="Серія">Xeno collection</param>
+        <param name="Довжина" unit="см">9</param>
+        <param name="Глибина" unit="см">13.5</param>
+        <param name="Висота" unit="см">11</param>
+        <param name="Вага" unit="кг">0.36</param>
       </offer>
       <offer id="D9856" available="true">
         <url>https://doctordeco.com.ua/uk/xeno-ap1-white</url>
@@ -8551,7 +8576,7 @@
         <param name="Вага" unit="кг">0.36</param>
       </offer>
       <offer id="D9866" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a20d5f/urano-pl1-small-antracit</url>
+        <url>https://doctordeco.com.ua/uk/urano-pl1-small-antracit</url>
         <price>3465</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8565,9 +8590,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GX53 max 1 x 15W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Серія">Urano collection</param>
+        <param name="Діаметр" unit="см">12</param>
+        <param name="Висота" unit="см">7.5</param>
+        <param name="Вага" unit="кг">0.63</param>
       </offer>
       <offer id="D9983" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/terra-ap1-big</url>
+        <url>https://doctordeco.com.ua/uk/terra-ap1-big</url>
         <price>4208</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8580,9 +8609,14 @@
         <param name="Рівень захисту">IP65</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 42W</param>
+        <param name="Серія">Terra collection</param>
+        <param name="Довжина" unit="см">16</param>
+        <param name="Глибина" unit="см">30</param>
+        <param name="Висота" unit="см">25</param>
+        <param name="Вага" unit="кг">1.14</param>
       </offer>
       <offer id="D10008" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a17f01/minitommy-pr-4000k</url>
+        <url>https://doctordeco.com.ua/uk/minitommy-pr-4000k</url>
         <price>4059</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8596,9 +8630,13 @@
         <param name="Рівень захисту">IP66</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GU10 max 1 x 6W</param>
+        <param name="Серія">Minitommy collection</param>
+        <param name="Діаметр" unit="см">12.5</param>
+        <param name="Висота" unit="см">35</param>
+        <param name="Вага" unit="кг">0.36</param>
       </offer>
       <offer id="D10010" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a17f01/minitommy-pr-4000k-black</url>
+        <url>https://doctordeco.com.ua/uk/minitommy-pr-4000k-black</url>
         <price>4059</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8613,9 +8651,13 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GU10 max 1 x 6W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Minitommy collection</param>
+        <param name="Діаметр" unit="см">12.5</param>
+        <param name="Висота" unit="см">35</param>
+        <param name="Вага" unit="кг">0.36</param>
       </offer>
       <offer id="D10138" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/tronco-pt1-h80</url>
+        <url>https://doctordeco.com.ua/uk/tronco-pt1-h80</url>
         <price>7920</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8628,9 +8670,13 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 42W</param>
+        <param name="Серія">Tronco collection</param>
+        <param name="Діаметр" unit="см">15.5</param>
+        <param name="Висота" unit="см">80.5</param>
+        <param name="Вага" unit="кг">2.49</param>
       </offer>
       <offer id="D10139" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/tronco-pt1-h80-antracit</url>
+        <url>https://doctordeco.com.ua/uk/tronco-pt1-h80-antracit</url>
         <price>7920</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8644,6 +8690,10 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 42W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Серія">Tronco collection</param>
+        <param name="Діаметр" unit="см">15.5</param>
+        <param name="Висота" unit="см">80.5</param>
+        <param name="Вага" unit="кг">2.49</param>
       </offer>
       <offer id="D10145" available="true">
         <url>https://doctordeco.com.ua/uk/tronco-pt1-h60-antracit</url>
@@ -8706,7 +8756,7 @@
         <param name="Вага" unit="кг">1.97</param>
       </offer>
       <offer id="D10172" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/snif-ap1-round-chorniy</url>
+        <url>https://doctordeco.com.ua/uk/snif-ap1-round-chorniy</url>
         <price>3267</price>
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8720,9 +8770,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 40W</param>
         <param name="Колір">Чорний</param>
+        <param name="Довжина" unit="см">11</param>
+        <param name="Глибина" unit="см">15.5</param>
+        <param name="Висота" unit="см">11</param>
+        <param name="Вага" unit="кг">0.75</param>
       </offer>
       <offer id="D10188" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/base-ap2</url>
+        <url>https://doctordeco.com.ua/uk/base-ap2</url>
         <price>1980</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8735,9 +8789,14 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 2 x 28W</param>
+        <param name="Серія">Base collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">18</param>
+        <param name="Вага" unit="кг">0.61</param>
       </offer>
       <offer id="D10189" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/base-ap2-white</url>
+        <url>https://doctordeco.com.ua/uk/base-ap2-white</url>
         <price>1980</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8751,9 +8810,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 2 x 28W</param>
         <param name="Колір">Білий</param>
+        <param name="Серія">Base collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">18</param>
+        <param name="Вага" unit="кг">0.61</param>
       </offer>
       <offer id="D10191" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/base-ap2-black</url>
+        <url>https://doctordeco.com.ua/uk/base-ap2-black</url>
         <price>1980</price>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8767,9 +8831,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 2 x 28W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Base collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">18</param>
+        <param name="Вага" unit="кг">0.61</param>
       </offer>
       <offer id="D10196" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2</url>
         <price>2871</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8782,9 +8851,14 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 2 x 15W</param>
+        <param name="Серія">Up collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">15</param>
+        <param name="Вага" unit="кг">0.52</param>
       </offer>
       <offer id="D10197" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2-antracit</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2-antracit</url>
         <price>2871</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8798,9 +8872,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 2 x 15W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Серія">Up collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">15</param>
+        <param name="Вага" unit="кг">0.52</param>
       </offer>
       <offer id="D10199" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2-kava</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2-kava</url>
         <price>2871</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8814,9 +8893,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 2 x 15W</param>
         <param name="Колір">Кава</param>
+        <param name="Серія">Up collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">15</param>
+        <param name="Вага" unit="кг">0.52</param>
       </offer>
       <offer id="D10200" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap2-black</url>
+        <url>https://doctordeco.com.ua/uk/up-ap2-black</url>
         <price>2871</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8830,9 +8914,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 2 x 15W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Up collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">15</param>
+        <param name="Вага" unit="кг">0.52</param>
       </offer>
       <offer id="D10201" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap1</url>
+        <url>https://doctordeco.com.ua/uk/up-ap1</url>
         <price>1881</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8845,9 +8934,14 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 15W</param>
+        <param name="Серія">Up collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">0.32</param>
       </offer>
       <offer id="D10204" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/up-ap1-kava</url>
+        <url>https://doctordeco.com.ua/uk/up-ap1-kava</url>
         <price>1881</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8861,9 +8955,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 15W</param>
         <param name="Колір">Кава</param>
+        <param name="Серія">Up collection</param>
+        <param name="Довжина" unit="см">6.5</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">0.32</param>
       </offer>
       <offer id="D10225" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/tetris-1-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/tetris-1-ap1-antracit</url>
         <price>4059</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8877,9 +8976,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 15W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Довжина" unit="см">10</param>
+        <param name="Глибина" unit="см">4</param>
+        <param name="Висота" unit="см">9</param>
+        <param name="Вага" unit="кг">0.39</param>
       </offer>
       <offer id="D10239" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/twin-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/twin-ap1-antracit</url>
         <price>2525</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8893,9 +8996,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 28W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Довжина" unit="см">16.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">6.5</param>
+        <param name="Вага" unit="кг">0.51</param>
       </offer>
       <offer id="D10241" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/twin-ap1-kava</url>
+        <url>https://doctordeco.com.ua/uk/twin-ap1-kava</url>
         <price>2525</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8909,9 +9016,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 28W</param>
         <param name="Колір">Кава</param>
+        <param name="Довжина" unit="см">16.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">6.5</param>
+        <param name="Вага" unit="кг">0.51</param>
       </offer>
       <offer id="D10242" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/twin-ap1-black</url>
+        <url>https://doctordeco.com.ua/uk/twin-ap1-black</url>
         <price>2525</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8925,9 +9036,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 28W</param>
         <param name="Колір">Чорний</param>
+        <param name="Довжина" unit="см">16.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">6.5</param>
+        <param name="Вага" unit="кг">0.51</param>
       </offer>
       <offer id="D10243" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2</url>
         <price>4208</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8940,9 +9055,14 @@
         <param name="Рівень захисту">IP55</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 2 x 60W</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">45</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">1.63</param>
       </offer>
       <offer id="D10244" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-antracit</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-antracit</url>
         <price>4208</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8956,9 +9076,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 2 x 60W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">45</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">1.63</param>
       </offer>
       <offer id="D10245" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-white</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-white</url>
         <price>4208</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8972,9 +9097,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 2 x 60W</param>
         <param name="Колір">Білий</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">45</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">1.63</param>
       </offer>
       <offer id="D10246" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-kava</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-kava</url>
         <price>4208</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -8988,9 +9118,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 2 x 60W</param>
         <param name="Колір">Кава</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">45</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">1.63</param>
       </offer>
       <offer id="D10247" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap2-grey</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap2-grey</url>
         <price>4208</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9004,9 +9139,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 2 x 60W</param>
         <param name="Колір">Сірий</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">45</param>
+        <param name="Глибина" unit="см">9.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">1.63</param>
       </offer>
       <offer id="D10249" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1</url>
         <price>2723</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9019,9 +9159,14 @@
         <param name="Рівень захисту">IP55</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">22</param>
+        <param name="Глибина" unit="см">12</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">1</param>
       </offer>
       <offer id="D10250" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-antracit</url>
         <price>2723</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9035,9 +9180,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">22</param>
+        <param name="Глибина" unit="см">12</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">1</param>
       </offer>
       <offer id="D10251" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-white</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-white</url>
         <price>2723</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9051,9 +9201,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
         <param name="Колір">Білий</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">22</param>
+        <param name="Глибина" unit="см">12</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">1</param>
       </offer>
       <offer id="D10252" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-kava</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-kava</url>
         <price>2723</price>
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9067,9 +9222,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
         <param name="Колір">Кава</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">22</param>
+        <param name="Глибина" unit="см">12</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">1</param>
       </offer>
       <offer id="D10253" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-grey</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-grey</url>
         <price>2723</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9083,9 +9243,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
         <param name="Колір">Сірий</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">22</param>
+        <param name="Глибина" unit="см">12</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">1</param>
       </offer>
       <offer id="D10254" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/andromeda-ap1-black</url>
+        <url>https://doctordeco.com.ua/uk/andromeda-ap1-black</url>
         <price>2723</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9099,9 +9264,14 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Andromeda collection</param>
+        <param name="Довжина" unit="см">22</param>
+        <param name="Глибина" unit="см">12</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">1</param>
       </offer>
       <offer id="D10255" available="true">
-        <url>https://doctordeco.com.ua/uk/629a0819f0c6a/giove-ap1</url>
+        <url>https://doctordeco.com.ua/uk/giove-ap1</url>
         <price>3465</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9114,6 +9284,10 @@
         <param name="Рівень захисту">IP54</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
+        <param name="Довжина" unit="см">33</param>
+        <param name="Глибина" unit="см">10</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">0.9</param>
       </offer>
       <offer id="D10257" available="true">
         <url>https://doctordeco.com.ua/uk/giove-ap1-white</url>
@@ -9279,7 +9453,7 @@
         <param name="Вага" unit="кг">0.6</param>
       </offer>
       <offer id="D10736" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/down-ap1-antracit</url>
+        <url>https://doctordeco.com.ua/uk/down-ap1-antracit</url>
         <price>1485</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9293,9 +9467,13 @@
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 1 x 28W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Довжина" unit="см">8.5</param>
+        <param name="Глибина" unit="см">5</param>
+        <param name="Висота" unit="см">8.5</param>
+        <param name="Вага" unit="кг">0.27</param>
       </offer>
       <offer id="D10743" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/wire-15w-white</url>
+        <url>https://doctordeco.com.ua/uk/wire-15w-white</url>
         <price>1881</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9311,9 +9489,14 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">LED 1,5W</param>
         <param name="Колір">Білий</param>
+        <param name="Серія">Wire collection</param>
+        <param name="Довжина" unit="см">9</param>
+        <param name="Глибина" unit="см">7</param>
+        <param name="Висота" unit="см">9</param>
+        <param name="Вага" unit="кг">0.22</param>
       </offer>
       <offer id="D10765" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/leti-fi-round-black</url>
+        <url>https://doctordeco.com.ua/uk/leti-fi-round-black</url>
         <price>1832</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9328,9 +9511,13 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GX53 max 1 x 10W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Leti collection</param>
+        <param name="Діаметр" unit="см">13.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">0.4</param>
       </offer>
       <offer id="D10769" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/leti-fi-square-black</url>
+        <url>https://doctordeco.com.ua/uk/leti-fi-square-black</url>
         <price>1832</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9345,9 +9532,14 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GX53 max 1 x 10W</param>
         <param name="Колір">Чорний</param>
+        <param name="Серія">Leti collection</param>
+        <param name="Довжина" unit="см">11.5</param>
+        <param name="Глибина" unit="см">11.5</param>
+        <param name="Висота" unit="см">8</param>
+        <param name="Вага" unit="кг">0.4</param>
       </offer>
       <offer id="D10774" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/floor-pt-d14</url>
+        <url>https://doctordeco.com.ua/uk/floor-pt-d14</url>
         <price>5693</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9362,9 +9554,13 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">LED 12W</param>
+        <param name="Серія">Floor collection</param>
+        <param name="Діаметр" unit="см">14</param>
+        <param name="Висота" unit="см">11</param>
+        <param name="Вага" unit="кг">0.96</param>
       </offer>
       <offer id="D10778" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/park-pt-round-medium</url>
+        <url>https://doctordeco.com.ua/uk/park-pt-round-medium</url>
         <price>4208</price>
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9377,9 +9573,13 @@
         <param name="Рівень захисту">IP54</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">E27 max 1 x 60W</param>
+        <param name="Серія">Park collection</param>
+        <param name="Діаметр" unit="см">15</param>
+        <param name="Висота" unit="см">19.5</param>
+        <param name="Вага" unit="кг">1.21</param>
       </offer>
       <offer id="D10779" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/park-pt-round-small</url>
+        <url>https://doctordeco.com.ua/uk/park-pt-round-small</url>
         <price>2822</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9392,9 +9592,13 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">GU10 max 1 x 20W</param>
+        <param name="Серія">Park collection</param>
+        <param name="Діаметр" unit="см">12</param>
+        <param name="Висота" unit="см">13.5</param>
+        <param name="Вага" unit="кг">0.58</param>
       </offer>
       <offer id="D10783" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/ceci-pt-square-big</url>
+        <url>https://doctordeco.com.ua/uk/ceci-pt-square-big</url>
         <price>4208</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9408,9 +9612,14 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GX53 max 1 x 10W</param>
+        <param name="Серія">Ceci collection</param>
+        <param name="Довжина" unit="см">15.5</param>
+        <param name="Глибина" unit="см">15.5</param>
+        <param name="Висота" unit="см">11</param>
+        <param name="Вага" unit="кг">0.7</param>
       </offer>
       <offer id="D10788" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/cecilia-pt-small</url>
+        <url>https://doctordeco.com.ua/uk/cecilia-pt-small</url>
         <price>4208</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9424,9 +9633,13 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GU10 max 1 x 6W</param>
+        <param name="Серія">Cecilia collection</param>
+        <param name="Діаметр" unit="см">9</param>
+        <param name="Висота" unit="см">14</param>
+        <param name="Вага" unit="кг">0.26</param>
       </offer>
       <offer id="D10795" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-one-side-4000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-one-side-4000k</url>
         <price>1535</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9440,9 +9653,13 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
+        <param name="Серія">Way collection</param>
+        <param name="Діаметр" unit="см">5</param>
+        <param name="Висота" unit="см">12</param>
+        <param name="Вага" unit="кг">0.08</param>
       </offer>
       <offer id="D10796" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-one-side-3000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-one-side-3000k</url>
         <price>1584</price>
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9456,9 +9673,13 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
+        <param name="Серія">Way collection</param>
+        <param name="Діаметр" unit="см">5</param>
+        <param name="Висота" unit="см">12</param>
+        <param name="Вага" unit="кг">0.08</param>
       </offer>
       <offer id="D10797" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-two-sides-4000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-two-sides-4000k</url>
         <price>1535</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9472,9 +9693,13 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
+        <param name="Серія">Way collection</param>
+        <param name="Діаметр" unit="см">5</param>
+        <param name="Висота" unit="см">12</param>
+        <param name="Вага" unit="кг">0.08</param>
       </offer>
       <offer id="D10798" available="true">
-        <url>https://doctordeco.com.ua/uk/629a081a04f6b/way-pt-two-sides-3000k</url>
+        <url>https://doctordeco.com.ua/uk/way-pt-two-sides-3000k</url>
         <price>1584</price>
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9488,6 +9713,10 @@
         <param name="Рівень захисту">IP67</param>
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">G9 max 1 x 1,7W</param>
+        <param name="Серія">Way collection</param>
+        <param name="Діаметр" unit="см">5</param>
+        <param name="Висота" unit="см">12</param>
+        <param name="Вага" unit="кг">0.08</param>
       </offer>
       <offer id="D10818" available="true">
         <url>https://doctordeco.com.ua/uk/sasso-pt1-d41</url>
@@ -9613,7 +9842,7 @@
         <param name="Вага" unit="кг">1.55</param>
       </offer>
       <offer id="D10845" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/tesla-pt4-small</url>
+        <url>https://doctordeco.com.ua/uk/tesla-pt4-small</url>
         <price>7178</price>
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9626,6 +9855,10 @@
         <param name="Рівень захисту">IP44</param>
         <param name="Лампи у комплекті">Купуються окремо</param>
         <param name="Джерело світла">G9 max 4 x 15W</param>
+        <param name="Серія">Tesla collection</param>
+        <param name="Діаметр" unit="см">20.5</param>
+        <param name="Висота" unit="см">60</param>
+        <param name="Вага" unit="кг">2.56</param>
       </offer>
       <offer id="D10846" available="true">
         <url>https://doctordeco.com.ua/uk/tesla-pt4-small-antracit</url>
@@ -9648,7 +9881,7 @@
         <param name="Вага" unit="кг">2.56</param>
       </offer>
       <offer id="D10867" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/amelia-pt1-grey</url>
+        <url>https://doctordeco.com.ua/uk/amelia-pt1-grey</url>
         <price>4109</price>
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9662,9 +9895,12 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">E27 max 1 x 23W</param>
         <param name="Колір">Сірий</param>
+        <param name="Діаметр" unit="см">15.5</param>
+        <param name="Висота" unit="см">80</param>
+        <param name="Вага" unit="кг">1.07</param>
       </offer>
       <offer id="D10868" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/amelia-pt1-black</url>
+        <url>https://doctordeco.com.ua/uk/amelia-pt1-black</url>
         <price>4109</price>
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9678,9 +9914,12 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">E27 max 1 x 23W</param>
         <param name="Колір">Чорний</param>
+        <param name="Діаметр" unit="см">15.5</param>
+        <param name="Висота" unit="см">80</param>
+        <param name="Вага" unit="кг">1.07</param>
       </offer>
       <offer id="D10870" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/venus-pt1-big-antracit</url>
+        <url>https://doctordeco.com.ua/uk/venus-pt1-big-antracit</url>
         <price>5198</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9695,6 +9934,10 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GU10 max 1 x 15W</param>
         <param name="Колір">Антрацит</param>
+        <param name="Серія">Venus collection</param>
+        <param name="Діаметр" unit="см">12</param>
+        <param name="Висота" unit="см">80</param>
+        <param name="Вага" unit="кг">1.41</param>
       </offer>
       <offer id="D10872" available="true">
         <url>https://doctordeco.com.ua/uk/venus-pt1-small</url>
@@ -9796,7 +10039,7 @@
         <param name="Вага" unit="кг">0.87</param>
       </offer>
       <offer id="D10893" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/elisa-pt1-grey</url>
+        <url>https://doctordeco.com.ua/uk/elisa-pt1-grey</url>
         <price>4554</price>
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9811,9 +10054,13 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GX53 max 1 x 10W</param>
         <param name="Колір">Сірий</param>
+        <param name="Довжина" unit="см">17.5</param>
+        <param name="Глибина" unit="см">17.5</param>
+        <param name="Висота" unit="см">80</param>
+        <param name="Вага" unit="кг">2.15</param>
       </offer>
       <offer id="D10894" available="true">
-        <url>https://doctordeco.com.ua/uk/stovpchiki-do-140sm/elisa-pt1-black</url>
+        <url>https://doctordeco.com.ua/uk/elisa-pt1-black</url>
         <price>4554</price>
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -9828,6 +10075,10 @@
         <param name="Лампи у комплекті">Так</param>
         <param name="Джерело світла">GX53 max 1 x 10W</param>
         <param name="Колір">Чорний</param>
+        <param name="Довжина" unit="см">17.5</param>
+        <param name="Глибина" unit="см">17.5</param>
+        <param name="Висота" unit="см">80</param>
+        <param name="Вага" unit="кг">2.15</param>
       </offer>
       <offer id="D10922" available="true">
         <url>https://doctordeco.com.ua/uk/game-square-11w-3000k-white</url>
@@ -10417,7 +10668,7 @@
         <param name="Вага" unit="кг">23</param>
       </offer>
       <offer id="D12514" available="true">
-        <url>https://doctordeco.com.ua/uk/108/alma</url>
+        <url>https://doctordeco.com.ua/uk/alma</url>
         <price>8316</price>
         <price_old>11880</price_old>
         <stock_quantity>1</stock_quantity>
@@ -10429,6 +10680,10 @@
         <vendor>SCHULLER</vendor>
         <vendor_code>211581</vendor_code>
         <description />
+        <param name="Ширина" unit="см">80</param>
+        <param name="Глибина" unit="см">3.5</param>
+        <param name="Висота" unit="см">120</param>
+        <param name="Вага" unit="кг">2.6</param>
       </offer>
       <offer id="D12537" available="true">
         <url>https://doctordeco.com.ua/uk/bulldog-hat-xj</url>
@@ -10471,7 +10726,7 @@
         <param name="Ширина" unit="см">62</param>
       </offer>
       <offer id="D15042" available="true">
-        <url>https://doctordeco.com.ua/uk/629a08ffa46e9/pasaje</url>
+        <url>https://doctordeco.com.ua/uk/pasaje</url>
         <price>10098</price>
         <price_old>12623</price_old>
         <stock_quantity>1</stock_quantity>
@@ -10482,6 +10737,11 @@
         <vendor>SCHULLER</vendor>
         <vendor_code>755429</vendor_code>
         <description />
+        <param name="Серія">Pasaje</param>
+        <param name="Ширина" unit="см">80</param>
+        <param name="Глибина" unit="см">0.4</param>
+        <param name="Висота" unit="см">120</param>
+        <param name="Вага" unit="кг">9.6</param>
       </offer>
       <offer id="D16286" available="true">
         <url>https://doctordeco.com.ua/uk/aura-vs</url>
@@ -13271,7 +13531,7 @@
         <param name="Вага" unit="кг">0.14</param>
       </offer>
       <offer id="D17208" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-325x425-roberval-nj</url>
+        <url>https://doctordeco.com.ua/uk/bild-325x425-roberval-nj</url>
         <price>1383</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13283,9 +13543,13 @@
         <vendor>EGLO</vendor>
         <vendor_code>423043</vendor_code>
         <description />
+        <param name="Ширина" unit="см">2.5</param>
+        <param name="Довжина" unit="см">32.5</param>
+        <param name="Висота" unit="см">42.5</param>
+        <param name="Вага" unit="кг">1.02</param>
       </offer>
       <offer id="D17225" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-330x430-roberval-8i</url>
+        <url>https://doctordeco.com.ua/uk/bild-330x430-roberval-8i</url>
         <price>1121</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13299,9 +13563,13 @@
         <vendor>EGLO</vendor>
         <vendor_code>423091</vendor_code>
         <description />
+        <param name="Ширина" unit="см">1.6</param>
+        <param name="Довжина" unit="см">33</param>
+        <param name="Висота" unit="см">43</param>
+        <param name="Вага" unit="кг">1.09</param>
       </offer>
       <offer id="D17234" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-322x422-roberval</url>
+        <url>https://doctordeco.com.ua/uk/bild-322x422-roberval</url>
         <price>1104</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13315,9 +13583,13 @@
         <vendor>EGLO</vendor>
         <vendor_code>423082</vendor_code>
         <description />
+        <param name="Ширина" unit="см">1.9</param>
+        <param name="Довжина" unit="см">32.2</param>
+        <param name="Висота" unit="см">42.2</param>
+        <param name="Вага" unit="кг">0.93</param>
       </offer>
       <offer id="D17245" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-330x430-roberval-yz</url>
+        <url>https://doctordeco.com.ua/uk/bild-330x430-roberval-yz</url>
         <price>1180</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13330,9 +13602,13 @@
         <vendor>EGLO</vendor>
         <vendor_code>423092</vendor_code>
         <description />
+        <param name="Ширина" unit="см">1.6</param>
+        <param name="Довжина" unit="см">33</param>
+        <param name="Висота" unit="см">43</param>
+        <param name="Вага" unit="кг">1.09</param>
       </offer>
       <offer id="D17271" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-900x1200-alaminos-2w</url>
+        <url>https://doctordeco.com.ua/uk/bild-900x1200-alaminos-2w</url>
         <price>12290</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13344,9 +13620,13 @@
         <vendor>EGLO</vendor>
         <vendor_code>423122</vendor_code>
         <description />
+        <param name="Ширина" unit="см">3.7</param>
+        <param name="Довжина" unit="см">120</param>
+        <param name="Висота" unit="см">90</param>
+        <param name="Вага" unit="кг">2</param>
       </offer>
       <offer id="D17273" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bild-900x1200-alaminos-tz</url>
+        <url>https://doctordeco.com.ua/uk/bild-900x1200-alaminos-tz</url>
         <price>12245</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13358,6 +13638,10 @@
         <vendor>EGLO</vendor>
         <vendor_code>423052</vendor_code>
         <description />
+        <param name="Ширина" unit="см">3.7</param>
+        <param name="Довжина" unit="см">120</param>
+        <param name="Висота" unit="см">90</param>
+        <param name="Вага" unit="кг">1.85</param>
       </offer>
       <offer id="D17286" available="true">
         <url>https://doctordeco.com.ua/uk/bilderrahmen-115x75x125-sw-albuera</url>
@@ -13472,7 +13756,7 @@
         <param name="Вага" unit="кг">0.4</param>
       </offer>
       <offer id="D17293" available="true">
-        <url>https://doctordeco.com.ua/uk/108/bilderrahmen-315x415-weiss-renabie</url>
+        <url>https://doctordeco.com.ua/uk/bilderrahmen-315x415-weiss-renabie</url>
         <price>714</price>
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
@@ -13484,6 +13768,10 @@
         <vendor>EGLO</vendor>
         <vendor_code>423015</vendor_code>
         <description />
+        <param name="Ширина" unit="см">2.5</param>
+        <param name="Довжина" unit="см">31.5</param>
+        <param name="Висота" unit="см">41.6</param>
+        <param name="Вага" unit="кг">0.92</param>
       </offer>
       <offer id="D17294" available="true">
         <url>https://doctordeco.com.ua/uk/bilderrahmen-215x265-weiss-renabie</url>
