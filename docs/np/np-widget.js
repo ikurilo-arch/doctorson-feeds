@@ -1058,9 +1058,45 @@
     setTimeout(load, 12000);
   }
 
+  /* ---------- «Залишилось лише N шт.» (залишки з docs/np/stock.json, оновлюється кожні 3 год) ---------- */
+  function initStockLeft() {
+    if (window.__npwStock) return;
+    var son = /doctorson\.com\.ua$/.test(location.hostname);
+    var host, getId;
+    if (son) {
+      host = function () { return document.querySelector('.good-page__stock'); };
+      getId = function () { var i = document.querySelector('input[name="good_id"]'); return i && i.value; };
+    } else {
+      host = function () { return document.querySelector('.good-page-info .good_status.status_available'); };
+      getId = function () { var b = document.querySelector('.good-page-info [data-id]'); return b && b.getAttribute('data-id'); };
+    }
+    if (!host() || !getId()) return;
+    window.__npwStock = true;
+    var url = 'https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + Math.floor(Date.now() / 3600000);
+    fetch(url).then(function (r) { return r.json(); }).then(function (data) {
+      var map = (son ? data.s : data.d) || {};
+      function draw() {
+        var h = host(); if (!h) return;
+        var old = h.querySelector('.npw-left'); if (old) old.remove();
+        var n = map[getId()];
+        if (!n) return;
+        var sp = document.createElement('span');
+        sp.className = 'npw-left';
+        sp.textContent = 'Залишилось лише ' + n + ' шт.';
+        sp.style.cssText = 'display:inline-block;margin-left:10px;padding:2px 10px;border-radius:12px;font-size:14px;' +
+          'font-weight:600;line-height:1.5;color:#fff;background:#C0392B;white-space:nowrap';
+        h.appendChild(sp);
+      }
+      draw();
+      document.addEventListener('click', function (ev) {
+        if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(draw, 80); setTimeout(draw, 600); }
+      });
+    }).catch(function () {});
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
