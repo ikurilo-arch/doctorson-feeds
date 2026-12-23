@@ -697,7 +697,7 @@
       try { var path = new URL(t.href).pathname; if (DESC && DESC[path]) { box.textContent = DESC[path]; box.removeAttribute('data-npw-clean'); clean(box); } } catch (e) {}
     }
     // шаблонні фрази, що повторюються в десятках карток, — прибираємо, лишаємо конкретику про товар
-    var GENERIC = /^(Ця модель має сенс|Подушку варто обирати|Тут варто платити|Тут головне|Тут важливо не просто|Головне питання тут|У цієї моделі є конкретна логіка|Якщо порівнюєте|Цей матрац має сенс|Хороший вибір для тих|Цю модель варто розглядати|Також: під час вибору|Орієнтуйтеся на форму)/;
+    var GENERIC = /^(Це модель для тих|Підійде тим, хто шукає баланс|У Матрац |Це варіант для основного ліжка|Ця модель має сенс|Подушку варто обирати|Тут варто платити|Тут головне|Тут важливо не просто|Головне питання тут|У цієї моделі є конкретна логіка|Якщо порівнюєте|Цей матрац має сенс|Хороший вибір для тих|Цю модель варто розглядати|Також: під час вибору|Орієнтуйтеся на форму)/;
     function clean(box) {
       if (box.getAttribute('data-npw-clean')) return;
       box.setAttribute('data-npw-clean', '1');
@@ -705,10 +705,27 @@
       var keep = parts.filter(function (x) { return !GENERIC.test(x); });
       if (keep.length && keep.length < parts.length) box.textContent = keep.join(' ');
     }
+    // факти моделі (жорсткість · висота · гарантія) замість загальних фраз; працює і для копій слайдів
+    function spec(box) {
+      if (box.getAttribute('data-npw-spec')) return;
+      npwSpecs().then(function (sp) {
+        if (box.getAttribute('data-npw-spec')) return;
+        box.setAttribute('data-npw-spec', '1');
+        var g = box.closest('.good');
+        if (g && g.getAttribute('data-npw-pop')) return;
+        var a = g && g.querySelector('a.good__title, a.good__img');
+        var path = a ? a.pathname.replace(/^\/(uk|ru)\//, '/').replace(/\/$/, '') : '';
+        var f = sp.specs && sp.specs[path];
+        if (f) { box.textContent = f; return; }
+        var parts = box.textContent.replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+/);
+        var keep = parts.filter(function (x) { return x && !GENERIC.test(x); });
+        if (keep.length < parts.length) box.textContent = keep.join(' ');
+      });
+    }
     function fix(root) {
       (root.querySelectorAll ? root : document).querySelectorAll('.good .good__info').forEach(function (inf) {
         var ex = inf.querySelector('.good__desk');
-        if (ex) { clean(ex); return; }
+        if (ex) { clean(ex); spec(ex); return; }
         var t = inf.querySelector('.good__title');
         if (!t) return;
         var box = el('div', 'good__desk'); t.after(box);
@@ -768,7 +785,7 @@
       (root.querySelectorAll ? root : document).querySelectorAll('.good .good__price').forEach(function (p) {
         if (/^\s*(від\s*)?0\s*грн/i.test(p.textContent.replace(/\s+/g, ' '))) {
           var g = p.closest('.good'), box = g.closest('.swiper-slide') || (g.parentElement && g.parentElement.children.length === 1 ? g.parentElement : g);
-          box.style.display = 'none';
+          box.style.setProperty('display', 'none', 'important');
         }
       });
     }
@@ -1122,7 +1139,7 @@
       document.head.appendChild(st);
     }
     var box = document.createElement('div'); box.className = 'npw-recs';
-    btns.after(box);
+    var why = document.querySelector('.npw-why'); (why || btns).after(box);
     function curPrice() {
       var a = priceBox.querySelector('.action');
       return Math.round(parseSum((a || priceBox).textContent));
@@ -1221,6 +1238,7 @@
             if (tg) tg.innerHTML = '<span class="good__tags-item good__tags-item_top">ХІТ ПРОДАЖІВ</span>';
             var rt = c.querySelector('.good__rating'); if (rt) { rt.innerHTML = ''; rt.style.minHeight = '24px'; }
             var ds = c.querySelector('.good__desk');
+            c.setAttribute('data-npw-pop', '1'); if (ds) ds.setAttribute('data-npw-spec', '1');
             if (ds) ds.textContent = x.c >= 2 ? 'Купили ' + times(x.c) + ' за останній місяць.' : 'Цю модель зараз купують у Doctor Son.';
             var pr = c.querySelector('.good__price'); if (pr) pr.innerHTML = '<span class="small"></span> ' + fmtUAH(x.p) + ' грн';
             var gi = c.querySelector('input[name="good_id"]'); if (gi) gi.value = x.id;
@@ -1497,9 +1515,85 @@
     foot.parentNode.insertBefore(box, foot);
   }
 
+  /* факти моделей і гарантія за брендом (docs/np/specs.json, будує make_specs.py) */
+  var __npwSpecsP = null;
+  function npwSpecs() {
+    if (!__npwSpecsP) __npwSpecsP = fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/specs.json?h=' + Math.floor(Date.now() / 3600000))
+      .then(function (r) { return r.json(); }).catch(function () { return { specs: {}, warranty: {} }; });
+    return __npwSpecsP;
+  }
+
+  /* дата доставки: відправка в робочий день до 14:00, Нова пошта 1–2 дні; неділю пропускаємо */
+  function npwDeliveryDate() {
+    var d = new Date(), wd = d.getDay();
+    var ship = new Date(d);
+    if (wd === 0 || wd === 6 || d.getHours() >= 14) {
+      do { ship.setDate(ship.getDate() + 1); } while (ship.getDay() === 0 || ship.getDay() === 6);
+    }
+    var arr = new Date(ship); arr.setDate(arr.getDate() + 2);
+    if (arr.getDay() === 0) arr.setDate(arr.getDate() + 1);
+    var days = ['неділі', 'понеділка', 'вівторка', 'середи', 'четверга', "п'ятниці", 'суботи'];
+    var mon = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
+    return 'до ' + days[arr.getDay()] + ', ' + arr.getDate() + ' ' + mon[arr.getMonth()];
+  }
+
+  /* ---------- doctorson, сторінка товару: «Чому Doctor Son» біля кнопки «Купити» + правки текстів ---------- */
+  function initSonWhy() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.__npwWhy) return;
+    var btns = document.querySelector('.good-page__buttons');
+    if (!btns || !document.querySelector('.good-page__price')) return;
+    window.__npwWhy = true;
+    // doctorson працює лише онлайн: прибираємо «самовивіз»; виправляємо помилку в назві вкладки
+    var tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var n;
+    while ((n = tw.nextNode())) {
+      var t = n.nodeValue;
+      if (/самовивіз|несучасної|Коєфіцієнт/i.test(t)) {
+        n.nodeValue = t.replace(/,?\s*самовивіз\s*,?/gi, ',').replace(/^\s*,\s*|\s*,\s*$/g, ' ').replace(/,\s*,/g, ',')
+          .replace(/несучасної/gi, 'несучої').replace(/Коєфіцієнт/g, 'Коефіцієнт');
+      }
+    }
+    if (!document.getElementById('npw-why-css')) {
+      var st = document.createElement('style'); st.id = 'npw-why-css';
+      st.textContent = '.npw-why{margin:18px 0 6px;padding:16px 18px;border:1px solid #333;border-radius:12px;background:#111;color:#ddd;font-size:15px;line-height:1.4}' +
+        '.npw-why-h{color:#C5B584;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}' +
+        '.npw-why ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}' +
+        '.npw-why li{display:flex;gap:10px;align-items:flex-start}' +
+        '.npw-why li i{flex:0 0 22px;height:22px;border-radius:50%;background:#C5B584;color:#111;font-style:normal;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:-1px}' +
+        '.npw-why b{color:#fff;font-weight:600}.npw-why small{display:block;color:#999;font-size:13px;margin-top:2px}' +
+        '.npw-why a{color:#C5B584;text-decoration:underline}';
+      document.head.appendChild(st);
+    }
+    var brandEl = document.querySelector('.good-brand__title');
+    var brand = brandEl ? brandEl.textContent.trim() : '';
+    function yrs(k) { return k === 1 ? '1 рік' : (k < 5 ? k + ' роки' : k + ' років'); }
+    npwSpecs().then(function (sp) {
+      var w = null, b = brand.toLowerCase();
+      Object.keys(sp.warranty || {}).forEach(function (k) { if (b.indexOf(k) !== -1) w = sp.warranty[k]; });
+      return fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/reviews.json?d=' + Math.floor(Date.now() / 86400000))
+        .then(function (r) { return r.json(); }).catch(function () { return {}; })
+        .then(function (rv) {
+          var box = document.createElement('div'); box.className = 'npw-why';
+          var li = [];
+          li.push('<li><i>✓</i><span><b>Офіційний дилер' + (brand ? ' ' + brand : '') + '</b>' +
+            (w ? '<small>Гарантія виробника ' + yrs(w) + '</small>' : '<small>Оригінальний товар від виробника</small>') + '</span></li>');
+          li.push('<li><i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate() + '</b>' +
+            '<small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span></li>');
+          var rc = rv && rv.count, r10 = rc % 10, r100 = rc % 100;
+          var rw = r10 === 1 && r100 !== 11 ? 'відгук' : (r10 >= 2 && r10 <= 4 && (r100 < 12 || r100 > 14) ? 'відгуки' : 'відгуків');
+          if (rc) li.push('<li><i>★</i><span><b>' + rc + ' ' + rw + ', середня оцінка ' + Number(rv.avg || 5).toFixed(1).replace('.', ',') + '</b>' +
+            '<small><a href="/uk/reviews">Читати відгуки покупців</a></small></span></li>');
+          li.push('<li><i>₴</i><span><b>До 6 платежів без переплат</b><small>Покупка частинами monobank</small></span></li>');
+          li.push('<li><i>?</i><span><b>Підберемо матрац під вашу вагу</b><small>Безкоштовна консультація в Telegram або за телефоном</small></span></li>');
+          box.innerHTML = '<div class="npw-why-h">Чому купують у Doctor Son</div><ul>' + li.join('') + '</ul>';
+          btns.after(box);
+        });
+    });
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
