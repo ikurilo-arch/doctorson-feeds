@@ -1,6 +1,6 @@
 {
-  "total": 487,
-  "updatedAt": "2026-12-23T12:04:56Z",
+  "total": 486,
+  "updatedAt": "2026-12-23T17:02:13Z",
   "data": [
     {
       "code": "38",
@@ -13277,41 +13277,6 @@
         {
           "id": "7322706",
           "stock": 2
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 8,
-      "days_to_dispatch": 3,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "3076",
-      "price": 24645,
-      "old_price": 27383,
-      "availability": true,
-      "stock": 1,
-      "warehouses": [
-        {
-          "id": "7322706",
-          "stock": 1
         }
       ],
       "warranty_type": "no",
