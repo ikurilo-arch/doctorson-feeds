@@ -292,14 +292,14 @@ async function order(req, env, origin) {
   const items = (Array.isArray(b.items) ? b.items : []).slice(0, 30)
     .map((i) => '• ' + L(i.name, 150) + ' × ' + L(i.count, 5) + ' — ' + L(i.sum, 30)).join('\n');
   const lines = [
-    (b.abandoned ? '🛒 <b>Незавершене замовлення</b> (клієнт не натиснув «Оформити») — ' : '🧾 <b>Нове замовлення</b> — ') + esc(site),
+    (b.lead ? '📝 <b>Заявка: ' + L(b.lead, 60) + '</b> — ' : b.abandoned ? '🛒 <b>Незавершене замовлення</b> (клієнт не натиснув «Оформити») — ' : '🧾 <b>Нове замовлення</b> — ') + esc(site),
     '👤 ' + L(b.name, 80) + (b.phone ? ', ' + L(b.phone, 30) : '') + (b.email ? ', ' + L(b.email, 80) : ''),
     items,
     b.total ? '💰 Разом: <b>' + L(b.total, 30) + '</b>' : '',
     String(b.details || '').split(/\r?\n/).slice(0, 10).map((x) => L(x, 300)).filter(Boolean).join('\n'),
   ].filter(Boolean);
   await tg(env, lines.join('\n'));
-  if (!b.abandoned) {
+  if (!b.abandoned && !b.lead) {
     const sold = (Array.isArray(b.items) ? b.items : []).slice(0, 30).map((i) => ({ name: i.name, count: i.count })).filter((i) => clean(i.name, 150));
     try { await recordSales(env, /doctordeco/.test(site) ? 'deco' : 'son', sold, 'site'); } catch (e) { console.log('sales', e); }
   }

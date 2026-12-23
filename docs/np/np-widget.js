@@ -1654,9 +1654,143 @@
     });
   }
 
+
+  /* ---------- doctorson: «або від N ₴/міс» на картках товарів ---------- */
+  function initSonMonthly() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || !monoOn()) return;
+    if (!document.getElementById('npw-mo-css')) {
+      var st = el('style'); st.id = 'npw-mo-css';
+      st.textContent = '.good__price{flex-wrap:wrap}.npw-mo{flex:0 0 100%;width:100%;font-size:13px;line-height:1.3;color:#C5B584;margin-top:4px;white-space:nowrap}.npw-mo b{font-weight:600}';
+      document.head.appendChild(st);
+    }
+    function run() {
+      document.querySelectorAll('.good .good__price').forEach(function (pr) {
+        var g = pr.closest('.good'); if (!g || g.closest('.npw-recs')) return;
+        var act = pr.querySelector('.action, .new, ins');
+        var p = parseSum((act || pr).textContent.replace(/або від[\s\S]*$/, ''));
+        var mo = pr.querySelector('.npw-mo');
+        if (!p || p < 3000) { if (mo) mo.remove(); return; }
+        var t = 'або від <b>' + fmtUAH(p / 6) + ' ₴/міс</b>';
+        if (!mo) { mo = el('div', 'npw-mo'); pr.appendChild(mo); }
+        if (mo.innerHTML !== t) mo.innerHTML = t;
+      });
+    }
+    run(); setTimeout(run, 1500); setTimeout(run, 4000); setTimeout(run, 8000);
+  }
+
+  /* ---------- Заявка (підбір / дизайнерам) → Telegram ---------- */
+  function npwLead(kind) {
+    var deco = /doctordeco/.test(location.hostname);
+    if (!document.getElementById('npw-lead-css')) {
+      var st = el('style'); st.id = 'npw-lead-css';
+      st.textContent = '.npw-ld{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:12px}' +
+        '.npw-ld-b{position:relative;width:100%;max-width:440px;max-height:94vh;overflow:auto;background:#fff;color:#222;border-radius:14px;padding:24px 22px;font-size:15px;line-height:1.45;box-sizing:border-box}' +
+        '.npw-ld-b h3{margin:0 30px 6px 0;font-size:20px;color:#1d1d1b}.npw-ld-b p{margin:0 0 14px;color:#555}' +
+        '.npw-ld-b input,.npw-ld-b textarea{display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:11px 12px;border:1px solid #ccc;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:#222}' +
+        '.npw-ld-b textarea{min-height:84px;resize:vertical}' +
+        '.npw-ld-go{width:100%;padding:13px;border:0;border-radius:8px;background:#C5B584;color:#111;font:inherit;font-weight:700;font-size:16px;cursor:pointer}' +
+        '.npw-ld-x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:#888}' +
+        '.npw-ld-e{color:#c0392b;font-size:13px;margin:-4px 0 8px;display:none}.npw-ld-ok{text-align:center;padding:20px 0}';
+      document.head.appendChild(st);
+    }
+    var designer = kind === 'designer';
+    var title = designer ? 'Дизайнерам і архітекторам' : (deco ? 'Безкоштовний підбір за вас' : 'Безкоштовний підбір матраца');
+    var sub = designer ? 'Спеціальні умови для дизайнерів і архітекторів. Залиште контакти — менеджер розповість деталі.'
+      : (deco ? 'Розкажіть, що потрібно: кімната, площа, стиль, бюджет. Підберемо з наявності та під замовлення, розрахуємо освітлення. Фото чи план кімнати можна надіслати менеджеру в Telegram або Viber.'
+        : 'Напишіть зріст, вагу, як спите і бюджет — підберемо 2–3 моделі.');
+    var ph = designer ? 'Студія / портфоліо, місто' : (deco ? 'Що потрібно: наприклад, світло у вітальню 20 м², сучасний стиль, до 40 000 ₴' : 'Зріст, вага, розмір ліжка, бюджет');
+    var m = el('div', 'npw-ld');
+    m.innerHTML = '<div class="npw-ld-b"><button type="button" class="npw-ld-x" aria-label="Закрити">×</button><h3></h3><p></p>' +
+      '<input name="n" placeholder="Ваше ім\'я" autocomplete="name"><input name="p" type="tel" placeholder="Телефон *" autocomplete="tel">' +
+      '<div class="npw-ld-e">Вкажіть номер телефону</div><textarea name="t"></textarea>' +
+      '<button type="button" class="npw-ld-go">Надіслати заявку</button></div>';
+    m.querySelector('h3').textContent = title; m.querySelector('p').textContent = sub; m.querySelector('textarea').placeholder = ph;
+    function close() { m.remove(); if (/^#(pidbir|designer)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
+    m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-ld-x')) close(); });
+    m.querySelector('.npw-ld-go').addEventListener('click', function () {
+      var ph = m.querySelector('[name=p]').value.trim();
+      if (ph.replace(/\D/g, '').length < 10) { m.querySelector('.npw-ld-e').style.display = 'block'; return; }
+      var h1 = document.querySelector('h1');
+      var o = { site: deco ? 'deco' : 'son', lead: designer ? 'дизайнер / архітектор' : 'безкоштовний підбір', name: m.querySelector('[name=n]').value.trim(), phone: ph,
+        details: ['Запит: ' + m.querySelector('[name=t]').value.trim(), 'Сторінка: ' + (h1 ? h1.textContent.trim() + ' — ' : '') + location.href.split('#')[0]].join('\n'), items: [] };
+      if (MONO_API) fetch(MONO_API + '/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o), keepalive: true }).catch(function () {});
+      m.querySelector('.npw-ld-b').innerHTML = '<button type="button" class="npw-ld-x" aria-label="Закрити">×</button><div class="npw-ld-ok"><h3>Дякуємо!</h3><p>Менеджер зв\'яжеться з вами найближчим часом.</p></div>';
+    });
+    document.body.appendChild(m);
+    setTimeout(function () { var i = m.querySelector('[name=n]'); if (i) i.focus(); }, 50);
+  }
+  function initLeads() {
+    function hash() { if (location.hash === '#pidbir') npwLead('pidbir'); else if (location.hash === '#designer') npwLead('designer'); }
+    window.addEventListener('hashchange', hash); hash();
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href$="#pidbir"], a[href$="#designer"], [data-npw-lead]');
+      if (!a) return;
+      e.preventDefault();
+      npwLead(a.getAttribute('data-npw-lead') || (/designer$/.test(a.getAttribute('href') || '') ? 'designer' : 'pidbir'));
+    }, true);
+  }
+
+  /* ---------- Підвал: «Юридична адреса» (продаж лише онлайн, шоурумів немає), посилання для дизайнерів ---------- */
+  function initFooterLegal() {
+    document.querySelectorAll('p').forEach(function (p) {
+      var t = p.textContent;
+      if (/Глибочицька/.test(t) && !p.querySelector('.npw-legal')) {
+        var s = el('span', 'npw-legal', 'Юридична адреса (продаж лише онлайн): ');
+        s.style.cssText = 'display:block;opacity:.7;font-size:.85em';
+        p.insertBefore(s, p.firstChild);
+      } else if (/Харків.*Клочківська/.test(t)) p.style.display = 'none';
+    });
+    var deco = /doctordeco/.test(location.hostname);
+    var host = document.querySelector(deco ? 'footer' : 'footer.footer');
+    if (host && !host.querySelector('.npw-dz')) {
+      var ul = host.querySelector(deco ? '.footer-menu-content' : 'ul');
+      if (ul && ul.firstElementChild) {
+        var li = el(ul.firstElementChild.tagName.toLowerCase(), ul.firstElementChild.className);
+        var a = el('a', (ul.querySelector('a') || {}).className || '', 'Дизайнерам і архітекторам');
+        a.href = '#designer'; a.classList.add('npw-dz');
+        li.appendChild(a); ul.appendChild(li);
+      }
+    }
+  }
+
+  /* ---------- DoctorDeco, сторінка товару: «Чому Doctor Deco» + безкоштовний підбір ---------- */
+  function initDecoWhy() {
+    if (!/doctordeco/.test(location.hostname) || document.querySelector('.npw-dwhy')) return;
+    var btns = [].filter.call(document.querySelectorAll('.good-page-btn-wrap'), function (w) { return !w.closest('.mobile-price-fixed'); })[0];
+    if (!btns || !document.querySelector('h1.good-page-title')) return;
+    if (!document.getElementById('npw-dwhy-css')) {
+      var st = el('style'); st.id = 'npw-dwhy-css';
+      st.textContent = '.npw-dwhy{margin:18px 0 8px;padding:16px 18px;border:1px solid #e3dccd;border-radius:12px;background:#faf7f1;color:#333;font-size:15px;line-height:1.4;clear:both}' +
+        '.npw-dwhy-h{color:#9C8C5C;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}' +
+        '.npw-dwhy ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}.npw-dwhy li{display:flex;gap:10px;align-items:flex-start;margin:0}' +
+        '.npw-dwhy li i{flex:0 0 22px;height:22px;border-radius:50%;background:#C5B584;color:#111;font-style:normal;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:-1px}' +
+        '.npw-dwhy b{color:#1d1d1b;font-weight:600}.npw-dwhy small{display:block;color:#777;font-size:13px;margin-top:2px}' +
+        '.npw-dwhy-go{margin-top:14px;width:100%;padding:12px;border:1px solid #1d1d1b;border-radius:8px;background:#1d1d1b;color:#fff;font:inherit;font-weight:600;cursor:pointer}' +
+        '@media (hover:hover){.npw-dwhy-go:hover{background:#C5B584;border-color:#C5B584;color:#111}}';
+      document.head.appendChild(st);
+    }
+    var brand = '';
+    document.querySelectorAll('.goods-characteristics-item').forEach(function (r) {
+      var t = r.querySelector('.goods-characteristics-title'), v = r.querySelector('.goods-characteristics-name');
+      if (!brand && t && v && /Бренд/.test(t.textContent)) brand = v.textContent.trim();
+    });
+    var light = /Світло/.test((document.querySelector('.breadcrumbs, .breadcrumb, [class*="bread"]') || {}).textContent || '');
+    var li = [];
+    li.push('<li><i>✓</i><span><b>Офіційний дилер' + (brand && brand.length < 40 ? ' ' + brand : '') + '</b><small>Оригінал із гарантією виробника</small></span></li>');
+    li.push('<li><i>★</i><span><b>Підберемо за вас — безкоштовно</b><small>З наявності (понад 10 000 товарів) та під замовлення</small></span></li>');
+    if (light) li.push('<li><i>☀</i><span><b>Безкоштовний розрахунок освітлення</b><small>За планом або фото кімнати</small></span></li>');
+    li.push('<li><i>⌂</i><span><b>Безкоштовний виїзд на об\'єкт</b><small>Київ і Харків, інші міста — за домовленістю. Монтаж і збирання під ключ</small></span></li>');
+    li.push('<li><i>✓</i><span><b>Безкоштовна доставка до дверей</b><small>По всій Україні</small></span></li>');
+    if (monoOn()) li.push('<li><i>₴</i><span><b>До 6 платежів без переплат</b><small>Покупка частинами monobank</small></span></li>');
+    var box = el('div', 'npw-dwhy');
+    box.innerHTML = '<div class="npw-dwhy-h">Чому Doctor Deco</div><ul>' + li.join('') + '</ul>' +
+      '<button type="button" class="npw-dwhy-go" data-npw-lead="pidbir">Отримати безкоштовний підбір</button>';
+    btns.after(box);   // не в нижній закріпленій панелі телефона (.mobile-price-fixed)
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initReferral(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initReferral(); initSonMonthly(); initLeads(); initFooterLegal(); initDecoWhy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
