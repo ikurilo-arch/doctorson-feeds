@@ -814,7 +814,7 @@
         sum: txt(g.querySelector('.modal__goods-prices')) };
     });
     return { site: 'son', name: val(form, 'input[name="name"]'), phone: val(form, 'input[name="phone"]'), email: val(form, 'input[name="email"]'),
-      details: val(form, 'input[name="content"]'), items: items, total: txt(document.querySelector('.order__all-value')) };
+      details: [val(form, 'input[name="content"]'), refLines()].filter(Boolean).join('\n'), items: items, total: txt(document.querySelector('.order__all-value')) };
   }
   function collectDeco() {
     var form = document.getElementById('order_form');
@@ -827,7 +827,7 @@
     var pm = radioText(form, 'payment'); if (pm) lines.push('Оплата: ' + pm);
     var c = val(form, '#order_comment'); if (c) lines.push('Коментар: ' + c);
     return { site: 'deco', name: [val(form, 'input[name="firstname"]'), val(form, 'input[name="lastname"]')].filter(Boolean).join(' '),
-      phone: val(form, 'input[name="phone"]'), email: val(form, 'input[name="email"]'), details: lines.join('\n'), items: items,
+      phone: val(form, 'input[name="phone"]'), email: val(form, 'input[name="email"]'), details: lines.concat(refLines()).join('\n'), items: items,
       total: txt(document.querySelector('.cart-edit-all-sum-price')) };
   }
   function initOrderNotify() {
@@ -880,6 +880,69 @@
     document.addEventListener('input', function () { clearTimeout(idle); idle = setTimeout(maybeAbandoned, 10 * 60 * 1000); }, true);
   }
 
+
+
+  /* ---------- «Порадь другу»: кешбек 5% тому, хто порадив (обидва сайти) ---------- */
+  // ?ref=КОД у посиланні запам'ятовуємо на 60 днів; код того, хто порадив, і власний код покупця
+  // додаються до повідомлення про замовлення в Telegram. Кешбек нараховує менеджер вручну.
+  var REF_BY = 'npw_ref_by', REF_MY = 'npw_ref_my';
+  function refMy() {
+    var c = null;
+    try { c = localStorage.getItem(REF_MY); } catch (e) {}
+    if (!c || !/^[A-Z0-9]{6}$/.test(c)) {
+      var A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; c = '';
+      for (var i = 0; i < 6; i++) c += A.charAt(Math.floor(Math.random() * A.length));
+      try { localStorage.setItem(REF_MY, c); } catch (e) {}
+    }
+    return c;
+  }
+  function refBy() {
+    try {
+      var r = JSON.parse(localStorage.getItem(REF_BY) || 'null');
+      if (r && r.c && Date.now() - r.at < 60 * 864e5 && r.c !== localStorage.getItem(REF_MY)) return r.c;
+    } catch (e) {}
+    return '';
+  }
+  function refLines() {
+    var by = refBy(), l = [];
+    if (by) l.push('🤝 Порадив клієнт з кодом ' + by + ' — нарахувати йому кешбек 5%');
+    l.push('Код клієнта для «Порадь другу»: ' + refMy());
+    return l.join('\n');
+  }
+  function initReferral() {
+    var m = location.search.match(/[?&]ref=([A-Za-z0-9]{6})\b/);
+    if (m) {
+      var c = m[1].toUpperCase(), mine = null;
+      try { mine = localStorage.getItem(REF_MY); } catch (e) {}
+      if (c !== mine) try { localStorage.setItem(REF_BY, JSON.stringify({ c: c, at: Date.now() })); } catch (e) {}
+    }
+    if (!/order_confirmed|success-purchase/.test(location.pathname) || document.querySelector('.npw-ref')) return;
+    var son = /doctorson/.test(location.hostname);
+    var link = location.origin + '/uk?ref=' + refMy();
+    var st = el('style');
+    st.textContent = '.npw-ref{max-width:620px;margin:28px auto;padding:22px 24px;border-radius:14px;text-align:left;font-size:16px;line-height:1.45;' +
+      (son ? 'background:#151515;border:1px solid #C5B584;color:#eee' : 'background:#f6f2ea;border:1px solid #d8c9a3;color:#222') + '}' +
+      '.npw-ref h3{margin:0 0 8px;font-size:20px;color:' + (son ? '#C5B584' : '#1d1d1b') + '}' +
+      '.npw-ref p{margin:0 0 14px}.npw-ref-row{display:flex;gap:8px;flex-wrap:wrap}' +
+      '.npw-ref input{flex:1 1 240px;min-width:0;padding:11px 12px;border-radius:8px;border:1px solid #C5B584;font:inherit;font-size:15px;' + (son ? 'background:#0b0b0b;color:#fff' : 'background:#fff;color:#222') + '}' +
+      '.npw-ref button{padding:11px 18px;border:0;border-radius:8px;background:#C5B584;color:#111;font:inherit;font-weight:700;cursor:pointer}' +
+      '.npw-ref small{display:block;margin-top:10px;opacity:.75;font-size:13px}';
+    document.head.appendChild(st);
+    var box = el('div', 'npw-ref');
+    box.innerHTML = '<h3>Порадьте нас другу — отримайте кешбек 5%</h3>' +
+      '<p>Надішліть другу своє посилання. Коли він оформить замовлення, ви отримаєте <b>кешбек 5% від суми його покупки</b> на ваше наступне замовлення.</p>' +
+      '<div class="npw-ref-row"><input readonly value="' + link + '"><button type="button">' + (navigator.share ? 'Поділитися' : 'Скопіювати') + '</button></div>' +
+      '<small>Ваш код: ' + refMy() + '. Назвіть його менеджеру під час наступного замовлення.</small>';
+    var inp = box.querySelector('input'), btn = box.querySelector('button');
+    btn.addEventListener('click', function () {
+      if (navigator.share) { navigator.share({ title: son ? 'Doctor Son' : 'Doctor Deco', text: son ? 'Тут я купив матрац, раджу:' : 'Раджу цей магазин:', url: link }).catch(function () {}); return; }
+      inp.select();
+      (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).catch(function () { document.execCommand('copy'); });
+      btn.textContent = 'Скопійовано ✓';
+    });
+    var anchor = document.querySelector('.result, .success-content, .main-wrap .container');
+    if (anchor) anchor.after(box); else { var f = document.querySelector('footer'); if (f) f.before(box); else document.body.appendChild(box); }
+  }
 
   /* ---------- doctorson: кнопка «Поділитися / скопіювати посилання» на сторінці товару ---------- */
   // Потрібна тим, у кого сайт відкрито як застосунок (без адресного рядка).
@@ -1593,7 +1656,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initReferral(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
