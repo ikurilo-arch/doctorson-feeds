@@ -186,6 +186,10 @@ def table_kind(name, low):
 SHAPE_UA = {"oval": "Овальна", "round": "Кругла", "square": "Квадратна", "rect": "Прямокутна"}
 
 
+# окремі товари, які не продаємо на Rozetka (Ігор 23.12.2026: подушка Karibian TRAVEL MINI MEMORY — «аномальна ціна»)
+BLOCK_IDS = {"2851"}
+
+
 def build(src, dst):
     tree = ET.parse(src)
     root = tree.getroot()
@@ -202,7 +206,7 @@ def build(src, dst):
     # бренди, яких немає в продажу (рішення Ігоря 22.12.2026: MOYHA не продаємо)
     for parent in root.iter("offers"):
         for o in list(parent):
-            if norm_vendor(o.findtext("vendor")).lower() in BLOCK_VENDORS:
+            if o.get("id") in BLOCK_IDS or norm_vendor(o.findtext("vendor")).lower() in BLOCK_VENDORS:
                 parent.remove(o)
                 stats["blocked_vendor"] += 1
     offers = list(root.iter("offer"))
