@@ -1108,7 +1108,7 @@
       var st = document.createElement('style'); st.id = 'npw-recs-css';
       st.textContent = '.npw-recs{margin:18px 0 6px;padding:14px;border:1px solid #3a3528;border-radius:12px;background:#111}' +
         '.npw-recs h3{margin:0 0 10px;font-size:17px;font-weight:600;color:#C5B584}' +
-        '.npw-recs-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}' +
+        '.npw-recs-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:440px}' +
         '.npw-rec{display:flex;flex-direction:column;gap:5px;padding:7px;border-radius:10px;background:#1b1b1b;' +
         'border:1px solid #2c2c2c;text-decoration:none;color:#eee}' +
         '.npw-rec img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px}' +
@@ -1148,7 +1148,7 @@
               prot = (d.tiers[ti - k] && d.tiers[ti - k].prot[sz]) || (d.tiers[ti + k] && d.tiers[ti + k].prot[sz]);
             }
           }
-          var html = (prot ? card(prot, 'Наматрацник') : '') + t.pil.map(function (i) { return card(i, 'Подушка'); }).join('');
+          var html = (prot ? card(prot, 'Наматрацник') : '') + t.pil.slice(0, prot ? 1 : 2).map(function (i) { return card(i, 'Подушка'); }).join('');
           box.innerHTML = html ? '<h3>З цим матрацом радимо</h3><div class="npw-recs-list">' + html + '</div>' : '';
           box.style.display = html ? '' : 'none';
         }

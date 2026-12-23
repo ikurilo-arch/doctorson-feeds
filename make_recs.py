@@ -12,12 +12,18 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+# наматрацники в порядку заміни: якщо потрібного розміру немає в наявності — беремо наступний схожий (Ігор 23.12.2026)
+UFT = r"FDM Protector 3D Premium Ultra Soft"
+DESERT = r"FDM Protector Desert Touch"
+LORD = r"Наматрацник Lordflex"
+KARIB = r"^Захисні наматрацники"   # Karibian Descanso
+
 TIERS = [
-    {"max": 20000, "prot": r"FDM Protector 3D Premium Ultra Soft", "pmin": 0, "pmax": 2000,
+    {"max": 20000, "prot": [UFT, DESERT], "pmin": 0, "pmax": 2000,
      "pick": ["2724", "2863"]},                       # FDM Orthomed, FDM Air Comfort
-    {"max": 40000, "prot": r"FDM Protector Desert Touch", "pmin": 0, "pmax": 6000,
+    {"max": 40000, "prot": [DESERT, KARIB, UFT], "pmin": 0, "pmax": 6000,
      "pick": ["1411", "2348"]},                       # Karibian Gel-fresh, Lordflex Memory Eco
-    {"max": 10 ** 9, "prot": r"Наматрацник Lordflex", "pmin": 5000, "pmax": 10 ** 9,
+    {"max": 10 ** 9, "prot": [LORD, KARIB, DESERT, UFT], "pmin": 5000, "pmax": 10 ** 9,
      "pick": ["383", "382"]},                         # Lordflex Memory, Lattice più
 ]
 
@@ -43,10 +49,10 @@ def main(src, dst):
     out = []
     for t in TIERS:
         prot = {}
-        for i, x in items.items():
-            if re.search(t["prot"], x["n"], re.I) and x["a"]:
+        for pat in t["prot"]:
+            for i, x in items.items():
                 s = size_of(x["n"])
-                if s:
+                if s and s not in prot and x["a"] and re.search(pat, x["n"], re.I):
                     prot[s] = i
         pil = [i for i in t["pick"] if i in items and items[i]["a"] and t["pmin"] <= items[i]["p"] <= t["pmax"]]
         if len(pil) < 2:  # обрані подушки закінчились — беремо інші з наявних у діапазоні
