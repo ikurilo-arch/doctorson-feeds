@@ -1080,11 +1080,13 @@
         var old = h.querySelector('.npw-left'); if (old) old.remove();
         var n = map[getId()];
         if (!n) return;
+        var few = typeof n === 'number' && n <= 3;
         var sp = document.createElement('span');
         sp.className = 'npw-left';
-        sp.textContent = 'Залишилось лише ' + n + ' шт.';
+        sp.textContent = few ? 'Залишилось лише ' + n + ' шт.' : 'на складі ' + n + ' шт.';
         sp.style.cssText = 'display:inline-block;margin-left:10px;padding:2px 10px;border-radius:12px;font-size:14px;' +
-          'font-weight:600;line-height:1.5;color:#fff;background:#C0392B;white-space:nowrap';
+          'font-weight:600;line-height:1.5;white-space:nowrap;' +
+          (few ? 'color:#fff;background:#C0392B' : 'color:#2E9E5B;background:transparent;border:1px solid #2E9E5B');
         h.appendChild(sp);
       }
       draw();

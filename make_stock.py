@@ -1,7 +1,7 @@
 """Невеликі залишки для показу «Залишилось лише N шт.» на сторінках товарів (np-widget.js).
 
 Беремо stock_quantity з фідів самих сайтів (вони оновлюються після імпорту залишків),
-лишаємо тільки товари з 1–3 шт (у Celesti завжди 5 — їх не показуємо). Результат: docs/np/stock.json = {"s": {id: N}, "d": {id: N}, "t": час}.
+усі товари з залишком > 0 (Karibian/Celesti з 5 шт. = «5+»). Результат: docs/np/stock.json = {"s": {id: N}, "d": {id: N}, "t": час}.
 Запуск: python3 make_stock.py son_rozetka.xml deco_rozetka.xml docs/np/stock.json
 """
 import json
@@ -10,7 +10,8 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-MAX_SHOW = 3
+MAX_SHOW = 3  # 1–3 шт. — червона плашка «Залишилось лише N шт.», більше — зелена «на складі N шт.»
+CAPPED = ("karibian", "celesti", "сelesti")
 
 
 def small(path):
@@ -24,8 +25,11 @@ def small(path):
             q = int(float(o.findtext("stock_quantity") or 0))
         except ValueError:
             q = 0
-        if 0 < q <= MAX_SHOW and o.get("available") != "false":
-            out[o.get("id")] = q
+        if q > 0 and o.get("available") != "false":
+            vendor = (o.findtext("vendor") or "").lower()
+            # Karibian обрізає залишок до 5, у Celesti завжди 5 — пишемо «5+»
+            capped = q >= 5 and any(v in vendor for v in CAPPED)
+            out[o.get("id")] = "5+" if capped else q
         o.clear()
     return out
 
