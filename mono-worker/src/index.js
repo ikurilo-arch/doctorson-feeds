@@ -276,10 +276,13 @@ async function tryon(req, env, origin) {
   const name = clean(b.name, 120);
   const place = TRYON_PLACE[b.kind] || TRYON_PLACE.furniture;
   const prompt =
-    'The first image is a photo of a customer\'s room. The second image is a product photo of "' + name + '", ' + place + '. ' +
-    'Edit the room photo by adding exactly this product into it, photorealistically. Keep the product\'s exact design, shape, ' +
-    'colours, materials and proportions; scale it realistically for the room. Match the room\'s perspective, lighting and shadows. ' +
-    'Do not change anything else in the room, do not add any other objects, text or watermarks. Return only the edited photo.';
+    'Image 1 is a photo of a customer\'s room. Image 2 is a catalogue photo of the product "' + name + '", ' + place + '. ' +
+    'Image 2 may show the product in a showroom or interior, together with walls, a ceiling, coloured lighting, other furniture ' +
+    'or several copies of the product: take ONLY the product itself from image 2 and ignore everything else in it. ' +
+    'Add a single unit of the product (unless it is clearly sold as a set) into the room photo, photorealistically. ' +
+    'Keep the product\'s exact design, shape, colours, materials and proportions; scale it realistically for the room. ' +
+    'Match the room\'s perspective, lighting and shadows. Do not change anything else in the room: keep its walls, ceiling, ' +
+    'colours and furniture exactly as they are, and do not add any other objects, text or watermarks. Return only the edited photo.';
   const g = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + (env.TRYON_MODEL || TRYON_MODEL) + ':generateContent', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },

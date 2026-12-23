@@ -914,6 +914,37 @@
     var og = document.querySelector('meta[property="og:image"]');
     if (!og || !og.content) return;
     var productImg = og.content.replace('/storage/market/small/', '/storage/market/big/');
+    // з галереї беремо фото товару на найсвітлішому однорідному фоні (без інтер'єру) — так ШІ переносить лише товар
+    (function pickWhite() {
+      var base = og.content.split('/').pop().replace(/-cover\.\w+$/, '');
+      var seen = {}, cands = [];
+      document.querySelectorAll('img[src*="/storage/market/"], source[srcset*="/storage/market/"]').forEach(function (n) {
+        var u = n.getAttribute('src') || (n.getAttribute('srcset') || '').split(' ')[0];
+        var m = /\/storage\/market\/\w+\/([^/?]+)\.(?:png|jpe?g|webp)/.exec(u || '');
+        if (!m || m[1].indexOf(base) !== 0 || !/-(cover|\d+)$/.test(m[1]) || seen[m[1]]) return;
+        seen[m[1]] = 1; cands.push(m[1]);
+      });
+      var best = -1;
+      cands.slice(0, 8).forEach(function (stem) {
+        var im = new Image();
+        im.onload = function () {
+          try {
+            var c = document.createElement('canvas'), W = 48, H = 48; c.width = W; c.height = H;
+            var x = c.getContext('2d'); x.drawImage(im, 0, 0, W, H);
+            var d = x.getImageData(0, 0, W, H).data, n = 0, white = 0;
+            for (var yy = 0; yy < H; yy++) for (var xx = 0; xx < W; xx++) {
+              if (xx > 2 && xx < W - 3 && yy > 2 && yy < H - 3) continue;
+              var i = (yy * W + xx) * 4; n++;
+              if (d[i + 3] < 30 || (d[i] > 225 && d[i + 1] > 225 && d[i + 2] > 225)) white++;
+            }
+            var score = white / n;
+            if (score > 0.85 && score > best) { best = score; productImg = im.src.replace(/\/storage\/market\/\w+\//, '/storage/market/big/'); }
+          } catch (e) {}
+        };
+        im.src = '/storage/market/thumb/' + stem + '.png';
+        im.onerror = function () { if (!/\.jpg$/.test(im.src)) im.src = '/storage/market/thumb/' + stem + '.jpg'; };
+      });
+    })();
     var name = h1.textContent.trim();
 
     var st = el('style');
