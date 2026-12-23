@@ -7,6 +7,9 @@
  * POST /callback (викликає mono)                                         -> перевірка підпису, 200
  * GET  /health                                                           -> перевірка, що Worker налаштований
  * POST /tryon   {image, product_image, name, kind}                       -> «Приміряти у себе» (Gemini, ключ GEMINI_API_KEY)
+ * GET  /popular?site=son&days=30                                        -> що купують (для блоку «Популярні товари»)
+ *   Продажі пишуться в KV (прив'язка KV або TRYON_KV): замовлення з сайтів + повідомлення боту «продано …».
+ *   Зберігаються лише назви товарів і кількість — без імен і телефонів покупців.
  */
 const ORIGINS = [
   'https://doctorson.com.ua', 'https://www.doctorson.com.ua',
@@ -171,6 +174,30 @@ async function telegram(req, env) {
   let u = {};
   try { u = await req.json(); } catch (e) {}
   if (u.message && u.message.chat) {
+    const cid = String(u.message.chat.id), text = String(u.message.text || '');
+    if (chats(env).includes(cid)) {
+      const sale = parseSaleText(text);
+      if (sale) {
+        const ok = await recordSales(env, sale.site, sale.items, 'tg');
+        await tgApi(env, 'sendMessage', { chat_id: cid, text: ok
+          ? '✅ Записав у продажі (' + (sale.site === 'deco' ? 'DoctorDeco' : 'Doctor Son') + '): ' + sale.items[0].name + ' × ' + sale.items[0].count
+          : '⚠️ Не записав: у Cloudflare не підключене сховище KV.' });
+        return new Response('ok');
+      }
+      const tm = /^\/?(топ|top)\s*(деко|deco)?/i.exec(text.trim());
+      if (tm) {
+        const site = tm[2] ? 'deco' : 'son';
+        const top = await topSales(env, site, 30);
+        const body = top === null ? '⚠️ Сховище KV не підключене.' : !top.length ? 'За 30 днів продажів ще немає.'
+          : top.slice(0, 15).map((x, i) => (i + 1) + '. ' + x.n + ' — ' + x.c).join('\n');
+        await tgApi(env, 'sendMessage', { chat_id: cid, text: '🔥 Топ продажів за 30 днів (' + (site === 'deco' ? 'DoctorDeco' : 'Doctor Son') + '):\n' + body });
+        return new Response('ok');
+      }
+      if (!/^\/start/.test(text)) {
+        await tgApi(env, 'sendMessage', { chat_id: cid, text: 'Щоб записати продаж з маркетплейсу, напишіть:\nпродано Absoli 160\nпродано деко Торшер CAPIZZO x2\n\nТоп продажів: топ  (або: топ деко)' });
+        return new Response('ok');
+      }
+    }
     await tgApi(env, 'sendMessage', { chat_id: u.message.chat.id,
       text: 'Ваш chat id: ' + u.message.chat.id + '\nВнесіть його в Cloudflare як TG_CHAT_ID, щоб отримувати сповіщення про «Покупку частинами».' });
     return new Response('ok');
@@ -200,6 +227,62 @@ async function tgSetup(req, env) {
 }
 
 
+/* ---------- Продажі для «Популярних товарів» ---------- */
+function salesKV(env) { return env.KV || env.TRYON_KV || null; }
+const SALES_KEEP_DAYS = 90;
+
+async function recordSales(env, site, items, src) {
+  const kv = salesKV(env);
+  if (!kv || !items.length) return false;
+  const key = 'sales:' + site;
+  let list = [];
+  try { list = JSON.parse(await kv.get(key) || '[]'); } catch (e) { list = []; }
+  const now = Date.now(), from = now - SALES_KEEP_DAYS * 86400000;
+  list = list.filter((x) => x[0] >= from);
+  items.forEach((i) => list.push([now, clean(i.name, 150), Math.max(1, Math.min(50, parseInt(i.count, 10) || 1)), src]));
+  await kv.put(key, JSON.stringify(list.slice(-3000)));
+  return true;
+}
+
+async function topSales(env, site, days) {
+  const kv = salesKV(env);
+  if (!kv) return null;
+  let list = [];
+  try { list = JSON.parse(await kv.get('sales:' + site) || '[]'); } catch (e) { list = []; }
+  const from = Date.now() - days * 86400000, agg = {};
+  list.filter((x) => x[0] >= from).forEach((x) => {
+    const k = x[1].toLowerCase();
+    if (!agg[k]) agg[k] = { n: x[1], c: 0, last: 0 };
+    agg[k].c += x[2]; agg[k].last = Math.max(agg[k].last, x[0]);
+  });
+  return Object.values(agg).sort((a, b) => b.c - a.c || b.last - a.last).slice(0, 30);
+}
+
+async function popular(url, env, origin) {
+  const site = url.searchParams.get('site') === 'deco' ? 'deco' : 'son';
+  const days = Math.max(1, Math.min(90, parseInt(url.searchParams.get('days'), 10) || 30));
+  const top = await topSales(env, site, days);
+  const r = json({ ok: top !== null, site, days, items: top || [] }, 200, origin);
+  r.headers.set('Cache-Control', 'public, max-age=300');
+  return r;
+}
+
+/* «продано Absoli 160», «продано деко Торшер CAPIZZO x2», «+ Gel-Fresh» */
+function parseSaleText(text) {
+  const m = /^\s*(?:продано|продаж|продала|продав|\+)\s*[:\-]?\s*(.+)$/is.exec(text || '');
+  if (!m) return null;
+  let t = m[1].trim(), site = 'son';
+  const d = /^(деко|deco|doctordeco)\s+/i.exec(t);
+  if (d) { site = 'deco'; t = t.slice(d[0].length); }
+  t = t.replace(/^(сон|son|doctorson)\s+/i, '');
+  let count = 1;
+  const c = /\s*(?:[x×х*]\s*(\d{1,2})|(\d{1,2})\s*шт\.?)\s*$/i.exec(t);
+  if (c) { count = parseInt(c[1] || c[2], 10) || 1; t = t.slice(0, c.index).trim(); }
+  t = t.replace(/^(через|з|із)\s+\S+\s+/i, '').trim();
+  if (t.length < 3) return null;
+  return { site, items: [{ name: t, count }] };
+}
+
 /* Кожне замовлення з сайтів -> Telegram */
 async function order(req, env, origin) {
   let b;
@@ -216,6 +299,10 @@ async function order(req, env, origin) {
     String(b.details || '').split(/\r?\n/).slice(0, 10).map((x) => L(x, 300)).filter(Boolean).join('\n'),
   ].filter(Boolean);
   await tg(env, lines.join('\n'));
+  if (!b.abandoned) {
+    const sold = (Array.isArray(b.items) ? b.items : []).slice(0, 30).map((i) => ({ name: i.name, count: i.count })).filter((i) => clean(i.name, 150));
+    try { await recordSales(env, /doctordeco/.test(site) ? 'deco' : 'son', sold, 'site'); } catch (e) { console.log('sales', e); }
+  }
   return json({ ok: true }, 200, origin);
 }
 
@@ -312,8 +399,9 @@ export default {
     const origin = req.headers.get('Origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
     if (url.pathname === '/health') {
-      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV }, 200, origin);
+      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
     }
+    if (url.pathname === '/popular' && req.method === 'GET') return popular(url, env, origin);
     if (url.pathname === '/callback' && req.method === 'POST') return callback(req, env);
     if (url.pathname === '/tg' && req.method === 'POST') return telegram(req, env);
     if (url.pathname === '/tg-setup') return tgSetup(req, env);

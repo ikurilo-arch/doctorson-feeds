@@ -1165,7 +1165,7 @@
     function fix() {
       document.querySelectorAll('.swiper, .swiper-container').forEach(function (el) {
         var sw = el.swiper;
-        if (!sw || el.__npwNoDup || !sw.params || !sw.params.loop) return;
+        if (!sw || el.__npwNoDup || sw.destroyed || !sw.params || !sw.params.loop) return;
         var real = el.querySelectorAll(':scope > .swiper-wrapper > .swiper-slide:not(.swiper-slide-duplicate)').length;
         var spv = sw.params.slidesPerView;
         if (typeof spv !== 'number' || real > Math.floor(spv)) return;
@@ -1180,12 +1180,73 @@
         }
       });
     }
-    setTimeout(fix, 1200); setTimeout(fix, 3500); window.addEventListener('load', function () { setTimeout(fix, 300); });
+    window.__npwNoDupFix = fix;
+    function later() { if (!window.__npwPopPending) fix(); }
+    setTimeout(later, 1200); setTimeout(later, 3500); window.addEventListener('load', function () { setTimeout(later, 300); });
+  }
+
+  /* ---------- doctorson: «Популярні товари» = що справді купують за 30 днів (docs/np/popular.json, make_popular.py) ---------- */
+  function initSonPopular() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var el = document.querySelector('.js_popular');
+    if (!el) return;
+    window.__npwPopPending = true;
+    function done() { window.__npwPopPending = false; if (window.__npwNoDupFix) window.__npwNoDupFix(); }
+    function model(u) { return String(u || '').split('?')[0].replace(/\/$/, '').split('/').pop().replace(/-\d{2,3}-(x|h|х)-\d{2,3}.*$/, ''); }
+    function times(c) { var m = c % 10, h = c % 100; return c + (m >= 2 && m <= 4 && (h < 12 || h > 14) ? ' рази' : ' разів'); }
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/popular.json?h=' + Math.floor(Date.now() / 3600000))
+      .then(function (r) { return r.json(); }).then(function (d) {
+        var list = (d && d.son) || [];
+        if (!list.length) return done();
+        var tries = 0;
+        (function wait() {
+          var sw = el.swiper;
+          if (!sw && ++tries < 40) return setTimeout(wait, 150);
+          var wrap = el.querySelector(':scope > .swiper-wrapper');
+          var orig = wrap ? [].slice.call(wrap.querySelectorAll(':scope > .swiper-slide:not(.swiper-slide-duplicate)')) : [];
+          if (!orig.length) return done();
+          var tmpl = orig[0];
+          var mine = list.map(function (x) { return model(x.u); });
+          var cards = list.map(function (x) {
+            var c = tmpl.cloneNode(true);
+            c.classList.remove('swiper-slide-active', 'swiper-slide-next', 'swiper-slide-prev');
+            c.removeAttribute('style'); c.removeAttribute('data-swiper-slide-index');
+            c.querySelectorAll('a[href]').forEach(function (a) { a.href = x.u; });
+            c.querySelectorAll('picture source').forEach(function (so) { so.remove(); });
+            var im = c.querySelector('img'); if (im) { im.src = x.i; im.alt = im.title = x.n; im.removeAttribute('srcset'); }
+            var t = c.querySelector('.good__title'); if (t) t.textContent = x.n;
+            var tg = c.querySelector('.good__tags');
+            if (tg) tg.innerHTML = '<span class="good__tags-item good__tags-item_top">ХІТ ПРОДАЖІВ</span>';
+            var rt = c.querySelector('.good__rating'); if (rt) rt.style.visibility = 'hidden';
+            var ds = c.querySelector('.good__desk');
+            if (ds) ds.textContent = x.c >= 2 ? 'Купили ' + times(x.c) + ' за останній місяць.' : 'Цю модель зараз купують у Doctor Son.';
+            var pr = c.querySelector('.good__price'); if (pr) pr.innerHTML = '<span class="small"></span> ' + fmtUAH(x.p) + ' грн';
+            var gi = c.querySelector('input[name="good_id"]'); if (gi) gi.value = x.id;
+            return c;
+          });
+          var rest = orig.filter(function (o) {
+            var a = o.querySelector('a.good__title, a[href]');
+            return !a || mine.indexOf(model(a.getAttribute('href'))) < 0;
+          });
+          var all = cards.concat(rest).slice(0, 10);
+          var live = sw && !sw.destroyed, loop = live && sw.params.loop;
+          if (loop && typeof sw.loopDestroy === 'function') sw.loopDestroy();
+          wrap.querySelectorAll(':scope > .swiper-slide').forEach(function (o) { o.remove(); });
+          all.forEach(function (c) { wrap.appendChild(c); });
+          if (live) {
+            if (loop && typeof sw.loopCreate === 'function') sw.loopCreate();
+            sw.update();
+            if (loop && typeof sw.slideToLoop === 'function') sw.slideToLoop(0, 0, false); else sw.slideTo(0, 0, false);
+          }
+          el.__npwNoDup = false;
+          done();
+        })();
+      }).catch(done);
   }
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
