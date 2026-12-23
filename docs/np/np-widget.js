@@ -1374,7 +1374,11 @@
       st.textContent = '@media (min-width:1024px){' +
         '.categories .categories__list{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px!important;margin-right:0!important}' +
         '.categories .categories__item,.categories .categories__item:nth-child(-n+4){width:auto!important;aspect-ratio:4/3!important;border-radius:12px}' +
-        '.categories .categories__item img{width:100%;height:100%}' +
+        '.categories .categories__img,.categories .categories__img picture{position:absolute;inset:0;width:100%;height:100%;display:block}' +
+        '.categories .categories__item img{width:100%!important;height:100%!important;object-fit:cover;object-position:center 65%;transform:scale(1.1);transform-origin:center 75%}' +
+        '.categories .categories__item:hover img{transform:scale(1.16)}' +
+        '.categories a[href*="aksessuary"] img{object-position:center bottom;transform:scale(1.3);transform-origin:center bottom}' +
+        '.categories a[href*="aksessuary"]:hover img{transform:scale(1.36)}' +
         '.categories .categories__item:before{background:linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.85) 100%)!important;opacity:1!important}' +
         '.categories .categories__title{left:20px;right:20px;bottom:18px;font-size:17px;letter-spacing:.02em}' +
         '.categories .categories__item:hover .categories__title{color:#C5B584}' +
