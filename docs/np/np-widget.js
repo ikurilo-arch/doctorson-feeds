@@ -1008,9 +1008,28 @@
     });
   }
 
+  /* ---------- doctorson: чат Tawk вантажиться після першої дії покупця (швидкість сторінки) ---------- */
+  // Працює, коли стандартний код Tawk прибрано зі слоту «Інтеграція». Поки він там є — нічого не робимо.
+  function initLazyTawk() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.Tawk_API || window.__npwTawk) return;
+    window.__npwTawk = true;
+    var done = false, ev = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'];
+    function load() {
+      if (done) return; done = true;
+      ev.forEach(function (e) { window.removeEventListener(e, load, true); });
+      window.Tawk_API = window.Tawk_API || {}; window.Tawk_LoadStart = new Date();
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://embed.tawk.to/62d44c82b0d10b6f3e7cc75f/1g86klo5f';
+      s.charset = 'UTF-8'; s.setAttribute('crossorigin', '*');
+      document.head.appendChild(s);
+    }
+    ev.forEach(function (e) { window.addEventListener(e, load, { capture: true, passive: true, once: true }); });
+    setTimeout(load, 12000);
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
