@@ -6,6 +6,7 @@
  * POST /state   {order_id}                                               -> стан заявки
  * POST /callback (викликає mono)                                         -> перевірка підпису, 200
  * GET  /health                                                           -> перевірка, що Worker налаштований
+ * POST /tryon   {image, product_image, name, kind}                       -> «Приміряти у себе» (Gemini, ключ GEMINI_API_KEY)
  */
 const ORIGINS = [
   'https://doctorson.com.ua', 'https://www.doctorson.com.ua',
@@ -218,19 +219,104 @@ async function order(req, env, origin) {
   return json({ ok: true }, 200, origin);
 }
 
+/* ---------- «Приміряти у себе»: товар у фото кімнати покупця (Google Gemini) ---------- */
+// Фото кімнати ніде не зберігаються: Worker лише передає їх у Gemini і повертає результат.
+const TRYON_MODEL = 'gemini-3.1-flash-image'; // Nano Banana 2; змінити можна змінною TRYON_MODEL
+const TRYON_PER_IP = 5;      // примірок на одного покупця за добу
+const TRYON_PER_DAY = 200;   // примірок на всі сайти за добу (захист рахунку)
+const TRYON_IMG_HOSTS = ['doctordeco.com.ua', 'www.doctordeco.com.ua', 'doctorson.com.ua', 'www.doctorson.com.ua'];
+const memCount = new Map();
+
+async function tryonBump(env, key, limit) {
+  const day = kyivDate().slice(0, 10);
+  const k = 'tryon:' + day + ':' + key;
+  if (env.TRYON_KV) {
+    const n = Number(await env.TRYON_KV.get(k)) || 0;
+    if (n >= limit) return false;
+    await env.TRYON_KV.put(k, String(n + 1), { expirationTtl: 172800 });
+    return true;
+  }
+  const n = memCount.get(k) || 0;
+  if (n >= limit) return false;
+  memCount.set(k, n + 1);
+  return true;
+}
+
+function b64(buf) {
+  const a = new Uint8Array(buf); let s = '';
+  for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode.apply(null, a.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+
+const TRYON_PLACE = {
+  hanging: 'a ceiling pendant lamp / chandelier: hang it from the ceiling',
+  table: 'a table lamp: stand it on a suitable table, nightstand or shelf',
+  floor: 'a floor lamp: stand it on the floor',
+  wall: 'a wall item (wall lamp, painting or mirror): mount it on a wall at a natural height',
+  furniture: 'a piece of furniture or decor: place it on the floor or surface where it naturally belongs',
+};
+
+async function tryon(req, env, origin) {
+  if (!env.GEMINI_API_KEY) return json({ ok: false, error: 'not_configured' }, 503, origin);
+  let b;
+  try { b = await req.json(); } catch (e) { return json({ ok: false, error: 'bad_json' }, 400, origin); }
+  const m = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(String(b.image || ''));
+  if (!m || m[2].length > 4500000) return json({ ok: false, error: 'bad_image' }, 400, origin);
+  let pu;
+  try { pu = new URL(String(b.product_image || '')); } catch (e) { return json({ ok: false, error: 'bad_product' }, 400, origin); }
+  if (pu.protocol !== 'https:' || !TRYON_IMG_HOSTS.includes(pu.hostname)) return json({ ok: false, error: 'bad_product' }, 400, origin);
+  const ip = req.headers.get('CF-Connecting-IP') || 'x';
+  if (!(await tryonBump(env, 'ip:' + ip, TRYON_PER_IP))) return json({ ok: false, error: 'limit' }, 429, origin);
+  if (!(await tryonBump(env, 'all', TRYON_PER_DAY))) return json({ ok: false, error: 'limit_all' }, 429, origin);
+
+  const pr = await fetch(pu.toString());
+  if (!pr.ok) return json({ ok: false, error: 'product_fetch' }, 502, origin);
+  const pType = (pr.headers.get('Content-Type') || 'image/jpeg').split(';')[0];
+  const pData = b64(await pr.arrayBuffer());
+  const name = clean(b.name, 120);
+  const place = TRYON_PLACE[b.kind] || TRYON_PLACE.furniture;
+  const prompt =
+    'The first image is a photo of a customer\'s room. The second image is a product photo of "' + name + '", ' + place + '. ' +
+    'Edit the room photo by adding exactly this product into it, photorealistically. Keep the product\'s exact design, shape, ' +
+    'colours, materials and proportions; scale it realistically for the room. Match the room\'s perspective, lighting and shadows. ' +
+    'Do not change anything else in the room, do not add any other objects, text or watermarks. Return only the edited photo.';
+  const g = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + (env.TRYON_MODEL || TRYON_MODEL) + ':generateContent', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+    body: JSON.stringify({
+      contents: [{ parts: [
+        { text: prompt },
+        { inline_data: { mime_type: m[1], data: m[2] } },
+        { inline_data: { mime_type: pType, data: pData } },
+      ] }],
+      generationConfig: { responseModalities: ['TEXT', 'IMAGE'] },
+    }),
+  });
+  const gj = await g.json().catch(() => ({}));
+  const parts = (((gj.candidates || [])[0] || {}).content || {}).parts || [];
+  const img = parts.find((x) => x.inlineData || x.inline_data);
+  if (!g.ok || !img) {
+    console.log('tryon gemini', g.status, JSON.stringify(gj).slice(0, 500));
+    return json({ ok: false, error: 'ai', status: g.status }, 200, origin);
+  }
+  const d = img.inlineData || img.inline_data;
+  return json({ ok: true, image: 'data:' + (d.mimeType || d.mime_type || 'image/png') + ';base64,' + d.data }, 200, origin);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const origin = req.headers.get('Origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
     if (url.pathname === '/health') {
-      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length }, 200, origin);
+      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV }, 200, origin);
     }
     if (url.pathname === '/callback' && req.method === 'POST') return callback(req, env);
     if (url.pathname === '/tg' && req.method === 'POST') return telegram(req, env);
     if (url.pathname === '/tg-setup') return tgSetup(req, env);
     if (req.method !== 'POST') return json({ ok: false, error: 'method' }, 405, origin);
     if (!ORIGINS.includes(origin)) return json({ ok: false, error: 'origin' }, 403, origin);
+    if (url.pathname === '/tryon') return tryon(req, env, origin);
     if (!env.MONO_STORE_ID || !env.MONO_SECRET) return json({ ok: false, error: 'not_configured' }, 503, origin);
     if (url.pathname === '/create') return create(req, env, origin);
     if (url.pathname === '/state') return state(req, env, origin);

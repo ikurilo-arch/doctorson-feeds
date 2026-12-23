@@ -163,6 +163,7 @@
       '.npw-mono-b.on{border-color:#111;background:#111;color:#fff}.npw-son .npw-mono-b.on{border-color:#1f3c88;background:#1f3c88}' +
       '.npw-mono-i{font-size:13px;color:#888;margin-top:8px}.npw-mono-s{font-size:14px;margin-top:8px;display:none}' +
       '.npw-phone-note{font-size:12px;opacity:.65;margin:-4px 0 12px;line-height:1.35}' +
+      '.good-page-title-price{flex-wrap:wrap}.good-page-title-price>.npw-mono-badge{flex:0 0 100%;order:9}' +
       '.npw-mono-badge{clear:both;float:none;width:fit-content;max-width:100%;box-sizing:border-box;margin:12px 0 14px;padding:14px 18px;' +
       'border-radius:16px;line-height:1.2;font-family:inherit;background:#f4f4f4;border:1px solid #e3e3e3;color:#111}' +
       '.npw-mb-top{display:flex;align-items:center;gap:14px}.npw-mb-paw{width:34px;height:34px;flex:0 0 34px;fill:#111}' +
@@ -653,6 +654,7 @@
       host.after(d);
     }
     document.querySelectorAll('.good-page-title-price .good-page-new-price, .good-page-title-price .good-page-price').forEach(function (h) {     /* DoctorDeco */
+      if (h.closest('.mobile-price-fixed')) return;  // нижня закріплена панель на телефоні: там блок стискає назву й ціну
       var a = h.querySelector('.action-price') || h.querySelector('.price');
       badge(h, parseSum(a && a.textContent));
     });
@@ -898,9 +900,117 @@
     h1.after(b);
   }
 
+  /* ---------- DoctorDeco: «Приміряти у себе» (пілот: світло, картини, дзеркала) ---------- */
+  function initDecoTryon() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || !MONO_API) return;
+    var h1 = document.querySelector('h1.good-page-title');
+    if (!h1 || document.querySelector('.npw-try')) return;
+    var crumbs = Array.prototype.map.call(document.querySelectorAll('.breadcrumbs .crumb-li [itemprop="name"]'), function (x) { return x.textContent.trim(); });
+    var top = crumbs[1] || '', sub = crumbs[2] || '', kind = null;
+    if (top === 'Світло') kind = /Люстр|стельов/i.test(sub) ? 'hanging' : /Настільн/i.test(sub) ? 'table' : /Торшер/i.test(sub) ? 'floor' : /Бра/i.test(sub) ? 'wall' : null;
+    else if (top === 'Картини') kind = 'wall';
+    else if (top === 'Дзеркала') kind = /Підлог/i.test(sub) ? 'floor' : /Настільн/i.test(sub) ? 'table' : 'wall';
+    if (!kind) return;
+    var og = document.querySelector('meta[property="og:image"]');
+    if (!og || !og.content) return;
+    var productImg = og.content.replace('/storage/market/small/', '/storage/market/big/');
+    var name = h1.textContent.trim();
+
+    var st = el('style');
+    st.textContent =
+      '.npw-try{display:inline-flex;align-items:center;gap:8px;margin:12px 0;padding:11px 18px;border:1px solid #111;border-radius:4px;background:#111;color:#fff;font:inherit;font-size:15px;cursor:pointer}' +
+      '@media (hover:hover){.npw-try:hover{background:#fff;color:#111}}' +
+      '.npw-tm{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:12px}' +
+      '.npw-tb{background:#fff;color:#111;max-width:560px;width:100%;max-height:94vh;overflow:auto;border-radius:8px;padding:20px;position:relative;font-size:15px;line-height:1.45}' +
+      '.npw-tb h3{margin:0 30px 8px 0;font-size:20px}.npw-tx{position:absolute;right:10px;top:6px;border:0;background:none;font-size:28px;cursor:pointer;color:#111}' +
+      '.npw-tb img{max-width:100%;display:block;margin:10px auto;border-radius:6px}.npw-tb .npw-note{color:#666;font-size:13px}' +
+      '.npw-tbtn{display:block;box-sizing:border-box;width:100%;margin-top:10px;padding:12px;border:0;border-radius:4px;background:#111;color:#fff;font:inherit;font-size:15px;cursor:pointer}' +
+      '.npw-tbtn.sec{background:#eee;color:#111}.npw-tbtn:disabled{opacity:.5}.npw-terr{color:#d33;margin-top:8px}';
+    document.head.appendChild(st);
+
+    var btn = el('button', 'npw-try', '✨ Приміряти у себе');
+    btn.type = 'button';
+    // кнопку показуємо, лише коли Worker уже налаштований для примірки
+    fetch(MONO_API + '/health').then(function (r) { return r.json(); }).then(function (h) {
+      if (!h || !h.tryon) return;
+      var buy = document.querySelector('.good-page-info > .good-page-btn-wrap');
+      if (buy) buy.before(btn); else (h1.closest('.good-page-title-price') || h1).after(btn);
+    }).catch(function () {});
+
+    function resize(file) {
+      return new Promise(function (res, rej) {
+        var fr = new FileReader();
+        fr.onload = function () {
+          var im = new Image();
+          im.onload = function () {
+            var k = Math.min(1, 1280 / Math.max(im.width, im.height));
+            var c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+            c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+            res(c.toDataURL('image/jpeg', 0.85));
+          };
+          im.onerror = rej; im.src = fr.result;
+        };
+        fr.onerror = rej; fr.readAsDataURL(file);
+      });
+    }
+
+    btn.addEventListener('click', function () {
+      var m = el('div', 'npw-tm'), b = el('div', 'npw-tb');
+      var x = el('button', 'npw-tx', '×'); x.type = 'button';
+      function close() { m.remove(); }
+      x.onclick = close; m.addEventListener('click', function (e) { if (e.target === m) close(); });
+      b.appendChild(x);
+      b.appendChild(el('h3', '', 'Приміряти «' + name + '» у себе'));
+      b.appendChild(el('div', '', 'Сфотографуйте кімнату або завантажте фото, і ми покажемо, як виглядатиме товар у вашому інтер\'єрі. Це займе 10–30 секунд.'));
+      var input = el('input'); input.type = 'file'; input.accept = 'image/*'; input.style.display = 'none';
+      var pick = el('button', 'npw-tbtn', '📷 Обрати фото кімнати'); pick.type = 'button';
+      var prev = el('img'); prev.style.display = 'none';
+      var go = el('button', 'npw-tbtn', 'Показати товар у моїй кімнаті'); go.type = 'button'; go.style.display = 'none';
+      var err = el('div', 'npw-terr');
+      var note = el('div', 'npw-note', 'Фото ніде не зберігається. Візуалізація створюється штучним інтелектом і є орієнтовною: розмір і деталі товару можуть відрізнятися.');
+      [input, pick, prev, go, err, note].forEach(function (n) { b.appendChild(n); });
+      m.appendChild(b); document.body.appendChild(m);
+      var data = null;
+      pick.onclick = function () { input.click(); };
+      input.onchange = function () {
+        var f = input.files && input.files[0]; if (!f) return;
+        err.textContent = '';
+        resize(f).then(function (d) { data = d; prev.src = d; prev.style.display = 'block'; go.style.display = 'block'; pick.textContent = '📷 Обрати інше фото'; pick.classList.add('sec'); })
+          .catch(function () { err.textContent = 'Не вдалося прочитати фото. Спробуйте інше.'; });
+      };
+      go.onclick = function () {
+        if (!data) return;
+        go.disabled = true; pick.disabled = true; err.textContent = '';
+        var steps = ['Аналізуємо кімнату…', 'Підбираємо місце для товару…', 'Узгоджуємо світло й тіні…', 'Майже готово…'], i = 0;
+        go.textContent = steps[0];
+        var t = setInterval(function () { i = Math.min(i + 1, steps.length - 1); go.textContent = steps[i]; }, 6000);
+        fetch(MONO_API + '/tryon', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ image: data, product_image: productImg, name: name, kind: kind }) })
+          .then(function (r) { return r.json(); })
+          .then(function (r) {
+            clearInterval(t); go.disabled = false; pick.disabled = false;
+            if (r.ok) {
+              prev.src = r.image; go.textContent = 'Спробувати ще раз';
+              if (!b.querySelector('.npw-dl')) {
+                var a = el('a', 'npw-tbtn sec npw-dl', 'Зберегти зображення'); a.download = 'doctordeco-primirka.png';
+                a.style.textAlign = 'center'; a.style.textDecoration = 'none'; go.after(a);
+              }
+              b.querySelector('.npw-dl').href = r.image;
+            } else {
+              go.textContent = 'Показати товар у моїй кімнаті';
+              err.textContent = r.error === 'limit' ? 'На сьогодні ліміт примірок вичерпано. Спробуйте завтра.'
+                : r.error === 'limit_all' ? 'Сервіс тимчасово перевантажений. Спробуйте пізніше.'
+                : 'Не вдалося створити візуалізацію. Спробуйте інше фото або пізніше.';
+            }
+          })
+          .catch(function () { clearInterval(t); go.disabled = false; pick.disabled = false; go.textContent = 'Показати товар у моїй кімнаті'; err.textContent = 'Немає зв\'язку. Спробуйте ще раз.'; });
+      };
+    });
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
