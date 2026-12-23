@@ -544,9 +544,11 @@
     if (!sizes || !priceBox || window.__npwSizes) return;
     window.__npwSizes = true;
     css();
-    var first = document.querySelector('input[name="good_id"]');
-    if (!first) return;
-    var currentId = first.value;
+    function mainInputs() {   // поля самого товару, без карток «Популярне» тощо
+      return [].filter.call(document.querySelectorAll('input[name="good_id"]'), function (x) { return !x.closest('.good, .npw-recs, .npw-rv'); });
+    }
+    var first = mainInputs()[0];
+    var currentId = first ? first.value : null;
     var isParent = !!priceBox.querySelector('.price_range');
     var chosen = !isParent;
     var msg = el('div', 'npw-err', 'Оберіть розмір, щоб додати товар у кошик');
@@ -560,7 +562,7 @@
       if (v) {
         var id = v.getAttribute('data-good_id');
         if (id) {
-          document.querySelectorAll('input[name="good_id"]').forEach(function (i) { if (i.value === currentId) i.value = id; });
+          mainInputs().forEach(function (i) { if (i.value === currentId) i.value = id; });
           currentId = id; chosen = true; msg.style.display = 'none';
         }
         return;
@@ -1145,7 +1147,11 @@
     var host, getId;
     if (son) {
       host = function () { return document.querySelector('.good-page__stock'); };
-      getId = function () { var i = document.querySelector('input[name="good_id"]'); return i && i.value; };
+      // лише id самого товару сторінки: input[name=good_id] у картках «Популярне»/«Рекомендуємо» (.good) не рахуємо
+      getId = function () {
+        var i = [].filter.call(document.querySelectorAll('input[name="good_id"]'), function (x) { return !x.closest('.good, .npw-recs, .npw-rv'); })[0];
+        return i && i.value;
+      };
     } else {
       host = function () { return document.querySelector('.good-page-info .good_status.status_available'); };
       getId = function () { var b = document.querySelector('.good-page-info [data-id]'); return b && b.getAttribute('data-id'); };
