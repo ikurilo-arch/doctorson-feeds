@@ -861,9 +861,46 @@
     document.addEventListener('input', function () { clearTimeout(idle); idle = setTimeout(maybeAbandoned, 10 * 60 * 1000); }, true);
   }
 
+
+  /* ---------- doctorson: кнопка «Поділитися / скопіювати посилання» на сторінці товару ---------- */
+  // Потрібна тим, у кого сайт відкрито як застосунок (без адресного рядка).
+  function initSonShare() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var h1 = document.querySelector('h1.good-page__title');
+    if (!h1 || document.querySelector('.npw-share')) return;
+    var st = el('style');
+    st.textContent = '.npw-share{display:inline-flex;align-items:center;gap:8px;margin:10px 0 4px;padding:8px 14px;' +
+      'border:1px solid #C5B584;border-radius:22px;background:transparent;color:#C5B584;font:inherit;font-size:15px;cursor:pointer}' +
+      '@media (hover:hover){.npw-share:hover{background:#C5B584;color:#111}}.npw-share svg{width:18px;height:18px;fill:currentColor}';
+    document.head.appendChild(st);
+    var b = el('button', 'npw-share');
+    b.type = 'button';
+    b.innerHTML = '<svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg><span>Поділитися</span>';
+    var label = b.querySelector('span');
+    function done(t) { label.textContent = t; setTimeout(function () { label.textContent = 'Поділитися'; }, 2500); }
+    function copy(url) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(function () { done('Посилання скопійовано'); }, function () { legacy(url); });
+      } else legacy(url);
+    }
+    function legacy(url) {
+      var t = el('textarea'); t.value = url; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); done('Посилання скопійовано'); } catch (e) { prompt('Скопіюйте посилання:', url); }
+      t.remove();
+    }
+    b.addEventListener('click', function () {
+      var url = location.href.split('#')[0];
+      if (navigator.share) {
+        navigator.share({ title: h1.textContent.trim(), url: url }).catch(function (e) { if (e && e.name !== 'AbortError') copy(url); });
+      } else copy(url);
+    });
+    h1.after(b);
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
