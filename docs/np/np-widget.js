@@ -1111,9 +1111,9 @@
         '.npw-recs-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:440px}' +
         '.npw-rec{display:flex;flex-direction:column;gap:5px;padding:7px;border-radius:10px;background:#1b1b1b;' +
         'border:1px solid #2c2c2c;text-decoration:none;color:#eee}' +
-        '.npw-rec img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px}' +
+        '.npw-rec img{display:block;width:100%;height:auto;aspect-ratio:1/1;flex:0 0 auto;object-fit:contain;background:#fff;border-radius:6px}' +
         '.npw-rec-k{font-size:11px;color:#C5B584;text-transform:uppercase;letter-spacing:.04em}' +
-        '.npw-rec-n{font-size:13px;line-height:1.3;color:#eee}' +
+        '.npw-rec-n{font-size:13px;line-height:1.3;color:#eee;min-height:2.6em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}' +
         '.npw-rec-p{font-size:15px;font-weight:700;color:#fff}' +
         '.npw-rec-b{margin-top:auto;text-align:center;padding:6px 4px;border-radius:8px;background:#C5B584;color:#111;font-size:13px;font-weight:600}' +
         '@media (hover:hover){.npw-rec:hover{border-color:#C5B584}}';
