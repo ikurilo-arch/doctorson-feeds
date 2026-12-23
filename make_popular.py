@@ -75,8 +75,12 @@ def main(src, dst, sales_file=None):
     if sales_file:
         sales = json.load(open(sales_file, encoding="utf-8"))
     else:
-        with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "doctorson-feeds"}), timeout=30) as r:
-            sales = json.load(r)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "doctorson-feeds"}), timeout=30) as r:
+                sales = json.load(r)
+        except Exception as e:  # сервер ще старої версії або недоступний — блок лишається як є
+            print("popular: немає даних продажів (" + str(e) + ") — файл не змінюю")
+            return
     if not sales.get("ok"):
         print("popular: сховище продажів ще не підключене — файл не змінюю")
         return
