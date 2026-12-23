@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-22 22:55">
+<Market date="2026-12-23 03:25">
  <offers>
   <offer>
    <id>38</id>
@@ -5129,28 +5129,6 @@
    <tags>
     <param name="Розміри товару в упаковці">200 x 180 x 23 cm</param>
    </tags>
-  </offer>
-  <offer>
-   <id>3051</id>
-   <code>3051</code>
-   <vendor_code />
-   <title>Doctorson</title>
-   <category>new</category>
-   <category_id>37</category_id>
-   <availability>Є в наявності</availability>
-   <image_link />
-   <tags />
-  </offer>
-  <offer>
-   <id>3052</id>
-   <code>3052</code>
-   <vendor_code />
-   <title>Doctorson</title>
-   <category>new</category>
-   <category_id>37</category_id>
-   <availability>Є в наявності</availability>
-   <image_link />
-   <tags />
   </offer>
  </offers>
 </Market>
