@@ -52,6 +52,8 @@ jobs:
           python3 merge_feeds.py docs/prom_uk.xml docs/deco/prom_uk.xml docs/prom_uk.xml
           # «Залишилось лише N шт.» на сторінках товарів обох сайтів
           python3 make_stock.py src/rozetka_uk.xml src/deco_rozetka.xml docs/np/stock.json || echo "stock: пропущено"
+          # «З цим матрацом радимо» на doctorson: наматрацник + подушки за ціною матраца
+          python3 make_recs.py src/prom_uk.xml docs/np/recs.json || echo "recs: пропущено"
 
       - name: Перевірка (не публікуємо зламаний фід)
         run: |
@@ -67,6 +69,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push

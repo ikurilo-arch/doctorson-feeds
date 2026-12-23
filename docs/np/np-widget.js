@@ -1094,9 +1094,74 @@
     }).catch(function () {});
   }
 
+  /* ---------- doctorson: «З цим матрацом радимо» — наматрацник + подушки за ціною матраца (docs/np/recs.json) ---------- */
+  function initSonRecs() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.__npwRecs) return;
+    var h1 = document.querySelector('.good-page__title');
+    var btns = document.querySelector('.good-page__buttons');
+    var priceBox = document.querySelector('.good-page__price');
+    if (!h1 || !btns || !priceBox) return;
+    var title = h1.textContent;
+    if (!/матрац/i.test(title) || /наматрац|топер|чохол/i.test(title)) return;
+    window.__npwRecs = true;
+    if (!document.getElementById('npw-recs-css')) {
+      var st = document.createElement('style'); st.id = 'npw-recs-css';
+      st.textContent = '.npw-recs{margin:18px 0 6px;padding:14px;border:1px solid #3a3528;border-radius:12px;background:#111}' +
+        '.npw-recs h3{margin:0 0 10px;font-size:17px;font-weight:600;color:#C5B584}' +
+        '.npw-recs-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}' +
+        '.npw-rec{display:flex;flex-direction:column;gap:5px;padding:7px;border-radius:10px;background:#1b1b1b;' +
+        'border:1px solid #2c2c2c;text-decoration:none;color:#eee}' +
+        '.npw-rec img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px}' +
+        '.npw-rec-k{font-size:11px;color:#C5B584;text-transform:uppercase;letter-spacing:.04em}' +
+        '.npw-rec-n{font-size:13px;line-height:1.3;color:#eee}' +
+        '.npw-rec-p{font-size:15px;font-weight:700;color:#fff}' +
+        '.npw-rec-b{margin-top:auto;text-align:center;padding:6px 4px;border-radius:8px;background:#C5B584;color:#111;font-size:13px;font-weight:600}' +
+        '@media (hover:hover){.npw-rec:hover{border-color:#C5B584}}';
+      document.head.appendChild(st);
+    }
+    var box = document.createElement('div'); box.className = 'npw-recs';
+    btns.after(box);
+    function curPrice() {
+      var a = priceBox.querySelector('.action');
+      return Math.round(parseSum((a || priceBox).textContent));
+    }
+    function curSize() {
+      var sel = document.querySelector('.js_good_variants_select');
+      var m = ((sel && sel.textContent) + ' ' + title).match(/(\d{2,3})\s*[xх×*]\s*(\d{2,3})/i);
+      return m ? m[1] + 'x' + m[2] : null;
+    }
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/recs.json?h=' + Math.floor(Date.now() / 3600000))
+      .then(function (r) { return r.json(); }).then(function (d) {
+        function card(id, kind) {
+          var x = d.items[id]; if (!x) return '';
+          return '<a class="npw-rec" href="' + x.u + '"><span class="npw-rec-k">' + kind + '</span>' +
+            (x.i ? '<img loading="lazy" src="' + x.i + '" alt="">' : '') +
+            '<span class="npw-rec-n">' + x.n.replace(/</g, '&lt;') + '</span>' +
+            '<span class="npw-rec-p">' + x.p.toLocaleString('uk-UA') + ' ₴</span><span class="npw-rec-b">Переглянути</span></a>';
+        }
+        function draw() {
+          var p = curPrice(); if (!p) { box.style.display = 'none'; return; }
+          var ti = 0; while (ti < d.tiers.length - 1 && p > d.tiers[ti].max) ti++;
+          var t = d.tiers[ti], sz = curSize(), prot = sz && t.prot[sz];
+          if (!prot && sz) {  /* потрібного розміру немає — найближчий рівень з цим розміром */
+            for (var k = 1; k < d.tiers.length && !prot; k++) {
+              prot = (d.tiers[ti - k] && d.tiers[ti - k].prot[sz]) || (d.tiers[ti + k] && d.tiers[ti + k].prot[sz]);
+            }
+          }
+          var html = (prot ? card(prot, 'Наматрацник') : '') + t.pil.map(function (i) { return card(i, 'Подушка'); }).join('');
+          box.innerHTML = html ? '<h3>З цим матрацом радимо</h3><div class="npw-recs-list">' + html + '</div>' : '';
+          box.style.display = html ? '' : 'none';
+        }
+        draw();
+        document.addEventListener('click', function (ev) {
+          if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(draw, 100); setTimeout(draw, 700); }
+        });
+      }).catch(function () { box.remove(); });
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initSonRecs(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
