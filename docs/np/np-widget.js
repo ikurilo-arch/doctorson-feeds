@@ -1421,9 +1421,26 @@
       }).catch(function () {});
   }
 
+  /* ---------- doctorson: підпис розміру береться з назви варіанта ("160 см см" -> "160 x 190 см") ---------- */
+  function initSonSizeLabels() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    [].forEach.call(document.querySelectorAll('.js_variaty_good_input[data-good_name]'), function (li) {
+      var m = li.getAttribute('data-good_name').match(/(\d{2,3})\s*[×xх]\s*(\d{2,3})/);
+      if (!m) return;
+      var want = m[1] + ' x ' + m[2];
+      var txt = li.textContent.replace(/\s+/g, ' ').trim();
+      if (txt.replace(/\s/g, '').indexOf(m[1] + 'x' + m[2]) === -1) li.textContent = want + ' см';
+    });
+    var cur = document.querySelector('.js_good_variants_select .global__select-title, .js_good_variants_select .global__select-value');
+    if (cur && /см\s+см/.test(cur.textContent)) {
+      var a = document.querySelector('.js_variaty_good_input.active, .js_variaty_good_input.selected');
+      if (a) cur.textContent = a.textContent;
+    }
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
