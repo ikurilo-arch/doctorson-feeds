@@ -1440,9 +1440,66 @@
     }
   }
 
+  /* ---------- обидва сайти: «Ви нещодавно переглядали» (localStorage, до 12 товарів) ---------- */
+  function initRecent() {
+    if (window.__npwRecent) return;
+    var son = /doctorson\.com\.ua$/.test(location.hostname);
+    var KEY = 'npw_recent_' + (son ? 's' : 'd');
+    var list = [];
+    try { list = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { list = []; }
+    var h1 = document.querySelector(son ? '.good-page__title' : 'h1.good-page-title');
+    var priceEl = document.querySelector(son ? '.good-page__price' : '.good-page-info .good-page-price, .good-page-info .good-page-new-price');
+    var og = document.querySelector('meta[property="og:image"]');
+    var cur = null;
+    function modelKey(n) { return n.toLowerCase().replace(/\s*\d{2,3}\s*[×xх]\s*\d{2,3}.*$/, '').replace(/\s+/g, ' ').trim(); }
+    if (h1 && priceEl) {
+      var nums = (priceEl.textContent.replace(/(\d)\s+(?=\d{3}\b)/g, '$1').match(/\d{3,}/g) || []).map(Number).filter(function (x) { return x >= 50; });
+      if (nums.length) {
+        var name = h1.textContent.replace(/\s+/g, ' ').trim();
+        var img = og && !/\/storage\/logo\//.test(og.content) ? og.content : '';
+        cur = { k: modelKey(name), n: name, u: location.origin + location.pathname, i: img,
+          p: (/від|від|от/i.test(priceEl.textContent) ? 'від ' : '') + Math.min.apply(null, nums).toLocaleString('uk-UA') + (son ? ' грн' : ' ₴') };
+        list = [cur].concat(list.filter(function (x) { return x.k !== cur.k; })).slice(0, 12);
+        try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {}
+      }
+    }
+    var home = /^\/(uk|ru)?\/?$/.test(location.pathname);
+    if (!cur && !home) return;
+    var show = list.filter(function (x) { return !cur || x.k !== cur.k; }).slice(0, 10);
+    var foot = document.querySelector('footer.footer');
+    if (!show.length || !foot) return;
+    window.__npwRecent = true;
+    if (!document.getElementById('npw-recent-css')) {
+      var st = document.createElement('style'); st.id = 'npw-recent-css';
+      var dark = son;
+      st.textContent = '.npw-rv{max-width:1240px;margin:0 auto 50px;padding:0 15px}' +
+        '.npw-rv h2{font-size:' + (dark ? '34px;text-transform:uppercase;font-weight:600;color:#fff' : '24px;font-weight:600;color:#222') + ';margin:0 0 20px}' +
+        (dark ? '.npw-rv h2 span{color:#C5B584}' : '') +
+        '.npw-rv-row{display:flex;gap:14px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}' +
+        '.npw-rv-c{flex:0 0 180px;scroll-snap-align:start;text-decoration:none;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;' +
+        (dark ? 'background:#151515;border:1px solid #2a2a2a' : 'background:#fff;border:1px solid #eee') + '}' +
+        '.npw-rv-c:hover{border-color:' + (dark ? '#C5B584' : '#222') + '}' +
+        '.npw-rv-c img{width:100%!important;height:170px!important;max-height:none!important;object-fit:contain;background:#fff;display:block}' +
+        '.npw-rv-c .npw-rv-i{width:100%;height:170px;background:#f4f4f4}' +
+        '.npw-rv-c img,.npw-rv-c .npw-rv-i{flex-shrink:0}.npw-rv-c .npw-rv-n{display:block;flex-shrink:0;box-sizing:content-box;height:2.7em;overflow:hidden;font-size:14px;line-height:1.35;font-weight:500;padding:10px 12px 0;margin:0 0 6px;color:' + (dark ? '#eee' : '#222') + '}' +
+        '.npw-rv-c .npw-rv-p{display:block;margin-top:auto;padding:0 12px 12px;font-size:16px;line-height:1.3;font-weight:600;color:' + (dark ? '#C5B584' : '#222') + '}' +
+        '@media (max-width:767px){.npw-rv h2{font-size:' + (dark ? '24px' : '20px') + '}.npw-rv-c{flex-basis:150px}.npw-rv-c img,.npw-rv-c .npw-rv-i{height:140px!important}}';
+      document.head.appendChild(st);
+    }
+    function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+    var box = document.createElement('section');
+    box.className = 'npw-rv';
+    box.innerHTML = '<h2>' + (son ? '<span>Ви</span> нещодавно переглядали' : 'Ви нещодавно переглядали') + '</h2><div class="npw-rv-row">' +
+      show.map(function (x) {
+        return '<a class="npw-rv-c" href="' + esc(x.u) + '">' + (x.i ? '<img loading="lazy" src="' + esc(x.i) + '" alt="">' : '<div class="npw-rv-i"></div>') +
+          '<div class="npw-rv-n">' + esc(x.n) + '</div><div class="npw-rv-p">' + esc(x.p) + '</div></a>';
+      }).join('') + '</div>';
+    foot.parentNode.insertBefore(box, foot);
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
