@@ -7,10 +7,15 @@
  3. Назва: Тип товару + Виробник (vendor) + Модель + Розмір + Колір, без розділових знаків;
     якщо бренду немає в назві — додаємо; якщо немає типу — беремо з категорії.
     Неунікальні назви доповнюємо артикулом.
-Запуск: python3 rozetka_clean.py in.xml out.xml
+ 4. Зауваження 23.12.2026: характеристики DoctorDeco зі сторінок сайту (deco_enrich.py → docs/deco/enrich.json),
+    лише фото на білому фоні (без інтер'єрів з іншими кольорами), не більше 15 фото;
+    матраци/ковдри doctorson без характеристик — тип, розмір, висота, жорсткість з назви та опису.
+Запуск: python3 rozetka_clean.py in.xml out.xml [docs/deco/enrich.json]
 """
 import collections
 import html
+import json
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -190,7 +195,75 @@ SHAPE_UA = {"oval": "Овальна", "round": "Кругла", "square": "Ква
 BLOCK_IDS = {"2851"}
 
 
-def build(src, dst):
+DIM_NAMES = {"ширина", "глибина", "висота", "діаметр", "довжина"}
+
+
+def enrich_params(o, chars):
+    """Характеристики зі сторінки DoctorDeco (deco_enrich.py). Світильники на сайті мають розміри
+    в мм з підписом «cm» (висота 2400 cm) — значення понад 300 вважаємо міліметрами."""
+    for name, val in chars:
+        m = re.fullmatch(r"([\d.,]+)\s*(cm|kg|см|кг)", val)
+        if m:
+            num = float(m.group(1).replace(",", "."))
+            if m.group(2) in ("cm", "см"):
+                if name.lower() in DIM_NAMES and num > 300:
+                    num /= 10
+                add_param(o, name, f"{num:g}", "см")
+            else:
+                add_param(o, name, f"{num:g}", "кг")
+        elif len(val) <= 60:
+            add_param(o, name, val[0].upper() + val[1:])
+
+
+def filter_pictures(o, scores):
+    """Rozetka: одна картка — один товар, без фото інших кольорів поруч і без інтер'єрів з кількома
+    моделями. Лишаємо фото на білому фоні; якщо таких немає — тільки головне фото. Не більше 15."""
+    pics = o.findall("picture")
+    if not pics:
+        return
+    keep = [p for p in pics if scores.get((p.text or "").rsplit("/", 1)[-1], 0) >= 0.85]
+    known = all((p.text or "").rsplit("/", 1)[-1] in scores for p in pics)
+    if not keep:
+        keep = pics[:1] if known else pics
+    for p in pics:
+        if p not in keep[:15]:
+            o.remove(p)
+
+
+def name_params(o, name, text):
+    """doctorson: матраци/ковдри без характеристик у фіді сайту — беремо з назви та опису."""
+    m = re.match(r"(Безпружинний|Пружинний) матрац", name)
+    if m:
+        add_param(o, "Тип матраца", m.group(1))
+    sz = re.search(r"(\d{2,3})\s*[×x]\s*(\d{2,3})", name)
+    if sz and re.search(r"(?i)матрац|ковдр|подушк|наматрацник|топер", name):
+        a, b = sz.groups()
+        add_param(o, "Розмір матраца" if "матрац" in name.lower() else "Розмір", f"{a} x {b}")
+        add_param(o, "Ширина", a, "см")
+        add_param(o, "Довжина", b, "см")
+    low = text.lower()
+    h = re.search(r"висот\w*\s*(?:—|-|:)?\s*(\d{1,2})\s*см", low)
+    if h and "матрац" in name.lower():
+        add_param(o, "Висота", h.group(1), "см")
+    j = re.search(r"жорсткість\s*(?:—|-|:)\s*([а-яїієґ' ]{3,25}?)(?:[,.;]|$)", low)
+    if j and "матрац" in name.lower():
+        add_param(o, "Жорсткість матраца", j.group(1).strip())
+    z = re.search(r"(\d{1,2})\s*зон", low)
+    if z and "матрац" in name.lower():
+        add_param(o, "Кількість зон", z.group(1))
+    n = re.search(r"навантаження до (\d{2,3})\s*кг", low)
+    if n:
+        add_param(o, "Максимальне навантаження на спальне місце", n.group(1), "кг")
+    for key, val in (("гусяч", "Гусячий пух"), ("качин", "Качиний пух")):
+        if key in low and "ковдр" in name.lower():
+            add_param(o, "Наповнювач", val)
+            break
+
+
+def build(src, dst, enrich_path=None):
+    enrich = {}
+    if enrich_path and os.path.exists(enrich_path):
+        enrich = json.load(open(enrich_path, encoding="utf-8"))
     tree = ET.parse(src)
     root = tree.getroot()
     cats = {c.get("id"): c for c in root.iter("category")}
@@ -245,6 +318,28 @@ def build(src, dst):
                     add_param(o, "Довжина", m.group(2), "см")
         nm = o.find("name")
         chain = cat_chain(o.findtext("categoryId"))
+        if o.get("id", "").startswith("D") and enrich:
+            enrich_params(o, enrich.get("chars", {}).get(o.get("id")[1:], []))
+            filter_pictures(o, enrich.get("pics", {}))
+        elif nm is not None and not o.get("id", "").startswith("D"):
+            name_params(o, nm.text or "", re.sub(r"<.*?>", " ", (d.text if d is not None else "") or ""))
+        if o.get("id", "").startswith("D"):
+            for p in o.findall("param"):
+                pn = p.get("name") or ""
+                if pn in ("3D модель",):
+                    o.remove(p)
+                    continue
+                mm = re.fullmatch(r"([\d.,]+)\s*mm", (p.text or "").strip())
+                if mm:  # «1600 mm» -> 160 см
+                    p.text = f"{float(mm.group(1).replace(',', '.')) / 10:g}"
+                    p.set("unit", "см")
+            if nm is not None:
+                pic = re.search(r"(?i)\b(\d{3,4})X(\d{3,4})\b", nm.text or "")
+                if pic and re.match(r"Картина", nm.text or ""):  # EGLO BILD 325X425 — мм
+                    add_param(o, "Ширина", f"{int(pic.group(1)) / 10:g}", "см")
+                    add_param(o, "Висота", f"{int(pic.group(2)) / 10:g}", "см")
+        for p in o.findall("picture")[15:]:  # Rozetka: не більше 15 фото
+            o.remove(p)
         # меблі DoctorDeco без характеристик: колір з кінця назви, матеріал оббивки з опису
         if o.get("id", "").startswith("D"):
             text = (d.text if d is not None else "") or ""
@@ -274,8 +369,8 @@ def build(src, dst):
                 stats["armchair_moved"] += 1
                 chain = cat_chain(o.findtext("categoryId"))
             last = (nm.text or "").split()[-1] if nm is not None and nm.text else ""
-            if re.fullmatch(r"[а-яїієґ'-]+", last) and len(last) > 3:
-                add_param(o, "Колір", last)
+            if re.fullmatch(r"[а-яїієґА-ЯЇІЄҐ'-]+", last) and len(last) > 3:
+                add_param(o, "Колір", last.lower())
         if nm is not None and re.search(r"(?i)захисні наматрацники", nm.text or ""):
             # модератор Rozetka: потрібні фото, де добре видно товар (фото імпортера ohra.ua, GK000062)
             for p in o.findall("picture"):
@@ -296,12 +391,14 @@ def build(src, dst):
     # унікальність назв: дублікати доповнюємо артикулом
     by = collections.defaultdict(list)
     for o in offers:
-        by[o.findtext("name")].append(o)
+        by[(o.findtext("name") or "").lower()].append(o)
     for name, group in by.items():
         if len(group) > 1:
             for o in group:
-                art = o.findtext("vendor_code") or o.findtext("vendorCode") or o.findtext("article") or o.get("id")
-                o.find("name").text = f"{name} {art}"
+                art = o.findtext("vendor_code") or o.findtext("vendorCode") or o.findtext("article") or ""
+                if not re.fullmatch(r"[A-Za-z0-9/._-]{3,}", art):  # «160 x 200» замість артикула — беремо id
+                    art = o.get("id")
+                o.find("name").text = f"{o.findtext('name')} {art}"
                 stats["dup_fixed"] += 1
     ET.indent(tree)
     body = ET.tostring(root, encoding="unicode")
@@ -311,4 +408,4 @@ def build(src, dst):
 
 
 if __name__ == "__main__":
-    print(build(sys.argv[1], sys.argv[2]))
+    print(build(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "docs/deco/enrich.json"))

@@ -42,8 +42,13 @@ jobs:
               python3 build_deco_mono.py src/deco_mono.xml src/deco_rozetka.xml src/deco_google.xml src/deco_mono.json docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json
             fi
           fi
+          # характеристики зі сторінок DoctorDeco + перевірка фото (білий фон) — доповнюємо кеш, не більше 120 сторінок за раз
+          if [ -s docs/deco/rozetka_uk.xml ]; then
+            python3 -m pip install --quiet pillow || true
+            timeout 900 python3 deco_enrich.py docs/deco/rozetka_uk.xml docs/deco/enrich.json 120 || echo "enrich: пропущено"
+          fi
           python3 merge_feeds.py docs/rozetka_uk.xml docs/deco/rozetka_uk.xml docs/rozetka_uk.xml
-          python3 rozetka_clean.py docs/rozetka_uk.xml docs/rozetka_uk.xml
+          python3 rozetka_clean.py docs/rozetka_uk.xml docs/rozetka_uk.xml docs/deco/enrich.json
           python3 merge_feeds.py docs/prom_uk.xml docs/deco/prom_uk.xml docs/prom_uk.xml
 
       - name: Перевірка (не публікуємо зламаний фід)
@@ -60,6 +65,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push
