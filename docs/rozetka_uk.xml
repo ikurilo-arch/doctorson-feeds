@@ -3743,26 +3743,6 @@
         <param name="Ширина" unit="см">32</param>
         <param name="Довжина" unit="см">70</param>
       </offer>
-      <offer id="2851" available="true">
-        <url>https://doctorson.com.ua/catalog/podushki/podushka-travel-mini-memory</url>
-        <price>1590</price>
-        <stock_quantity>7</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-travel-mini-memory-doctorson-com-ua-cover.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-travel-mini-memory-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-travel-mini-memory-doctorson-com-ua-2.jpg</picture>
-        <pickup>true</pickup>
-        <delivery>true</delivery>
-        <name>Подушка Karibian Descanso TRAVEL MINI MEMORY</name>
-        <vendor>Karibian Descanso</vendor>
-        <vendor_code>GK000390</vendor_code>
-        <description>&lt;p&gt;Основні характеристики: Розмір 23 x 41.&lt;/p&gt;&lt;p&gt;Ця модель має сенс тоді, коли її матеріали й відчуття збігаються з тим, як саме вам комфортно спати. Орієнтуйтеся на форму, висоту, пружність і матеріали саме цієї моделі. Тут варто платити за ті властивості, які реально впливають на ваш щоденний комфорт.&lt;/p&gt;&lt;p&gt;Кому підійде&lt;/p&gt;&lt;p&gt;Тим, хто хоче підібрати подушку під власне відчуття комфорту, а не просто взяти універсальний варіант. Звертайте увагу на звичну позу сну, бажану висоту та пружність.&lt;/p&gt;&lt;p&gt;Орієнтуйтеся на форму, висоту, пружність і матеріали саме цієї моделі.&lt;/p&gt;&lt;p&gt;За що тут варто платити більше&lt;/p&gt;&lt;p&gt;За матеріали, конструкцію та відчуття, які ви отримуєте щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;p&gt;Матеріали та характеристики&lt;/p&gt;</description>
-        <param name="Розмір подушки">23 x 41</param>
-        <param name="Тип товару">Подушки</param>
-        <param name="Ширина" unit="см">23</param>
-        <param name="Довжина" unit="см">41</param>
-      </offer>
       <offer id="2863" available="true">
         <url>https://doctorson.com.ua/catalog/podushki/podushka-air-comfort</url>
         <price>1948</price>
