@@ -1159,9 +1159,33 @@
       }).catch(function () { box.remove(); });
   }
 
+  /* ---------- doctorson: слайдер не дублює товари, якщо їх менше, ніж місць (напр. 2 «Популярні» на 3 місця) ---------- */
+  function initSonNoDupSlider() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    function fix() {
+      document.querySelectorAll('.swiper, .swiper-container').forEach(function (el) {
+        var sw = el.swiper;
+        if (!sw || el.__npwNoDup || !sw.params || !sw.params.loop) return;
+        var real = el.querySelectorAll(':scope > .swiper-wrapper > .swiper-slide:not(.swiper-slide-duplicate)').length;
+        var spv = sw.params.slidesPerView;
+        if (typeof spv !== 'number' || real > Math.floor(spv)) return;
+        el.__npwNoDup = true;
+        try { sw.destroy(false, false); } catch (e) {}
+        el.querySelectorAll(':scope > .swiper-wrapper > .swiper-slide-duplicate').forEach(function (d) { d.remove(); });
+        var w = el.querySelector('.swiper-wrapper'); if (w) w.style.transform = 'none';
+        var box = el.parentElement;
+        for (var k = 0; k < 3 && box; k++, box = box.parentElement) {
+          var arr = box.querySelectorAll('[class*="prev"]:not(.swiper-slide), [class*="next"]:not(.swiper-slide)');
+          if (arr.length) { arr.forEach(function (a) { a.style.visibility = 'hidden'; }); break; }
+        }
+      });
+    }
+    setTimeout(fix, 1200); setTimeout(fix, 3500); window.addEventListener('load', function () { setTimeout(fix, 300); });
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initSonRecs(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
