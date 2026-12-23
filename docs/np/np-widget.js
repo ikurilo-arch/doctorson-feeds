@@ -1217,7 +1217,7 @@
             var t = c.querySelector('.good__title'); if (t) t.textContent = x.n;
             var tg = c.querySelector('.good__tags');
             if (tg) tg.innerHTML = '<span class="good__tags-item good__tags-item_top">ХІТ ПРОДАЖІВ</span>';
-            var rt = c.querySelector('.good__rating'); if (rt) rt.style.visibility = 'hidden';
+            var rt = c.querySelector('.good__rating'); if (rt) { rt.innerHTML = ''; rt.style.minHeight = '24px'; }
             var ds = c.querySelector('.good__desk');
             if (ds) ds.textContent = x.c >= 2 ? 'Купили ' + times(x.c) + ' за останній місяць.' : 'Цю модель зараз купують у Doctor Son.';
             var pr = c.querySelector('.good__price'); if (pr) pr.innerHTML = '<span class="small"></span> ' + fmtUAH(x.p) + ' грн';
@@ -1228,7 +1228,7 @@
             var a = o.querySelector('a.good__title, a[href]');
             return !a || mine.indexOf(model(a.getAttribute('href'))) < 0;
           });
-          var all = cards.concat(rest).slice(0, 10);
+          var all = cards.length >= 3 ? cards.slice(0, 6) : cards.concat(rest).slice(0, 10);
           var live = sw && !sw.destroyed, loop = live && sw.params.loop;
           if (loop && typeof sw.loopDestroy === 'function') sw.loopDestroy();
           wrap.querySelectorAll(':scope > .swiper-slide').forEach(function (o) { o.remove(); });
@@ -1244,9 +1244,182 @@
       }).catch(done);
   }
 
+  /* ---------- doctordeco: «Лампи до світильника» + «Інші товари серії» (дані беруться з самого сайту: характеристики, сторінка серії, пошук) ---------- */
+  function initDecoXsell() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
+    var info = document.querySelector('.good-page-info');
+    var h1 = document.querySelector('h1.good-page-title');
+    if (!info || !h1 || document.querySelector('.npw-xs')) return;
+    var title = h1.textContent.replace(/\s+/g, ' ').trim();
+    var idEl = document.querySelector('.good-page-info [data-id]');
+    var curId = idEl ? idEl.getAttribute('data-id') : '';
+    var chars = {}, seriesHref = '';
+    document.querySelectorAll('.goods-characteristics-item').forEach(function (it) {
+      var t = it.querySelector('.goods-characteristics-title'), v = it.querySelector('.goods-characteristics-name');
+      if (!t || !v) return;
+      var k = t.textContent.replace(/[:\s]+$/, '').trim();
+      if (!(k in chars)) chars[k] = v.textContent.replace(/\s+/g, ' ').trim();
+      var a = v.querySelector('a[href]');
+      if (k === 'Серія' && a && !seriesHref) seriesHref = a.href;
+    });
+
+    /* --- лампи --- */
+    var SOCK = '(E27|E14|GU10|G9|G4|GU5[.,]3|R7S|GX53|E40|GY6[.,]35|Е27|Е14|Е40)';
+    var bulb = null, src = chars['Джерело світла'] || '';
+    var m = src.match(new RegExp(SOCK + '\\s*(?:max)?\\s*(\\d+)\\s*[xх×]\\s*([\\d.,]+)\\s*W', 'i'));
+    if (m) bulb = { s: m[1], n: +m[2], w: m[3] };
+    else {
+      var body = [].map.call(document.querySelectorAll('.good-page-desc'), function (d) { return d.textContent; }).join(' ');
+      m = body.match(new RegExp('\\/(\\d+)\\s+([\\d.,]+)\\s*W\\s+' + SOCK, 'i'));
+      if (m) bulb = { s: m[3], n: +m[1], w: m[2] };
+    }
+    if (bulb && /так|в комплект|входять/i.test(chars['Лампи у комплекті'] || '')) bulb = null;
+    if (bulb) bulb.s = bulb.s.replace(/Е/g, 'E').replace(',', '.').toUpperCase();
+
+    /* --- серія --- */
+    var seriesName = (chars['Серія'] || '').replace(/\s*collection\s*$/i, '').trim(), seriesUrl = '', seriesRe = null;
+    if (seriesHref) seriesUrl = seriesHref;
+    else {
+      var mm = title.match(/\b([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)?)\s+([A-Z][A-Z0-9'’-]{2,}(?:\s+(?:[A-Z][A-Z0-9'’-]{1,}|\d{1,2}))*)\s+(\d{4,}|[A-Z]{0,3}\d{4,}\S*)\s*$/);
+      if (mm) {
+        seriesName = mm[2];
+        seriesUrl = '/uk/search?search=' + encodeURIComponent(mm[2].split(' ')[0]);
+        seriesRe = new RegExp('\\b' + mm[1] + '\\s+' + mm[2].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s+\\S*\\d{4,}', 'i');
+      }
+    }
+    if (!bulb && !seriesUrl) return;
+
+    if (!document.getElementById('npw-xs-css')) {
+      var st = document.createElement('style'); st.id = 'npw-xs-css';
+      st.textContent = '.npw-xs{margin:22px 0 4px;display:flex;flex-direction:column;gap:18px}' +
+        '.npw-xs h3{margin:0 0 4px;font-size:18px;font-weight:600;color:#222}' +
+        '.npw-xs-note{font-size:14px;color:#555;margin:0 0 10px}' +
+        '.npw-xs-list{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}' +
+        '.npw-xs-c{flex:0 0 150px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;padding:8px;border:1px solid #e6e6e6;border-radius:10px;background:#fff}' +
+        '.npw-xs-c a{color:#222;text-decoration:none}' +
+        '.npw-xs-c img{width:100%;aspect-ratio:1/1;object-fit:contain;display:block}' +
+        '.npw-xs-n{font-size:13px;line-height:1.3;min-height:3.9em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}' +
+        '.npw-xs-p{font-size:15px;font-weight:700;color:#222}' +
+        '.npw-xs-b{margin-top:auto;border:0;border-radius:8px;background:#222;color:#fff;font-size:13px;font-weight:600;padding:8px 6px;cursor:pointer}' +
+        '.npw-xs-b:hover{background:#444}';
+      document.head.appendChild(st);
+    }
+    var box = document.createElement('div'); box.className = 'npw-xs';
+    info.appendChild(box);
+
+    function tiles(url) {
+      return fetch(url, { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (html) {
+        var doc = new DOMParser().parseFromString(html, 'text/html'), seen = {}, out = [];
+        doc.querySelectorAll('.js__good_tile_item[data-id]').forEach(function (t) {
+          var id = t.getAttribute('data-id'), a = t.querySelector('a.good-tile-link');
+          if (!a || seen[id]) return; seen[id] = 1;
+          var img = t.querySelector('img'), pr = t.querySelector('.good-tile-bottom .price') || t.querySelector('.price');
+          var name = a.textContent.replace(/\s+/g, ' ').trim();
+          out.push({ id: id, n: name, u: a.href, i: img ? img.getAttribute('src') : '', p: pr ? pr.textContent.replace(/\s+/g, ' ').trim() : '' });
+        });
+        return out;
+      }).catch(function () { return []; });
+    }
+    function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+    var NOIMG = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#f4f4f4"/><path d="M50 22a18 18 0 0 0-10 33c2 1.5 3 3.5 3 6v3h14v-3c0-2.5 1-4.5 3-6a18 18 0 0 0-10-33z" fill="none" stroke="#bbb" stroke-width="3"/><path d="M43 70h14M45 76h10" stroke="#bbb" stroke-width="3" stroke-linecap="round"/></svg>');
+    function section(head, note, list) {
+      var d = document.createElement('div');
+      d.innerHTML = '<h3>' + esc(head) + '</h3>' + (note ? '<div class="npw-xs-note">' + esc(note) + '</div>' : '') +
+        '<div class="npw-xs-list">' + list.map(function (x) {
+          return '<div class="npw-xs-c"><a href="' + esc(x.u) + '">' + '<img loading="lazy" src="' + esc(x.i || NOIMG) + '" alt="" onerror="this.onerror=null;this.src=\'' + NOIMG + '\'">' +
+            '<div class="npw-xs-n">' + esc(x.n) + '</div></a><div class="npw-xs-p">' + esc(x.p) + '</div>' +
+            '<button type="button" class="npw-xs-b good-btn_js" data-id="' + esc(x.id) + '">Купити</button></div>';
+        }).join('') + '</div>';
+      return d;
+    }
+
+    var jobs = [];
+    if (bulb) {
+      jobs.push(tiles('/uk/search?search=' + encodeURIComponent('лампа ' + bulb.s)).then(function (list) {
+        var sre = new RegExp('(^|[^A-Za-z0-9])' + bulb.s.replace('E', '[EЕ]').replace('.', '[.,]?') + '(?![0-9])', 'i');
+        list = list.filter(function (x) {
+          return /лампа|лампочк/i.test(x.n) && !/настільн|підлогов|торшер|світильник|бра\b/i.test(x.n) && sre.test(x.n) && /\d/.test(x.p);
+        });
+        function sc(x) { return (/2700|3000|2200/.test(x.n) ? 0 : 1) + (/\b1\s*шт/i.test(x.n) ? 0 : 1); }
+        list.sort(function (a, b) { return sc(a) - sc(b) || parseInt(a.p.replace(/\D/g, ''), 10) - parseInt(b.p.replace(/\D/g, ''), 10); });
+        if (!list.length) return null;
+        var w = Math.round(parseFloat(String(bulb.w).replace(',', '.')));
+        return section('Лампи до цього світильника',
+          'Потрібно: ' + bulb.n + ' × ' + bulb.s + (w ? ', до ' + w + ' Вт кожна' : '') + '. Лампи купуються окремо.', list.slice(0, 4));
+      }));
+    }
+    if (seriesUrl) {
+      jobs.push(tiles(seriesUrl).then(function (list) {
+        var tail = (title.match(/\s([А-ЯІЇЄҐ][а-яіїєґ']+)$/) || [])[1] || '';
+        function key(n) { return n.replace(/\s[А-ЯІЇЄҐ][а-яіїєґ']+$/, '').toLowerCase(); }
+        var ck = key(title), used = {};
+        list = list.filter(function (x) { return x.id !== curId && (!seriesRe || seriesRe.test(x.n)) && key(x.n) !== ck; });
+        list.sort(function (a, b) { return (tail && b.n.slice(-tail.length) === tail) - (tail && a.n.slice(-tail.length) === tail); });
+        list = list.filter(function (x) { var k = key(x.n); if (used[k]) return false; used[k] = 1; return true; });
+        if (!list.length) return null;
+        return section('Інші товари серії ' + seriesName, 'Щоб усе було в одному стилі.', list.slice(0, 10));
+      }));
+    }
+    Promise.all(jobs).then(function (secs) {
+      secs.forEach(function (s) { if (s) box.appendChild(s); });
+      if (!box.children.length) box.remove();
+    });
+  }
+
+  /* ---------- doctorson, головна: каталог рівною сіткою, лічильник відгуків замість блогу ---------- */
+  function initSonHome() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || !/^\/(uk|ru)?\/?$/.test(location.pathname)) return;
+    if (!document.getElementById('npw-home-css')) {
+      var st = document.createElement('style'); st.id = 'npw-home-css';
+      st.textContent = '@media (min-width:1024px){' +
+        '.categories .categories__list{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px!important;margin-right:0!important}' +
+        '.categories .categories__item,.categories .categories__item:nth-child(-n+4){width:auto!important;aspect-ratio:4/3!important;border-radius:12px}' +
+        '.categories .categories__item img{width:100%;height:100%}' +
+        '.categories .categories__item:before{background:linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.85) 100%)!important;opacity:1!important}' +
+        '.categories .categories__title{left:20px;right:20px;bottom:18px;font-size:17px;letter-spacing:.02em}' +
+        '.categories .categories__item:hover .categories__title{color:#C5B584}' +
+        '.npw-cat-all{display:flex!important;flex-direction:column;justify-content:flex-end;padding:20px;background:#151515;border:1px solid #C5B584}' +
+        '.npw-cat-all:before{display:none}' +
+        '.npw-cat-all b{color:#C5B584;font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}' +
+        '.npw-cat-all span{color:#aaa;font-size:14px;margin-top:6px}}' +
+        'section.blog.block{display:none!important}' +
+        '.npw-trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #333;border-bottom:1px solid #333;margin:0 0 40px}' +
+        '.npw-trust div{padding:26px 20px;border-left:1px solid #333}' +
+        '.npw-trust div:first-child{border-left:0}' +
+        '.npw-trust b{display:block;color:#C5B584;font-size:44px;line-height:1.05;font-weight:600}' +
+        '.npw-trust span{display:block;color:#ddd;font-size:15px;margin-top:8px;line-height:1.35}' +
+        '@media (max-width:767px){.npw-trust{grid-template-columns:1fr 1fr}.npw-trust div{padding:18px 12px}' +
+        '.npw-trust div:nth-child(3){border-left:0}.npw-trust div:nth-child(n+3){border-top:1px solid #333}.npw-trust b{font-size:32px}.npw-trust span{font-size:13px}}';
+      document.head.appendChild(st);
+    }
+    var list = document.querySelector('.categories .categories__list');
+    if (list && window.innerWidth >= 1024 && !list.querySelector('.npw-cat-all') && list.children.length % 4 === 3) {
+      var a = document.createElement('a');
+      a.className = 'categories__item swiper-slide npw-cat-all'; a.href = '/uk/catalog';
+      a.innerHTML = '<b>Весь каталог →</b><span>Матраци, подушки, топери, ліжка та аксесуари</span>';
+      list.appendChild(a);
+    }
+    var leads = document.querySelector('section.leads .container');
+    if (!leads || document.querySelector('.npw-trust')) return;
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/reviews.json?d=' + Math.floor(Date.now() / 86400000))
+      .then(function (r) { return r.json(); }).then(function (d) {
+        if (!d || !d.count) return;
+        var n = d.count, m10 = n % 10, m100 = n % 100;
+        var word = m10 === 1 && m100 !== 11 ? 'відгук' : (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? 'відгуки' : 'відгуків');
+        var year = String(d.since || '').slice(-4);
+        var t = document.createElement('div'); t.className = 'npw-trust';
+        t.innerHTML = '<div><b>' + n + '</b><span>' + word + ' вдячних покупців' + (year ? ' з ' + year + ' року' : '') + '</span></div>' +
+          '<div><b>★ ' + Number(d.avg || 5).toFixed(1).replace('.', ',') + '</b><span>середня оцінка з 5</span></div>' +
+          '<div><b>0 ₴</b><span>доставка по всій Україні</span></div>' +
+          '<div><b>до 6</b><span>платежів без переплат з monobank</span></div>';
+        var head = leads.querySelector('.global__heading');
+        if (head) head.after(t); else leads.prepend(t);
+      }).catch(function () {});
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initOrderNotify(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initOrderNotify(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
