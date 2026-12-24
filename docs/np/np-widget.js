@@ -1919,6 +1919,10 @@
     st.textContent =
       '.npw-cb{display:inline-flex;align-items:center;gap:6px;margin:6px 0 2px;padding:5px 10px;border:1px solid #C5B584;border-radius:20px;background:transparent;color:#C5B584;font:inherit;font-size:13px;line-height:1.2;cursor:pointer;align-self:flex-start}' +
       '.npw-cb.on{background:#C5B584;color:#111}' +
+      /* картки в ряду однакової висоти: ціна й «Купити» на одній лінії, навіть якщо кнопки «Порівняти» немає */
+      '.swiper-wrapper>.swiper-slide.good{height:auto;display:flex;flex-direction:column}' +
+      '.swiper-slide.good>.good__info{flex:1 1 auto;display:flex;flex-direction:column}' +
+      '.swiper-slide.good>.good__info>.good__desk{margin-top:0}.swiper-slide.good>.good__info>.npw-cb,.swiper-slide.good>.good__info>.good__price:not(.npw-cb+.good__price){margin-top:auto}' +
       '.npw-cbar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:2147482000;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:30px;background:#111;border:1px solid #C5B584;color:#eee;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.4);max-width:calc(100% - 24px);box-sizing:border-box}' +
       '.npw-cbar b{color:#C5B584}.npw-cbar button{border:0;border-radius:22px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer;background:#C5B584;color:#111;white-space:nowrap}' +
       '.npw-cbar .npw-cx{background:none;color:#999;padding:4px 8px;font-size:20px}' +
