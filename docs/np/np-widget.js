@@ -2044,7 +2044,7 @@
           null, ms.map(function (x) { return wantF ? (x.f.indexOf(wantF) >= 0 ? 'fit' : '') : ''; }));
         row('Висота', ms.map(function (x) { return x.h ? x.h + ' см' : ''; }));
         var wt = Number(pr.weight) || 0;
-        row('Навантаження на місце' + (wt ? ' (ваша вага ' + wt + ' кг)' : ''), ms.map(function (x) { return x.l ? 'до ' + x.l + ' кг' + (wt ? (x.l >= wt ? ' ✓' : ' ✕') : '') : 'уточнить консультант'; }),
+        row('Навантаження на місце' + (wt ? ' (ваша вага ' + wt + ' кг)' : ''), ms.map(function (x) { return x.l ? (x.l >= 999 ? 'без обмежень' : 'до ' + x.l + ' кг') + (wt ? (x.l >= wt ? ' ✓' : ' ✕') : '') : 'уточнить консультант'; }),
           bestOf(ms.map(function (x) { return x.l || null; }), true), ms.map(function (x) { return wt && x.l ? (x.l >= wt ? 'fit' : 'no') : ''; }));
         row('Пружинний блок', ms.map(function (x) { return x.t === 'spring' ? (x.pk ? x.pk : x.ft.indexOf('independent') >= 0 ? 'незалежний (Pocket)' : x.ft.indexOf('bonnell') >= 0 ? 'залежний (Bonnell)' : (x.pk || '')) : 'без пружин'; }));
         row('Матеріали', ms.map(function (x) { if (x.mt && x.mt.length) return x.mt.join(', '); return ['memory', 'latex', 'horsehair', 'coconut', 'wool'].filter(function (k) { return x.ft.indexOf(k) >= 0; }).map(function (k) { return FT[k]; }).join(', ') || x.mat; }));
