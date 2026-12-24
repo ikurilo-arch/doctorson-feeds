@@ -2130,16 +2130,24 @@
     var F = 'font-family:Onest,Arial,sans-serif!important;';
     st.textContent =
       '.main-slider-title,.choice-of-beds-name,.choice-of-beds-name-mob,.about-us-name{' + F + 'font-weight:600!important;text-transform:uppercase;letter-spacing:-.5px;line-height:1.02!important;color:#00050D!important}' +
-      '.main-slider-title{font-size:50px!important;margin-bottom:20px!important}.choice-of-beds-name{font-size:46px!important}' +
-      '.main-slider-text,.main-slider-text *,.choice-of-beds-text,.choice-of-beds-text *,.about-us-text,.about-us-text *{' + F + 'font-weight:400!important;font-size:17px!important;line-height:1.6!important;color:#2b2e33!important}' +
-      '.about-us-text b,.about-us-text strong{font-weight:600!important;color:#00050D!important}.main-slider-text{max-width:520px}' +
-      '.slider-btn,.choice-of-beds-link,.about-us-btn a{' + F + 'font-weight:500!important;text-transform:uppercase;letter-spacing:2px;font-size:13px!important;' +
-        'background:#00050D!important;color:#E9EBE8!important;border:1px solid #00050D!important;border-radius:0!important;padding:16px 36px!important;transition:background .2s,color .2s,border-color .2s}' +
+      '.main-slider-title{font-size:66px!important;margin-bottom:24px!important}.choice-of-beds-name{font-size:58px!important}' +
+      '.main-slider-text,.main-slider-text *,.choice-of-beds-text,.choice-of-beds-text *,.about-us-text,.about-us-text *{' + F + 'font-weight:400!important;font-size:19px!important;line-height:1.6!important;color:#2b2e33!important}' +
+      '.about-us-text b,.about-us-text strong{font-weight:600!important;color:#00050D!important}.main-slider-text{max-width:580px}' +
+      '.slider-btn,.choice-of-beds-link,.about-us-btn a{' + F + 'font-weight:500!important;text-transform:uppercase;letter-spacing:2px;font-size:15px!important;' +
+        'background:#00050D!important;color:#E9EBE8!important;border:1px solid #00050D!important;border-radius:0!important;padding:19px 46px!important;transition:background .2s,color .2s,border-color .2s}' +
       '.slider-btn:hover,.choice-of-beds-link:hover,.about-us-btn a:hover{background:#C5B584!important;border-color:#C5B584!important;color:#00050D!important}' +
       '.about-us-btn{border:0!important;background:none!important}' +
-      '.main-slider-title:before,.choice-of-beds-name:before{content:"DOCTOR DECO";display:block;' + F + 'font-weight:500!important;font-size:12px;line-height:1;letter-spacing:5px;color:#C5B584;margin-bottom:18px}' +
-      '@media(max-width:639px){.main-slider-title{font-size:32px!important;color:#fff!important}.main-slider-text,.main-slider-text *{color:#E9EBE8!important;font-size:15px!important}' +
-        '.slider-btn{background:#C5B584!important;color:#00050D!important;border-color:#C5B584!important}.choice-of-beds-name,.choice-of-beds-name-mob{font-size:30px!important}}';
+      '.main-slider-title:before,.choice-of-beds-name:before{content:"DOCTOR DECO";display:block;' + F + 'font-weight:500!important;font-size:14px;line-height:1;letter-spacing:6px;color:#C5B584;margin-bottom:22px}' +
+      '@media(max-width:639px){.main-slider-info{padding-bottom:34px!important}.main-slider-title{font-size:36px!important;margin-bottom:14px!important;color:#fff!important}.main-slider-text,.main-slider-text *{color:#E9EBE8!important;font-size:16px!important;line-height:1.5!important}.main-slider-title:before{margin-bottom:14px!important}' +
+        '.slider-btn{padding:15px 32px!important;font-size:14px!important;background:#C5B584!important;color:#00050D!important;border-color:#C5B584!important}.choice-of-beds-name,.choice-of-beds-name-mob{font-size:36px!important}}' +
+      /* увесь сайт: шрифт Onest, крупніші заголовки товарів і меню */
+      'body,body :not(svg):not(path):not(i):not([class*="icon"]){font-family:Onest,Arial,sans-serif!important}' +
+      'h1,.brands-page-title,.category-page-title{font-weight:600!important;color:#00050D!important;letter-spacing:-.4px}' +
+      '.good-page-title{font-weight:600!important;font-size:42px!important;line-height:1.1!important;letter-spacing:-.4px;color:#00050D!important}' +
+      '.good-page-price,.good-page-price *{font-weight:600!important;color:#00050D!important}' +
+      '.header-nav-menu-link{font-size:17px!important;font-weight:500!important}' +
+      '.good-tile-name{font-size:16px!important;font-weight:500!important}' +
+      '@media(max-width:639px){.good-page-title{font-size:30px!important}}';
     document.head.appendChild(st);
   }
 
