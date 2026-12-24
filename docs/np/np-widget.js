@@ -1158,12 +1158,23 @@
     }
     if (!host() || !getId()) return;
     window.__npwStock = true;
-    var url = 'https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + Math.floor(Date.now() / 3600000);
-    fetch(url).then(function (r) { return r.json(); }).then(function (data) {
+    var hh = Math.floor(Date.now() / 3600000);
+    var url = 'https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + hh;
+    // doctorson завжди пише «Є в наявності» — для карток під замовлення (docs/np/order_only.json) показуємо правду
+    var ooP = son ? fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/order_only.json?h=' + hh).then(function (r) { return r.json(); }).catch(function () { return {}; }) : Promise.resolve({});
+    Promise.all([fetch(url).then(function (r) { return r.json(); }), ooP]).then(function (res) {
+      var data = res[0], oo = (res[1] && res[1].s) || {};
       var map = (son ? data.s : data.d) || {};
+      var h0 = host(), origText = h0 ? h0.firstChild && h0.firstChild.nodeType === 3 ? h0.firstChild.nodeValue : h0.textContent : '';
       function draw() {
         var h = host(); if (!h) return;
         var old = h.querySelector('.npw-left'); if (old) old.remove();
+        if (son) {
+          var isOO = !!oo[getId()] && !map[getId()];
+          [].forEach.call(h.childNodes, function (c) { if (c.nodeType === 3 && c.nodeValue.trim()) c.nodeValue = isOO ? 'Під замовлення · доставка до 1 місяця' : origText; });
+          h.style.color = isOO ? '#E0A44A' : '';
+          if (isOO) return;
+        }
         var n = map[getId()];
         if (!n) return;
         var few = typeof n === 'number' && n <= 3;
@@ -1646,8 +1657,7 @@
           var li = [];
           li.push('<li><i>✓</i><span><b>Офіційний дилер' + (brand ? ' ' + brand : '') + '</b>' +
             (w ? '<small>Гарантія виробника ' + yrs(w) + '</small>' : '<small>Оригінальний товар від виробника</small>') + '</span></li>');
-          li.push('<li><i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate() + '</b>' +
-            '<small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span></li>');
+          li.push('<li class="npw-why-del"></li>');
           var rc = rv && rv.count, r10 = rc % 10, r100 = rc % 100;
           var rw = r10 === 1 && r100 !== 11 ? 'відгук' : (r10 >= 2 && r10 <= 4 && (r100 < 12 || r100 > 14) ? 'відгуки' : 'відгуків');
           if (rc) li.push('<li><i>★</i><span><b>' + rc + ' ' + rw + ', середня оцінка ' + Number(rv.avg || 5).toFixed(1).replace('.', ',') + '</b>' +
@@ -1656,6 +1666,29 @@
           li.push('<li><i>?</i><span><b>Підберемо матрац під вашу вагу</b><small>Безкоштовна консультація в Telegram або за телефоном</small></span></li>');
           box.innerHTML = '<div class="npw-why-h">Чому купують у Doctor Son</div><ul>' + li.join('') + '</ul>';
           btns.after(box);
+          // доставка: дата лише для товарів у наявності; під замовлення — чесний строк
+          var hh = Math.floor(Date.now() / 3600000);
+          Promise.all([
+            fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/order_only.json?h=' + hh).then(function (r) { return r.json(); }).catch(function () { return {}; }),
+            fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + hh).then(function (r) { return r.json(); }).catch(function () { return {}; })
+          ]).then(function (res) {
+            var oo = (res[0] && res[0].s) || {}, stk = (res[1] && res[1].s) || {};
+            function curId() {
+              var i = [].filter.call(document.querySelectorAll('input[name="good_id"]'), function (x) { return !x.closest('.good, .npw-recs, .npw-rv'); })[0];
+              return i && i.value;
+            }
+            function drawDel() {
+              var d = box.querySelector('.npw-why-del'); if (!d) return;
+              var id = curId();
+              d.innerHTML = oo[id] && !stk[id]
+                ? '<i>✓</i><span><b>Під замовлення — безкоштовна доставка до 1 місяця</b><small>Привеземо напряму від виробника</small></span>'
+                : '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate() + '</b><small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span>';
+            }
+            drawDel();
+            document.addEventListener('click', function (ev) {
+              if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(drawDel, 80); setTimeout(drawDel, 600); }
+            });
+          });
         });
     });
   }
