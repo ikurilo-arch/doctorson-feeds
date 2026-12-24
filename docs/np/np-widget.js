@@ -726,6 +726,9 @@
     st.textContent = '@media(max-width:575px){#ds-telegram-button{padding:6px!important;gap:0!important;min-height:0!important}' +
       '#ds-telegram-button>:not(.ds-tg-icon){display:none!important}#ds-telegram-button .ds-tg-icon{width:44px!important;height:44px!important;flex-basis:44px!important}' +
       '.npwc-b{bottom:74px!important;right:12px!important}.npwc-p{bottom:132px!important}}';
+    // DoctorDeco «Про нас»: у теми не задано шрифт для тексту — браузер брав стандартний (Times/Arial)
+    st.textContent += '.about-us-text,.about-us-text *{font-family:robotoregular,Roboto,sans-serif!important}' +
+      '.about-us-text{line-height:1.65}.about-us-text p{margin:0 0 14px}.about-us-text b,.about-us-text strong{font-family:roboto_mediumregular,Roboto,sans-serif!important}';
     document.head.appendChild(st);
   }
 
