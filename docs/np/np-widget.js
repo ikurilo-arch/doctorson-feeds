@@ -2037,6 +2037,32 @@
    * Старий текст (наполовину російською, загальні фрази) в адмінці не редагується — замінюємо тут. */
 
   /* DoctorDeco: блок «Годинники» на головній — новий текст */
+
+  /* Виправлення текстів сайту (російські слова, неправдиві умови) — поки не виправлено в адмінці */
+  function initTextFixes() {
+    var deco = /doctordeco/.test(location.hostname), ua = /^\/uk(\/|$)/.test(location.pathname);
+    if (!ua) return;
+    var REP = deco ? {
+      'Люстры': 'Люстри', 'Споты': 'Споти', 'Точечні ліхтарики': 'Точкові світильники', 'Світильник стельовий': 'Стельові світильники',
+      'Доступные цвета': 'Доступні кольори', 'Комплекты столов': 'Комплекти столів',
+      'Оплата в шоурумі карткою та готівкою': 'Оплата частинами monobank — до 6 платежів'
+    } : {
+      'Гарантію на товар до 18 місяців.': 'Гарантію від виробника до 10 років.'
+    };
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n, list = [];
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(function (t) {
+      var v = t.nodeValue, k = v.trim();
+      if (REP[k]) t.nodeValue = v.replace(k, REP[k]);
+      else if (deco && /^Комплекты столов/.test(k)) t.nodeValue = v.replace('Комплекты столов', 'Комплекти столів');
+    });
+    if (!deco) [].forEach.call(document.querySelectorAll('li'), function (li) {
+      if (/^\s*Оплата в магазині:/.test(li.textContent)) {
+        li.innerHTML = '<span style="color:#c5b584"><strong>Оплата частинами monobank:</strong></span> до 6 платежів без переплат — оформлюється прямо під час замовлення на сайті.';
+      }
+    });
+  }
+
   function initDecoClocks() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
     var ua = /^\/uk(\/|$)/.test(location.pathname);
@@ -2345,7 +2371,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
