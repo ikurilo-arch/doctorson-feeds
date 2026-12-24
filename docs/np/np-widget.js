@@ -2063,6 +2063,45 @@
     });
   }
 
+
+  /* DoctorDeco: банери слайдера на головній — те, що є в наявності, і безкоштовний підбір */
+  function initDecoSlider() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || !document.querySelector('.main-slider')) return;
+    var ua = !/^\/ru(\/|$)/.test(location.pathname), L = ua ? '/uk' : '/ru', IMG = 'https://ikurilo-arch.github.io/doctorson-feeds/np/banners/';
+    var S = {
+      'SUPERNOVA CHANDELIER': { img: 'eglo', href: L + '/eglo',
+        t: ua ? 'Світло EGLO зі складу в Києві' : 'Свет EGLO со склада в Киеве',
+        d: ua ? 'Люстри, бра, стельові та вуличні світильники австрійського бренду EGLO — сотні моделей у наявності, відправимо одразу.' : 'Люстры, бра, потолочные и уличные светильники австрийского бренда EGLO — сотни моделей в наличии, отправим сразу.',
+        b: ua ? 'Обрати світильник' : 'Выбрать светильник' },
+      'DIAMOND EMERALD SIDEBOARD': { img: 'celesti', href: L + '/selesti',
+        t: ua ? 'Розкладні столи Celesti — у наявності' : 'Раскладные столы Celesti — в наличии',
+        d: ua ? 'Сучасні обідні столи з керамічною стільницею, що розкладаються для гостей. Усі моделі є на складі — не треба чекати місяцями.' : 'Современные обеденные столы с керамической столешницей, раскладываются для гостей. Все модели есть на складе — не нужно ждать месяцами.',
+        b: ua ? 'Обрати стіл' : 'Выбрать стол' },
+      'Fortuny': { img: 'calc', href: '#calc',
+        t: ua ? 'Безкоштовний розрахунок освітлення' : 'Бесплатный расчёт освещения',
+        d: ua ? 'Надішліть план або фото кімнати — підберемо світильники й порахуємо, скільки світла потрібно. У Києві та Харкові безкоштовно приїдемо на об’єкт.' : 'Пришлите план или фото комнаты — подберём светильники и рассчитаем, сколько нужно света. В Киеве и Харькове бесплатно приедем на объект.',
+        b: ua ? 'Замовити розрахунок' : 'Заказать расчёт' }
+    };
+    function apply() {
+      [].forEach.call(document.querySelectorAll('.main-slider-item'), function (it) {
+        var h = it.querySelector('.main-slider-title'); if (!h) return;
+        var c = S[h.getAttribute('data-npw-k') || h.textContent.trim()]; if (!c) return;
+        h.setAttribute('data-npw-k', Object.keys(S).filter(function (k) { return S[k] === c; })[0]);
+        h.textContent = c.t;
+        var d = it.querySelector('.main-slider-text'); if (d) d.innerHTML = '<p>' + c.d + '</p>';
+        [].forEach.call(it.querySelectorAll('a.slider-btn, a.slider-img-link'), function (a) {
+          a.href = c.href; a.target = '_self'; if (a.classList.contains('slider-btn')) a.textContent = c.b;
+          a.setAttribute('aria-label', c.t);
+          if (c.href === '#calc') a.onclick = function (e) { e.preventDefault(); if (window.npwChatOpen) window.npwChatOpen(ua ? 'Хочу безкоштовний розрахунок освітлення' : 'Хочу бесплатный расчёт освещения'); };
+        });
+        var src = it.querySelector('picture source'), img = it.querySelector('picture img');
+        if (src) src.srcset = IMG + c.img + '-d.jpg';
+        if (img) { img.src = IMG + c.img + '-m.jpg'; img.alt = c.t; img.removeAttribute('srcset'); }
+      });
+    }
+    apply(); setTimeout(apply, 1500); setTimeout(apply, 4000);
+  }
+
   function initDecoClocks() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
     var ua = /^\/uk(\/|$)/.test(location.pathname);
@@ -2371,7 +2410,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
