@@ -35,8 +35,8 @@ def main(prom, stock_path, base_path, dst):
                 q["oldPrice"] = round(float(f["old"])) if f["old"] else None
             except ValueError:
                 q["oldPrice"] = None
-        else:
-            q["priceSource"] = "base"
+        else:  # немає у фіді — ціна зі сторінки сайту (quiz_site_prices.py), інакше база
+            q["priceSource"] = "site" if p.get("priceSource") == "site" else "base"
         n = stock.get(p["id"])
         q["stock"] = "confirmed" if n else "order"
         q["qty"] = n or 0
