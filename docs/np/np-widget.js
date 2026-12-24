@@ -1870,15 +1870,20 @@
   /* ---------- doctorson: квіз Smart Match v4 (живі ціни, заявка в Telegram) замість v3, якщо v4 уже завантажено ---------- */
   function initQuizV4() {
     if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
-    var V4 = '/storage/files/doctorsonsmartmatchv4.html', ok = null;
-    fetch(V4, { method: 'HEAD' }).then(function (r) {
-      ok = r.ok;
-      if (!ok) return;
-      document.querySelectorAll('a[href*="doctorsonsmartmatchv3.html"]').forEach(function (a) { a.href = a.href.replace('doctorsonsmartmatchv3.html', 'doctorsonsmartmatchv4.html'); });
-    }).catch(function () {});
+    /* сайт при повторному завантаженні додає «-1», тому беремо найновішу доступну версію зі списку */
+    var LIST = ['doctorsonsmartmatchv4-1.html', 'doctorsonsmartmatchv4.html'], best = null, RE = /doctorsonsmartmatchv(?:3|4(?:-\d+)?)\.html/;
+    function fix(a) { if (best && a.href.indexOf(best) < 0) a.href = a.href.replace(RE, best); }
+    (function next(i) {
+      if (i >= LIST.length) return;
+      fetch('/storage/files/' + LIST[i], { method: 'HEAD' }).then(function (r) {
+        if (!r.ok) return next(i + 1);
+        best = LIST[i];
+        document.querySelectorAll('a[href*="doctorsonsmartmatchv"]').forEach(fix);
+      }).catch(function () { next(i + 1); });
+    })(0);
     document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href*="doctorsonsmartmatchv3.html"]');
-      if (a && ok) a.href = a.href.replace('doctorsonsmartmatchv3.html', 'doctorsonsmartmatchv4.html');
+      var a = e.target.closest && e.target.closest('a[href*="doctorsonsmartmatchv"]');
+      if (a) fix(a);
     }, true);
   }
 
