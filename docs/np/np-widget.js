@@ -1850,9 +1850,25 @@
     btns.after(box);   // не в нижній закріпленій панелі телефона (.mobile-price-fixed)
   }
 
+
+  /* ---------- doctorson: квіз Smart Match v4 (живі ціни, заявка в Telegram) замість v3, якщо v4 уже завантажено ---------- */
+  function initQuizV4() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var V4 = '/storage/files/doctorsonsmartmatchv4.html', ok = null;
+    fetch(V4, { method: 'HEAD' }).then(function (r) {
+      ok = r.ok;
+      if (!ok) return;
+      document.querySelectorAll('a[href*="doctorsonsmartmatchv3.html"]').forEach(function (a) { a.href = a.href.replace('doctorsonsmartmatchv3.html', 'doctorsonsmartmatchv4.html'); });
+    }).catch(function () {});
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="doctorsonsmartmatchv3.html"]');
+      if (a && ok) a.href = a.href.replace('doctorsonsmartmatchv3.html', 'doctorsonsmartmatchv4.html');
+    }, true);
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initLeads(); initFooterLegal(); initDecoWhy(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initLeads(); initFooterLegal(); initDecoWhy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
