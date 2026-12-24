@@ -21,8 +21,8 @@ REF = json.load(open(os.path.join(HERE, "epicentr", "ref.json"), encoding="utf-8
 # Код кінцевої категорії Епіцентру. Заповнюється, коли відомий (дерево категорій, стовпчик G).
 # Поки None — у фід іде лише attribute_set, категорію Епіцентр бере з нього.
 SETS = {
-    "mattress": {"set": "177", "set_name": "Матраци", "cat": None, "cat_name": "Матраци"},
-    "pillow": {"set": "760", "set_name": "Подушки", "cat": None, "cat_name": "Подушки"},
+    "mattress": {"set": "177", "set_name": "Матраци", "cat": "1725", "cat_name": "Матраци"},
+    "pillow": {"set": "760", "set_name": "Подушки", "cat": "1740", "cat_name": "Подушки"},
 }
 ROZ_CAT = {"Безпружинні матраци": "mattress", "Пружинні матраци": "mattress", "Топери": "mattress",
            "Подушки": "pillow"}
