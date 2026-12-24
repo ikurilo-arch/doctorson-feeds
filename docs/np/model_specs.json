@@ -174,7 +174,8 @@
 "Вовна",
 "Бавовна"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/gmortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/gmortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg",
+"lsrc": "Ігор 24.12.2026"
 },
 "ortopedichniy-matrac-belsonno-nero-l": {
 "mat": [
@@ -231,7 +232,9 @@
 "ortopedichniy-prughinniy-matrac-majestic": {
 "h": 26,
 "f": "medium",
-"img": "https://doctorson.com.ua/storage/market/small/j5ortopedichniy-prughinniy-matrac-majestic-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/j5ortopedichniy-prughinniy-matrac-majestic-doctorson-com-ua-cover.jpg",
+"l": 160,
+"lsrc": "Ігор 24.12.2026"
 },
 "bezshovni-ortopedichni-matraci-exuberant": {
 "h": 26,
@@ -239,7 +242,9 @@
 "Гелева піна"
 ],
 "pk": "Незалежні пружини",
-"img": "https://doctorson.com.ua/storage/market/small/bezshovni-ortopedichni-matraci-exuberant-doctorson-com-ua-cover.png"
+"img": "https://doctorson.com.ua/storage/market/small/bezshovni-ortopedichni-matraci-exuberant-doctorson-com-ua-cover.png",
+"l": 160,
+"lsrc": "Ігор 24.12.2026"
 },
 "matrac-laguna": {
 "l": 150,
@@ -512,7 +517,9 @@
 "ft": [
 "zones"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/8umatrac-elite-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/8umatrac-elite-doctorson-com-ua-cover.jpg",
+"l": 140,
+"lsrc": "Ігор 24.12.2026"
 },
 "matrac-ergo": {
 "h": 24,
@@ -528,7 +535,9 @@
 "ft": [
 "zones"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/g2matrac-ergo-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/g2matrac-ergo-doctorson-com-ua-cover.jpg",
+"l": 140,
+"lsrc": "Ігор 24.12.2026"
 },
 "matras-westport": {
 "h": 29,
@@ -539,7 +548,9 @@
 "Бавовна"
 ],
 "pk": "Незалежні пружини",
-"img": "https://doctorson.com.ua/storage/market/small/vgmatras-westport-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/vgmatras-westport-doctorson-com-ua-cover.jpg",
+"l": 180,
+"lsrc": "Ігор 24.12.2026"
 },
 "ortopedichniy-prughinniy-matrac-victoria-flex": {
 "h": 32,
@@ -644,7 +655,9 @@
 ],
 "pk": "Незалежні пружини",
 "w": 18,
-"img": "https://doctorson.com.ua/storage/market/small/s5matrats-brn-premium-claremont-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/s5matrats-brn-premium-claremont-doctorson-com-ua-cover.jpg",
+"l": 180,
+"lsrc": "Ігор 24.12.2026"
 },
 "matrac-bliss": {
 "h": 26,
@@ -718,7 +731,9 @@
 "Бавовна"
 ],
 "pk": "Незалежні пружини",
-"img": "https://doctorson.com.ua/storage/market/small/nnmatrac-king-firm-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/nnmatrac-king-firm-doctorson-com-ua-cover.jpg",
+"l": 180,
+"lsrc": "Ігор 24.12.2026"
 },
 "matrac-merino": {
 "h": 29,
@@ -744,7 +759,9 @@
 "Бавовна"
 ],
 "pk": "Незалежні пружини",
-"img": "https://doctorson.com.ua/storage/market/small/bkortopedichniy-prughinniy-matrac-agatha-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/bkortopedichniy-prughinniy-matrac-agatha-doctorson-com-ua-cover.jpg",
+"l": 180,
+"lsrc": "Ігор 24.12.2026"
 },
 "cashmere-new-grey": {
 "h": 25,
@@ -1460,7 +1477,9 @@
 ],
 "pk": "Незалежні пружини",
 "w": 2,
-"img": "https://doctorson.com.ua/storage/market/small/zfmatrats-brn-royal-vogue-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/zfmatrats-brn-royal-vogue-doctorson-com-ua-cover.jpg",
+"l": 180,
+"lsrc": "Ігор 24.12.2026"
 },
 "f-безпружинний-матрац-brn-premium": {
 "h": 30,
