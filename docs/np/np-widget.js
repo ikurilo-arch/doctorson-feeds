@@ -946,6 +946,29 @@
     if (anchor) anchor.after(box); else { var f = document.querySelector('footer'); if (f) f.before(box); else document.body.appendChild(box); }
   }
 
+
+  /* ---------- doctorson, сторінка подяки: «Турбота після покупки» — підписка в Telegram-боті ---------- */
+  function initCare() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || !MONO_API) return;
+    if (!/order_confirmed|success-purchase/.test(location.pathname) || document.querySelector('.npw-care')) return;
+    fetch(MONO_API + '/bot').then(function (r) { return r.json(); }).then(function (b) {
+      if (!b || !b.username || document.querySelector('.npw-care')) return;
+      var st = el('style');
+      st.textContent = '.npw-care{max-width:620px;margin:28px auto 0;padding:22px 24px;border-radius:14px;background:#151515;border:1px solid #C5B584;color:#eee;font-size:16px;line-height:1.45;text-align:left}' +
+        '.npw-care h3{margin:0 0 8px;font-size:20px;color:#C5B584}.npw-care ul{margin:0 0 16px;padding-left:20px;list-style:disc}.npw-care li{margin:3px 0;list-style:disc}' +
+        '.npw-care a.npw-care-go{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:8px;background:#229ED9;color:#fff;font-weight:700;text-decoration:none}';
+      document.head.appendChild(st);
+      var box = el('div', 'npw-care');
+      box.innerHTML = '<h3>Турбота про ваш сон — у Telegram</h3>' +
+        '<ul><li>поради на перші дні з новим матрацом;</li><li>нагадаємо, коли розвернути матрац, щоб служив довше;</li>' +
+        '<li>швидкий зв\'язок з менеджером, якщо щось не так.</li></ul>' +
+        '<a class="npw-care-go" target="_blank" rel="noopener">✈ Підключити в Telegram</a>';
+      box.querySelector('a').href = 'https://t.me/' + b.username + '?start=care_' + refMy();
+      var anchor = document.querySelector('.result, .success-content, .main-wrap .container');
+      if (anchor) anchor.after(box); else { var f = document.querySelector('footer'); if (f) f.before(box); }
+    }).catch(function () {});
+  }
+
   /* ---------- doctorson: кнопка «Поділитися / скопіювати посилання» на сторінці товару ---------- */
   // Потрібна тим, у кого сайт відкрито як застосунок (без адресного рядка).
   function initSonShare() {
@@ -1829,7 +1852,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initReferral(); initSonMonthly(); initLeads(); initFooterLegal(); initDecoWhy(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initLeads(); initFooterLegal(); initDecoWhy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

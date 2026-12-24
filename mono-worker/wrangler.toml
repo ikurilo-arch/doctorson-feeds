@@ -5,3 +5,7 @@ workers_dev = true
 
 [vars]
 MONO_BASE_URL = "https://u2.monobank.com.ua"
+
+# «Турбота після покупки»: щодня о 9:15 за Києвом (UTC+2) бот надсилає нагадування покупцям
+[triggers]
+crons = ["15 7 * * *"]

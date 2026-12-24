@@ -198,8 +198,12 @@ async function telegram(req, env) {
         return new Response('ok');
       }
     }
-    await tgApi(env, 'sendMessage', { chat_id: u.message.chat.id,
-      text: 'Ваш chat id: ' + u.message.chat.id + '\nВнесіть його в Cloudflare як TG_CHAT_ID, щоб отримувати сповіщення про «Покупку частинами».' });
+    if (!chats(env).length) {
+      await tgApi(env, 'sendMessage', { chat_id: u.message.chat.id,
+        text: 'Ваш chat id: ' + u.message.chat.id + '\nВнесіть його в Cloudflare як TG_CHAT_ID, щоб отримувати сповіщення про «Покупку частинами».' });
+      return new Response('ok');
+    }
+    await careMessage(env, u.message);
     return new Response('ok');
   }
   const q = u.callback_query;
@@ -226,6 +230,71 @@ async function tgSetup(req, env) {
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
 
+
+/* ---------- «Турбота після покупки»: покупець підписується в боті, бот сам нагадує ---------- */
+// Зберігаємо лише chat id, код «Порадь другу» і дату підписки (KV care:<chat>). Відписка — /stop.
+const SON_PHONE = '+38 (050) 403 33 44';
+const CARE_STEPS = [
+  { d: 3, k: 'd3', t: '🛏 <b>Як вам новий матрац?</b>\n\nКілька порад на перші дні:\n• дайте матрацу «подихати» 24–48 годин після розпакування — легкий запах піни зникне;\n• тілу потрібно 2–3 тижні, щоб звикнути до нової жорсткості — це нормально;\n• використовуйте наматрацник: він береже матрац і гарантію.\n\nЯкщо щось не так — просто напишіть сюди, менеджер допоможе.' },
+  { d: 30, k: 'd30', t: '😴 <b>Минув місяць. Як спиться?</b>\n\nНам дуже важлива ваша думка. Якщо все добре — залиште, будь ласка, короткий відгук: це допомагає іншим людям обрати свій матрац.\n👉 https://doctorson.com.ua/uk/reviews\n\nЯкщо є питання — напишіть сюди.' },
+  { d: 90, k: 'd90', t: '🔄 <b>Час розвернути матрац</b>\n\nРаз на 3 місяці розвертайте матрац «голова ↔ ноги» (двосторонній — ще й перевертайте). Так він зноситься рівномірно і служитиме довше.' },
+  { d: 180, k: 'd180', t: '🔄 <b>Нагадування: розверніть матрац</b>\n\nГолова ↔ ноги. І перевірте наматрацник — його варто прати раз на 2–3 місяці.' },
+  { d: 365, k: 'd365', t: '🎉 <b>Рік з новим матрацом!</b>\n\nРозверніть його ще раз — і подумайте про подушки: їх радять міняти кожні 1–2 роки. Порадьте нас друзям — ваш кешбек 5% з кожної їхньої покупки (код є на сторінці після замовлення).' },
+  { d: 730, k: 'd730', t: '🛌 <b>Два роки разом</b>\n\nПодушки вже варто оновити, а наматрацник — перевірити. Підберемо під ваш матрац: просто напишіть сюди.' },
+];
+async function careMessage(env, msg) {
+  const kv = salesKV(env);
+  const cid = String(msg.chat.id), text = String(msg.text || '').trim();
+  const m = /^\/start(?:\s+care_?([A-Z0-9]{0,8}))?/i.exec(text);
+  if (m && /care/i.test(text)) {
+    if (kv) await kv.put('care:' + cid, JSON.stringify({ c: (m[1] || '').toUpperCase(), t: Date.now(), s: [] }));
+    await tgApi(env, 'sendMessage', { chat_id: cid, parse_mode: 'HTML', text: '✅ <b>Дякуємо за покупку в Doctor Son!</b>\n\nМи нагадаємо, коли розвернути матрац, підкажемо з доглядом і спитаємо, як вам спиться. Повідомлень буде небагато — лише корисні.\n\nПитання? Пишіть просто сюди або телефонуйте ' + SON_PHONE + '.\nВідписатися: /stop' });
+    await tg(env, '🛏 Покупець підписався на «Турботу після покупки»' + (m[1] ? ' (код «Порадь другу»: <code>' + esc(m[1].toUpperCase()) + '</code>)' : '') + (kv ? '' : '\n⚠️ Сховище KV не підключене — нагадування не надсилатимуться.'));
+    return;
+  }
+  if (/^\/stop/i.test(text)) {
+    if (kv) await kv.delete('care:' + cid);
+    await tgApi(env, 'sendMessage', { chat_id: cid, text: 'Ви відписалися від нагадувань. Гарного сну!' });
+    return;
+  }
+  if (/^\/start/i.test(text)) {
+    await tgApi(env, 'sendMessage', { chat_id: cid, text: 'Вітаємо в Doctor Son! Напишіть питання — менеджер відповість. Телефон: ' + SON_PHONE });
+    return;
+  }
+  // будь-яке інше повідомлення клієнта — менеджеру
+  let code = '';
+  if (kv) { try { code = (JSON.parse(await kv.get('care:' + cid) || '{}').c) || ''; } catch (e) {} }
+  const who = [msg.from && msg.from.first_name, msg.from && msg.from.last_name].filter(Boolean).join(' ') + (msg.from && msg.from.username ? ' @' + msg.from.username : '');
+  await tg(env, '💬 <b>Повідомлення клієнта в боті</b>\n👤 ' + esc(who || 'без імені') + (code ? ' · код ' + esc(code) : '') + '\n\n' + esc(clean(text || '[не текст]', 1500)) +
+    (msg.from && msg.from.username ? '' : '\n\n(Відповісти можна лише якщо клієнт має @username або залишить телефон)'));
+  await tgApi(env, 'sendMessage', { chat_id: cid, text: 'Дякуємо! Передали менеджеру — він відповість найближчим часом. Телефон: ' + SON_PHONE });
+}
+async function careCron(env) {
+  const kv = salesKV(env);
+  if (!kv || !env.TG_BOT_TOKEN) return;
+  let cursor, sent = 0;
+  do {
+    const page = await kv.list({ prefix: 'care:', cursor });
+    for (const k of page.keys) {
+      let r; try { r = JSON.parse(await kv.get(k.name) || 'null'); } catch (e) { r = null; }
+      if (!r) continue;
+      const days = (Date.now() - r.t) / 86400000;
+      const due = CARE_STEPS.filter((x) => days >= x.d && !(r.s || []).includes(x.k));
+      if (!due.length) continue;
+      const step = due[due.length - 1];             // якщо пропустили кілька — лише останнє
+      const res = await tgApi(env, 'sendMessage', { chat_id: k.name.slice(5), parse_mode: 'HTML', disable_web_page_preview: true, text: step.t + '\n\nВідписатися: /stop' });
+      if (res && res.ok === false && res.error_code === 403) { await kv.delete(k.name); continue; }   // клієнт заблокував бота
+      r.s = (r.s || []).concat(due.map((x) => x.k));
+      await kv.put(k.name, JSON.stringify(r));
+      if (++sent >= 200) return;
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+}
+async function botName(env, origin) {
+  const r = await tgApi(env, 'getMe', {});
+  return json({ ok: !!(r && r.ok), username: r && r.result && r.result.username }, 200, origin);
+}
 
 /* ---------- Продажі для «Популярних товарів» ---------- */
 function salesKV(env) { return env.KV || env.TRYON_KV || null; }
@@ -405,6 +474,7 @@ export default {
     if (url.pathname === '/callback' && req.method === 'POST') return callback(req, env);
     if (url.pathname === '/tg' && req.method === 'POST') return telegram(req, env);
     if (url.pathname === '/tg-setup') return tgSetup(req, env);
+    if (url.pathname === '/bot' && req.method === 'GET') return botName(env, origin);
     if (req.method !== 'POST') return json({ ok: false, error: 'method' }, 405, origin);
     if (!ORIGINS.includes(origin)) return json({ ok: false, error: 'origin' }, 403, origin);
     if (url.pathname === '/tryon') return tryon(req, env, origin);
@@ -413,5 +483,8 @@ export default {
     if (url.pathname === '/state') return state(req, env, origin);
     if (url.pathname === '/order') return order(req, env, origin);
     return json({ ok: false, error: 'not_found' }, 404, origin);
+  },
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(careCron(env));
   },
 };

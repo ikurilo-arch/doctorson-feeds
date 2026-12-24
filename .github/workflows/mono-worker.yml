@@ -25,6 +25,20 @@ jobs:
             if [ -z "${!v}" ]; then echo "::warning::Не задано секрет $v (Settings → Secrets and variables → Actions) — розгортання пропущено"; ok=false; fi
           done
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
+      - name: Сховище KV (продажі, «Турбота після покупки»)
+        if: steps.chk.outputs.ok == 'true'
+        working-directory: mono-worker
+        run: |
+          set +e
+          kvid() { npx --yes wrangler@4 kv namespace list 2>/dev/null | python3 -c "import json,sys
+          try: d=json.load(sys.stdin)
+          except Exception: d=[]
+          print(next((x['id'] for x in d if 'doctor-kv' in x.get('title','')),''))"; }
+          ID=$(kvid)
+          if [ -z "$ID" ]; then npx --yes wrangler@4 kv namespace create doctor-kv; ID=$(kvid); fi
+          if [ -n "$ID" ]; then printf '\n[[kv_namespaces]]\nbinding = "KV"\nid = "%s"\n' "$ID" >> wrangler.toml; echo "KV: $ID"
+          else echo "::warning::Не вдалося знайти/створити KV doctor-kv (немає прав у CLOUDFLARE_API_TOKEN?) — розгортаю без нього"; fi
+          exit 0
       - name: Розгортання
         if: steps.chk.outputs.ok == 'true'
         working-directory: mono-worker
