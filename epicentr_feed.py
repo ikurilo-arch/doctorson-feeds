@@ -163,6 +163,22 @@ def pillow_params(o, p, m):
     return out
 
 
+def package(kind, p, m):
+    """Габарити й вага з упаковкою (обов'язкові в Епіцентрі). Оцінка за розміром товару:
+    матрац — площа × висота × ~0,5 кг/(м²·см) (160×200×25 ≈ 40 кг); подушка — 15 см, 1,5 кг."""
+    if kind == "mattress":
+        w, l = num(p.get("Ширина")), num(p.get("Довжина"))
+        h = num(p.get("Висота матраца")) or num(p.get("Товщина")) or m.get("h") or 22
+        if not (w and l):
+            return []
+        kg = max(3.0, w * l / 10000 * h * 0.5)
+        return [("width", "Ширина", int(w * 10)), ("length", "Глибина", int(l * 10)),
+                ("height", "Висота", int(h * 10 + 20)), ("weight", "Вага", int(round(kg, 1) * 1000))]
+    size = re.findall(r"\d+", p.get("Розмір подушки") or "")
+    w, l = (int(size[0]), int(size[1])) if len(size) >= 2 else (50, 70)
+    return [("width", "Ширина", w * 10), ("length", "Глибина", l * 10), ("height", "Висота", 150), ("weight", "Вага", 1500)]
+
+
 def build(src, dst):
     root = ET.parse(src).getroot()
     cats = {c.get("id"): (c.text or "").strip() for c in root.iter("category")}
@@ -212,6 +228,8 @@ def build(src, dst):
         for code, pname, vcode, val in params:
             out.append(f'<param paramcode="{code}" name="{e(pname)}" valuecode="{e(vcode)}">{e(val)}</param>')
         out.append('<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>')
+        for code, pname, val in package(kind, p, m):
+            out.append(f'<param paramcode="{code}" name="{pname}"><![CDATA[{val}]]></param>')
         if qty and qty.isdigit():
             out.append(f"<stock_quantity>{qty}</stock_quantity>")
         out.append("</offer>")

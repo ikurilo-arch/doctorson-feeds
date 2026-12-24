@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 13:06">
+<yml_catalog date="2026-12-24 13:14">
 <offers>
 <offer id="38" available="true">
 <price>3944</price>
@@ -17,6 +17,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[800]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>6</stock_quantity>
 </offer>
 <offer id="60" available="true">
@@ -53,6 +57,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="68" available="true">
@@ -87,6 +95,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="70" available="true">
@@ -121,6 +133,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="92" available="true">
@@ -156,6 +172,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="107" available="true">
@@ -189,6 +209,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="172" available="true">
@@ -224,6 +248,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="196" available="true">
@@ -257,6 +285,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[230]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[37800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="211" available="true">
@@ -292,6 +324,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="216" available="true">
@@ -324,6 +360,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[17100]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="218" available="true">
@@ -356,6 +396,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="220" available="true">
@@ -388,6 +432,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[34200]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="379" available="true">
@@ -406,6 +454,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[800]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>11</stock_quantity>
 </offer>
 <offer id="380" available="true">
@@ -424,6 +476,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[800]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="381" available="true">
@@ -442,6 +498,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[450]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[750]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>7</stock_quantity>
 </offer>
 <offer id="382" available="true">
@@ -460,6 +520,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[450]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="383" available="true">
@@ -478,6 +542,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[450]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[750]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>11</stock_quantity>
 </offer>
 <offer id="384" available="true">
@@ -496,6 +564,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="385" available="true">
@@ -514,6 +586,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[800]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>10</stock_quantity>
 </offer>
 <offer id="1208" available="true">
@@ -544,6 +620,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1209" available="true">
@@ -574,6 +654,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1210" available="true">
@@ -604,6 +688,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[58000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1282" available="true">
@@ -638,6 +726,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26100]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1284" available="true">
@@ -672,6 +764,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40600]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1285" available="true">
@@ -706,6 +802,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1286" available="true">
@@ -740,6 +840,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1297" available="true">
@@ -775,6 +879,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[27000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1300" available="true">
@@ -810,6 +918,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1301" available="true">
@@ -845,6 +957,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1307" available="true">
@@ -879,6 +995,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1308" available="true">
@@ -913,6 +1033,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1309" available="true">
@@ -947,6 +1071,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1314" available="true">
@@ -980,6 +1108,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1315" available="true">
@@ -1013,6 +1145,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1336" available="true">
@@ -1048,6 +1184,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[290]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1337" available="true">
@@ -1083,6 +1223,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[290]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48600]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1342" available="true">
@@ -1115,6 +1259,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32200]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1343" available="true">
@@ -1147,6 +1295,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1344" available="true">
@@ -1179,6 +1331,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1345" available="true">
@@ -1211,6 +1367,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="1350" available="true">
@@ -1244,6 +1404,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1371" available="true">
@@ -1277,6 +1441,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[265]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1372" available="true">
@@ -1310,6 +1478,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[265]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44100]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1384" available="true">
@@ -1345,6 +1517,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[27600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1407" available="true">
@@ -1378,6 +1554,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1409" available="true">
@@ -1396,6 +1576,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1410" available="true">
@@ -1414,6 +1598,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1411" available="true">
@@ -1432,6 +1620,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1412" available="true">
@@ -1450,6 +1642,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1414" available="true">
@@ -1468,6 +1664,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1535" available="true">
@@ -1500,6 +1700,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[14400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1887" available="true">
@@ -1532,6 +1736,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[22500]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1888" available="true">
@@ -1565,6 +1773,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="1896" available="true">
@@ -1600,6 +1812,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[290]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[37800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1897" available="true">
@@ -1635,6 +1851,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[290]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1900" available="true">
@@ -1668,6 +1888,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[265]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[34300]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1903" available="true">
@@ -1701,6 +1925,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[265]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44100]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1933" available="true">
@@ -1733,6 +1961,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1944" available="true">
@@ -1769,6 +2001,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[330]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[62000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1969" available="true">
@@ -1801,6 +2037,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1970" available="true">
@@ -1833,6 +2073,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1984" available="true">
@@ -1865,6 +2109,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1985" available="true">
@@ -1897,6 +2145,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2325" available="true">
@@ -1933,6 +2185,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2330" available="true">
@@ -1969,6 +2225,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2348" available="true">
@@ -1987,6 +2247,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>11</stock_quantity>
 </offer>
 <offer id="2502" available="true">
@@ -2018,6 +2282,10 @@
 <param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2519" available="true">
@@ -2051,6 +2319,10 @@
 <param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2553" available="true">
@@ -2083,6 +2355,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2570" available="true">
@@ -2118,6 +2394,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2575" available="true">
@@ -2136,6 +2416,10 @@
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[800]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2581" available="true">
@@ -2172,6 +2456,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41600]]></param>
 <stock_quantity>7</stock_quantity>
 </offer>
 <offer id="2582" available="true">
@@ -2208,6 +2496,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
 <stock_quantity>17</stock_quantity>
 </offer>
 <offer id="2588" available="true">
@@ -2240,6 +2532,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
 <stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2594" available="true">
@@ -2277,6 +2573,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[42000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2595" available="true">
@@ -2314,6 +2614,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2596" available="true">
@@ -2351,6 +2655,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2602" available="true">
@@ -2385,6 +2693,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
 <stock_quantity>13</stock_quantity>
 </offer>
 <offer id="2603" available="true">
@@ -2419,6 +2731,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2608" available="true">
@@ -2455,6 +2771,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2609" available="true">
@@ -2491,6 +2811,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>28</stock_quantity>
 </offer>
 <offer id="2618" available="true">
@@ -2527,6 +2851,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2623" available="true">
@@ -2560,6 +2888,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
 <stock_quantity>9</stock_quantity>
 </offer>
 <offer id="2624" available="true">
@@ -2593,6 +2925,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2625" available="true">
@@ -2626,6 +2962,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2626" available="true">
@@ -2659,6 +2999,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>32</stock_quantity>
 </offer>
 <offer id="2627" available="true">
@@ -2692,6 +3036,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <stock_quantity>18</stock_quantity>
 </offer>
 <offer id="2633" available="true">
@@ -2727,6 +3075,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2639" available="true">
@@ -2763,6 +3115,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[31200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2640" available="true">
@@ -2799,6 +3155,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36400]]></param>
 <stock_quantity>17</stock_quantity>
 </offer>
 <offer id="2641" available="true">
@@ -2835,6 +3195,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41600]]></param>
 <stock_quantity>33</stock_quantity>
 </offer>
 <offer id="2642" available="true">
@@ -2871,6 +3235,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
 <stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2643" available="true">
@@ -2907,6 +3275,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2646" available="true">
@@ -2942,6 +3314,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2647" available="true">
@@ -2977,6 +3353,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
 <stock_quantity>6</stock_quantity>
 </offer>
 <offer id="2655" available="true">
@@ -3013,6 +3393,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2667" available="true">
@@ -3045,6 +3429,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
 <stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2669" available="true">
@@ -3077,6 +3465,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>48</stock_quantity>
 </offer>
 <offer id="2670" available="true">
@@ -3109,6 +3501,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <stock_quantity>11</stock_quantity>
 </offer>
 <offer id="2673" available="true">
@@ -3144,6 +3540,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2674" available="true">
@@ -3179,6 +3579,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2676" available="true">
@@ -3214,6 +3618,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>18</stock_quantity>
 </offer>
 <offer id="2677" available="true">
@@ -3249,6 +3657,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2682" available="true">
@@ -3286,6 +3698,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26600]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2683" available="true">
@@ -3323,6 +3739,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
 <stock_quantity>24</stock_quantity>
 </offer>
 <offer id="2684" available="true">
@@ -3360,6 +3780,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[34200]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2687" available="true">
@@ -3397,6 +3821,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[12200]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2688" available="true">
@@ -3434,6 +3862,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[14400]]></param>
 <stock_quantity>7</stock_quantity>
 </offer>
 <offer id="2689" available="true">
@@ -3471,6 +3903,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[19200]]></param>
 <stock_quantity>14</stock_quantity>
 </offer>
 <offer id="2691" available="true">
@@ -3508,6 +3944,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[25600]]></param>
 <stock_quantity>15</stock_quantity>
 </offer>
 <offer id="2698" available="true">
@@ -3542,6 +3982,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
 <stock_quantity>9</stock_quantity>
 </offer>
 <offer id="2699" available="true">
@@ -3576,6 +4020,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2703" available="true">
@@ -3603,6 +4051,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[25100]]></param>
 <stock_quantity>45</stock_quantity>
 </offer>
 <offer id="2704" available="true">
@@ -3630,6 +4082,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
 <stock_quantity>46</stock_quantity>
 </offer>
 <offer id="2705" available="true">
@@ -3657,6 +4113,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[29300]]></param>
 <stock_quantity>88</stock_quantity>
 </offer>
 <offer id="2706" available="true">
@@ -3684,6 +4144,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
 <stock_quantity>71</stock_quantity>
 </offer>
 <offer id="2707" available="true">
@@ -3711,6 +4175,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>172</stock_quantity>
 </offer>
 <offer id="2708" available="true">
@@ -3738,6 +4206,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <stock_quantity>34</stock_quantity>
 </offer>
 <offer id="2709" available="true">
@@ -3765,6 +4237,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44000]]></param>
 <stock_quantity>44</stock_quantity>
 </offer>
 <offer id="2724" available="true">
@@ -3782,6 +4258,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[600]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>72</stock_quantity>
 </offer>
 <offer id="2725" available="true">
@@ -3799,6 +4279,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[600]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>86</stock_quantity>
 </offer>
 <offer id="2738" available="true">
@@ -3832,6 +4316,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2742" available="true">
@@ -3867,6 +4355,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2744" available="true">
@@ -3902,6 +4394,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2746" available="true">
@@ -3937,6 +4433,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[360]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2747" available="true">
@@ -3972,6 +4472,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[360]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[61200]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2749" available="true">
@@ -4008,6 +4512,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[350]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52800]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2753" available="true">
@@ -4043,6 +4551,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2755" available="true">
@@ -4079,6 +4591,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[53200]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2756" available="true">
@@ -4115,6 +4631,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2757" available="true">
@@ -4151,6 +4671,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[63000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2760" available="true">
@@ -4186,6 +4710,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2762" available="true">
@@ -4221,6 +4749,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[70000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2764" available="true">
@@ -4255,6 +4787,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[330]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[49600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2767" available="true">
@@ -4291,6 +4827,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[51200]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2771" available="true">
@@ -4325,6 +4865,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[57600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2777" available="true">
@@ -4358,6 +4902,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[305]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[51300]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2778" available="true">
@@ -4391,6 +4939,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[305]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[57000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2783" available="true">
@@ -4426,6 +4978,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2784" available="true">
@@ -4461,6 +5017,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2786" available="true">
@@ -4491,6 +5051,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2791" available="true">
@@ -4527,6 +5091,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2792" available="true">
@@ -4563,6 +5131,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2793" available="true">
@@ -4599,6 +5171,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2796" available="true">
@@ -4635,6 +5211,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2797" available="true">
@@ -4671,6 +5251,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2798" available="true">
@@ -4707,6 +5291,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2806" available="true">
@@ -4742,6 +5330,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2810" available="true">
@@ -4777,6 +5369,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[31200]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2811" available="true">
@@ -4812,6 +5408,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36400]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2812" available="true">
@@ -4847,6 +5447,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39500]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2814" available="true">
@@ -4882,6 +5486,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2815" available="true">
@@ -4917,6 +5525,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2823" available="true">
@@ -4950,6 +5562,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[215]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35100]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2834" available="true">
@@ -4984,6 +5600,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[13500]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2835" available="true">
@@ -5018,6 +5638,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[18000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2838" available="true">
@@ -5052,6 +5676,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2841" available="true">
@@ -5086,6 +5714,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[200]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[21600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2843" available="true">
@@ -5120,6 +5752,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2846" available="true">
@@ -5154,6 +5790,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2847" available="true">
@@ -5188,6 +5828,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2848" available="true">
@@ -5206,6 +5850,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[320]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2849" available="true">
@@ -5224,6 +5872,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[320]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2850" available="true">
@@ -5242,6 +5894,10 @@
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[320]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[700]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2863" available="true">
@@ -5260,6 +5916,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[600]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>29</stock_quantity>
 </offer>
 <offer id="2864" available="true">
@@ -5277,6 +5937,10 @@
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[600]]></param>
+<param paramcode="height" name="Висота"><![CDATA[150]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <stock_quantity>168</stock_quantity>
 </offer>
 <offer id="2866" available="true">
@@ -5312,6 +5976,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2869" available="true">
@@ -5347,6 +6015,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2870" available="true">
@@ -5382,6 +6054,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2872" available="true">
@@ -5417,6 +6093,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[360]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2874" available="true">
@@ -5452,6 +6132,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[360]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[68000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2891" available="true">
@@ -5486,6 +6170,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40600]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2892" available="true">
@@ -5520,6 +6208,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2893" available="true">
@@ -5554,6 +6246,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2894" available="true">
@@ -5588,6 +6284,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[58000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2895" available="true">
@@ -5616,6 +6316,10 @@
 <param paramcode="brand" name="Бренд" valuecode="6db6973decc2424891e1926e24c65447">BRN</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2907" available="true">
@@ -5651,6 +6355,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41600]]></param>
 <stock_quantity>20</stock_quantity>
 </offer>
 <offer id="2908" available="true">
@@ -5686,6 +6394,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
 <stock_quantity>14</stock_quantity>
 </offer>
 <offer id="2913" available="true">
@@ -5721,6 +6433,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2914" available="true">
@@ -5756,6 +6472,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 <stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2915" available="true">
@@ -5791,6 +6511,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2918" available="true">
@@ -5821,6 +6545,10 @@
 <param paramcode="brand" name="Бренд" valuecode="6db6973decc2424891e1926e24c65447">BRN</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[70]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[7600]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2921" available="true">
@@ -5855,6 +6583,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[64000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2923" available="true">
@@ -5890,6 +6622,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[410]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[58500]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2924" available="true">
@@ -5925,6 +6661,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[410]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[62400]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2925" available="true">
@@ -5960,6 +6700,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[410]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[70200]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2927" available="true">
@@ -5996,6 +6740,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2928" available="true">
@@ -6026,6 +6774,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1200]]></param>
+<param paramcode="height" name="Висота"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[3600]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2929" available="true">
@@ -6056,6 +6808,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[700]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[4900]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2931" available="true">
@@ -6090,6 +6846,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
 <stock_quantity>11</stock_quantity>
 </offer>
 <offer id="2932" available="true">
@@ -6124,6 +6884,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
 <stock_quantity>173</stock_quantity>
 </offer>
 <offer id="2933" available="true">
@@ -6158,6 +6922,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
 <stock_quantity>60</stock_quantity>
 </offer>
 <offer id="2935" available="true">
@@ -6194,6 +6962,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
 <stock_quantity>7</stock_quantity>
 </offer>
 <offer id="2936" available="true">
@@ -6230,6 +7002,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
 <stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2937" available="true">
@@ -6266,6 +7042,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2939" available="true">
@@ -6302,6 +7082,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2940" available="true">
@@ -6338,6 +7122,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
 <stock_quantity>29</stock_quantity>
 </offer>
 <offer id="2941" available="true">
@@ -6374,6 +7162,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
 <stock_quantity>20</stock_quantity>
 </offer>
 <offer id="2943" available="true">
@@ -6410,6 +7202,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[17100]]></param>
 <stock_quantity>18</stock_quantity>
 </offer>
 <offer id="2944" available="true">
@@ -6446,6 +7242,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[28000]]></param>
 <stock_quantity>15</stock_quantity>
 </offer>
 <offer id="2967" available="true">
@@ -6481,6 +7281,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[19700]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2968" available="true">
@@ -6517,6 +7321,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[230]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2969" available="true">
@@ -6552,6 +7360,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[230]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2970" available="true">
@@ -6588,6 +7400,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2971" available="true">
@@ -6624,6 +7440,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[200]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[28800]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2972" available="true">
@@ -6660,6 +7480,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2973" available="true">
@@ -6698,6 +7522,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2974" available="true">
@@ -6734,6 +7562,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2975" available="true">
@@ -6771,6 +7603,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2976" available="true">
@@ -6807,6 +7643,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2977" available="true">
@@ -6843,6 +7683,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[220]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2979" available="true">
@@ -6879,6 +7723,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2980" available="true">
@@ -6915,6 +7763,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2981" available="true">
@@ -6951,6 +7803,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2982" available="true">
@@ -6987,6 +7843,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3011" available="true">
@@ -7023,6 +7883,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3016" available="true">
@@ -7059,6 +7923,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3017" available="true">
@@ -7095,6 +7963,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3018" available="true">
@@ -7131,6 +8003,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3019" available="true">
@@ -7167,6 +8043,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3020" available="true">
@@ -7203,6 +8083,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[2000]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3021" available="true">
@@ -7238,6 +8122,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3022" available="true">
@@ -7274,6 +8162,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
 <stock_quantity>7</stock_quantity>
 </offer>
 <offer id="3023" available="true">
@@ -7310,6 +8202,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3024" available="true">
@@ -7345,6 +8241,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3025" available="true">
@@ -7380,6 +8280,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[310]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3028" available="true">
@@ -7416,6 +8320,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30000]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3029" available="true">
@@ -7452,6 +8360,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3030" available="true">
@@ -7488,6 +8400,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3035" available="true">
@@ -7523,6 +8439,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 <stock_quantity>30</stock_quantity>
 </offer>
 <offer id="3036" available="true">
@@ -7558,6 +8478,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[250]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
 <stock_quantity>8</stock_quantity>
 </offer>
 <offer id="3066" available="true">
@@ -7593,6 +8517,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3067" available="true">
@@ -7627,6 +8555,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
 <stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3068" available="true">
@@ -7661,6 +8593,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[22400]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3069" available="true">
@@ -7697,6 +8633,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[280]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39500]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3070" available="true">
@@ -7729,6 +8669,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
 <stock_quantity>7</stock_quantity>
 </offer>
 <offer id="3071" available="true">
@@ -7764,6 +8708,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3072" available="true">
@@ -7797,6 +8745,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3073" available="true">
@@ -7834,6 +8786,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[210]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[28900]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3074" available="true">
@@ -7868,6 +8824,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[28500]]></param>
 <stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3075" available="true">
@@ -7902,6 +8862,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[38000]]></param>
 <stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3076" available="true">
@@ -7936,6 +8900,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[42800]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3077" available="true">
@@ -7969,6 +8937,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1950]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[36600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3078" available="true">
@@ -8006,6 +8978,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[21300]]></param>
 <stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3079" available="true">
@@ -8043,6 +9019,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[24300]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3080" available="true">
@@ -8079,6 +9059,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[57000]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3082" available="true">
@@ -8114,6 +9098,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[260]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45600]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3085" available="true">
@@ -8148,6 +9136,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
 <stock_quantity>6</stock_quantity>
 </offer>
 <offer id="3086" available="true">
@@ -8182,6 +9174,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <stock_quantity>1</stock_quantity>
 </offer>
 </offers>
