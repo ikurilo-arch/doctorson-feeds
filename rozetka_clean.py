@@ -270,6 +270,65 @@ def name_params(o, name, text):
             break
 
 
+# ---------- матраци doctorson: характеристики для фільтрів Rozetka (звернення 2533605, 24.12.2026) ----------
+# Джерело — база квізу (docs/np/quiz_base.json): тип, жорсткість, висота, навантаження, матеріали, особливості.
+QUIZ_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "np", "quiz_base.json")
+FIRM_UA = {"soft": "М'яка", "medium": "Середня", "firm": "Жорстка"}
+FIRM_NORM = {"середня": "Середня", "жорсткий": "Жорстка", "жорстка": "Жорстка", "м'який": "М'яка", "м'яка": "М'яка",
+             "вище середньої": "Вище середньої", "нижче середньої": "Нижче середньої"}
+FILL_UA = {"memory": "Піна з ефектом пам'яті (Memory Foam)", "latex": "Натуральний латекс", "horsehair": "Кінський волос",
+           "coconut": "Кокосова койра", "wool": "Вовна", "foam": "Пінополіуретан"}
+WARRANTY = {"emm": 12, "ЕММ".lower(): 12, "сонлайн": 12, "fdm": 24, "silence": 24, "karibian descanso": 36,
+            "lordflex's": 120}
+COUNTRY = {"lordflex's": "Італія", "dorelan": "Італія"}
+
+
+def mattress_params(o, q):
+    """Доповнює картку матраца з бази квізу; нічого не перезаписує."""
+    name = (o.findtext("name") or "").lower()
+    if "матрац" not in name or "наматрацник" in name or "підматрацник" in name:
+        return
+    # прибираємо сміттєві значення, які модератор не прийме
+    for p in o.findall("param"):
+        pn, pv = p.get("name") or "", (p.text or "").strip()
+        if pn == "Сертифікати якості" or (pn == "Кількість зон" and not re.fullmatch(r"\d{1,2}( зон)?", pv)):
+            o.remove(p)
+        elif pn == "Кількість зон":
+            p.text = re.sub(r"\D", "", pv)
+        elif pn == "Жорсткість матраца":
+            p.text = FIRM_NORM.get(pv.split("|")[0].lower(), pv[:1].upper() + pv[1:])
+    v = (o.findtext("vendor") or "").lower()
+    if q:
+        add_param(o, "Тип матраца", "Пружинний" if q.get("type") == "spring" else "Безпружинний")
+        if q.get("firmness"):
+            add_param(o, "Жорсткість матраца", FIRM_UA.get(q["firmness"][0]))
+        if q.get("height"):
+            add_param(o, "Висота матраца", str(q["height"]), "см")
+        if q.get("load"):
+            add_param(o, "Максимальне навантаження на спальне місце", str(q["load"]), "кг")
+        f = q.get("features") or []
+        if q.get("type") == "spring":
+            add_param(o, "Тип пружинного блоку", "Незалежний пружинний блок (Pocket Spring)" if "independent" in f
+                      else ("Залежний пружинний блок (Bonnell)" if "bonnell" in f else None))
+        fills = [FILL_UA[k] for k in ("memory", "latex", "horsehair", "coconut", "wool", "foam") if k in f]
+        if fills and not any((p.get("name") or "") == "Наповнювач" for p in o.findall("param")):
+            for x in fills:  # кілька значень — кожне окремим param (мультифільтр Rozetka)
+                ET.SubElement(o, "param", name="Наповнювач").text = x
+        if "zones" in f:
+            add_param(o, "Кількість зон", "7")
+        feats = [("removable", "Знімний чохол"), ("two_sided", "Двосторонній"), ("ventilation", "Вентиляція"),
+                 ("zones", "Зональний")]
+        if not any((p.get("name") or "") == "Особливості" for p in o.findall("param")):
+            for k, lab in feats:
+                if k in f:
+                    ET.SubElement(o, "param", name="Особливості").text = lab
+    add_param(o, "Призначення", "Для дорослих")
+    w = WARRANTY.get(v)
+    if w:
+        add_param(o, "Гарантія", f"{w} місяців")
+    add_param(o, "Країна-виробник", COUNTRY.get(v))
+
+
 # EGLO декор приходить з німецькими назвами («KERZENHALTER Ø70X100 MAROMANDIA») і весь лежить у «Декор»,
 # тож фід підписував усе «Статуетка» (навіть фоторамки й свічки). Тип і категорію Rozetka беремо з німецького слова.
 EGLO_DECOR = [  # (початок слова, тип у назві, ключ категорії)
@@ -357,6 +416,9 @@ def build(src, dst, enrich_path=None):
                 parent.remove(o)
                 stats["no_photo_skipped"] += 1
     new_cats = {}
+    quiz = {}
+    if os.path.exists(QUIZ_BASE):
+        quiz = {p["id"]: p for p in json.load(open(QUIZ_BASE, encoding="utf-8"))["products"]}
     offers = list(root.iter("offer"))
     for o in offers:
         if o.get("id", "").startswith("D") and o.findtext("categoryId") in ("100043", "100045") \
@@ -402,6 +464,9 @@ def build(src, dst, enrich_path=None):
             filter_pictures(o, enrich.get("pics", {}))
         elif nm is not None and not o.get("id", "").startswith("D"):
             name_params(o, nm.text or "", re.sub(r"<.*?>", " ", (d.text if d is not None else "") or ""))
+            mattress_params(o, quiz.get(o.get("id")))
+            if quiz.get(o.get("id")):
+                stats["mattress_quiz"] += 1
         if o.get("id", "").startswith("D"):
             for p in o.findall("param"):
                 pn = p.get("name") or ""
