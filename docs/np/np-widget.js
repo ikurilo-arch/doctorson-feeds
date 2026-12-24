@@ -2102,6 +2102,31 @@
     apply(); setTimeout(apply, 1500); setTimeout(apply, 4000);
   }
 
+
+  /* DoctorDeco: преміальна типографіка головної — Cormorant Garamond (заголовки) + Onest (текст) */
+  function initDecoType() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || document.getElementById('npw-deco-type')) return;
+    var l = document.createElement('link'); l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Onest:wght@300;400;500&display=swap&subset=cyrillic';
+    document.head.appendChild(l);
+    var st = document.createElement('style'); st.id = 'npw-deco-type';
+    var H = "font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:600!important;letter-spacing:.2px;color:#1f1d1a!important";
+    var T = "font-family:Onest,Roboto,sans-serif!important;font-weight:300!important;color:#3a3732!important";
+    st.textContent =
+      '.main-slider-title,.choice-of-beds-name,.choice-of-beds-name-mob,.about-us-name{' + H + ';line-height:1.05!important}' +
+      '.main-slider-title{font-size:58px!important;margin-bottom:18px!important}.choice-of-beds-name{font-size:52px!important}' +
+      '.main-slider-text,.main-slider-text *,.choice-of-beds-text,.choice-of-beds-text *,.about-us-text,.about-us-text *{' + T + ';font-size:17px!important;line-height:1.7!important}' +
+      '.about-us-text b,.about-us-text strong{font-weight:500!important;color:#1f1d1a!important}' +
+      '.main-slider-text{max-width:520px}' +
+      '.slider-btn,.choice-of-beds-link,.about-us-btn a{font-family:Onest,Roboto,sans-serif!important;font-weight:500!important;text-transform:uppercase;letter-spacing:1.6px;font-size:13px!important;' +
+        'background:#1f1d1a!important;color:#fff!important;border:1px solid #1f1d1a!important;border-radius:0!important;padding:15px 34px!important;transition:background .2s,color .2s}' +
+      '.slider-btn:hover,.choice-of-beds-link:hover,.about-us-btn a:hover{background:transparent!important;color:#1f1d1a!important}' +
+      '.about-us-btn{border:0!important;background:none!important}.main-slider-title:before,.choice-of-beds-name:before{content:"DOCTOR DECO";display:block;font:500 12px/1 Onest,sans-serif;letter-spacing:4px;color:#a8925c;margin-bottom:16px}' +
+      '@media(max-width:639px){.main-slider-title{font-size:38px!important;color:#fff!important}.main-slider-text,.main-slider-text *{color:#f2f0ea!important;font-size:15px!important}' +
+        '.slider-btn{background:#fff!important;color:#1f1d1a!important;border-color:#fff!important}.main-slider-title:before{color:#e3cf9a}.choice-of-beds-name,.choice-of-beds-name-mob{font-size:36px!important}}';
+    document.head.appendChild(st);
+  }
+
   function initDecoClocks() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
     var ua = /^\/uk(\/|$)/.test(location.pathname);
@@ -2410,7 +2435,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
