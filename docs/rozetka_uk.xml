@@ -17075,6 +17075,8 @@
         <param name="Ширина" unit="см">56</param>
         <param name="Глибина" unit="см">60</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">блакитний</param>
         <param name="Група кольорів">Блакитний</param>
@@ -17340,6 +17342,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">62</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
@@ -17359,6 +17363,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">62</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
@@ -17380,6 +17386,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">62</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
@@ -17926,6 +17934,8 @@
         <param name="Ширина" unit="см">59</param>
         <param name="Глибина" unit="см">63</param>
         <param name="Висота" unit="см">83.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -17944,6 +17954,8 @@
         <param name="Ширина" unit="см">59</param>
         <param name="Глибина" unit="см">63</param>
         <param name="Висота" unit="см">83.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -17963,6 +17975,8 @@
         <param name="Ширина" unit="см">59</param>
         <param name="Глибина" unit="см">63</param>
         <param name="Висота" unit="см">83.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -18023,6 +18037,8 @@
         <param name="Ширина" unit="см">162</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
@@ -18041,6 +18057,8 @@
         <param name="Ширина" unit="см">162</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">пудра</param>
         <param name="Група кольорів">Бежевий</param>
@@ -18059,6 +18077,8 @@
         <param name="Ширина" unit="см">162</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
@@ -18077,6 +18097,8 @@
         <param name="Ширина" unit="см">162</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
@@ -18095,6 +18117,8 @@
         <param name="Ширина" unit="см">162</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">чорний</param>
         <param name="Група кольорів">Чорний</param>
@@ -18196,6 +18220,8 @@
         <param name="Ширина" unit="см">93.5</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
@@ -18215,6 +18241,8 @@
         <param name="Ширина" unit="см">93.5</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">пудра</param>
         <param name="Група кольорів">Бежевий</param>
@@ -18234,6 +18262,8 @@
         <param name="Ширина" unit="см">93.5</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
@@ -18254,6 +18284,8 @@
         <param name="Ширина" unit="см">93.5</param>
         <param name="Глибина" unit="см">69</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">чорний</param>
         <param name="Група кольорів">Чорний</param>
@@ -18420,6 +18452,8 @@
         <param name="Ширина" unit="см">85.5</param>
         <param name="Глибина" unit="см">77.5</param>
         <param name="Висота" unit="см">87</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
@@ -18444,6 +18478,8 @@
         <param name="Ширина" unit="см">85.5</param>
         <param name="Глибина" unit="см">77.5</param>
         <param name="Висота" unit="см">87</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бордовий</param>
         <param name="Група кольорів">Бордовий</param>
@@ -20833,6 +20869,8 @@
         <param name="Ширина" unit="см">56</param>
         <param name="Глибина" unit="см">62.5</param>
         <param name="Висота" unit="см">83.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
@@ -20855,6 +20893,8 @@
         <param name="Ширина" unit="см">56</param>
         <param name="Глибина" unit="см">62.5</param>
         <param name="Висота" unit="см">83.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">латте</param>
         <param name="Група кольорів">Бежевий</param>
@@ -20877,6 +20917,8 @@
         <param name="Ширина" unit="см">56</param>
         <param name="Глибина" unit="см">62.5</param>
         <param name="Висота" unit="см">83.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
@@ -20997,6 +21039,8 @@
         <param name="Ширина" unit="см">51</param>
         <param name="Глибина" unit="см">62</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
       </offer>
       <offer id="D18288" available="true">
         <url>https://doctordeco.com.ua/uk/stilecy-corsica-siniy-z-pidlokitnikami</url>
@@ -21014,6 +21058,8 @@
         <param name="Ширина" unit="см">51</param>
         <param name="Глибина" unit="см">62</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
       </offer>
       <offer id="D18289" available="true">
         <url>https://doctordeco.com.ua/uk/stilecy-crosby-biliy</url>
@@ -21705,6 +21751,8 @@
         <param name="Ширина" unit="см">55</param>
         <param name="Глибина" unit="см">61</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бежевий</param>
         <param name="Група кольорів">Бежевий</param>
@@ -21727,6 +21775,8 @@
         <param name="Ширина" unit="см">55</param>
         <param name="Глибина" unit="см">61</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
@@ -21746,6 +21796,8 @@
         <param name="Ширина" unit="см">55</param>
         <param name="Глибина" unit="см">61</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
@@ -21766,6 +21818,8 @@
         <param name="Ширина" unit="см">55</param>
         <param name="Глибина" unit="см">61</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
@@ -21839,6 +21893,8 @@
         <param name="Ширина" unit="см">49</param>
         <param name="Глибина" unit="см">59</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">смарагдовий</param>
         <param name="Група кольорів">Зелений</param>
       </offer>
@@ -21857,6 +21913,8 @@
         <param name="Ширина" unit="см">49</param>
         <param name="Глибина" unit="см">59</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -21875,6 +21933,8 @@
         <param name="Ширина" unit="см">49</param>
         <param name="Глибина" unit="см">59</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -21893,6 +21953,8 @@
         <param name="Ширина" unit="см">49</param>
         <param name="Глибина" unit="см">59</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">блакитний</param>
         <param name="Група кольорів">Блакитний</param>
       </offer>
@@ -21911,6 +21973,8 @@
         <param name="Ширина" unit="см">49</param>
         <param name="Глибина" unit="см">59</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">теракот</param>
         <param name="Група кольорів">Коричневий</param>
       </offer>
@@ -21929,6 +21993,8 @@
         <param name="Ширина" unit="см">49</param>
         <param name="Глибина" unit="см">59</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -22492,6 +22558,8 @@
         <param name="Ширина" unit="см">48</param>
         <param name="Глибина" unit="см">60</param>
         <param name="Висота" unit="см">94</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">антрацит</param>
         <param name="Група кольорів">Сірий</param>
@@ -22531,6 +22599,8 @@
         <param name="Ширина" unit="см">45</param>
         <param name="Глибина" unit="см">53</param>
         <param name="Висота" unit="см">104</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бежевий</param>
         <param name="Група кольорів">Бежевий</param>
@@ -24964,6 +25034,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -24985,6 +25057,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
       </offer>
       <offer id="D18496" available="true">
         <url>https://doctordeco.com.ua/uk/stilecy-adonic-siniy</url>
@@ -25002,6 +25076,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25019,6 +25095,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25036,6 +25114,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25053,6 +25133,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25070,6 +25152,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -25089,6 +25173,8 @@
         <param name="Ширина" unit="см">55.5</param>
         <param name="Глибина" unit="см">49</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25108,6 +25194,8 @@
         <param name="Ширина" unit="см">55.5</param>
         <param name="Глибина" unit="см">49</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25128,6 +25216,8 @@
         <param name="Ширина" unit="см">55.5</param>
         <param name="Глибина" unit="см">49</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25148,6 +25238,8 @@
         <param name="Ширина" unit="см">55.5</param>
         <param name="Глибина" unit="см">49</param>
         <param name="Висота" unit="см">83</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25165,6 +25257,8 @@
         <param name="Ширина" unit="см">58</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бежевий</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25183,6 +25277,8 @@
         <param name="Ширина" unit="см">58</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25200,6 +25296,8 @@
         <param name="Ширина" unit="см">58</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25217,6 +25315,8 @@
         <param name="Ширина" unit="см">58</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25238,6 +25338,8 @@
         <param name="Ширина" unit="см">58</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -25255,6 +25357,8 @@
         <param name="Ширина" unit="см">58</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25273,6 +25377,8 @@
         <param name="Ширина" unit="см">48</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бежевий</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25291,6 +25397,8 @@
         <param name="Ширина" unit="см">48</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25310,6 +25418,8 @@
         <param name="Ширина" unit="см">48</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">оливковий</param>
         <param name="Група кольорів">Зелений</param>
       </offer>
@@ -25329,6 +25439,8 @@
         <param name="Ширина" unit="см">48</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25346,6 +25458,8 @@
         <param name="Ширина" unit="см">55</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">81</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25366,6 +25480,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">53</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25384,6 +25500,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">53</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">червоний</param>
         <param name="Група кольорів">Червоний</param>
       </offer>
@@ -25404,6 +25522,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">53</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25424,6 +25544,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">53</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25444,6 +25566,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">59.5</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25461,6 +25585,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">59.5</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25480,6 +25606,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">59.5</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25500,6 +25628,8 @@
         <param name="Ширина" unit="см">61</param>
         <param name="Глибина" unit="см">59.5</param>
         <param name="Висота" unit="см">81.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -25517,6 +25647,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25536,6 +25668,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">оливковий</param>
         <param name="Група кольорів">Зелений</param>
       </offer>
@@ -25556,6 +25690,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25575,6 +25711,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -25592,6 +25730,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25612,6 +25752,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25631,6 +25773,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25651,6 +25795,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">чорний</param>
         <param name="Група кольорів">Чорний</param>
       </offer>
@@ -25671,6 +25817,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бежевий</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25688,6 +25836,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25707,6 +25857,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25726,6 +25878,8 @@
         <param name="Ширина" unit="см">57</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25743,6 +25897,8 @@
         <param name="Ширина" unit="см">51</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25763,6 +25919,8 @@
         <param name="Ширина" unit="см">51</param>
         <param name="Глибина" unit="см">57</param>
         <param name="Висота" unit="см">84</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25781,6 +25939,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">бежевий</param>
         <param name="Група кольорів">Бежевий</param>
@@ -25800,6 +25960,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
@@ -25819,6 +25981,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
@@ -25837,6 +26001,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25855,6 +26021,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -25874,6 +26042,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -25892,6 +26062,8 @@
         <param name="Ширина" unit="см">54</param>
         <param name="Глибина" unit="см">56</param>
         <param name="Висота" unit="см">82</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -25909,6 +26081,8 @@
         <param name="Ширина" unit="см">51</param>
         <param name="Глибина" unit="см">49</param>
         <param name="Висота" unit="см">78</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25929,6 +26103,8 @@
         <param name="Ширина" unit="см">52</param>
         <param name="Глибина" unit="см">56.5</param>
         <param name="Висота" unit="см">74.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25946,6 +26122,8 @@
         <param name="Ширина" unit="см">52</param>
         <param name="Глибина" unit="см">56.5</param>
         <param name="Висота" unit="см">74.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -25965,6 +26143,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -25984,6 +26164,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">оливковий</param>
         <param name="Група кольорів">Зелений</param>
       </offer>
@@ -26005,6 +26187,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -26025,6 +26209,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -26045,6 +26231,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">фуксія</param>
         <param name="Група кольорів">Рожевий</param>
       </offer>
@@ -26062,6 +26250,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -26082,6 +26272,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -26099,6 +26291,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">оливковий</param>
         <param name="Група кольорів">Зелений</param>
       </offer>
@@ -26116,6 +26310,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -26134,6 +26330,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">синій</param>
         <param name="Група кольорів">Синій</param>
       </offer>
@@ -26151,6 +26349,8 @@
         <param name="Ширина" unit="см">53</param>
         <param name="Глибина" unit="см">46</param>
         <param name="Висота" unit="см">86</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -26168,6 +26368,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -26188,6 +26390,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -26207,6 +26411,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">сірий</param>
         <param name="Група кольорів">Сірий</param>
       </offer>
@@ -26226,6 +26432,8 @@
         <param name="Ширина" unit="см">51.5</param>
         <param name="Глибина" unit="см">47</param>
         <param name="Висота" unit="см">80.5</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
@@ -26244,6 +26452,8 @@
         <param name="Ширина" unit="см">48.5</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">білий</param>
         <param name="Група кольорів">Білий</param>
       </offer>
@@ -26261,6 +26471,8 @@
         <param name="Ширина" unit="см">48.5</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бірюзовий</param>
         <param name="Група кольорів">Бірюзовий</param>
       </offer>
@@ -26278,6 +26490,8 @@
         <param name="Ширина" unit="см">48.5</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">мокко</param>
         <param name="Група кольорів">Бежевий</param>
       </offer>
@@ -26298,6 +26512,8 @@
         <param name="Ширина" unit="см">48.5</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">оливковий</param>
         <param name="Група кольорів">Зелений</param>
       </offer>
@@ -26316,6 +26532,8 @@
         <param name="Ширина" unit="см">48.5</param>
         <param name="Глибина" unit="см">44.5</param>
         <param name="Висота" unit="см">80</param>
+        <param name="Склад оббивки">Поліестер</param>
+        <param name="Матеріал оббивки">Тканина</param>
         <param name="Колір">бузковий</param>
         <param name="Група кольорів">Фіолетовий</param>
       </offer>
