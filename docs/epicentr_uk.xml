@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 13:30">
+<yml_catalog date="2026-12-24 13:31">
 <offers>
 <offer id="38" available="true">
 <price>3944</price>
@@ -21,7 +21,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[800]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>6</stock_quantity>
 </offer>
 <offer id="60" available="true">
 <price>103964</price>
@@ -61,7 +60,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="68" available="true">
 <price>95208</price>
@@ -99,7 +97,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="70" available="true">
 <price>119030</price>
@@ -137,7 +134,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="92" available="true">
 <price>79649</price>
@@ -176,7 +172,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="107" available="true">
 <price>79196</price>
@@ -213,7 +208,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="172" available="true">
 <price>142457</price>
@@ -252,7 +246,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="196" available="true">
 <price>59357</price>
@@ -289,7 +282,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[230]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[37800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="211" available="true">
 <price>100809</price>
@@ -328,7 +320,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="216" available="true">
 <price>20667</price>
@@ -364,7 +355,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[17100]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="218" available="true">
 <price>32104</price>
@@ -400,7 +390,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="220" available="true">
 <price>41333</price>
@@ -436,7 +425,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[34200]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="379" available="true">
 <price>6360</price>
@@ -458,7 +446,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[800]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>11</stock_quantity>
 </offer>
 <offer id="380" available="true">
 <price>6360</price>
@@ -480,7 +467,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[800]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="381" available="true">
 <price>13311</price>
@@ -502,7 +488,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[750]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>7</stock_quantity>
 </offer>
 <offer id="382" available="true">
 <price>9170</price>
@@ -524,7 +509,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="383" available="true">
 <price>7642</price>
@@ -546,7 +530,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[750]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>11</stock_quantity>
 </offer>
 <offer id="384" available="true">
 <price>7444</price>
@@ -568,7 +551,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="385" available="true">
 <price>5916</price>
@@ -590,7 +572,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[800]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>10</stock_quantity>
 </offer>
 <offer id="1208" available="true">
 <price>74889</price>
@@ -624,7 +605,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1209" available="true">
 <price>82256</price>
@@ -658,7 +638,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1210" available="true">
 <price>89570</price>
@@ -692,7 +671,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[58000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1282" available="true">
 <price>29362</price>
@@ -730,7 +708,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26100]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1284" available="true">
 <price>39432</price>
@@ -768,7 +745,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40600]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1285" available="true">
 <price>44838</price>
@@ -806,7 +782,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1286" available="true">
 <price>48919</price>
@@ -844,7 +819,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1297" available="true">
 <price>28302</price>
@@ -883,7 +857,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[27000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1300" available="true">
 <price>44361</price>
@@ -922,7 +895,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1301" available="true">
 <price>49290</price>
@@ -961,7 +933,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1307" available="true">
 <price>44679</price>
@@ -999,7 +970,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1308" available="true">
 <price>48919</price>
@@ -1037,7 +1007,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1309" available="true">
 <price>55703</price>
@@ -1075,7 +1044,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1314" available="true">
 <price>31641</price>
@@ -1112,7 +1080,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1315" available="true">
 <price>35775</price>
@@ -1149,7 +1116,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1336" available="true">
 <price>24062</price>
@@ -1188,7 +1154,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1337" available="true">
 <price>26023</price>
@@ -1227,7 +1192,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48600]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1342" available="true">
 <price>20193</price>
@@ -1263,7 +1227,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32200]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1343" available="true">
 <price>21889</price>
@@ -1299,7 +1262,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1344" available="true">
 <price>23638</price>
@@ -1335,7 +1297,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1345" available="true">
 <price>27401</price>
@@ -1371,7 +1332,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="1350" available="true">
 <price>27136</price>
@@ -1408,7 +1368,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1371" available="true">
 <price>22631</price>
@@ -1445,7 +1404,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[265]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1372" available="true">
 <price>24327</price>
@@ -1482,7 +1440,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[265]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44100]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1384" available="true">
 <price>25599</price>
@@ -1521,7 +1478,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[27600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1407" available="true">
 <price>60791</price>
@@ -1558,7 +1514,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1409" available="true">
 <price>7632</price>
@@ -1580,7 +1535,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1410" available="true">
 <price>4346</price>
@@ -1602,7 +1556,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1411" available="true">
 <price>5247</price>
@@ -1624,7 +1577,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1412" available="true">
 <price>3074</price>
@@ -1646,7 +1598,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1414" available="true">
 <price>3233</price>
@@ -1668,7 +1619,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="1535" available="true">
 <price>18340</price>
@@ -1704,7 +1654,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[14400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1887" available="true">
 <price>36778</price>
@@ -1740,7 +1689,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[22500]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1888" available="true">
 <price>89687</price>
@@ -1777,7 +1725,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="1896" available="true">
 <price>22154</price>
@@ -1816,7 +1763,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[37800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1897" available="true">
 <price>30104</price>
@@ -1855,7 +1801,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="1900" available="true">
 <price>20935</price>
@@ -1892,7 +1837,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[265]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[34300]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="1903" available="true">
 <price>34185</price>
@@ -1929,7 +1873,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[265]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44100]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="1933" available="true">
 <price>26500</price>
@@ -1965,7 +1908,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1944" available="true">
 <price>28700</price>
@@ -2005,7 +1947,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[62000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1969" available="true">
 <price>15950</price>
@@ -2041,7 +1982,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1970" available="true">
 <price>20540</price>
@@ -2077,7 +2017,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1984" available="true">
 <price>19900</price>
@@ -2113,7 +2052,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="1985" available="true">
 <price>20900</price>
@@ -2149,7 +2087,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2325" available="true">
 <price>50483</price>
@@ -2189,7 +2126,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2330" available="true">
 <price>89687</price>
@@ -2229,7 +2165,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2348" available="true">
 <price>5472</price>
@@ -2251,7 +2186,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>11</stock_quantity>
 </offer>
 <offer id="2502" available="true">
 <price>14760</price>
@@ -2286,7 +2220,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2519" available="true">
 <price>14515</price>
@@ -2323,7 +2256,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2553" available="true">
 <price>18443</price>
@@ -2359,7 +2291,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2570" available="true">
 <price>14259</price>
@@ -2398,7 +2329,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2575" available="true">
 <price>11783</price>
@@ -2420,7 +2350,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[800]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2581" available="true">
 <price>28963</price>
@@ -2460,7 +2389,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41600]]></param>
-<stock_quantity>7</stock_quantity>
 </offer>
 <offer id="2582" available="true">
 <price>32584</price>
@@ -2500,7 +2428,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
-<stock_quantity>17</stock_quantity>
 </offer>
 <offer id="2588" available="true">
 <price>29769</price>
@@ -2536,7 +2463,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
-<stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2594" available="true">
 <price>23503</price>
@@ -2577,7 +2503,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[42000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2595" available="true">
 <price>26861</price>
@@ -2618,7 +2543,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2596" available="true">
 <price>31125</price>
@@ -2659,7 +2583,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2602" available="true">
 <price>25920</price>
@@ -2697,7 +2620,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
-<stock_quantity>13</stock_quantity>
 </offer>
 <offer id="2603" available="true">
 <price>30035</price>
@@ -2735,7 +2657,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2608" available="true">
 <price>18259</price>
@@ -2775,7 +2696,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2609" available="true">
 <price>20865</price>
@@ -2815,7 +2735,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>28</stock_quantity>
 </offer>
 <offer id="2618" available="true">
 <price>17932</price>
@@ -2855,7 +2774,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2623" available="true">
 <price>11650</price>
@@ -2892,7 +2810,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
-<stock_quantity>9</stock_quantity>
 </offer>
 <offer id="2624" available="true">
 <price>15243</price>
@@ -2929,7 +2846,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2625" available="true">
 <price>17096</price>
@@ -2966,7 +2882,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2626" available="true">
 <price>19357</price>
@@ -3003,7 +2918,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>32</stock_quantity>
 </offer>
 <offer id="2627" available="true">
 <price>21736</price>
@@ -3040,7 +2954,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
-<stock_quantity>18</stock_quantity>
 </offer>
 <offer id="2633" available="true">
 <price>18811</price>
@@ -3079,7 +2992,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2639" available="true">
 <price>18897</price>
@@ -3119,7 +3031,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[31200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2640" available="true">
 <price>21628</price>
@@ -3159,7 +3070,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36400]]></param>
-<stock_quantity>17</stock_quantity>
 </offer>
 <offer id="2641" available="true">
 <price>23997</price>
@@ -3199,7 +3109,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41600]]></param>
-<stock_quantity>33</stock_quantity>
 </offer>
 <offer id="2642" available="true">
 <price>27047</price>
@@ -3239,7 +3148,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
-<stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2643" available="true">
 <price>30149</price>
@@ -3279,7 +3187,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2646" available="true">
 <price>17243</price>
@@ -3318,7 +3225,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2647" available="true">
 <price>19161</price>
@@ -3357,7 +3263,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
-<stock_quantity>6</stock_quantity>
 </offer>
 <offer id="2655" available="true">
 <price>19428</price>
@@ -3397,7 +3302,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2667" available="true">
 <price>15591</price>
@@ -3433,7 +3337,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
-<stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2669" available="true">
 <price>19799</price>
@@ -3469,7 +3372,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>48</stock_quantity>
 </offer>
 <offer id="2670" available="true">
 <price>22332</price>
@@ -3505,7 +3407,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
-<stock_quantity>11</stock_quantity>
 </offer>
 <offer id="2673" available="true">
 <price>10196</price>
@@ -3544,7 +3445,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2674" available="true">
 <price>13339</price>
@@ -3583,7 +3483,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2676" available="true">
 <price>16941</price>
@@ -3622,7 +3521,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>18</stock_quantity>
 </offer>
 <offer id="2677" available="true">
 <price>19152</price>
@@ -3661,7 +3559,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2682" available="true">
 <price>10734</price>
@@ -3702,7 +3599,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26600]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2683" available="true">
 <price>11911</price>
@@ -3743,7 +3639,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
-<stock_quantity>24</stock_quantity>
 </offer>
 <offer id="2684" available="true">
 <price>13399</price>
@@ -3784,7 +3679,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[34200]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2687" available="true">
 <price>5882</price>
@@ -3825,7 +3719,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[12200]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2688" available="true">
 <price>6620</price>
@@ -3866,7 +3759,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[14400]]></param>
-<stock_quantity>7</stock_quantity>
 </offer>
 <offer id="2689" available="true">
 <price>8659</price>
@@ -3907,7 +3799,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19200]]></param>
-<stock_quantity>14</stock_quantity>
 </offer>
 <offer id="2691" available="true">
 <price>10996</price>
@@ -3948,7 +3839,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[25600]]></param>
-<stock_quantity>15</stock_quantity>
 </offer>
 <offer id="2698" available="true">
 <price>14913</price>
@@ -3986,7 +3876,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
-<stock_quantity>9</stock_quantity>
 </offer>
 <offer id="2699" available="true">
 <price>17043</price>
@@ -4024,7 +3913,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2703" available="true">
 <price>4480</price>
@@ -4055,7 +3943,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[25100]]></param>
-<stock_quantity>45</stock_quantity>
 </offer>
 <offer id="2704" available="true">
 <price>4480</price>
@@ -4086,7 +3973,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
-<stock_quantity>46</stock_quantity>
 </offer>
 <offer id="2705" available="true">
 <price>5443</price>
@@ -4117,7 +4003,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[29300]]></param>
-<stock_quantity>88</stock_quantity>
 </offer>
 <offer id="2706" available="true">
 <price>5443</price>
@@ -4148,7 +4033,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
-<stock_quantity>71</stock_quantity>
 </offer>
 <offer id="2707" available="true">
 <price>5974</price>
@@ -4179,7 +4063,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>172</stock_quantity>
 </offer>
 <offer id="2708" available="true">
 <price>6942</price>
@@ -4210,7 +4093,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
-<stock_quantity>34</stock_quantity>
 </offer>
 <offer id="2709" available="true">
 <price>7778</price>
@@ -4241,7 +4123,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44000]]></param>
-<stock_quantity>44</stock_quantity>
 </offer>
 <offer id="2724" available="true">
 <price>1875</price>
@@ -4262,7 +4143,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>72</stock_quantity>
 </offer>
 <offer id="2725" available="true">
 <price>1875</price>
@@ -4283,7 +4163,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>86</stock_quantity>
 </offer>
 <offer id="2738" available="true">
 <price>74889</price>
@@ -4320,7 +4199,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2742" available="true">
 <price>61798</price>
@@ -4359,7 +4237,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2744" available="true">
 <price>77009</price>
@@ -4398,7 +4275,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2746" available="true">
 <price>110823</price>
@@ -4437,7 +4313,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2747" available="true">
 <price>123702</price>
@@ -4476,7 +4351,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[61200]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2749" available="true">
 <price>86920</price>
@@ -4516,7 +4390,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[350]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52800]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2753" available="true">
 <price>69006</price>
@@ -4555,7 +4428,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2755" available="true">
 <price>67416</price>
@@ -4595,7 +4467,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[53200]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2756" available="true">
 <price>70808</price>
@@ -4635,7 +4506,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2757" available="true">
 <price>79182</price>
@@ -4675,7 +4545,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[63000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2760" available="true">
 <price>70808</price>
@@ -4714,7 +4583,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2762" available="true">
 <price>83369</price>
@@ -4753,7 +4621,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[70000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2764" available="true">
 <price>64130</price>
@@ -4791,7 +4658,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[49600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2767" available="true">
 <price>57664</price>
@@ -4831,7 +4697,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[340]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[51200]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2771" available="true">
 <price>63865</price>
@@ -4869,7 +4734,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[340]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[57600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2777" available="true">
 <price>65402</price>
@@ -4906,7 +4770,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[305]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[51300]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2778" available="true">
 <price>72398</price>
@@ -4943,7 +4806,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[305]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[57000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2783" available="true">
 <price>45474</price>
@@ -4982,7 +4844,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2784" available="true">
 <price>51834</price>
@@ -5021,7 +4882,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2786" available="true">
 <price>57664</price>
@@ -5055,7 +4915,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2791" available="true">
 <price>52894</price>
@@ -5095,7 +4954,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2792" available="true">
 <price>57664</price>
@@ -5135,7 +4993,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2793" available="true">
 <price>63600</price>
@@ -5175,7 +5032,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2796" available="true">
 <price>53583</price>
@@ -5215,7 +5071,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2797" available="true">
 <price>59095</price>
@@ -5255,7 +5110,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2798" available="true">
 <price>63176</price>
@@ -5295,7 +5149,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2806" available="true">
 <price>38690</price>
@@ -5334,7 +5187,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2810" available="true">
 <price>28302</price>
@@ -5373,7 +5225,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[31200]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2811" available="true">
 <price>30846</price>
@@ -5412,7 +5263,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36400]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2812" available="true">
 <price>32383</price>
@@ -5451,7 +5301,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39500]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2814" available="true">
 <price>38690</price>
@@ -5490,7 +5339,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2815" available="true">
 <price>42718</price>
@@ -5529,7 +5377,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2823" available="true">
 <price>26394</price>
@@ -5566,7 +5413,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[215]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35100]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2834" available="true">
 <price>18073</price>
@@ -5604,7 +5450,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[170]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[13500]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="2835" available="true">
 <price>23055</price>
@@ -5642,7 +5487,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[170]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[18000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2838" available="true">
 <price>17490</price>
@@ -5680,7 +5524,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2841" available="true">
 <price>18073</price>
@@ -5718,7 +5561,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[200]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[21600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2843" available="true">
 <price>37895</price>
@@ -5756,7 +5598,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2846" available="true">
 <price>34662</price>
@@ -5794,7 +5635,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2847" available="true">
 <price>37577</price>
@@ -5832,7 +5672,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2848" available="true">
 <price>3286</price>
@@ -5854,7 +5693,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2849" available="true">
 <price>3286</price>
@@ -5876,7 +5714,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="2850" available="true">
 <price>3286</price>
@@ -5898,7 +5735,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[700]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="2863" available="true">
 <price>1948</price>
@@ -5920,7 +5756,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>29</stock_quantity>
 </offer>
 <offer id="2864" available="true">
 <price>2446</price>
@@ -5941,7 +5776,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<stock_quantity>168</stock_quantity>
 </offer>
 <offer id="2866" available="true">
 <price>22450</price>
@@ -5980,7 +5814,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2869" available="true">
 <price>21880</price>
@@ -6019,7 +5852,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2870" available="true">
 <price>22650</price>
@@ -6058,7 +5890,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2872" available="true">
 <price>28780</price>
@@ -6097,7 +5928,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2874" available="true">
 <price>32650</price>
@@ -6136,7 +5966,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[68000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2891" available="true">
 <price>23600</price>
@@ -6174,7 +6003,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40600]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2892" available="true">
 <price>28900</price>
@@ -6212,7 +6040,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2893" available="true">
 <price>31500</price>
@@ -6250,7 +6077,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2894" available="true">
 <price>32780</price>
@@ -6288,7 +6114,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[58000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2895" available="true">
 <price>25980</price>
@@ -6320,7 +6145,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2907" available="true">
 <price>27473</price>
@@ -6359,7 +6183,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41600]]></param>
-<stock_quantity>20</stock_quantity>
 </offer>
 <offer id="2908" available="true">
 <price>30943</price>
@@ -6398,7 +6221,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
-<stock_quantity>14</stock_quantity>
 </offer>
 <offer id="2913" available="true">
 <price>17488</price>
@@ -6437,7 +6259,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2914" available="true">
 <price>19986</price>
@@ -6476,7 +6297,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
-<stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2915" available="true">
 <price>22485</price>
@@ -6515,7 +6335,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2918" available="true">
 <price>6020</price>
@@ -6549,7 +6368,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[70]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[7600]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2921" available="true">
 <price>33800</price>
@@ -6587,7 +6405,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[340]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[64000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2923" available="true">
 <price>26800</price>
@@ -6626,7 +6443,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[410]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[58500]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2924" available="true">
 <price>32890</price>
@@ -6665,7 +6481,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[410]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[62400]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2925" available="true">
 <price>33980</price>
@@ -6704,7 +6519,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[410]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[70200]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2927" available="true">
 <price>29975</price>
@@ -6744,7 +6558,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2928" available="true">
 <price>3700</price>
@@ -6778,7 +6591,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1200]]></param>
 <param paramcode="height" name="Висота"><![CDATA[120]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[3600]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2929" available="true">
 <price>3900</price>
@@ -6812,7 +6624,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[120]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[4900]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2931" available="true">
 <price>15311</price>
@@ -6850,7 +6661,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
-<stock_quantity>11</stock_quantity>
 </offer>
 <offer id="2932" available="true">
 <price>17499</price>
@@ -6888,7 +6698,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
-<stock_quantity>173</stock_quantity>
 </offer>
 <offer id="2933" available="true">
 <price>19686</price>
@@ -6926,7 +6735,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
-<stock_quantity>60</stock_quantity>
 </offer>
 <offer id="2935" available="true">
 <price>18176</price>
@@ -6966,7 +6774,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
-<stock_quantity>7</stock_quantity>
 </offer>
 <offer id="2936" available="true">
 <price>24236</price>
@@ -7006,7 +6813,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
-<stock_quantity>12</stock_quantity>
 </offer>
 <offer id="2937" available="true">
 <price>27265</price>
@@ -7046,7 +6852,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>10</stock_quantity>
 </offer>
 <offer id="2939" available="true">
 <price>16503</price>
@@ -7086,7 +6891,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2940" available="true">
 <price>18858</price>
@@ -7126,7 +6930,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
-<stock_quantity>29</stock_quantity>
 </offer>
 <offer id="2941" available="true">
 <price>21216</price>
@@ -7166,7 +6969,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
-<stock_quantity>20</stock_quantity>
 </offer>
 <offer id="2943" available="true">
 <price>7161</price>
@@ -7206,7 +7008,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[17100]]></param>
-<stock_quantity>18</stock_quantity>
 </offer>
 <offer id="2944" available="true">
 <price>10412</price>
@@ -7246,7 +7047,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[28000]]></param>
-<stock_quantity>15</stock_quantity>
 </offer>
 <offer id="2967" available="true">
 <price>19663</price>
@@ -7285,7 +7085,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19700]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2968" available="true">
 <price>22284</price>
@@ -7325,7 +7124,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[230]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2969" available="true">
 <price>22156</price>
@@ -7364,7 +7162,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[230]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2970" available="true">
 <price>16388</price>
@@ -7404,7 +7201,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2971" available="true">
 <price>14201</price>
@@ -7444,7 +7240,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[200]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[28800]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2972" available="true">
 <price>16113</price>
@@ -7484,7 +7279,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2973" available="true">
 <price>12631</price>
@@ -7526,7 +7320,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2974" available="true">
 <price>12672</price>
@@ -7566,7 +7359,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2975" available="true">
 <price>14639</price>
@@ -7607,7 +7399,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2976" available="true">
 <price>13971</price>
@@ -7647,7 +7438,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2977" available="true">
 <price>11240</price>
@@ -7687,7 +7477,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[32000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2979" available="true">
 <price>26394</price>
@@ -7727,7 +7516,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2980" available="true">
 <price>29945</price>
@@ -7767,7 +7555,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[44800]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="2981" available="true">
 <price>33920</price>
@@ -7807,7 +7594,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="2982" available="true">
 <price>40121</price>
@@ -7847,7 +7633,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3011" available="true">
 <price>40810</price>
@@ -7887,7 +7672,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3016" available="true">
 <price>43248</price>
@@ -7927,7 +7711,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3017" available="true">
 <price>47223</price>
@@ -7967,7 +7750,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3018" available="true">
 <price>51145</price>
@@ -8007,7 +7789,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3019" available="true">
 <price>39326</price>
@@ -8047,7 +7828,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3020" available="true">
 <price>51834</price>
@@ -8087,7 +7867,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3021" available="true">
 <price>37312</price>
@@ -8126,7 +7905,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46800]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3022" available="true">
 <price>52311</price>
@@ -8166,7 +7944,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
-<stock_quantity>7</stock_quantity>
 </offer>
 <offer id="3023" available="true">
 <price>58618</price>
@@ -8206,7 +7983,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3024" available="true">
 <price>45898</price>
@@ -8245,7 +8021,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[46400]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3025" available="true">
 <price>53742</price>
@@ -8284,7 +8059,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52200]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3028" available="true">
 <price>24433</price>
@@ -8324,7 +8098,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30000]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3029" available="true">
 <price>29945</price>
@@ -8364,7 +8137,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3030" available="true">
 <price>32966</price>
@@ -8404,7 +8176,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3035" available="true">
 <price>19985</price>
@@ -8443,7 +8214,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
-<stock_quantity>30</stock_quantity>
 </offer>
 <offer id="3036" available="true">
 <price>22484</price>
@@ -8482,7 +8252,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
-<stock_quantity>8</stock_quantity>
 </offer>
 <offer id="3066" available="true">
 <price>24038</price>
@@ -8521,7 +8290,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3067" available="true">
 <price>17630</price>
@@ -8559,7 +8327,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
-<stock_quantity>4</stock_quantity>
 </offer>
 <offer id="3068" available="true">
 <price>15601</price>
@@ -8597,7 +8364,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[22400]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3069" available="true">
 <price>23997</price>
@@ -8637,7 +8403,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39500]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3070" available="true">
 <price>19799</price>
@@ -8673,7 +8438,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
-<stock_quantity>7</stock_quantity>
 </offer>
 <offer id="3071" available="true">
 <price>16941</price>
@@ -8712,7 +8476,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3072" available="true">
 <price>19357</price>
@@ -8749,7 +8512,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3073" available="true">
 <price>11911</price>
@@ -8790,7 +8552,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[28900]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3074" available="true">
 <price>17243</price>
@@ -8828,7 +8589,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[28500]]></param>
-<stock_quantity>3</stock_quantity>
 </offer>
 <offer id="3075" available="true">
 <price>21897</price>
@@ -8866,7 +8626,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38000]]></param>
-<stock_quantity>2</stock_quantity>
 </offer>
 <offer id="3076" available="true">
 <price>24645</price>
@@ -8904,7 +8663,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[42800]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3077" available="true">
 <price>21897</price>
@@ -8941,7 +8699,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1950]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[36600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3078" available="true">
 <price>9621</price>
@@ -8982,7 +8739,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[21300]]></param>
-<stock_quantity>5</stock_quantity>
 </offer>
 <offer id="3079" available="true">
 <price>10996</price>
@@ -9023,7 +8779,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[24300]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3080" available="true">
 <price>33576</price>
@@ -9063,7 +8818,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[57000]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3082" available="true">
 <price>26081</price>
@@ -9102,7 +8856,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[45600]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="3085" available="true">
 <price>17469</price>
@@ -9140,7 +8893,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
-<stock_quantity>6</stock_quantity>
 </offer>
 <offer id="3086" available="true">
 <price>19964</price>
@@ -9178,7 +8930,6 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
-<stock_quantity>1</stock_quantity>
 </offer>
 <offer id="2258453" available="false"><price>14700</price><availability>out_of_stock</availability></offer>
 <offer id="2449" available="false"><price>27448</price><availability>out_of_stock</availability></offer>

@@ -230,8 +230,6 @@ def build(src, dst):
         out.append('<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>')
         for code, pname, val in package(kind, p, m):
             out.append(f'<param paramcode="{code}" name="{pname}"><![CDATA[{val}]]></param>')
-        if qty and qty.isdigit():
-            out.append(f"<stock_quantity>{qty}</stock_quantity>")
         out.append("</offer>")
         stats["offers"] += 1
         stats["params"] += len(params)
@@ -243,7 +241,7 @@ def build(src, dst):
             if m_.group(1) in seen:
                 continue
             body = re.sub(r"<availability>.*?</availability>", "<availability>out_of_stock</availability>", m_.group(2))
-            body = re.sub(r"\n<stock_quantity>\d+</stock_quantity>", "", body)
+            body = re.sub(r"\s*<stock_quantity>\d+</stock_quantity>", "", body)
             out.append(f'<offer id="{m_.group(1)}" available="false">{body}</offer>')
             stats["kept_out_of_stock"] = stats.get("kept_out_of_stock", 0) + 1
     # картки, що вже є в кабінеті Епіцентру (експорт 24.12.2026), але яких у нас немає в наявності
