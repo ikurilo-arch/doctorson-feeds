@@ -683,6 +683,13 @@
   /* ---------- doctorson: однаковий вигляд карток у каталозі ---------- */
   function initSonCards() {
     if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    // Вікно «Товар доданий в кошик» показує порожню назву — підставляємо заголовок сторінки
+    var h1 = document.querySelector('h1');
+    if (h1) new MutationObserver(function () {
+      [].forEach.call(document.querySelectorAll('.modal__goods-title'), function (t) {
+        if (!t.textContent.trim() && !t.closest('.order__info')) t.textContent = h1.textContent.trim();
+      });
+    }).observe(document.body, { childList: true, subtree: true });
     if (!document.getElementById('npw-cards')) {
       var st = el('style'); st.id = 'npw-cards';
       st.textContent =
