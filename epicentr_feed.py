@@ -18,11 +18,13 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 REF = json.load(open(os.path.join(HERE, "epicentr", "ref.json"), encoding="utf-8"))
 
+# "set" — id набору в довіднику (файл export-attribute-set_177), "set_code" — код набору для XML: як у прикладі
+# Епіцентру збігається з кодом категорії (з 177 кабінет показав категорію «Планшети», id 177 у дереві).
 # Код кінцевої категорії Епіцентру. Заповнюється, коли відомий (дерево категорій, стовпчик G).
 # Поки None — у фід іде лише attribute_set, категорію Епіцентр бере з нього.
 SETS = {
-    "mattress": {"set": "177", "set_name": "Матраци", "cat": "1725", "cat_name": "Матраци"},
-    "pillow": {"set": "760", "set_name": "Подушки", "cat": "1740", "cat_name": "Подушки"},
+    "mattress": {"set": "177", "set_code": "1725", "set_name": "Матраци", "cat": "1725", "cat_name": "Матраци"},
+    "pillow": {"set": "760", "set_code": "1740", "set_name": "Подушки", "cat": "1740", "cat_name": "Подушки"},
 }
 ROZ_CAT = {"Безпружинні матраци": "mattress", "Пружинні матраци": "mattress", "Топери": "mattress",
            "Подушки": "pillow"}
@@ -224,7 +226,7 @@ def build(src, dst):
             out.append(f"<picture>{e(', '.join(pics[:10]))}</picture>")
         out.append(f'<name lang="ua">{e(name[:150])}</name>')
         out.append(f'<description lang="ua"><![CDATA[{descr}]]></description>')
-        out.append(f'<attribute_set code="{S["set"]}">{e(S["set_name"])}</attribute_set>')
+        out.append(f'<attribute_set code="{S["set_code"]}">{e(S["set_name"])}</attribute_set>')
         for code, pname, vcode, val in params:
             out.append(f'<param paramcode="{code}" name="{e(pname)}" valuecode="{e(vcode)}">{e(val)}</param>')
         out.append('<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>')
