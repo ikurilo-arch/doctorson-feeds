@@ -526,6 +526,9 @@ def build(src, dst, enrich_path=None):
             low = text.lower()
             if any(k in " ".join(chain) for k in ("Стільці", "Крісла", "Банкетки", "Пуфи")):
                 mat = next((m for key, m in UPHOLSTERY if key in low), None)
+                if not mat and norm_vendor(o.findtext("vendor")).lower() == "nicolas":
+                    mat = "Тканина"  # Ігор 24.12.2026 (постачальник): крісла/банкетки Nicolas — поліестер
+                    add_param(o, "Склад оббивки", "Поліестер")
                 add_param(o, "Матеріал оббивки", mat)
                 if "металев" in low:
                     add_param(o, "Матеріал ніжок", "Метал")
