@@ -13,9 +13,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 
-WARRANTY = {"емм": 12, "emm": 12, "emm ukraine": 12, "сонлайн": 12, "fdm": 24, "silence": 24, "karibian descanso": 36, "lordflex's": 120}
+WARRANTY = {"емм": 12, "emm": 12, "emm ukraine": 12, "сонлайн": 12, "fdm": 24, "silence": 24, "karibian descanso": 36, "lordflex's": 120, "brn": 24, "jbm": 24}
 COUNTRY = {"lordflex's": "Італія", "fdm": "Туреччина", "silence": "Туреччина",  # FDM, Silence — Ігор 24.12.2026
-           "karibian descanso": "Іспанія", "emm ukraine": "Україна", "emm": "Україна", "емм": "Україна"}
+           "karibian descanso": "Іспанія", "emm ukraine": "Україна", "emm": "Україна", "емм": "Україна",
+           "brn": "Туреччина", "jbm": "Китай"}  # BRN, JBM — Ігор 24.12.2026
 
 
 def model_slug(url):
