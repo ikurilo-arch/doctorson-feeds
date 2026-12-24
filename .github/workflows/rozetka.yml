@@ -30,6 +30,7 @@ jobs:
 
       - name: Зібрати виправлений фід
         run: |
+          python3 drop_junk.py src/rozetka_uk.xml src/prom_uk.xml src/mono_catalog.xml src/mono_live.xml
           python3 build_rozetka.py src/rozetka_uk.xml src/prom_uk.xml docs/rozetka_uk.xml
           python3 build_monomarket.py src/mono_catalog.xml,src/mono_live.xml src/prom_uk.xml src/mono_base.json docs/monomarket_offers.json
           python3 build_prom.py src/prom_uk.xml docs/prom_uk.xml
