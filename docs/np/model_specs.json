@@ -338,7 +338,9 @@
 "Бавовна"
 ],
 "pk": "Незалежні пружини",
-"img": "https://doctorson.com.ua/storage/market/small/ksmatrac-prestige-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/ksmatrac-prestige-doctorson-com-ua-cover.jpg",
+"l": 160,
+"lsrc": "Ігор 24.12.2026"
 },
 "silence-velvet-ultra-soft": {
 "l": 160,
@@ -1848,7 +1850,9 @@
 "ft": [
 "zones"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-90200-sm-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-90200-sm-doctorson-com-ua-cover.jpg",
+"l": 140,
+"lsrc": "Ігор 24.12.2026"
 },
 "f-безпружинний-матрац-silence-bliss": {
 "h": 26,
@@ -2016,6 +2020,8 @@
 "ft": [
 "zones"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-fdm-aveline-140200-sm-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-fdm-aveline-140200-sm-doctorson-com-ua-cover.jpg",
+"l": 150,
+"lsrc": "Ігор 24.12.2026"
 }
 }
