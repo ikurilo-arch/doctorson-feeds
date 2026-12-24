@@ -235,11 +235,13 @@
 
     var state = { city: null, wh: null };
     function changed() { if (opts.onChange) opts.onChange(state); }
+    // API Нової пошти недоступне — дозволяємо вписати місто/відділення вручну, щоб не блокувати замовлення
+    function npDown() { window.__npwNpDown = true; if (wh) { wh.input.disabled = false; wh.input.placeholder = 'Номер відділення або адреса поштомату'; } }
 
     var reqId = 0;
     city.input.addEventListener('input', debounce(function () {
       state.city = null; state.wh = null;
-      if (wh) { wh.input.value = ''; wh.input.disabled = true; wh.input.placeholder = 'Спочатку оберіть місто'; }
+      if (wh && !window.__npwNpDown) { wh.input.value = ''; wh.input.disabled = true; wh.input.placeholder = 'Спочатку оберіть місто'; }
       changed();
       var q = city.input.value.trim();
       if (q.length < 2) { city.hide(); return; }
@@ -249,7 +251,7 @@
         var a = (r && r.data && r.data[0] && r.data[0].Addresses) || [];
         city.render(a.filter(function (x) { return !withWh || (x.Warehouses > 0 && x.DeliveryCity); })
           .map(function (x) { return { label: x.Present, ref: x.DeliveryCity }; }));
-      }).catch(function () { city.render([], 'Не вдалося завантажити, спробуйте ще раз'); });
+      }).catch(function () { npDown(); city.render([], 'Нова пошта не відповідає — впишіть місто й відділення вручну'); });
     }, 250));
 
     city.onPick(function (it) {
@@ -271,7 +273,7 @@
         var a = (r && r.data) || [];
         a.sort(function (x, y) { return (+x.Number || 0) - (+y.Number || 0); });
         wh.render(a.map(function (x) { return { label: x.Description, ref: x.Ref }; }));
-      }).catch(function () { wh.render([], 'Не вдалося завантажити, спробуйте ще раз'); });
+      }).catch(function () { npDown(); wh.render([], 'Нова пошта не відповідає — впишіть відділення вручну'); });
     }
     if (wh) {
       wh.input.addEventListener('input', debounce(function () { state.wh = null; changed(); loadWh(wh.input.value.trim()); }, 250));
@@ -293,6 +295,7 @@
       text: function () {
         var v = state.city ? state.city.label : city.input.value.trim();
         if (state.wh) v += '; Нова пошта: ' + state.wh.label;
+        else if (wh && window.__npwNpDown && wh.input.value.trim()) v += '; Нова пошта (вручну): ' + wh.input.value.trim();
         return v;
       },
       showDone: function (t) { done.textContent = t || ''; done.style.display = t ? 'block' : 'none'; if (t) err.style.display = 'none'; },
@@ -335,7 +338,7 @@
       if (ev.type === 'click' && !(t && t.closest && t.closest('#do_order_btn'))) return;
       if (ev.type === 'submit' && t !== form) return;
       var npRadio = document.getElementById('new_post');
-      if (!npRadio || !npRadio.checked || p.state.wh) return;
+      if (!npRadio || !npRadio.checked || p.state.wh || (window.__npwNpDown && p.city.input.value.trim() && (!p.wh || p.wh.input.value.trim()))) return;
       ev.preventDefault(); ev.stopImmediatePropagation();
       p.error(p.state.city ? 'Оберіть відділення або поштомат зі списку' : 'Оберіть місто та відділення Нової пошти зі списку');
     }
@@ -489,7 +492,7 @@
       if (!(ev.target.closest && ev.target.closest('.js_form__submit'))) return;
       sync();
       var d = chosen(SON_DELIVERY), bad = false;
-      if (d.id === 'np' && !npP.state.wh) {
+      if (d.id === 'np' && !npP.state.wh && !(window.__npwNpDown && npP.city.input.value.trim() && npP.wh.input.value.trim())) {
         bad = true;
         npP.error(npP.state.city ? 'Оберіть відділення або поштомат зі списку' : 'Оберіть місто та відділення Нової пошти зі списку');
       } else if (d.id === 'door') {
