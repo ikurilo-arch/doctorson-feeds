@@ -550,12 +550,17 @@ function chatPrompt() {
 
 async function gemini(env, system, history) {
   const contents = history.map((m) => ({ role: m.r === 'u' ? 'user' : 'model', parts: [{ text: m.t }] }));
-  const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + (env.CHAT_MODEL || CHAT_MODEL) + ':generateContent', {
+  // «Думаючі» моделі витрачають ліміт токенів на роздуми — відповідь обривалась. Вимикаємо роздуми,
+  // а якщо модель такого параметра не знає — повторюємо без нього з більшим лімітом.
+  const call = (thinking) => fetch('https://generativelanguage.googleapis.com/v1beta/models/' + (env.CHAT_MODEL || CHAT_MODEL) + ':generateContent', {
     method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
-    body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents, generationConfig: { temperature: 0.4, maxOutputTokens: 600 } }),
+    body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents,
+      generationConfig: Object.assign({ temperature: 0.4, maxOutputTokens: 3000 }, thinking ? { thinkingConfig: { thinkingBudget: 0 } } : {}) }),
   });
+  let r = await call(true);
+  if (r.status === 400) r = await call(false);
   const j = await r.json().catch(() => ({}));
-  const t = ((((j.candidates || [])[0] || {}).content || {}).parts || []).map((x) => x.text || '').join('').trim();
+  const t = ((((j.candidates || [])[0] || {}).content || {}).parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('').trim();
   if (!r.ok || !t) console.log('chat gemini', r.status, JSON.stringify(j).slice(0, 300));
   return t;
 }
