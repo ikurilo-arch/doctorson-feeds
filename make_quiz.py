@@ -81,6 +81,11 @@ def make_compare(products, dst, date, feed=None, stock=None):
     for m in models.values():
         for sz in m["s"].values():
             f = (feed or {}).get(sz[0])
+            if f and not m["b"] and f.get("vendor"):   # бренд порожній у базі квізу (напр. FDM Laguna) — беремо з фіду
+                m["b"] = f["vendor"]
+                bb = m["b"].lower().replace("’", "'")
+                m["w"] = m.get("w") or WARRANTY.get(bb)
+                m["c"] = m.get("c") or COUNTRY.get(bb)
             if f and f.get("img") and "doctorson.com.ua" in f["img"]:
                 m["img"] = f["img"]
                 break
