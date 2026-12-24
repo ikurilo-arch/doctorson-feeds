@@ -718,6 +718,17 @@
     document.head.appendChild(sc);
   }
 
+
+  /* На телефоні велика кнопка «Написати в Telegram» закриває товар — лишаємо тільки круглу іконку */
+  function initTgCompact() {
+    if (document.getElementById('npw-tgc')) return;
+    var st = el('style'); st.id = 'npw-tgc';
+    st.textContent = '@media(max-width:575px){#ds-telegram-button{padding:6px!important;gap:0!important;min-height:0!important}' +
+      '#ds-telegram-button>:not(.ds-tg-icon){display:none!important}#ds-telegram-button .ds-tg-icon{width:44px!important;height:44px!important;flex-basis:44px!important}' +
+      '.npwc-b{bottom:74px!important;right:12px!important}.npwc-p{bottom:132px!important}}';
+    document.head.appendChild(st);
+  }
+
   function initSonCards() {
     if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
     // Вікно «Товар доданий в кошик» показує порожню назву — підставляємо заголовок сторінки
@@ -2269,7 +2280,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
