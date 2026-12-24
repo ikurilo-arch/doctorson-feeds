@@ -7,7 +7,7 @@ Prom тримає товари поза каталогом, коли в них �
 import sys
 import xml.etree.ElementTree as ET
 
-SKIP = {"Тип товару"}  # службовий параметр Rozetka
+SKIP = {"Тип товару", "Розмір матраца"}  # службовий Rozetka; «Розмір матраца» Prom вимагає числом — є Ширина/Довжина
 
 
 def main(prom, roz, out):
