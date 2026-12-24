@@ -727,7 +727,7 @@
       '#ds-telegram-button>:not(.ds-tg-icon){display:none!important}#ds-telegram-button .ds-tg-icon{width:44px!important;height:44px!important;flex-basis:44px!important}' +
       '.npwc-b{bottom:74px!important;right:12px!important}.npwc-p{bottom:132px!important}}';
     // DoctorDeco «Про нас»: у теми не задано шрифт для тексту — браузер брав стандартний (Times/Arial)
-    st.textContent += '.about-us-text,.about-us-text *{font-family:robotoregular,Roboto,sans-serif!important}' +
+    st.textContent += '.about-us-text,.about-us-text *,.choice-of-beds-text,.choice-of-beds-text *,.main-slider-text,.main-slider-text *{font-family:robotoregular,Roboto,sans-serif!important}.choice-of-beds-text{line-height:1.6}.choice-of-beds-text p{margin:0 0 12px}' +
       '.about-us-text{line-height:1.65}.about-us-text p{margin:0 0 14px}.about-us-text b,.about-us-text strong{font-family:roboto_mediumregular,Roboto,sans-serif!important}';
     document.head.appendChild(st);
   }
@@ -2035,6 +2035,25 @@
 
   /* ---------- DoctorDeco: текст «Про нас» на головній ----------
    * Старий текст (наполовину російською, загальні фрази) в адмінці не редагується — замінюємо тут. */
+
+  /* DoctorDeco: блок «Годинники» на головній — новий текст */
+  function initDecoClocks() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
+    var ua = /^\/uk(\/|$)/.test(location.pathname);
+    var T = ua ? ['Дизайнерські годинники Nomon з Іспанії',
+      'Настінні годинники ручної роботи з дерева, латуні, мармуру та сталі — головний акцент вітальні чи кабінету.',
+      'Ми офіційний дилер Nomon: лише оригінал, частина моделей у наявності, решту привеземо під замовлення. Оплата частинами monobank.',
+      'Дивитися годинники']
+      : ['Дизайнерские часы Nomon из Испании',
+      'Настенные часы ручной работы из дерева, латуни, мрамора и стали — главный акцент гостиной или кабинета.',
+      'Мы официальный дилер Nomon: только оригинал, часть моделей в наличии, остальные привезём под заказ. Оплата частями monobank.',
+      'Смотреть часы'];
+    [].forEach.call(document.querySelectorAll('.choice-of-beds-name,.choice-of-beds-name-mob'), function (e) { e.textContent = T[0]; });
+    var t = document.querySelector('.choice-of-beds-text');
+    if (t) t.innerHTML = '<p>' + T[1] + '</p><p>' + T[2] + '</p>';
+    var b = document.querySelector('.choice-of-beds-link'); if (b) b.textContent = T[3];
+  }
+
   function initDecoAbout() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
     var box = document.querySelector('.about-us-text');
@@ -2326,7 +2345,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
