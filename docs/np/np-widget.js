@@ -1144,23 +1144,139 @@
     });
   }
 
-  /* ---------- doctorson: чат Tawk вантажиться після першої дії покупця (швидкість сторінки) ---------- */
-  // Працює, коли стандартний код Tawk прибрано зі слоту «Інтеграція». Поки він там є — нічого не робимо.
+  /* ---------- doctorson: власний чат-консультант (AI + менеджер у Telegram) замість Tawk ---------- */
+  // Історія розмови — у sessionStorage браузера; на Worker іде лише поточна розмова. Tawk більше не вантажимо.
   function initLazyTawk() {
-    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.Tawk_API || window.__npwTawk) return;
-    window.__npwTawk = true;
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.__npwChat || !MONO_API) return;
+    window.__npwChat = true;
+    var K = 'npwChat', st;
+    try { st = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) { st = null; }
+    if (!st || !st.sid) st = { sid: (Date.now().toString(36) + Math.random().toString(36).slice(2, 12)).replace(/[^a-z0-9]/g, ''), m: [], after: 0, human: 0, open: false };
+    function save() { try { sessionStorage.setItem(K, JSON.stringify(st)); } catch (e) {} }
+    var css = el('style');
+    css.textContent =
+      '.npwc-b{position:fixed;right:20px;bottom:90px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:99990;width:60px;height:60px;border-radius:50%;border:0;background:#0A0A0A;color:#C5B584;border:1px solid #C5B584;box-shadow:0 4px 20px rgba(0,0,0,.22);cursor:pointer;font-size:26px;line-height:58px}' +
+      '.npwc-b i{position:absolute;top:-2px;right:-2px;width:14px;height:14px;border-radius:50%;background:#2ecc71;border:2px solid #fff}' +
+      '.npwc-p{position:fixed;right:20px;bottom:160px;z-index:99991;width:360px;max-width:calc(100vw - 24px);height:520px;max-height:calc(100vh - 180px);background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.28);display:none;flex-direction:column;overflow:hidden;font:14px/1.45 inherit}' +
+      '.npwc-p.on{display:flex}.npwc-h{background:#0A0A0A;color:#C5B584;padding:12px 14px;display:flex;align-items:center;gap:10px}.npwc-h b{display:block;font-size:15px}.npwc-h small{opacity:.8}' +
+      '.npwc-x{margin-left:auto;background:none;border:0;color:#fff;font-size:22px;cursor:pointer}' +
+      '.npwc-l{flex:1;overflow:auto;padding:12px;background:#f5f6f8;display:flex;flex-direction:column;gap:8px}' +
+      '.npwc-m{max-width:85%;padding:8px 11px;border-radius:12px;white-space:pre-wrap;word-wrap:break-word}.npwc-m a{color:inherit;text-decoration:underline}' +
+      '.npwc-m.u{align-self:flex-end;background:#0A0A0A;color:#fff;border-bottom-right-radius:4px}.npwc-m.a,.npwc-m.m{align-self:flex-start;background:#fff;border:1px solid #e3e6ea;border-bottom-left-radius:4px}' +
+      '.npwc-m.m{border-color:#2ecc71}.npwc-m.m:before{content:"Менеджер";display:block;font-size:11px;color:#27ae60;font-weight:600}.npwc-t{opacity:.6;font-style:italic}' +
+      '.npwc-q{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px;background:#f5f6f8}.npwc-q button{border:1px solid #0A0A0A;color:#0A0A0A;background:#fff;border-radius:14px;padding:4px 10px;font-size:12px;cursor:pointer}' +
+      '.npwc-f{display:flex;border-top:1px solid #e3e6ea}.npwc-f textarea{flex:1;border:0;padding:10px;resize:none;font:inherit;height:44px;outline:0}.npwc-f button{border:0;background:#0A0A0A;color:#fff;padding:0 16px;cursor:pointer;font-size:18px}' +
+      '@media(max-width:575px){.npwc-b{right:12px;bottom:72px;width:52px;height:52px;line-height:50px;font-size:22px}.npwc-p{right:6px;left:6px;width:auto;bottom:132px;height:calc(100vh - 150px)}}';
+    document.head.appendChild(css);
+    var btn = el('button', 'npwc-b', '💬'); btn.setAttribute('aria-label', 'Чат з консультантом'); btn.appendChild(el('i'));
+    var pan = el('div', 'npwc-p');
+    var head = el('div', 'npwc-h'); var hb = el('div'); hb.appendChild(el('b', '', 'Консультант Doctor Son')); hb.appendChild(el('small', '', 'Відповідаємо цілодобово · підберемо матрац'));
+    var x = el('button', 'npwc-x', '×'); x.setAttribute('aria-label', 'Закрити');
+    head.appendChild(hb); head.appendChild(x);
+    var list = el('div', 'npwc-l'), quick = el('div', 'npwc-q');
+    var form = el('form', 'npwc-f'), ta = el('textarea'), send = el('button', '', '➤');
+    ta.placeholder = 'Напишіть питання…'; send.type = 'submit'; send.setAttribute('aria-label', 'Надіслати');
+    form.appendChild(ta); form.appendChild(send);
+    pan.appendChild(head); pan.appendChild(list); pan.appendChild(quick); pan.appendChild(form);
+    ['Підібрати матрац', 'Коли доставка?', 'Оплата частинами'].forEach(function (q) {
+      var b = el('button', '', q); b.type = 'button'; b.onclick = function () { ask(q); }; quick.appendChild(b);
+    });
+    function linkify(node, text) {
+      String(text).split(/(https?:\/\/[^\s)]+)/).forEach(function (part, i) {
+        if (i % 2) { var a = el('a', '', /doctorson\.com\.ua/.test(part) ? 'відкрити товар' : part); a.href = part; a.target = '_blank'; a.rel = 'noopener'; node.appendChild(a); }
+        else node.appendChild(document.createTextNode(part));
+      });
+    }
+    function draw() {
+      list.innerHTML = '';
+      var g = el('div', 'npwc-m a'); g.textContent = 'Вітаю! Я консультант Doctor Son. Допоможу підібрати матрац, підкажу наявність, ціни й строки доставки. Що шукаєте?';
+      list.appendChild(g);
+      st.m.forEach(function (m) { var d = el('div', 'npwc-m ' + m.r); linkify(d, m.t); list.appendChild(d); });
+      quick.style.display = st.m.length ? 'none' : '';
+      list.scrollTop = list.scrollHeight;
+    }
+    var busy = false, typing = null;
+    function ask(t) {
+      t = String(t || '').trim(); if (!t || busy) return;
+      st.m.push({ r: 'u', t: t }); save(); draw(); ta.value = '';
+      busy = true; typing = el('div', 'npwc-m a npwc-t', 'друкує…'); list.appendChild(typing); list.scrollTop = list.scrollHeight;
+      fetch(MONO_API + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ sid: st.sid, messages: st.m.slice(-20), page: (document.title || '') + ' — ' + location.pathname, human: st.human > Date.now() }) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { if (j && j.reply) st.m.push({ r: 'a', t: j.reply }); })
+        .catch(function () { st.m.push({ r: 'a', t: 'Зв’язок перервався. Спробуйте ще раз або телефонуйте +38 (050) 403 33 44.' }); })
+        .then(function () { busy = false; st.last = Date.now(); save(); draw(); });
+    }
+    function poll() {
+      if (!st.m.length || Date.now() - (st.last || 0) > 3 * 3600000) return;
+      fetch(MONO_API + '/chat-poll?sid=' + st.sid + '&after=' + (st.after || 0)).then(function (r) { return r.json(); }).then(function (j) {
+        var items = (j && j.items) || [];
+        if (!items.length) return;
+        items.forEach(function (it) { st.m.push({ r: 'm', t: it.t }); st.after = Math.max(st.after || 0, it.ts); });
+        st.human = Date.now() + 30 * 60000; st.last = Date.now(); save(); draw();
+        if (!pan.classList.contains('on')) { pan.classList.add('on'); st.open = true; save(); }
+      }).catch(function () {});
+    }
+    setInterval(function () { if (!document.hidden) poll(); }, 8000);
+    function toggle(on) { pan.classList.toggle('on', on); st.open = on; save(); if (on) { draw(); setTimeout(function () { ta.focus(); }, 50); } }
+    btn.onclick = function () { toggle(!pan.classList.contains('on')); };
+    x.onclick = function () { toggle(false); };
+    form.onsubmit = function (e) { e.preventDefault(); ask(ta.value); };
+    ta.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(ta.value); } });
+    document.body.appendChild(btn); document.body.appendChild(pan);
+    if (st.open) toggle(true);
+    window.npwChatOpen = function (q) { toggle(true); if (q) ask(q); };
+    initHotVisitor();
+    loadTawkHidden();
+  }
+
+  // Tawk лишаємо прихованим (сайт ховає його віджет) — для перегляду відвідувачів, поки «Гарячий відвідувач» не замінить його повністю
+  function loadTawkHidden() {
+    if (window.Tawk_API && window.Tawk_API.__loaded) return;
     var done = false, ev = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'];
     function load() {
       if (done) return; done = true;
       ev.forEach(function (e) { window.removeEventListener(e, load, true); });
-      window.Tawk_API = window.Tawk_API || {}; window.Tawk_LoadStart = new Date();
-      var s = document.createElement('script');
-      s.async = true; s.src = 'https://embed.tawk.to/62d44c82b0d10b6f3e7cc75f/1g86klo5f';
-      s.charset = 'UTF-8'; s.setAttribute('crossorigin', '*');
-      document.head.appendChild(s);
+      window.Tawk_API = window.Tawk_API || {}; window.Tawk_API.__loaded = true; window.Tawk_LoadStart = new Date();
+      var sc = document.createElement('script');
+      sc.async = true; sc.src = 'https://embed.tawk.to/62d44c82b0d10b6f3e7cc75f/1g86klo5f';
+      sc.charset = 'UTF-8'; sc.setAttribute('crossorigin', '*');
+      document.head.appendChild(sc);
     }
     ev.forEach(function (e) { window.addEventListener(e, load, { capture: true, passive: true, once: true }); });
     setTimeout(load, 12000);
+  }
+
+  /* «Гарячий відвідувач»: лічильник переглядів у браузері, одне повідомлення в Telegram за сесію */
+  function initHotVisitor() {
+    var K = 'npwHot', v;
+    try { v = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) { v = null; }
+    if (!v) {
+      var n = 1; try { n = (parseInt(localStorage.getItem('npwVisits'), 10) || 0) + 1; localStorage.setItem('npwVisits', String(n)); } catch (e) {}
+      var ref = document.referrer && !/doctorson\.com\.ua/.test(document.referrer) ? document.referrer.replace(/^https?:\/\//, '').split('/')[0] : '';
+      var utm = /[?&]utm_source=([^&]+)/.exec(location.search); if (utm) ref = decodeURIComponent(utm[1]) + (ref ? ' / ' + ref : '');
+      if (/[?&]gclid=/.test(location.search)) ref = 'Google Ads' + (ref ? ' / ' + ref : '');
+      v = { pages: [], sent: false, visits: n, ref: ref || 'прямий захід' };
+    }
+    var prod = !!document.querySelector('.good-page, [itemtype*="Product"], .product-page') || /\/catalog\/[^/]+\/[^/]+/.test(location.pathname);
+    var t0 = Date.now(), title = (document.title || location.pathname).split('|')[0].trim().slice(0, 100);
+    v.pages.push({ t: title, p: prod ? 1 : 0, s: 0 }); v.pages = v.pages.slice(-15);
+    function save() { try { sessionStorage.setItem(K, JSON.stringify(v)); } catch (e) {} }
+    save();
+    function fire(why) {
+      if (v.sent) return; v.sent = true;
+      v.pages[v.pages.length - 1].s = (Date.now() - t0) / 1000; save();
+      fetch(MONO_API + '/visit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true,
+        body: JSON.stringify({ why: why, pages: v.pages, ref: v.ref, visits: v.visits, now: title, device: /Mobi|Android/i.test(navigator.userAgent) ? 'телефон' : 'комп’ютер' }) }).catch(function () {});
+    }
+    var products = v.pages.filter(function (p) { return p.p; }).length;
+    if (products >= 3) fire('views');
+    else if (v.visits > 1 && products >= 1) fire('back');
+    if (prod) setTimeout(function () { if (!document.hidden) fire('long'); }, 90000);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('.buy, .to-cart, [class*="cart"] button, button[class*="buy"], .btn-buy, [data-action*="cart"]')) fire('cart');
+    }, true);
+    window.addEventListener('pagehide', function () { v.pages[v.pages.length - 1].s = (Date.now() - t0) / 1000; save(); });
   }
 
   /* ---------- «Залишилось лише N шт.» (залишки з docs/np/stock.json, оновлюється кожні 3 год) ---------- */

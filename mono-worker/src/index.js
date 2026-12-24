@@ -176,6 +176,7 @@ async function telegram(req, env) {
   if (u.message && u.message.chat) {
     const cid = String(u.message.chat.id), text = String(u.message.text || '');
     if (chats(env).includes(cid)) {
+      if (u.message.reply_to_message && await managerReply(env, u.message)) return new Response('ok');
       const sale = parseSaleText(text);
       if (sale) {
         const ok = await recordSales(env, sale.site, sale.items, 'tg');
@@ -468,6 +469,141 @@ async function tryon(req, env, origin) {
   return json({ ok: true, image: 'data:' + (d.mimeType || d.mime_type || 'image/png') + ';base64,' + d.data }, 200, origin);
 }
 
+
+/* ---------- Чат-консультант Doctor Son (замість Tawk) + «Гарячий відвідувач» — усе в Telegram ---------- */
+// Історію розмови тримає браузер покупця і надсилає з кожним питанням; у KV — лише зв'язка
+// «повідомлення в Telegram → розмова» (щоб менеджер відповів клієнту реплаєм) і черга відповідей менеджера (2 доби).
+const CHAT_MODEL = 'gemini-flash-latest';   // змінити можна змінною CHAT_MODEL
+const CHAT_PER_IP = 40, CHAT_PER_DAY = 1500;
+const FEEDS = 'https://ikurilo-arch.github.io/doctorson-feeds/np/';
+let KNOW = { t: 0, text: '' };
+const WARRANTY = { "lordflex's": '10 років', 'karibian descanso': '3 роки', fdm: '2 роки', silence: '2 роки', brn: '2 роки', jbm: '2 роки', 'emm ukraine': '1 рік', emm: '1 рік' };
+const FIRM = { soft: "м'який", medium: 'середній', firm: 'жорсткий' };
+
+async function knowledge() {
+  if (KNOW.text && Date.now() - KNOW.t < 3600000) return KNOW.text;
+  let lines = [], noship = {};
+  try {
+    const [c, n] = await Promise.all([fetch(FEEDS + 'compare.json').then((r) => r.json()), fetch(FEEDS + 'noship.json').then((r) => r.json()).catch(() => ({}))]);
+    noship = n || {};
+    for (const m of Object.values(c.m || {})) {
+      const sizes = Object.entries(m.s || {}).filter(([, r]) => r[3]).map(([k, r]) => k + ' ' + Math.round(r[1]) + ' грн' + (r[2] > r[1] ? ' (було ' + Math.round(r[2]) + ')' : ''));
+      const url = (Object.values(m.s || {})[0] || [])[5] || '';
+      lines.push([m.n, m.b, m.t === 'spring' ? 'пружинний' : 'безпружинний', (m.f || []).map((x) => FIRM[x] || x).join('/'),
+        m.h ? 'висота ' + m.h + ' см' : '', m.l ? (m.l >= 999 ? 'навантаження без обмежень' : 'до ' + m.l + ' кг на спальне місце') : '',
+        m.w ? 'гарантія ' + m.w + ' міс' : '', m.c || '', (m.mt || []).length ? 'матеріали: ' + [].concat(m.mt).join(', ') : '',
+        sizes.length ? 'В НАЯВНОСТІ: ' + sizes.join('; ') : 'зараз немає в наявності', url].filter(Boolean).join(' | '));
+    }
+  } catch (e) { console.log('knowledge', e); }
+  const off = Object.entries(noship).filter(([k]) => k !== 'note').map(([k, v]) => k.toUpperCase() + ': ' + [].concat(v).join(', ')).join('; ');
+  KNOW = { t: Date.now(), text: 'КАТАЛОГ МАТРАЦІВ (ціни й наявність оновлюються кожні 3 години):\n' + lines.join('\n') + (off ? '\n\nДНІ БЕЗ ВІДВАНТАЖЕНЬ ПОСТАЧАЛЬНИКІВ: ' + off : '') };
+  return KNOW.text;
+}
+
+function chatPrompt() {
+  return 'Ти — консультант інтернет-магазину матраців Doctor Son (doctorson.com.ua), Київ. Відповідай українською (або мовою клієнта), ' +
+    'коротко й по-людськи: 1–4 речення, без markdown-зірочок. Ніколи не вигадуй ціни, наявність, характеристики чи умови — бери лише з даних нижче; ' +
+    'якщо даних немає, скажи, що уточнить менеджер. Пропонуй 1–3 конкретні моделі з каталогу з ціною потрібного розміру і посиланням.\n' +
+    'Для підбору спитай (по одному-два питання): розмір, вагу кожного, хто спатиме, улюблену позу сну, бажану жорсткість, чи є болі в спині. Навантаження на спальне місце має бути не менше ваги людини.\n' +
+    'ФАКТИ: продаж лише онлайн, шоурумів немає. Доставка Новою поштою по всій Україні; замовлення до 14:00 у будній день відвантажуємо того ж дня, доставка зазвичай 1–3 дні; ' +
+    'у дні без відвантажень постачальника (список нижче) і на вихідних відправка переноситься. Якщо доставка запізнилась — знижка 5% на наступну покупку. ' +
+    'Оплата частинами monobank до 6 платежів. Гарантія: Lordflex’s 10 років, Karibian Descanso 3 роки, FDM, Silence, BRN, JBM — 2 роки, EMM — 1 рік. ' +
+    'Lordflex’s, якого немає в наявності, можна замовити — строк близько 1 місяця. Програма «Порадь другу»: 5% кешбеку з покупок друзів. Телефон: ' + SON_PHONE + '. Сьогодні: ' + kyivDate().slice(0, 10) + '.\n' +
+    'Коли клієнт хоче купити, просить зателефонувати, питає опт/знижку/нестандартний розмір, скаржиться або ти не знаєш відповіді — попроси номер телефону ' +
+    'і додай у кінці відповіді мітку [MANAGER]. Не проси інших персональних даних.';
+}
+
+async function gemini(env, system, history) {
+  const contents = history.map((m) => ({ role: m.r === 'u' ? 'user' : 'model', parts: [{ text: m.t }] }));
+  const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + (env.CHAT_MODEL || CHAT_MODEL) + ':generateContent', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+    body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents, generationConfig: { temperature: 0.4, maxOutputTokens: 600 } }),
+  });
+  const j = await r.json().catch(() => ({}));
+  const t = ((((j.candidates || [])[0] || {}).content || {}).parts || []).map((x) => x.text || '').join('').trim();
+  if (!r.ok || !t) console.log('chat gemini', r.status, JSON.stringify(j).slice(0, 300));
+  return t;
+}
+
+const PHONE_RE = /(\+?3?8?[\s(-]*0\d{2}[\s)-]*\d{3}[\s-]*\d{2}[\s-]*\d{2})/;
+async function chat(req, env, origin) {
+  let b;
+  try { b = await req.json(); } catch (e) { return json({ ok: false, error: 'bad_json' }, 400, origin); }
+  const sid = String(b.sid || '');
+  if (!/^[a-z0-9]{12,40}$/i.test(sid)) return json({ ok: false, error: 'bad_sid' }, 400, origin);
+  const hist = (Array.isArray(b.messages) ? b.messages : []).slice(-20)
+    .map((m) => ({ r: m.r === 'u' ? 'u' : m.r === 'm' ? 'm' : 'a', t: clean(m.t, 1500) })).filter((m) => m.t);
+  const last = hist[hist.length - 1];
+  if (!last || last.r !== 'u') return json({ ok: false, error: 'no_question' }, 400, origin);
+  const ip = req.headers.get('CF-Connecting-IP') || 'x';
+  if (!(await tryonBump(env, 'chat:' + ip, CHAT_PER_IP)) || !(await tryonBump(env, 'chat:all', CHAT_PER_DAY)))
+    return json({ ok: true, reply: 'Дякую! Щоб не чекати, напишіть, будь ласка, ваш номер телефону — менеджер передзвонить. Або телефонуйте ' + SON_PHONE + '.' }, 200, origin);
+  let reply = '', handoff = false;
+  if (!b.human && env.GEMINI_API_KEY) {
+    const ctx = await knowledge();
+    const page = clean(b.page, 300);
+    reply = await gemini(env, chatPrompt() + '\n\n' + ctx + (page ? '\n\nКлієнт зараз на сторінці: ' + page : ''),
+      (function (h) { while (h.length && h[0].r !== 'u') h.shift(); return h; })(hist.filter((m) => m.r !== 'm')));
+    if (/\[MANAGER\]/i.test(reply)) { handoff = true; reply = reply.replace(/\s*\[MANAGER\]\s*/gi, ' ').trim(); }
+  }
+  if (!reply && !b.human) reply = 'Передаю ваше питання менеджеру — він відповість тут найближчим часом. Можете також залишити номер телефону.';
+  const phone = (PHONE_RE.exec(last.t) || [])[1];
+  const cf = req.cf || {};
+  const head = (phone ? '📞 <b>Чат: клієнт залишив телефон ' + esc(phone) + '</b>' : handoff ? '🙋 <b>Чат: потрібен менеджер</b>' : b.human ? '💬 <b>Чат: клієнт пише менеджеру</b>' : '💬 <b>Чат на сайті</b>') +
+    '\n🌐 ' + esc(clean(b.page, 200)) + (cf.city ? ' · ' + esc(cf.city) : '') + ' · #c' + sid.slice(0, 6);
+  const body = (phone || handoff) && hist.length > 2
+    ? hist.map((m) => (m.r === 'u' ? '👤 ' : m.r === 'm' ? '🧑‍💼 ' : '🤖 ') + esc(m.t)).join('\n').slice(-3000)
+    : '👤 ' + esc(last.t);
+  const text = head + '\n\n' + body + (reply ? '\n🤖 ' + esc(reply) : '') + '\n\n<i>Відповісти клієнту — реплай на це повідомлення</i>';
+  const kv = salesKV(env);
+  for (const id of chats(env)) {
+    const r = await tgApi(env, 'sendMessage', { chat_id: id, text: text.slice(0, 4000), parse_mode: 'HTML', disable_web_page_preview: true });
+    if (kv && r && r.ok) await kv.put('tgm:' + r.result.message_id, sid, { expirationTtl: 172800 });
+  }
+  return json({ ok: true, reply }, 200, origin);
+}
+
+async function chatPoll(url, env, origin) {
+  const sid = url.searchParams.get('sid') || '';
+  const kv = salesKV(env);
+  if (!/^[a-z0-9]{12,40}$/i.test(sid) || !kv) return json({ ok: true, items: [] }, 200, origin);
+  let q = [];
+  try { q = JSON.parse(await kv.get('mq:' + sid) || '[]'); } catch (e) { q = []; }
+  const after = Number(url.searchParams.get('after')) || 0;
+  return json({ ok: true, items: q.filter((x) => x.ts > after) }, 200, origin);
+}
+
+async function managerReply(env, msg) {
+  const kv = salesKV(env);
+  const rid = msg.reply_to_message && msg.reply_to_message.message_id;
+  if (!kv || !rid) return false;
+  const sid = await kv.get('tgm:' + rid);
+  if (!sid) return false;
+  let q = [];
+  try { q = JSON.parse(await kv.get('mq:' + sid) || '[]'); } catch (e) { q = []; }
+  q.push({ ts: Date.now(), t: clean(msg.text || '', 2000) });
+  await kv.put('mq:' + sid, JSON.stringify(q.slice(-30)), { expirationTtl: 172800 });
+  await kv.put('tgm:' + msg.message_id, sid, { expirationTtl: 172800 });
+  await tgApi(env, 'sendMessage', { chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text: '✅ Надіслано клієнту в чат на сайті' });
+  return true;
+}
+
+/* «Гарячий відвідувач»: браузер сам рахує перегляди і надсилає один раз за сесію */
+async function visit(req, env, origin) {
+  let b;
+  try { b = await req.json(); } catch (e) { return json({ ok: false }, 400, origin); }
+  const ip = req.headers.get('CF-Connecting-IP') || 'x';
+  if (!(await tryonBump(env, 'visit:' + ip, 6))) return json({ ok: true }, 200, origin);
+  const cf = req.cf || {};
+  const pages = (Array.isArray(b.pages) ? b.pages : []).slice(-12).map((p) => '• ' + esc(clean(p.t, 120)) + (p.s ? ' (' + Math.round(p.s) + ' с)' : ''));
+  const why = { cart: '🛒 додав у кошик', views: '👀 переглянув кілька товарів', long: '⏱ довго дивиться товар', back: '🔁 повернувся на сайт', quiz: '🧭 пройшов підбір' }[b.why] || '👀 активний відвідувач';
+  await tg(env, '🔥 <b>Гарячий відвідувач</b> — ' + why + '\n' +
+    [cf.city, cf.country].filter(Boolean).map(esc).join(', ') + (b.device ? ' · ' + esc(clean(b.device, 20)) : '') +
+    (b.ref ? '\nПрийшов з: ' + esc(clean(b.ref, 120)) : '') + (b.visits > 1 ? '\nВізит №' + Math.min(99, parseInt(b.visits, 10) || 1) : '') +
+    '\n' + pages.join('\n') + (b.now ? '\n📍 Зараз: ' + esc(clean(b.now, 200)) : ''));
+  return json({ ok: true }, 200, origin);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -481,9 +617,12 @@ export default {
     if (url.pathname === '/tg' && req.method === 'POST') return telegram(req, env);
     if (url.pathname === '/tg-setup') return tgSetup(req, env);
     if (url.pathname === '/bot' && req.method === 'GET') return botName(env, origin);
+    if (url.pathname === '/chat-poll' && req.method === 'GET') return chatPoll(url, env, origin);
     if (req.method !== 'POST') return json({ ok: false, error: 'method' }, 405, origin);
     if (!ORIGINS.includes(origin)) return json({ ok: false, error: 'origin' }, 403, origin);
     if (url.pathname === '/tryon') return tryon(req, env, origin);
+    if (url.pathname === '/chat') return chat(req, env, origin);
+    if (url.pathname === '/visit') return visit(req, env, origin);
     if (!env.MONO_STORE_ID || !env.MONO_SECRET) return json({ ok: false, error: 'not_configured' }, 503, origin);
     if (url.pathname === '/create') return create(req, env, origin);
     if (url.pathname === '/state') return state(req, env, origin);
