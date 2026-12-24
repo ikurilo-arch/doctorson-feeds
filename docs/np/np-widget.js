@@ -2103,27 +2103,27 @@
   }
 
 
-  /* DoctorDeco: преміальна типографіка головної — Cormorant Garamond (заголовки) + Onest (текст) */
+  /* DoctorDeco: типографіка за фірмовим стилем Doctor (брендбук 2024): Onest Regular/Medium/SemiBold,
+   * заголовки великими літерами, золото #C5B584, чорний #00050D, світло-сірий #E9EBE8 */
   function initDecoType() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname) || document.getElementById('npw-deco-type')) return;
     var l = document.createElement('link'); l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Onest:wght@300;400;500&display=swap&subset=cyrillic';
+    l.href = 'https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap';
     document.head.appendChild(l);
     var st = document.createElement('style'); st.id = 'npw-deco-type';
-    var H = "font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:600!important;letter-spacing:.2px;color:#1f1d1a!important";
-    var T = "font-family:Onest,Roboto,sans-serif!important;font-weight:300!important;color:#3a3732!important";
+    var F = 'font-family:Onest,Arial,sans-serif!important;';
     st.textContent =
-      '.main-slider-title,.choice-of-beds-name,.choice-of-beds-name-mob,.about-us-name{' + H + ';line-height:1.05!important}' +
-      '.main-slider-title{font-size:58px!important;margin-bottom:18px!important}.choice-of-beds-name{font-size:52px!important}' +
-      '.main-slider-text,.main-slider-text *,.choice-of-beds-text,.choice-of-beds-text *,.about-us-text,.about-us-text *{' + T + ';font-size:17px!important;line-height:1.7!important}' +
-      '.about-us-text b,.about-us-text strong{font-weight:500!important;color:#1f1d1a!important}' +
-      '.main-slider-text{max-width:520px}' +
-      '.slider-btn,.choice-of-beds-link,.about-us-btn a{font-family:Onest,Roboto,sans-serif!important;font-weight:500!important;text-transform:uppercase;letter-spacing:1.6px;font-size:13px!important;' +
-        'background:#1f1d1a!important;color:#fff!important;border:1px solid #1f1d1a!important;border-radius:0!important;padding:15px 34px!important;transition:background .2s,color .2s}' +
-      '.slider-btn:hover,.choice-of-beds-link:hover,.about-us-btn a:hover{background:transparent!important;color:#1f1d1a!important}' +
-      '.about-us-btn{border:0!important;background:none!important}.main-slider-title:before,.choice-of-beds-name:before{content:"DOCTOR DECO";display:block;font:500 12px/1 Onest,sans-serif;letter-spacing:4px;color:#a8925c;margin-bottom:16px}' +
-      '@media(max-width:639px){.main-slider-title{font-size:38px!important;color:#fff!important}.main-slider-text,.main-slider-text *{color:#f2f0ea!important;font-size:15px!important}' +
-        '.slider-btn{background:#fff!important;color:#1f1d1a!important;border-color:#fff!important}.main-slider-title:before{color:#e3cf9a}.choice-of-beds-name,.choice-of-beds-name-mob{font-size:36px!important}}';
+      '.main-slider-title,.choice-of-beds-name,.choice-of-beds-name-mob,.about-us-name{' + F + 'font-weight:600!important;text-transform:uppercase;letter-spacing:-.5px;line-height:1.02!important;color:#00050D!important}' +
+      '.main-slider-title{font-size:50px!important;margin-bottom:20px!important}.choice-of-beds-name{font-size:46px!important}' +
+      '.main-slider-text,.main-slider-text *,.choice-of-beds-text,.choice-of-beds-text *,.about-us-text,.about-us-text *{' + F + 'font-weight:400!important;font-size:17px!important;line-height:1.6!important;color:#2b2e33!important}' +
+      '.about-us-text b,.about-us-text strong{font-weight:600!important;color:#00050D!important}.main-slider-text{max-width:520px}' +
+      '.slider-btn,.choice-of-beds-link,.about-us-btn a{' + F + 'font-weight:500!important;text-transform:uppercase;letter-spacing:2px;font-size:13px!important;' +
+        'background:#00050D!important;color:#E9EBE8!important;border:1px solid #00050D!important;border-radius:0!important;padding:16px 36px!important;transition:background .2s,color .2s,border-color .2s}' +
+      '.slider-btn:hover,.choice-of-beds-link:hover,.about-us-btn a:hover{background:#C5B584!important;border-color:#C5B584!important;color:#00050D!important}' +
+      '.about-us-btn{border:0!important;background:none!important}' +
+      '.main-slider-title:before,.choice-of-beds-name:before{content:"DOCTOR DECO";display:block;' + F + 'font-weight:500!important;font-size:12px;line-height:1;letter-spacing:5px;color:#C5B584;margin-bottom:18px}' +
+      '@media(max-width:639px){.main-slider-title{font-size:32px!important;color:#fff!important}.main-slider-text,.main-slider-text *{color:#E9EBE8!important;font-size:15px!important}' +
+        '.slider-btn{background:#C5B584!important;color:#00050D!important;border-color:#C5B584!important}.choice-of-beds-name,.choice-of-beds-name-mob{font-size:30px!important}}';
     document.head.appendChild(st);
   }
 
