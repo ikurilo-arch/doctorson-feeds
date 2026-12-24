@@ -599,10 +599,14 @@ async function chat(req, env, origin) {
       (function (h) { while (h.length && h[0].r !== 'u') h.shift(); return h; })(hist.filter((m) => m.r !== 'm')));
     if (/\[MANAGER\]/i.test(reply)) { handoff = true; reply = reply.replace(/\s*\[MANAGER\]\s*/gi, ' ').trim(); }
   }
+  const failed = !reply && !b.human;
   if (!reply && !b.human) reply = 'Передаю ваше питання менеджеру — він відповість тут найближчим часом. Можете також залишити номер телефону.';
   const phone = (PHONE_RE.exec(last.t) || [])[1];
   const cf = req.cf || {};
-  const head = (phone ? '📞 <b>Чат: клієнт залишив телефон ' + esc(phone) + '</b>' : handoff ? '🙋 <b>Чат: потрібен менеджер</b>' : b.human ? '💬 <b>Чат: клієнт пише менеджеру</b>' : '💬 <b>Чат на сайті</b>') + ' · ' + siteTag +
+  // Потрібна дія менеджера — гучне сповіщення з червоним заголовком; решта (бот відповів сам) — без звуку
+  const urgent = !!(phone || handoff || b.human || failed);
+  const alarm = '🔴🔴🔴 <b><u>ПОТРІБНА ВІДПОВІДЬ МЕНЕДЖЕРА</u></b> 🔴🔴🔴\n';
+  const head = (urgent ? alarm : '') + (phone ? '📞 <b>Клієнт залишив телефон: <code>' + esc(phone) + '</code></b>' : handoff ? '🙋 <b>Клієнт просить менеджера</b>' : b.human ? '💬 <b>Клієнт пише менеджеру</b>' : failed ? '⚠️ <b>Бот не зміг відповісти</b>' : '<i>💬 Чат — бот відповів сам</i>') + ' · ' + siteTag +
     '\n🌐 ' + esc(clean(b.page, 200)) + (cf.city ? ' · ' + esc(cf.city) : '') + ' · #c' + sid.slice(0, 6);
   const body = (phone || handoff) && hist.length > 2
     ? hist.map((m) => (m.r === 'u' ? '👤 ' : m.r === 'm' ? '🧑‍💼 ' : '🤖 ') + esc(m.t)).join('\n').slice(-3000)
@@ -610,7 +614,7 @@ async function chat(req, env, origin) {
   const text = head + '\n\n' + body + (reply ? '\n🤖 ' + esc(reply) : '') + '\n\n<i>Відповісти клієнту — реплай на це повідомлення</i>';
   const kv = salesKV(env);
   for (const id of chats(env)) {
-    const r = await tgApi(env, 'sendMessage', { chat_id: id, text: text.slice(0, 4000), parse_mode: 'HTML', disable_web_page_preview: true });
+    const r = await tgApi(env, 'sendMessage', { chat_id: id, text: text.slice(0, 4000), parse_mode: 'HTML', disable_web_page_preview: true, disable_notification: !urgent });
     if (kv && r && r.ok) await kv.put('tgm:' + r.result.message_id, sid, { expirationTtl: 172800 });
   }
   return json({ ok: true, reply }, 200, origin);
