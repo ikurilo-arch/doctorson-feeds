@@ -23,7 +23,9 @@
 ],
 "pk": "Незалежні пружини",
 "w": 12,
-"img": "https://doctorson.com.ua/storage/market/small/qsortopedichniy-matrac-artist-pikasso-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/qsortopedichniy-matrac-artist-pikasso-doctorson-com-ua-cover.jpg",
+"l": 160,
+"lsrc": "Ігор 24.12.2026"
 },
 "matrac-desire": {
 "l": 120,
@@ -1400,7 +1402,9 @@
 "Кокосове волокно"
 ],
 "w": 36,
-"img": "https://doctorson.com.ua/storage/market/small/xymatrac-ortopedichniy-matras-arabeska-tiara-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/xymatrac-ortopedichniy-matras-arabeska-tiara-doctorson-com-ua-cover.jpg",
+"l": 150,
+"lsrc": "Ігор 24.12.2026"
 },
 "f-ортопедичний-матрац-arabeska-boho": {
 "mat": [
@@ -1414,7 +1418,9 @@
 "zones"
 ],
 "w": 36,
-"img": "https://doctorson.com.ua/storage/market/small/n6ortopedichniy-matrac-arabeska-boho-doctorson-com-ua-cover.jpg"
+"img": "https://doctorson.com.ua/storage/market/small/n6ortopedichniy-matrac-arabeska-boho-doctorson-com-ua-cover.jpg",
+"l": 150,
+"lsrc": "Ігор 24.12.2026"
 },
 "f-матрац-star": {
 "l": 150,
@@ -1531,7 +1537,9 @@
 "ft": [
 "zones"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-ambition-160200-sm-doctorson-com-ua-cover.png"
+"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-ambition-160200-sm-doctorson-com-ua-cover.png",
+"l": 999,
+"lsrc": "Ігор 24.12.2026"
 },
 "f-безпружинний-матрац-emm-take-go-big-roll": {
 "h": 20,
@@ -1546,7 +1554,9 @@
 "ft": [
 "zones"
 ],
-"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-takego-big-roll-160200-sm-doctorson-com-ua-cover.png"
+"img": "https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-takego-big-roll-160200-sm-doctorson-com-ua-cover.png",
+"l": 999,
+"lsrc": "Ігор 24.12.2026"
 },
 "f-безпружинний-матрац-emm-diamond": {
 "l": 160,
