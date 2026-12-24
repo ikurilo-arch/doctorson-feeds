@@ -681,6 +681,43 @@
 
 
   /* ---------- doctorson: однаковий вигляд карток у каталозі ---------- */
+
+  /* ---------- doctorson: розмітка schema.org Product на сторінці товару ----------
+   * Сайт не віддає структуровані дані — без них Google не показує ціну/наявність у пошуку
+   * і Merchant Center не може звірити ціну. Будуємо JSON-LD з того, що видно на сторінці. */
+  function initSonSchema() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || document.getElementById('npw-ld')) return;
+    var h1 = document.querySelector('h1.good-page__title'), pr = document.querySelector('.good-page__price');
+    if (!h1 || !pr) return;
+    var num = function (t) { return +(String(t || '').replace(/[^\d]/g, '')) || 0; };
+    var old = pr.querySelector('.old'), oldV = old ? num(old.textContent) : 0;
+    var vals = [];
+    [].forEach.call(pr.children, function (c) { if (c !== old && !c.classList.contains('old')) { var v = num(c.textContent); if (v > 0) vals.push(v); } });
+    if (!vals.length) return;
+    var stock = ((document.querySelector('.good-page__stock') || {}).textContent || '').toLowerCase();
+    var avail = /немає|відсутн|нет в наличии/.test(stock) ? 'OutOfStock' : /замовл|заказ/.test(stock) ? 'BackOrder' : 'InStock';
+    var meta = function (sel) { var m = document.querySelector(sel); return m ? m.getAttribute('content') : ''; };
+    var img = (meta('meta[property="og:image"]') || '').replace('/storage/market/small/', '/storage/market/big/');
+    var idEl = document.querySelector('.good-page input[name="good_id"], input[name="good_id"]');
+    var brand = ((document.querySelector('.good-brand__title') || {}).textContent || '').trim();
+    var url = location.origin + location.pathname;
+    var valid = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
+    var offer = vals.length > 1 && Math.min.apply(null, vals) !== Math.max.apply(null, vals)
+      ? { '@type': 'AggregateOffer', priceCurrency: 'UAH', lowPrice: Math.min.apply(null, vals), highPrice: Math.max.apply(null, vals), offerCount: vals.length, availability: 'https://schema.org/' + avail, url: url }
+      : { '@type': 'Offer', priceCurrency: 'UAH', price: vals[0], availability: 'https://schema.org/' + avail, url: url, priceValidUntil: valid, itemCondition: 'https://schema.org/NewCondition',
+          seller: { '@type': 'Organization', name: 'Doctor Son' },
+          shippingDetails: { '@type': 'OfferShippingDetails', shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'UAH' }, shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'UA' } } };
+    if (oldV > vals[0] && offer['@type'] === 'Offer') offer.priceSpecification = { '@type': 'UnitPriceSpecification', priceType: 'https://schema.org/StrikethroughPrice', price: oldV, priceCurrency: 'UAH' };
+    var ld = { '@context': 'https://schema.org', '@type': 'Product', name: h1.textContent.trim(), url: url, offers: offer };
+    if (img) ld.image = [img];
+    if (brand) ld.brand = { '@type': 'Brand', name: brand };
+    if (idEl && +idEl.value > 1) { ld.sku = String(idEl.value); ld.mpn = String(idEl.value); }
+    var d = meta('meta[name="description"]'); if (d) ld.description = d.trim().slice(0, 500);
+    var sc = document.createElement('script'); sc.type = 'application/ld+json'; sc.id = 'npw-ld';
+    sc.textContent = JSON.stringify(ld);
+    document.head.appendChild(sc);
+  }
+
   function initSonCards() {
     if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
     // Вікно «Товар доданий в кошик» показує порожню назву — підставляємо заголовок сторінки
@@ -2232,7 +2269,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
