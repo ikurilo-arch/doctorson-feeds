@@ -1634,6 +1634,9 @@
     silence: ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'],
     eglo: ['2026-12-25', '2026-12-31', '2027-01-01', '2027-01-04', '2027-01-05']
   };
+  /* актуальні вихідні складів — з np/noship.json (міняємо дати лише там; таблиця вище — запасна) */
+  try { fetch(NPW_BASE + 'noship.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); })
+    .then(function (j) { if (j && typeof j === 'object') { delete j.note; NPW_NOSHIP = j; } }).catch(function () {}); } catch (e) {}
   function npwYmd(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function npwDeliveryDate(brand) {
     var off = NPW_NOSHIP[String(brand || '').toLowerCase().replace(/[^a-z]/g, '')] || [];
