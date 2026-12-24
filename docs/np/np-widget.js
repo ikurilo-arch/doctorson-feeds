@@ -1401,7 +1401,12 @@
       var map = (son ? data.s : data.d) || {};
       var h0 = host(), origText = h0 ? h0.firstChild && h0.firstChild.nodeType === 3 ? h0.firstChild.nodeValue : h0.textContent : '';
       function draw() {
-        var h = host(); if (!h) return;
+        // DoctorDeco: статус є і в основному блоці, і в липкій мобільній панелі — бейдж у кожен
+        if (!son) { [].forEach.call(document.querySelectorAll('.good-page-info .good_status.status_available'), function (x) { drawIn(x); }); return; }
+        drawIn(host());
+      }
+      function drawIn(h) {
+        if (!h) return;
         var old = h.querySelector('.npw-left'); if (old) old.remove();
         if (son) {
           var isOO = !!oo[getId()] && !map[getId()];
@@ -1420,7 +1425,7 @@
           (few ? 'color:#fff;background:#C0392B' : 'color:#2E9E5B;background:transparent;border:1px solid #2E9E5B');
         h.appendChild(sp);
       }
-      draw();
+      draw(); if (!son) { setTimeout(draw, 1500); setTimeout(draw, 4000); }
       document.addEventListener('click', function (ev) {
         if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(draw, 80); setTimeout(draw, 600); }
       });
