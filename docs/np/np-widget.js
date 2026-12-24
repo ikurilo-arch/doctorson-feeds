@@ -1149,6 +1149,10 @@
   function initLazyTawk() {
     if (!/doctorson\.com\.ua$/.test(location.hostname) || window.__npwChat || !MONO_API) return;
     window.__npwChat = true;
+    // чат з'являється лише коли Worker уже вміє відповідати (/health → chat: true)
+    fetch(MONO_API + '/health').then(function (r) { return r.json(); }).then(function (h) { if (h && h.chat) mountChat(); else loadTawkHidden(); }).catch(function () {});
+  }
+  function mountChat() {
     var K = 'npwChat', st;
     try { st = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) { st = null; }
     if (!st || !st.sid) st = { sid: (Date.now().toString(36) + Math.random().toString(36).slice(2, 12)).replace(/[^a-z0-9]/g, ''), m: [], after: 0, human: 0, open: false };

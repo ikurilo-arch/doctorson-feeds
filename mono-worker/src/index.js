@@ -610,7 +610,7 @@ export default {
     const origin = req.headers.get('Origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
     if (url.pathname === '/health') {
-      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
+      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, chat: !!env.GEMINI_API_KEY, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
     }
     if (url.pathname === '/popular' && req.method === 'GET') return popular(url, env, origin);
     if (url.pathname === '/callback' && req.method === 'POST') return callback(req, env);
