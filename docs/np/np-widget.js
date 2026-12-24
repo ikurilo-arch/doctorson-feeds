@@ -2199,6 +2199,41 @@
     }).catch(function () {});
   }
 
+  /* DoctorDeco: у сітці товарів — наявність (docs/np/stock.json) і акційна ціна на телефоні (тема ховає .my-price) */
+  function initDecoTileStock() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || window.__npwTileStock) return;
+    window.__npwTileStock = true;
+    var css = el('style');
+    css.textContent = '.mobile-price .my-price{display:flex!important;flex-wrap:nowrap;align-items:baseline;gap:6px;white-space:nowrap}' +
+      '.mobile-price .my-price .action-price{font-size:17px!important}.mobile-price .my-price .price{font-size:12px!important}' +
+      '@media(max-width:767px){.js__good_tile_item .star-goods{display:none!important}}' +
+      '.my-price .action-price{display:block!important}.my-price .price{text-decoration:line-through;color:#9a9a9a!important;font-size:13px!important}' +
+      '.npw-ts{display:flex;align-items:center;gap:6px;margin:6px 0 2px;font-size:13px;line-height:1.3;font-weight:500}' +
+      '.npw-ts i{width:7px;height:7px;border-radius:50%;flex:none}.npw-ts.in{color:#2E9E5B}.npw-ts.in i{background:#2E9E5B}' +
+      '.npw-ts.few{color:#C0392B}.npw-ts.few i{background:#C0392B}.npw-ts.oo{color:#8a8a8a}.npw-ts.oo i{background:#c9c9c9}';
+    document.head.appendChild(css);
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(function (j) {
+      var map = j.d || {};
+      function run() {
+        [].forEach.call(document.querySelectorAll('.js__good_tile_item[data-id]:not([data-npwts])'), function (t) {
+          t.setAttribute('data-npwts', '1');
+          var host = t.querySelector('.brand-block') || t.querySelector('.good-price-name');
+          if (!host) return;
+          var n = map[t.getAttribute('data-id')], d;
+          if (n) {
+            var few = typeof n === 'number' && n <= 3;
+            d = el('div', 'npw-ts ' + (few ? 'few' : 'in')); d.appendChild(el('i'));
+            d.appendChild(document.createTextNode(few ? 'Залишилось ' + n + ' шт.' : 'В наявності'));
+          } else {
+            d = el('div', 'npw-ts oo'); d.appendChild(el('i')); d.appendChild(document.createTextNode('Під замовлення'));
+          }
+          host.after(d);
+        });
+      }
+      run(); setInterval(run, 2000);
+    }).catch(function () {});
+  }
+
   function initDecoClocks() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
     var ua = /^\/uk(\/|$)/.test(location.pathname);
@@ -2507,7 +2542,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
