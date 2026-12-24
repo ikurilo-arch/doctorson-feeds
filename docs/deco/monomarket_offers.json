@@ -1,6 +1,6 @@
 {
   "total": 1573,
-  "updatedAt": "2026-12-24T18:45:36Z",
+  "updatedAt": "2026-12-24T22:07:29Z",
   "data": [
     {
       "code": "48",
@@ -19781,12 +19781,12 @@
       "code": "18735",
       "price": 176,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23211,12 +23211,12 @@
       "code": "18833",
       "price": 487,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23246,12 +23246,12 @@
       "code": "18834",
       "price": 741,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23841,12 +23841,12 @@
       "code": "18851",
       "price": 633,
       "old_price": null,
-      "availability": true,
-      "stock": 3,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23875,13 +23875,13 @@
     {
       "code": "18852",
       "price": 542,
-      "old_price": 701,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23911,12 +23911,12 @@
       "code": "18853",
       "price": 843,
       "old_price": null,
-      "availability": true,
-      "stock": 3,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23980,13 +23980,13 @@
     {
       "code": "18855",
       "price": 1533,
-      "old_price": 2593,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24015,13 +24015,13 @@
     {
       "code": "18856",
       "price": 751,
-      "old_price": 1270,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24050,13 +24050,13 @@
     {
       "code": "18857",
       "price": 169,
-      "old_price": 285,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24086,12 +24086,12 @@
       "code": "18858",
       "price": 285,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24155,13 +24155,13 @@
     {
       "code": "18860",
       "price": 5337,
-      "old_price": 6670,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24190,13 +24190,13 @@
     {
       "code": "18861",
       "price": 1356,
-      "old_price": 1693,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24225,13 +24225,13 @@
     {
       "code": "18862",
       "price": 264,
-      "old_price": 329,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24295,13 +24295,13 @@
     {
       "code": "18864",
       "price": 264,
-      "old_price": 329,
-      "availability": true,
-      "stock": 3,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24330,13 +24330,13 @@
     {
       "code": "18865",
       "price": 396,
-      "old_price": 669,
-      "availability": true,
-      "stock": 2,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -24365,13 +24365,13 @@
     {
       "code": "18866",
       "price": 106,
-      "old_price": 180,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -27095,13 +27095,13 @@
     {
       "code": "18944",
       "price": 2997,
-      "old_price": 3689,
-      "availability": true,
-      "stock": 32,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 32
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -27131,12 +27131,12 @@
       "code": "18945",
       "price": 4825,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -27901,12 +27901,12 @@
       "code": "18967",
       "price": 1729,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -29301,12 +29301,12 @@
       "code": "19007",
       "price": 6008,
       "old_price": null,
-      "availability": true,
-      "stock": 4,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 4
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -29650,13 +29650,13 @@
     {
       "code": "19017",
       "price": 3240,
-      "old_price": 4050,
-      "availability": true,
-      "stock": 31,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 31
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -31925,13 +31925,13 @@
     {
       "code": "19082",
       "price": 1601,
-      "old_price": 2072,
-      "availability": true,
-      "stock": 3,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -32590,13 +32590,13 @@
     {
       "code": "19101",
       "price": 1381,
-      "old_price": 3036,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -34270,13 +34270,13 @@
     {
       "code": "19149",
       "price": 1029,
-      "old_price": 1287,
-      "availability": true,
-      "stock": 1,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "7322706",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 20:45">
+<yml_catalog date="2026-12-25 00:07">
   <shop>
     <name>DoctorDeco</name>
     <company>DoctorDeco</company>
@@ -18424,17 +18424,6 @@ KENINGAU</name>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Чорний</param>
       </offer>
-      <offer id="18735" available="true">
-        <url>https://doctordeco.com.ua/uk/novart-110034-svitlodiodna-lampa-led-e27-led-a60-8w-2700k-1sht-eglo-11765</url>
-        <price>176</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>(нов.арт. 110034) Світлодіодна лампа LED E27-LED A60 8W 2700K 1шт EGLO 11765</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-11765</vendor_code>
-        <description>&lt;p&gt;(нов.арт. 110034) Світлодіодна лампа LED E27-LED A60 8W 2700K 1шт, артикул 11765.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="18746" available="true">
         <url>https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-laterna-4-22468</url>
         <price>1348</price>
@@ -19439,28 +19428,6 @@ KENINGAU</name>
         <vendor_code>EGLO-49394</vendor_code>
         <description>&lt;p&gt;Настінний світильник EGLO CHARTERHOUSE, артикул 49394.&lt;/p&gt;&lt;p&gt;Бра/1 60W E27 чорний/прозорий "Чартерхаус".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="18833" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-11-vintage-49402</url>
-        <price>487</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO 1+1 VINTAGE 49402</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-49402</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO 1+1 VINTAGE, артикул 49402.&lt;/p&gt;&lt;p&gt;Абажур O155  білий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18834" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-11-vintage-49413</url>
-        <price>741</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO 1+1 VINTAGE 49413</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-49413</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO 1+1 VINTAGE, артикул 49413.&lt;/p&gt;&lt;p&gt;Абажур до світильника чорний.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="18835" available="true">
         <url>https://doctordeco.com.ua/uk/pidvisniy-svitilynik-eglo-hapton-49449</url>
         <price>5466</price>
@@ -19643,40 +19610,6 @@ KENINGAU</name>
         <vendor_code>EGLO-49909</vendor_code>
         <description>&lt;p&gt;Настільна лампа EGLO COLDFIELD, артикул 49909.&lt;/p&gt;&lt;p&gt;Настільна лампа/1 60W E27 чорний "Колдфілд".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="18851" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-11-vintage-49959</url>
-        <price>633</price>
-        <stock_quantity>3</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO 1+1 VINTAGE 49959</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-49959</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO 1+1 VINTAGE, артикул 49959.&lt;/p&gt;&lt;p&gt;Абажур до світильника Е27/Е14 білий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18852" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-11-vintage-49986</url>
-        <price>542</price>
-        <price_old>701</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO 1+1 VINTAGE 49986</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-49986</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO 1+1 VINTAGE, артикул 49986.&lt;/p&gt;&lt;p&gt;Абажур до світильника Е27/Е14 коричневий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18853" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-11-vintage-49987</url>
-        <price>843</price>
-        <stock_quantity>3</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO 1+1 VINTAGE 49987</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-49987</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO 1+1 VINTAGE, артикул 49987.&lt;/p&gt;&lt;p&gt;Абажур до світильника Е27/Е14 коричневий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="18854" available="true">
         <url>https://doctordeco.com.ua/uk/ventilyator-zi-svitilynikom-eglo-eglo-56036</url>
         <price>10081</price>
@@ -19687,53 +19620,6 @@ KENINGAU</name>
         <vendor>EGLO</vendor>
         <vendor_code>EGLO-56036</vendor_code>
         <description>&lt;p&gt;Вентилятор зі світильником EGLO EGLO, артикул 56036.&lt;/p&gt;&lt;p&gt;Світильник стельовий з вентилятором/1 4,9W Е27 LED білий/дерево "Лоскіале" (аналог 35043).&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18855" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-track-on-60143</url>
-        <price>1533</price>
-        <price_old>2593</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO TRACK ON 60143</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-60143</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO TRACK ON, артикул 60143.&lt;/p&gt;&lt;p&gt;Частина світильника з'єднувач кутовий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18856" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-track-on-60147</url>
-        <price>751</price>
-        <price_old>1270</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO TRACK ON 60147</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-60147</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO TRACK ON, артикул 60147.&lt;/p&gt;&lt;p&gt;Частина світильника введення живлення правий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18857" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-track-on-60155</url>
-        <price>169</price>
-        <price_old>285</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO TRACK ON 60155</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-60155</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO TRACK ON, артикул 60155.&lt;/p&gt;&lt;p&gt;Запчастини до світильника заглушка білий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18858" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-track-on-60782</url>
-        <price>285</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO TRACK ON 60782</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-60782</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO TRACK ON, артикул 60782.&lt;/p&gt;&lt;p&gt;Запчастини до світильника заглушка чорний.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
       <offer id="18859" available="true">
         <url>https://doctordeco.com.ua/uk/trekoviy-svitilynik-eglo-merea-gu10-61291</url>
@@ -19747,42 +19633,6 @@ KENINGAU</name>
         <vendor_code>EGLO-61291</vendor_code>
         <description>&lt;p&gt;Трековий світильник EGLO MEREA GU10, артикул 61291.&lt;/p&gt;&lt;p&gt;Світильник спот/1 50W GU10 LED білий "Мереа".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="18860" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-villanova-1-66362</url>
-        <price>5337</price>
-        <price_old>6670</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO VILLANOVA 1 66362</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-66362</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO VILLANOVA 1, артикул 66362.&lt;/p&gt;&lt;p&gt;Шина для кріплення світильників 2м білий "Віланова 1".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18861" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-villanova-1-66365</url>
-        <price>1356</price>
-        <price_old>1693</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO VILLANOVA 1 66365</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-66365</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO VILLANOVA 1, артикул 66365.&lt;/p&gt;&lt;p&gt;Частина світильника введення живлення білий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18862" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-villanova-1-66374</url>
-        <price>264</price>
-        <price_old>329</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO VILLANOVA 1 66374</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-66374</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO VILLANOVA 1, артикул 66374.&lt;/p&gt;&lt;p&gt;Запчастина до світильника заглушка біла.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="18863" available="true">
         <url>https://doctordeco.com.ua/uk/trekoviy-svitilynik-eglo-villanova-1-66377</url>
         <price>1009</price>
@@ -19794,42 +19644,6 @@ KENINGAU</name>
         <vendor>EGLO</vendor>
         <vendor_code>EGLO-66377</vendor_code>
         <description>&lt;p&gt;Трековий світильник EGLO VILLANOVA 1, артикул 66377.&lt;/p&gt;&lt;p&gt;Світильник стельовий/1 8W GU10LED білий/ хром "Давіда".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18864" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-villanova-1-66404</url>
-        <price>264</price>
-        <price_old>329</price_old>
-        <stock_quantity>3</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO VILLANOVA 1 66404</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-66404</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO VILLANOVA 1, артикул 66404.&lt;/p&gt;&lt;p&gt;Запчастина до світильника заглушка чорний.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18865" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-villanova-1-66413</url>
-        <price>396</price>
-        <price_old>669</price_old>
-        <stock_quantity>2</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO VILLANOVA 1 66413</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-66413</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO VILLANOVA 1, артикул 66413.&lt;/p&gt;&lt;p&gt;Частина світильника з'єднувач кутовий сірий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18866" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-villanova-1-66414</url>
-        <price>106</price>
-        <price_old>180</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO VILLANOVA 1 66414</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-66414</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO VILLANOVA 1, артикул 66414.&lt;/p&gt;&lt;p&gt;Запчастини до світильника заглушка сірий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
       <offer id="18867" available="true">
         <url>https://doctordeco.com.ua/uk/trekoviy-svitilynik-eglo-villanova-1-66417</url>
@@ -20705,29 +20519,6 @@ KENINGAU</name>
         <vendor_code>EGLO-901028</vendor_code>
         <description>&lt;p&gt;Вуличний стельовий світильник EGLO TORRECOLA, артикул 901028.&lt;/p&gt;&lt;p&gt;Світильник вуличний стельовий/1 5W GU10 Ø80 чорний "Торрекола".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="18944" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-park-5-901031</url>
-        <price>2997</price>
-        <price_old>3689</price_old>
-        <stock_quantity>32</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO PARK 5 901031</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-901031</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO PARK 5, артикул 901031.&lt;/p&gt;&lt;p&gt;Вуличний блок розеток чорний "Парк 5".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18945" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-park-5-901032</url>
-        <price>4825</price>
-        <stock_quantity>5</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO PARK 5 901032</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-901032</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO PARK 5, артикул 901032.&lt;/p&gt;&lt;p&gt;Вуличний блок розеток чорний/1 25W E27 чорний "Парк 5".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="18946" available="true">
         <url>https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-salle-901033</url>
         <price>1742</price>
@@ -20972,17 +20763,6 @@ KENINGAU</name>
         <vendor>EGLO</vendor>
         <vendor_code>EGLO-901396</vendor_code>
         <description>&lt;p&gt;Врізний світильник EGLO FUEVA 6, артикул 901396.&lt;/p&gt;&lt;p&gt;Світильник вбудований/1 6,3W LED Ø117мм білий "Фуева 6".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="18967" available="true">
-        <url>https://doctordeco.com.ua/uk/komponent-trekovoyi-sistemi-eglo-tplus-extension-901691</url>
-        <price>1729</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>29</categoryId>
-        <name>Компонент трекової системи EGLO TPLUS EXTENSION 901691</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-901691</vendor_code>
-        <description>&lt;p&gt;Компонент трекової системи EGLO TPLUS EXTENSION, артикул 901691.&lt;/p&gt;&lt;p&gt;Шина для кріплення світильників подовжувач 1м білий "Тплюс".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
       <offer id="18968" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-camacho-901738</url>
@@ -21434,17 +21214,6 @@ KENINGAU</name>
         <vendor_code>EGLO-90305</vendor_code>
         <description>&lt;p&gt;Підвісний світильник EGLO PINTO NERO, артикул 90305.&lt;/p&gt;&lt;p&gt;Світильник підвіс/3 60W E27 нікель-мат "Пінто Неро".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="19007" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-park-4-90748</url>
-        <price>6008</price>
-        <stock_quantity>4</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO PARK 4 90748</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-90748</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO PARK 4, артикул 90748.&lt;/p&gt;&lt;p&gt;Вуличний блок розеток "Парк 4".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="19008" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-norika-1-91666</url>
         <price>1388</price>
@@ -21549,18 +21318,6 @@ KENINGAU</name>
         <vendor>EGLO</vendor>
         <vendor_code>EGLO-93317</vendor_code>
         <description>&lt;p&gt;Настінний світильник EGLO PARDELA, артикул 93317.&lt;/p&gt;&lt;p&gt;Бра вуличне/2 2,5W LED білий "Пардела".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="19017" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-park-4-93426</url>
-        <price>3240</price>
-        <price_old>4050</price_old>
-        <stock_quantity>31</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO PARK 4 93426</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-93426</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO PARK 4, артикул 93426.&lt;/p&gt;&lt;p&gt;Вуличний блок розеток "Парк 4".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
       <offer id="19018" available="true">
         <url>https://doctordeco.com.ua/uk/svitilynik-scho-vkopujetysya-eglo-lamedo-93482</url>
@@ -22295,18 +22052,6 @@ KENINGAU</name>
         <vendor_code>EGLO-97368</vendor_code>
         <description>&lt;p&gt;Підвісний світильник EGLO MONTEFINO, артикул 97368.&lt;/p&gt;&lt;p&gt;Світильник підвіс/5 60W E27 чорний/прозорий "Монтефіно".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="19082" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-connect-sensor-97475</url>
-        <price>1601</price>
-        <price_old>2072</price_old>
-        <stock_quantity>3</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO CONNECT SENSOR 97475</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-97475</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO CONNECT SENSOR, артикул 97475.&lt;/p&gt;&lt;p&gt;Датчик руху 180° IP44 білий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="19083" available="true">
         <url>https://doctordeco.com.ua/uk/stelyoviy-svitilynik-eglo-pastore-97479</url>
         <price>6300</price>
@@ -22512,18 +22257,6 @@ KENINGAU</name>
         <vendor>EGLO</vendor>
         <vendor_code>EGLO-97886</vendor_code>
         <description>&lt;p&gt;Настінний світильник EGLO SAN PERI, артикул 97886.&lt;/p&gt;&lt;p&gt;Бра/1 10W E27 чорний "Сан Пері".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="19101" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-connect-plug-plus-97936</url>
-        <price>1381</price>
-        <price_old>3036</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO CONNECT PLUG PLUS 97936</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-97936</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO CONNECT PLUG PLUS, артикул 97936.&lt;/p&gt;&lt;p&gt;Розетка для світильника.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
       <offer id="19102" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-palmital-97966</url>
@@ -23056,18 +22789,6 @@ KENINGAU</name>
         <vendor>EGLO</vendor>
         <vendor_code>EGLO-99087</vendor_code>
         <description>&lt;p&gt;Настінний світильник EGLO ZUBIALDE, артикул 99087.&lt;/p&gt;&lt;p&gt;Бра/1 12W LED чорний/білий "Зубіальде".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
-      <offer id="19149" available="true">
-        <url>https://doctordeco.com.ua/uk/aksesuar-dlya-svitilynika-eglo-connect-z-remote-99099</url>
-        <price>1029</price>
-        <price_old>1287</price_old>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>3</categoryId>
-        <name>Аксесуар для світильника EGLO CONNECT Z REMOTE 99099</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-99099</vendor_code>
-        <description>&lt;p&gt;Аксесуар для світильника EGLO CONNECT Z REMOTE, артикул 99099.&lt;/p&gt;&lt;p&gt;Пульт дистанційого керування до світ-ка ZIGBEE-RGB сірий.&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
       <offer id="19150" available="true">
         <url>https://doctordeco.com.ua/uk/nastinno-stelyoviy-svitilynik-eglo-amezola-99122</url>
