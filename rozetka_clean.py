@@ -589,6 +589,25 @@ def build(src, dst, enrich_path=None):
                     art = o.get("id")
                 o.find("name").text = f"{o.findtext('name')} {art}"
                 stats["dup_fixed"] += 1
+    # Rozetka чекає українські назву й опис у <name_ua>/<description_ua> (без них у кабінеті «Опис (укр): немає даних»)
+    for o in offers:
+        if not (o.findtext("description") or "").strip():   # опису немає (переважно DoctorDeco) — складаємо з характеристик
+            ps = [(p.get("name"), (p.text or "").strip()) for p in o.findall("param") if (p.text or "").strip()]
+            li = "".join(f"<li>{html.escape(k)}: {html.escape(v)}</li>" for k, v in ps[:15])
+            vend = o.findtext("vendor") or ""
+            d = o.find("description")
+            if d is None:
+                d = ET.SubElement(o, "description")
+            d.text = (f"<p>{html.escape(o.findtext('name') or '')}" + (f" від {html.escape(vend)}" if vend else "") + ".</p>"
+                      + (f"<ul>{li}</ul>" if li else "")
+                      + "<p>Офіційний дилер усіх брендів на сайті. Доставка по Україні.</p>")
+            stats["descr_generated"] += 1
+        for src, ua in (("name", "name_ua"), ("description", "description_ua")):
+            el = o.find(src)
+            if el is not None and el.text and o.find(ua) is None:
+                new = ET.Element(ua); new.text = el.text
+                o.insert(list(o).index(el) + 1, new)
+                stats[ua + "_added"] += 1
     ET.indent(tree)
     body = ET.tostring(root, encoding="unicode")
     with open(dst, "w", encoding="utf-8") as f:
