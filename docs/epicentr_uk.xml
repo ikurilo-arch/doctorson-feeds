@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 13:54">
+<yml_catalog date="2026-12-24 14:06">
 <offers>
 <offer id="38" available="true">
-<price>3944</price>
+<price>3920</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-ipoallergico-doctorson-com-ua-cover.png, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-ipoallergico-doctorson-com-ua-1.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-ipoallergico-doctorson-com-ua-2.jpg</picture>
@@ -23,8 +23,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="60" available="true">
-<price>103964</price>
-<price_old>129955</price_old>
+<price>103331</price>
+<price_old>129164</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/w2lady-memory.jpg</picture>
@@ -62,8 +62,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[38400]]></param>
 </offer>
 <offer id="68" available="true">
-<price>95208</price>
-<price_old>119010</price_old>
+<price>94629</price>
+<price_old>118286</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/qbmatras-lordflexs-lady-piu-doctorson-com-ua-cover.jpg</picture>
@@ -99,8 +99,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 </offer>
 <offer id="70" available="true">
-<price>119030</price>
-<price_old>148787</price_old>
+<price>118306</price>
+<price_old>147882</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/tumatras-lordflexs-lady-piu-doctorson-com-ua-cover.jpg</picture>
@@ -136,8 +136,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[46000]]></param>
 </offer>
 <offer id="92" available="true">
-<price>79649</price>
-<price_old>113784</price_old>
+<price>79164</price>
+<price_old>113092</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/jmladysoft.jpg</picture>
@@ -174,8 +174,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[41400]]></param>
 </offer>
 <offer id="107" available="true">
-<price>79196</price>
-<price_old>98994</price_old>
+<price>78714</price>
+<price_old>98392</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/zoobliomp.jpg</picture>
@@ -210,8 +210,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 </offer>
 <offer id="172" available="true">
-<price>142457</price>
-<price_old>178072</price_old>
+<price>141590</price>
+<price_old>176988</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/ibmemory.jpg</picture>
@@ -248,8 +248,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[43200]]></param>
 </offer>
 <offer id="196" available="true">
-<price>59357</price>
-<price_old>84796</price_old>
+<price>58996</price>
+<price_old>84280</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/kymelody.jpg</picture>
@@ -284,8 +284,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[37800]]></param>
 </offer>
 <offer id="211" available="true">
-<price>100809</price>
-<price_old>126011</price_old>
+<price>100195</price>
+<price_old>125244</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/jdfitness.jpg</picture>
@@ -322,8 +322,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[30400]]></param>
 </offer>
 <offer id="216" available="true">
-<price>20667</price>
-<price_old>25833</price_old>
+<price>20541</price>
+<price_old>25676</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/idmatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
@@ -357,8 +357,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[17100]]></param>
 </offer>
 <offer id="218" available="true">
-<price>32104</price>
-<price_old>40130</price_old>
+<price>31909</price>
+<price_old>39886</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/02matras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
@@ -392,8 +392,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[26600]]></param>
 </offer>
 <offer id="220" available="true">
-<price>41333</price>
-<price_old>51666</price_old>
+<price>41082</price>
+<price_old>51352</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/iumatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
@@ -427,7 +427,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[34200]]></param>
 </offer>
 <offer id="379" available="true">
-<price>6360</price>
+<price>6321</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-cover.png, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-1.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-2.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-3.jpg</picture>
@@ -448,7 +448,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="380" available="true">
-<price>6360</price>
+<price>6321</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-cervicale-doctorson-com-ua-cover.png, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-cervicale-doctorson-com-ua-1.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-cervicale-doctorson-com-ua-2.jpg</picture>
@@ -469,7 +469,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="381" available="true">
-<price>13311</price>
+<price>13230</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lattice-doctorson-com-ua-cover.png</picture>
@@ -490,7 +490,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="382" available="true">
-<price>9170</price>
+<price>9114</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lattice-piu-doctorson-com-ua-cover.png</picture>
@@ -511,7 +511,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="383" available="true">
-<price>7642</price>
+<price>7595</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memory-doctorson-com-ua-cover.png, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memory-doctorson-com-ua-1.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memory-doctorson-com-ua-2.jpg</picture>
@@ -532,7 +532,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="384" available="true">
-<price>7444</price>
+<price>7399</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-cover.png, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-1.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-2.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-3.jpg</picture>
@@ -553,7 +553,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="385" available="true">
-<price>5916</price>
+<price>5880</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memo-ipo-doctorson-com-ua-cover.png, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memo-ipo-doctorson-com-ua-1.jpg, https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memo-ipo-doctorson-com-ua-2.jpg</picture>
@@ -1621,8 +1621,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="1535" available="true">
-<price>18340</price>
-<price_old>22924</price_old>
+<price>18228</price>
+<price_old>22785</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/gdmatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
@@ -1656,7 +1656,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[14400]]></param>
 </offer>
 <offer id="1887" available="true">
-<price>36778</price>
+<price>36554</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/kimatras-tammy-doctorson-com-ua-cover.jpg</picture>
@@ -1691,8 +1691,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[22500]]></param>
 </offer>
 <offer id="1888" available="true">
-<price>89687</price>
-<price_old>112108</price_old>
+<price>89141</price>
+<price_old>111426</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/tjmatras-tammy-doctorson-com-ua-cover.jpg</picture>
@@ -2089,8 +2089,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 </offer>
 <offer id="2325" available="true">
-<price>50483</price>
-<price_old>63104</price_old>
+<price>50176</price>
+<price_old>62720</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/zbmatrac-tammy-love-doctorson-com-ua-cover.jpg</picture>
@@ -2128,8 +2128,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
 </offer>
 <offer id="2330" available="true">
-<price>89687</price>
-<price_old>112108</price_old>
+<price>89141</price>
+<price_old>111426</price_old>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/m8matrac-tammy-love-doctorson-com-ua-cover.jpg</picture>
@@ -2167,7 +2167,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 </offer>
 <offer id="2348" available="true">
-<price>5472</price>
+<price>5439</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-memory-eco-doctorson-com-ua-cover.png</picture>
@@ -2331,7 +2331,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[36800]]></param>
 </offer>
 <offer id="2575" available="true">
-<price>11783</price>
+<price>11711</price>
 <availability>in_stock</availability>
 <category code="1740">Подушки</category>
 <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-suite-doctorson-com-ua-cover.jpg</picture>
@@ -2583,6 +2583,43 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[54000]]></param>
+</offer>
+<offer id="2601" available="true">
+<price>22680</price>
+<price_old>25200</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/rsmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац Silence Serenity Ultra Lightness 140×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 28 см; жорсткість середня.</p><p>Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. .</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Silence Serenity Ultra Lightness підходить тим, хто хоче легкий, м’який і адаптивний комфорт без надмірної жорсткості. Висота 28 см, жорсткість 3/5, піна Memory з блю гелем, високоеластична піна та шар з аргановою олією створюють приємне відчуття розслаблення й підтримки.</p><p>Ви отримаєте матрац із навантаженням до 160 кг, комфортною адаптацією до контурів тіла, зменшенням тиску на точки контакту та приємним мікрокліматом завдяки бамбуковому трикотажному полотну.</p><p>Ваш сон буде легшим, глибшим і комфортнішим, а тіло краще відновлювалося після дня. Це матрац для тих, хто хоче м’яке відчуття, сучасні матеріали та стабільний комфорт на кожну ніч.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="oqruwknlqmvhwqjv">SILENCE</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[300]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39200]]></param>
 </offer>
 <offer id="2602" available="true">
 <price>25920</price>
@@ -3188,6 +3225,44 @@
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
 </offer>
+<offer id="2645" available="true">
+<price>13179</price>
+<price_old>14643</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/wfmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац FDM Fortuna 90×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань.</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Fortuna - це безпружинний матрац для тих, хто шукає щільну підтримку, натуральні матеріали та комфорт без ефекту «провалювання». Висота 25 см, навантаження до 150 кг, Memory Blue Gel Foam, High Resilience Foam, Aloe Vera Foam і кашемірове полотно створюють стабільну основу та приємну адаптацію до тіла.</p><p>Ви отримаєте двосторонній матрац із різною жорсткістю сторін, комфортною поверхнею, якісною підтримкою спини та матеріалами, які допомагають зберігати свіжість і зручність під час сну.</p><p>Щоб отримати матрац без пружин, який добре тримає тіло, не створює зайвих коливань і підходить для спокійного, стабільного сну щодня.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="6bc19cf9653a55e9ce43096e7f763095">90 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="58dab6bc45dec6cf33291d3ba47a326d">90x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="714bab1724f2464b025ace415f96a529">односпальний</param>
+<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[900]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[22500]]></param>
+</offer>
 <offer id="2646" available="true">
 <price>17243</price>
 <price_old>19159</price_old>
@@ -3263,6 +3338,82 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35000]]></param>
+</offer>
+<offer id="2648" available="true">
+<price>21897</price>
+<price_old>24330</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/bmmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац FDM Fortuna 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань.</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Fortuna - це безпружинний матрац для тих, хто шукає щільну підтримку, натуральні матеріали та комфорт без ефекту «провалювання». Висота 25 см, навантаження до 150 кг, Memory Blue Gel Foam, High Resilience Foam, Aloe Vera Foam і кашемірове полотно створюють стабільну основу та приємну адаптацію до тіла.</p><p>Ви отримаєте двосторонній матрац із різною жорсткістю сторін, комфортною поверхнею, якісною підтримкою спини та матеріалами, які допомагають зберігати свіжість і зручність під час сну.</p><p>Щоб отримати матрац без пружин, який добре тримає тіло, не створює зайвих коливань і підходить для спокійного, стабільного сну щодня.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
+</offer>
+<offer id="2649" available="true">
+<price>24645</price>
+<price_old>27383</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/klmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац FDM Fortuna 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань.</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Fortuna - це безпружинний матрац для тих, хто шукає щільну підтримку, натуральні матеріали та комфорт без ефекту «провалювання». Висота 25 см, навантаження до 150 кг, Memory Blue Gel Foam, High Resilience Foam, Aloe Vera Foam і кашемірове полотно створюють стабільну основу та приємну адаптацію до тіла.</p><p>Ви отримаєте двосторонній матрац із різною жорсткістю сторін, комфортною поверхнею, якісною підтримкою спини та матеріалами, які допомагають зберігати свіжість і зручність під час сну.</p><p>Щоб отримати матрац без пружин, який добре тримає тіло, не створює зайвих коливань і підходить для спокійного, стабільного сну щодня.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
 </offer>
 <offer id="2655" available="true">
 <price>19428</price>
@@ -3483,6 +3634,44 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
+</offer>
+<offer id="2675" available="true">
+<price>14893</price>
+<price_old>17118</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/homatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац FDM Sirius 140×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 22 см; жорсткість середня.</p><p>Тут головне — не кількість шарів, а те, як вони працюють разом: підтримують тіло, формують відчуття жорсткості та комфорт поверхні. Бавовна працює на комфортний мікроклімат спального місця. Також: вовна — додає природного теплового комфорту. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Бавовна працює на комфортний мікроклімат спального місця. Вовна — додає природного теплового комфорту.</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Sirius Mattress - це практичний безпружинний матрац для тих, хто шукає простий, надійний і комфортний варіант для щоденного сну. Висота 22 см, навантаження до 140 кг, High Density HR Foam, Argan Oil Foam і бавовняна повсть забезпечують стабільну підтримку та приємну м’якість поверхні.</p><p>Ви отримаєте матрац із помірною жорсткістю, трикотажним чохлом, щільною безпружинною основою та комфортним розподілом навантаження по всій поверхні.</p><p>Щоб отримати зручний матрац без зайвих складних технологій, який добре тримає форму, підходить для щоденного використання та створює комфортне спальне місце за розумну ціну.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="ed274390741305e8794afa268936596e">22 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
 </offer>
 <offer id="2676" available="true">
 <price>16941</price>
@@ -3799,6 +3988,46 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19200]]></param>
+</offer>
+<offer id="2690" available="true">
+<price>9621</price>
+<price_old>11318</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/rkmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац FDM Alfa 140×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 16 см; жорсткість середня.</p><p>Цю модель варто розглядати, якщо ви хочете зрозумілу підтримку без пружин і цінуєте передбачуване відчуття поверхні. Знімний чохол спрощує регулярний догляд за спальним місцем. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Знімний чохол спрощує регулярний догляд за спальним місцем. .</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Alfa - це компактний безпружинний матрац для тих, хто хоче базовий комфорт, легкість і практичну підтримку без зайвих шарів. Висота 16 см, навантаження до 110 кг, High Density Foam і трикотажна тканина створюють рівну та зручну основу для щоденного сну.</p><p>Ви отримаєте легкий матрац із помірною жорсткістю, незнімним трикотажним чохлом, щільною піною та зручною поверхнею для відпочинку.</p><p>Щоб швидко й без переплат облаштувати комфортне спальне місце. Це практичне рішення для дитячого ліжка, гостьової кімнати, орендованого житла або базового оновлення матраца.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="9f4607e6dbdf5c7d94cd1336b088c65b">16 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="yes">так</param>
+<param paramcode="16961" name="Латекс" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[22400]]></param>
 </offer>
 <offer id="2691" available="true">
 <price>10996</price>
@@ -6145,6 +6374,80 @@
 <param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[52000]]></param>
+</offer>
+<offer id="2904" available="true">
+<price>19985</price>
+<price_old>24982</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/i3matrac-diora-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац Silence DIORA 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Матрац DIORA — комфорт і підтримка завдяки 7-зональній пружинній системі</p><p>DIORA — ортопедичний матрац висотою 25 см, що поєднує сучасну пружинну систему 7-Zone Gorilla Spring System, високоеластичні піни та натуральну бавовняну повсть.</p><p>Матрац має однакову середню жорсткість з обох боків — 3,5 із 5, що забезпечує збалансоване поєднання комфорту та підтримки тіла під час сну.</p><p>Переваги матраца DIORA</p><p>- 7-зональна пружинна система — підтримка різних ділянок тіла завдяки зональному розподілу пружності.</p><p>- Високоеластична піна Argan Oil — комфортний шар із пружною структурою.</p><p>- Бавовняна повсть — розділяє пружинний блок і комфортні шари матраца.</p><p>- Двостороння конструкція — однакова жорсткість обох сторін.</p><p>- Трикотажна тканина — приємна на дотик поверхня матраца.</p><p>- Roll Pack — компактне пакування для транспортування.</p><p>Характеристики</p><p>- Висота: 25 см.</p><p>- Жорсткість першої сторони: 3,5/5.</p><p>- Жорсткість другої сторони: 3,5/5.</p><p>- Максимальне навантаження: 140 кг.</p><p>- Пружинний блок: 7-Zone Gorilla Spring System.</p><p>- Тип матраца: пружинний, двосторонній.</p><p>- Пакування: Roll Pack.</p><p>Склад матраца</p><p>1. Трикотажна тканина. 2. Високоеластична піна. 3. Високоеластична піна Argan Oil. 4. Бавовняна повсть. 5. 7-Zone Gorilla Spring System. 6. Бавовняна повсть. 7. Високоеластична піна Argan Oil. 8. Високоеластична піна. 9. Трикотажна тканина.</p><p>DIORA — вибір для тих, хто шукає матрац середньої жорсткості з багатошаровим наповненням і зональною пружинною підтримкою.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="oqruwknlqmvhwqjv">SILENCE</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[40000]]></param>
+</offer>
+<offer id="2905" available="true">
+<price>22484</price>
+<price_old>28105</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/htmatrac-diora-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац Silence DIORA 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Матрац DIORA — комфорт і підтримка завдяки 7-зональній пружинній системі</p><p>DIORA — ортопедичний матрац висотою 25 см, що поєднує сучасну пружинну систему 7-Zone Gorilla Spring System, високоеластичні піни та натуральну бавовняну повсть.</p><p>Матрац має однакову середню жорсткість з обох боків — 3,5 із 5, що забезпечує збалансоване поєднання комфорту та підтримки тіла під час сну.</p><p>Переваги матраца DIORA</p><p>- 7-зональна пружинна система — підтримка різних ділянок тіла завдяки зональному розподілу пружності.</p><p>- Високоеластична піна Argan Oil — комфортний шар із пружною структурою.</p><p>- Бавовняна повсть — розділяє пружинний блок і комфортні шари матраца.</p><p>- Двостороння конструкція — однакова жорсткість обох сторін.</p><p>- Трикотажна тканина — приємна на дотик поверхня матраца.</p><p>- Roll Pack — компактне пакування для транспортування.</p><p>Характеристики</p><p>- Висота: 25 см.</p><p>- Жорсткість першої сторони: 3,5/5.</p><p>- Жорсткість другої сторони: 3,5/5.</p><p>- Максимальне навантаження: 140 кг.</p><p>- Пружинний блок: 7-Zone Gorilla Spring System.</p><p>- Тип матраца: пружинний, двосторонній.</p><p>- Пакування: Roll Pack.</p><p>Склад матраца</p><p>1. Трикотажна тканина. 2. Високоеластична піна. 3. Високоеластична піна Argan Oil. 4. Бавовняна повсть. 5. 7-Zone Gorilla Spring System. 6. Бавовняна повсть. 7. Високоеластична піна Argan Oil. 8. Високоеластична піна. 9. Трикотажна тканина.</p><p>DIORA — вибір для тих, хто шукає матрац середньої жорсткості з багатошаровим наповненням і зональною пружинною підтримкою.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="oqruwknlqmvhwqjv">SILENCE</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[45000]]></param>
 </offer>
 <offer id="2907" available="true">
 <price>27473</price>
@@ -8627,43 +8930,6 @@
 <param paramcode="height" name="Висота"><![CDATA[270]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[38000]]></param>
 </offer>
-<offer id="3076" available="true">
-<price>24645</price>
-<price_old>27383</price_old>
-<availability>in_stock</availability>
-<category code="1725">Матраци</category>
-<picture>https://doctorson.com.ua/storage/market/big/j3matrac-fortuna-doctorson-com-ua-cover.jpg</picture>
-<name lang="ua">Безпружинний матрац FDM Fortuna 180×190 см</name>
-<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань.</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Fortuna - це безпружинний матрац для тих, хто шукає щільну підтримку, натуральні матеріали та комфорт без ефекту «провалювання». Висота 25 см, навантаження до 150 кг, Memory Blue Gel Foam, High Resilience Foam, Aloe Vera Foam і кашемірове полотно створюють стабільну основу та приємну адаптацію до тіла.</p><p>Ви отримаєте двосторонній матрац із різною жорсткістю сторін, комфортною поверхнею, якісною підтримкою спини та матеріалами, які допомагають зберігати свіжість і зручність під час сну.</p><p>Щоб отримати матрац без пружин, який добре тримає тіло, не створює зайвих коливань і підходить для спокійного, стабільного сну щодня.</p>]]></description>
-<attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
-<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
-<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
-<param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
-<param paramcode="3997" name="Розмір" valuecode="38cba319559aac4075c39fcdd41b106b">180x190</param>
-<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
-<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
-<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
-<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
-<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
-<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
-<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
-<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
-<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
-<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
-<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
-<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
-<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
-<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
-<param paramcode="height" name="Висота"><![CDATA[270]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[42800]]></param>
-</offer>
 <offer id="3077" available="true">
 <price>21897</price>
 <price_old>24330</price_old>
@@ -8931,6 +9197,43 @@
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 </offer>
+<offer id="3076" available="false">
+<price>24645</price>
+<price_old>27383</price_old>
+<availability>out_of_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/j3matrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац FDM Fortuna 180×190 см</name>
+<description lang="ua"><![CDATA[<p>Основні характеристики: Висота 25 см; жорсткість середня.</p><p>Хороший вибір для тих, хто свідомо обирає безпружинну конструкцію та хоче, щоб матеріали реально працювали на комфорт, а не просто красиво звучали в описі. Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Також: гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.</p><p>Кому підійде</p><p>Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.</p><p>Memory/адаптивна піна адаптується до контурів тіла та допомагає м’якше розподіляти тиск. Гель — допомагає зробити контакт із поверхнею комфортнішим за температурою; двостороння конструкція — дає можливість змінювати відчуття сторони відповідно до ваших уподобань.</p><p>За що тут варто платити більше</p><p>За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.</p><p>Конструкція та характеристики</p><p>Fortuna - це безпружинний матрац для тих, хто шукає щільну підтримку, натуральні матеріали та комфорт без ефекту «провалювання». Висота 25 см, навантаження до 150 кг, Memory Blue Gel Foam, High Resilience Foam, Aloe Vera Foam і кашемірове полотно створюють стабільну основу та приємну адаптацію до тіла.</p><p>Ви отримаєте двосторонній матрац із різною жорсткістю сторін, комфортною поверхнею, якісною підтримкою спини та матеріалами, які допомагають зберігати свіжість і зручність під час сну.</p><p>Щоб отримати матрац без пружин, який добре тримає тіло, не створює зайвих коливань і підходить для спокійного, стабільного сну щодня.</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
+<param paramcode="3997" name="Розмір" valuecode="38cba319559aac4075c39fcdd41b106b">180x190</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[42800]]></param>
+</offer>
 <offer id="2258453" available="false"><price>14700</price><availability>out_of_stock</availability></offer>
 <offer id="2449" available="false"><price>27448</price><availability>out_of_stock</availability></offer>
 <offer id="1957" available="false"><price>18886</price><availability>out_of_stock</availability></offer>
@@ -9072,7 +9375,6 @@
 <offer id="2332" available="false"><price>134144</price><availability>out_of_stock</availability></offer>
 <offer id="2522" available="false"><price>17626</price><availability>out_of_stock</availability></offer>
 <offer id="2578" available="false"><price>15863</price><availability>out_of_stock</availability></offer>
-<offer id="2690" available="false"><price>10290</price><availability>out_of_stock</availability></offer>
 <offer id="1321" available="false"><price>30793</price><availability>out_of_stock</availability></offer>
 <offer id="2313" available="false"><price>79962.4</price><availability>out_of_stock</availability></offer>
 <offer id="2337" available="false"><price>82477.6</price><availability>out_of_stock</availability></offer>
@@ -9379,10 +9681,8 @@
 <offer id="2752" available="false"><price>62646</price><availability>out_of_stock</availability></offer>
 <offer id="2562" available="false"><price>8121</price><availability>out_of_stock</availability></offer>
 <offer id="2000" available="false"><price>257179</price><availability>out_of_stock</availability></offer>
-<offer id="2601" available="false"><price>22318</price><availability>out_of_stock</availability></offer>
 <offer id="2656" available="false"><price>25717</price><availability>out_of_stock</availability></offer>
 <offer id="2580" available="false"><price>24033</price><availability>out_of_stock</availability></offer>
-<offer id="2648" available="false"><price>22118</price><availability>out_of_stock</availability></offer>
 <offer id="2873" available="false"><price>29990</price><availability>out_of_stock</availability></offer>
 <offer id="2862" available="false"><price>42718</price><availability>out_of_stock</availability></offer>
 <offer id="2340" available="false"><price>54338.8</price><availability>out_of_stock</availability></offer>
@@ -9464,11 +9764,9 @@
 <offer id="573" available="false"><price>41343.6</price><availability>out_of_stock</availability></offer>
 <offer id="950" available="false"><price>188378</price><availability>out_of_stock</availability></offer>
 <offer id="1320" available="false"><price>28408</price><availability>out_of_stock</availability></offer>
-<offer id="2645" available="false"><price>13312</price><availability>out_of_stock</availability></offer>
 <offer id="654" available="false"><price>5764</price><availability>out_of_stock</availability></offer>
 <offer id="927" available="false"><price>113708</price><availability>out_of_stock</availability></offer>
 <offer id="785" available="false"><price>510376</price><availability>out_of_stock</availability></offer>
-<offer id="2675" available="false"><price>15924</price><availability>out_of_stock</availability></offer>
 <offer id="2615" available="false"><price>11534</price><availability>out_of_stock</availability></offer>
 <offer id="2853" available="false"><price>4346</price><availability>out_of_stock</availability></offer>
 <offer id="832" available="false"><price>316024</price><availability>out_of_stock</availability></offer>
@@ -9622,7 +9920,6 @@
 <offer id="966" available="false"><price>132310</price><availability>out_of_stock</availability></offer>
 <offer id="2789" available="false"><price>35881</price><availability>out_of_stock</availability></offer>
 <offer id="2396" available="false"><price>5965</price><availability>out_of_stock</availability></offer>
-<offer id="2649" available="false"><price>24894</price><availability>out_of_stock</availability></offer>
 <offer id="2329" available="false"><price>104276</price><availability>out_of_stock</availability></offer>
 <offer id="283" available="false"><price>38409.2</price><availability>out_of_stock</availability></offer>
 <offer id="1546" available="false"><price>1519.6</price><availability>out_of_stock</availability></offer>
