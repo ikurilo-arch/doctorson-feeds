@@ -1231,6 +1231,10 @@
       '.npwc-l{flex:1;overflow:auto;padding:12px;background:#f5f6f8;display:flex;flex-direction:column;gap:8px}' +
       '.npwc-m{opacity:1!important;max-width:85%;padding:8px 11px;border-radius:12px;white-space:pre-wrap;word-wrap:break-word}.npwc-m a{color:inherit;text-decoration:underline}' +
       '.npwc-m.u{align-self:flex-end;background:#0A0A0A;color:#fff;border-bottom-right-radius:4px}.npwc-m.a,.npwc-m.m{align-self:flex-start;background:#fff;color:#1a1a1a!important;border:1px solid #e3e6ea;border-bottom-left-radius:4px}' +
+      '.npwc-pr{align-self:flex-start;display:flex;flex-direction:column;gap:6px;width:85%}' +
+      '.npwc-pr a{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#fff;border:1px solid #C5B584;border-radius:12px;color:#1a1a1a!important;text-decoration:none!important;line-height:1.3}' +
+      '.npwc-pr a:hover{background:#faf7ef}.npwc-pr b{display:block;font-size:13px;font-weight:600}.npwc-pr small{display:block;font-size:13px;color:#555;margin-top:2px}' +
+      '.npwc-pr em{margin-left:auto;flex:none;font-style:normal;background:#0A0A0A;color:#C5B584;border-radius:14px;padding:5px 10px;font-size:12px;white-space:nowrap}' +
       '.npwc-m.m{border-color:#2ecc71}.npwc-m.m:before{content:"Менеджер";display:block;font-size:11px;color:#27ae60;font-weight:600}.npwc-t{opacity:.6;font-style:italic}' +
       '.npwc-q{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px;background:#f5f6f8}.npwc-q button{border:1px solid #0A0A0A;color:#0A0A0A;background:#fff;border-radius:14px;padding:4px 10px;font-size:12px;cursor:pointer}' +
       '.npwc-f{display:flex;border-top:1px solid #e3e6ea}.npwc-f textarea{flex:1;border:0;color:#1a1a1a;background:#fff;padding:10px;resize:none;font:inherit;height:44px;outline:0}.npwc-f button{border:0;background:#0A0A0A;color:#fff;padding:0 16px;cursor:pointer;font-size:18px}' +
@@ -1259,7 +1263,19 @@
       list.innerHTML = '';
       var g = el('div', 'npwc-m a'); g.textContent = TXT.hello;
       list.appendChild(g);
-      st.m.forEach(function (m) { var d = el('div', 'npwc-m ' + m.r); linkify(d, m.t); list.appendChild(d); });
+      st.m.forEach(function (m) {
+        var d = el('div', 'npwc-m ' + m.r); linkify(d, m.t); list.appendChild(d);
+        if (m.p && m.p.length) {
+          var box = el('div', 'npwc-pr');
+          m.p.forEach(function (x) {
+            if (!/^https:\/\/(www\.)?doctor(son|deco)\.com\.ua\//.test(x.u || '')) return;
+            var a = el('a'); a.href = x.u; a.target = '_blank'; a.rel = 'noopener';
+            var t = el('span'); t.appendChild(el('b', '', x.n)); t.appendChild(el('small', '', (x.s ? x.s + ' · ' : '') + fmtUAH(x.p) + ' грн'));
+            a.appendChild(t); a.appendChild(el('em', '', 'Відкрити →')); box.appendChild(a);
+          });
+          list.appendChild(box);
+        }
+      });
       quick.style.display = st.m.length ? 'none' : '';
       list.scrollTop = list.scrollHeight;
     }
@@ -1269,9 +1285,9 @@
       st.m.push({ r: 'u', t: t }); save(); draw(); ta.value = '';
       busy = true; typing = el('div', 'npwc-m a npwc-t', 'друкує…'); list.appendChild(typing); list.scrollTop = list.scrollHeight;
       fetch(MONO_API + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sid: st.sid, messages: st.m.slice(-20), page: (document.title || '') + ' — ' + location.pathname, human: st.human > Date.now() }) })
+        body: JSON.stringify({ sid: st.sid, messages: st.m.slice(-20).map(function (m) { return { r: m.r, t: m.t }; }), page: (document.title || '') + ' — ' + location.pathname, human: st.human > Date.now() }) })
         .then(function (r) { return r.json(); })
-        .then(function (j) { if (j && j.reply) st.m.push({ r: 'a', t: j.reply }); })
+        .then(function (j) { if (j && j.reply) st.m.push({ r: 'a', t: j.reply, p: (j.products || []).slice(0, 3) }); })
         .catch(function () { st.m.push({ r: 'a', t: 'Зв’язок перервався. Спробуйте ще раз або телефонуйте +38 (050) 403 33 44.' }); })
         .then(function () { busy = false; st.last = Date.now(); save(); draw(); });
     }

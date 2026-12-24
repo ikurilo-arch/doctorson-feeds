@@ -476,7 +476,7 @@ async function tryon(req, env, origin) {
 const CHAT_MODEL = 'gemini-flash-latest';   // змінити можна змінною CHAT_MODEL
 const CHAT_PER_IP = 40, CHAT_PER_DAY = 1500;
 const FEEDS = 'https://ikurilo-arch.github.io/doctorson-feeds/np/';
-let KNOW = { t: 0, text: '' };
+let KNOW = { t: 0, text: '' }, PROD = {};
 const WARRANTY = { "lordflex's": '10 років', 'karibian descanso': '3 роки', fdm: '2 роки', silence: '2 роки', brn: '2 роки', jbm: '2 роки', 'emm ukraine': '1 рік', emm: '1 рік' };
 const FIRM = { soft: "м'який", medium: 'середній', firm: 'жорсткий' };
 
@@ -487,12 +487,14 @@ async function knowledge() {
     const [c, n] = await Promise.all([fetch(FEEDS + 'compare.json').then((r) => r.json()), fetch(FEEDS + 'noship.json').then((r) => r.json()).catch(() => ({}))]);
     noship = n || {};
     for (const m of Object.values(c.m || {})) {
-      const sizes = Object.entries(m.s || {}).filter(([, r]) => r[3]).map(([k, r]) => k + ' ' + Math.round(r[1]) + ' грн' + (r[2] > r[1] ? ' (було ' + Math.round(r[2]) + ')' : ''));
-      const url = (Object.values(m.s || {})[0] || [])[5] || '';
+      const sizes = Object.entries(m.s || {}).filter(([, r]) => r[3] && r[5]).map(([k, r]) => {
+        PROD['P' + r[0]] = { n: m.n, s: k, p: Math.round(r[1]), u: r[5] };
+        return k + ' ' + Math.round(r[1]) + ' грн' + (r[2] > r[1] ? ' (було ' + Math.round(r[2]) + ')' : '') + ' [P' + r[0] + ']';
+      });
       lines.push([m.n, m.b, m.t === 'spring' ? 'пружинний' : 'безпружинний', (m.f || []).map((x) => FIRM[x] || x).join('/'),
         m.h ? 'висота ' + m.h + ' см' : '', m.l ? (m.l >= 999 ? 'навантаження без обмежень' : 'до ' + m.l + ' кг на спальне місце') : '',
         m.w ? 'гарантія ' + m.w + ' міс' : '', m.c || '', (m.mt || []).length ? 'матеріали: ' + [].concat(m.mt).join(', ') : '',
-        sizes.length ? 'В НАЯВНОСТІ: ' + sizes.join('; ') : 'зараз немає в наявності', url].filter(Boolean).join(' | '));
+        sizes.length ? 'В НАЯВНОСТІ: ' + sizes.join('; ') : 'зараз немає в наявності'].filter(Boolean).join(' | '));
     }
   } catch (e) { console.log('knowledge', e); }
   const off = Object.entries(noship).filter(([k]) => k !== 'note').map(([k, v]) => k.toUpperCase() + ': ' + [].concat(v).join(', ')).join('; ');
@@ -522,30 +524,39 @@ async function decoSearch(text) {
     if (sc) scored.push([sc + (it[4] > 0 ? 0.5 : 0), it]);
   }
   scored.sort((a, b) => b[0] - a[0]);
-  return scored.slice(0, 15).map(([, it]) => [it[0], it[1], it[2], it[3] + ' грн', it[4] > 0 ? 'в наявності ' + it[4] + ' шт' : 'під замовлення/уточнити', it[6], it[5]].filter(Boolean).join(' | ')).join('\n');
+  return scored.slice(0, 15).map(([, it]) => {
+    const k = 'D' + items.indexOf(it);
+    PROD[k] = { n: it[0], s: '', p: Math.round(it[3]), u: it[5] };
+    return [it[0], it[1], it[2], it[3] + ' грн', it[4] > 0 ? 'в наявності ' + it[4] + ' шт' : 'під замовлення/уточнити', it[6], '[' + k + ']'].filter(Boolean).join(' | ');
+  }).join('\n');
 }
 const DECO_PHONE = '+38 (050) 403 33 44';
 function decoPrompt() {
   return 'Ти — консультант інтернет-магазину DoctorDeco (doctordeco.com.ua): світло (люстри, світильники, торшери, споти), меблі (столи, стільці, банкетки) і декор. ' +
     'Відповідай українською (або мовою клієнта), коротко й по-людськи: 1–4 речення, без markdown-зірочок. Не вигадуй ціни, наявність чи характеристики — бери лише з результатів пошуку нижче; ' +
     'якщо підходящого немає, запропонуй безкоштовний підбір менеджером.\n' +
+    'ПОСИЛАННЯ: ніколи не пиши URL. Коли радиш товар, одразу після його назви і ціни постав його код у квадратних дужках з даних нижче, напр. [P123] — клієнт побачить кнопку «відкрити». Код бери лише того самого розміру, про який говориш; максимум 3 коди у відповіді.\n' +
+    
     'ФАКТИ: продаж лише онлайн; понад 10 000 товарів у наявності; ми офіційний дилер усіх брендів на сайті. Безкоштовно: підбір товарів, розрахунок освітлення, ' +
     'виїзд на об’єкт у Києві та Харкові (монтаж — платний). Дизайнерам і архітекторам — спеціальні умови. На сторінках світильників і меблів є «Приміряти у себе» — фото товару у вашому інтер’єрі. ' +
     'Оплата частинами monobank до 6 платежів. Доставка по Україні. Телефон: ' + DECO_PHONE + '. Сьогодні: ' + kyivDate().slice(0, 10) + '.\n' +
-    'Коли клієнт хоче купити, просить розрахунок освітлення, виїзд, проєкт, опт/знижку, або ти не знаєш відповіді — попроси номер телефону і додай у кінці мітку [MANAGER]. Не проси інших персональних даних.';
+    'Коли клієнт просить розрахунок освітлення, виїзд, проєкт, опт/знижку — попроси номер телефону. ' +
+    'Мітку [MANAGER] додавай ЛИШЕ коли клієнт сам прямо просить менеджера чи дзвінок, залишає телефон, чітко пише, що хоче оформити замовлення, або ти не можеш відповісти. Якщо ти лише пропонуєш оформити — мітку не став. Не проси інших персональних даних.';
 }
 
 function chatPrompt() {
   return 'Ти — консультант інтернет-магазину матраців Doctor Son (doctorson.com.ua), Київ. Відповідай українською (або мовою клієнта), ' +
     'коротко й по-людськи: 1–4 речення, без markdown-зірочок. Ніколи не вигадуй ціни, наявність, характеристики чи умови — бери лише з даних нижче; ' +
-    'якщо даних немає, скажи, що уточнить менеджер. Пропонуй 1–3 конкретні моделі з каталогу з ціною потрібного розміру і посиланням.\n' +
+    'якщо даних немає, скажи, що уточнить менеджер. Пропонуй 1–3 конкретні моделі з каталогу з ціною саме потрібного розміру. Якщо потрібного розміру немає в наявності — так і скажи, не підставляй інший.\n' +
+    'ПОСИЛАННЯ: ніколи не пиши URL. Коли радиш товар, одразу після його назви і ціни постав його код у квадратних дужках з даних нижче, напр. [P123] — клієнт побачить кнопку «відкрити». Код бери лише того самого розміру, про який говориш; максимум 3 коди у відповіді.\n' +
+    
     'Для підбору спитай (по одному-два питання): розмір, вагу кожного, хто спатиме, улюблену позу сну, бажану жорсткість, чи є болі в спині. Навантаження на спальне місце має бути не менше ваги людини.\n' +
     'ФАКТИ: продаж лише онлайн, шоурумів немає. Доставка Новою поштою по всій Україні; замовлення до 14:00 у будній день відвантажуємо того ж дня, доставка зазвичай 1–3 дні; ' +
     'у дні без відвантажень постачальника (список нижче) і на вихідних відправка переноситься. Якщо доставка запізнилась — знижка 5% на наступну покупку. ' +
     'Оплата частинами monobank до 6 платежів. Гарантія: Lordflex’s 10 років, Karibian Descanso 3 роки, FDM, Silence, BRN, JBM — 2 роки, EMM — 1 рік. ' +
     'Lordflex’s, якого немає в наявності, можна замовити — строк близько 1 місяця. Програма «Порадь другу»: 5% кешбеку з покупок друзів. Телефон: ' + SON_PHONE + '. Сьогодні: ' + kyivDate().slice(0, 10) + '.\n' +
-    'Коли клієнт хоче купити, просить зателефонувати, питає опт/знижку/нестандартний розмір, скаржиться або ти не знаєш відповіді — попроси номер телефону ' +
-    'і додай у кінці відповіді мітку [MANAGER]. Не проси інших персональних даних.';
+    'Коли клієнт хоче купити, питає опт/знижку/нестандартний розмір чи скаржиться — попроси номер телефону. ' +
+    'Мітку [MANAGER] додавай ЛИШЕ коли клієнт сам прямо просить менеджера чи дзвінок, залишає телефон, чітко пише, що хоче оформити замовлення, або ти не можеш відповісти. Якщо ти лише пропонуєш оформити — мітку не став. Не проси інших персональних даних.';
 }
 
 let CHAT_ERR = '';
@@ -553,15 +564,20 @@ async function gemini(env, system, history) {
   const contents = history.map((m) => ({ role: m.r === 'u' ? 'user' : 'model', parts: [{ text: m.t }] }));
   // «Думаючі» моделі витрачають ліміт токенів на роздуми — вимикаємо роздуми.
   // Якщо основна модель вичерпала ліміт (429) або недоступна — пробуємо легшу модель.
+  const t0 = Date.now();
   const call = (model, thinking) => fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
-    method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+    method: 'POST', signal: AbortSignal.timeout(Math.max(3000, Math.min(12000, 25000 - (Date.now() - t0)))), headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
     body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents,
       generationConfig: Object.assign({ temperature: 0.4, maxOutputTokens: 3000 }, thinking ? { thinkingConfig: { thinkingBudget: 0 } } : {}) }),
   });
   const models = [env.CHAT_MODEL || CHAT_MODEL, 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite'];
   for (const model of models) {
-    let r = await call(model, true);
-    if (r.status === 400) r = await call(model, false);
+    if (Date.now() - t0 > 22000) break; // клієнт не чекатиме довше
+    let r;
+    try {
+      r = await call(model, true);
+      if (r.status === 400) r = await call(model, false);
+    } catch (e) { CHAT_ERR = model + ' timeout'; console.log('chat gemini', CHAT_ERR); continue; }
     const j = await r.json().catch(() => ({}));
     const t = ((((j.candidates || [])[0] || {}).content || {}).parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('').trim();
     if (r.ok && t) { CHAT_ERR = ''; return t; }
@@ -586,7 +602,7 @@ async function chat(req, env, origin) {
   if (!(await tryonBump(env, 'chat:' + ip, CHAT_PER_IP)) || !(await tryonBump(env, 'chat:all', CHAT_PER_DAY)))
     return json({ ok: true, reply: 'Дякую! Щоб не чекати, напишіть, будь ласка, ваш номер телефону — менеджер передзвонить. Або телефонуйте ' + SON_PHONE + '.' }, 200, origin);
   const siteTag = /doctordeco/.test(origin) ? 'DoctorDeco' : 'Doctor Son';
-  let reply = '', handoff = false;
+  let reply = '', handoff = false; const products = [];
   const deco = /doctordeco/.test(origin);
   if (!b.human && env.GEMINI_API_KEY) {
     const page = clean(b.page, 300);
@@ -598,6 +614,8 @@ async function chat(req, env, origin) {
     reply = await gemini(env, sys + (page ? '\n\nКлієнт зараз на сторінці: ' + page : ''),
       (function (h) { while (h.length && h[0].r !== 'u') h.shift(); return h; })(hist.filter((m) => m.r !== 'm')));
     if (/\[MANAGER\]/i.test(reply)) { handoff = true; reply = reply.replace(/\s*\[MANAGER\]\s*/gi, ' ').trim(); }
+    reply = reply.replace(/\[\s*((?:P|D)\d+)\s*\]/gi, (m, k) => { k = k.toUpperCase(); if (PROD[k] && !products.some((x) => x.u === PROD[k].u) && products.length < 3) products.push(PROD[k]); return ''; })
+      .replace(/\(?https?:\/\/[^\s)]+\)?/g, '').replace(/\(\s*\)/g, '').replace(/[ \t]+([.,:;!?])/g, '$1').replace(/:\s*\./g, '.').replace(/[ \t]{2,}/g, ' ').trim();
   }
   const failed = !reply && !b.human;
   if (!reply && !b.human) reply = 'Передаю ваше питання менеджеру — він відповість тут найближчим часом. Можете також залишити номер телефону.';
@@ -608,16 +626,20 @@ async function chat(req, env, origin) {
   const alarm = '🔴🔴🔴 <b><u>ПОТРІБНА ВІДПОВІДЬ МЕНЕДЖЕРА</u></b> 🔴🔴🔴\n';
   const head = (urgent ? alarm : '') + (phone ? '📞 <b>Клієнт залишив телефон: <code>' + esc(phone) + '</code></b>' : handoff ? '🙋 <b>Клієнт просить менеджера</b>' : b.human ? '💬 <b>Клієнт пише менеджеру</b>' : failed ? '⚠️ <b>Бот не зміг відповісти</b>' : '<i>💬 Чат — бот відповів сам</i>') + ' · ' + siteTag +
     '\n🌐 ' + esc(clean(b.page, 200)) + (cf.city ? ' · ' + esc(cf.city) : '') + ' · #c' + sid.slice(0, 6);
+  // Коротко: питання клієнта (для заявки — останні 4 репліки клієнта) + стисла відповідь бота
+  const short = (t, n) => { t = String(t).replace(/\s+/g, ' '); return t.length > n ? t.slice(0, n) + '…' : t; };
   const body = (phone || handoff) && hist.length > 2
-    ? hist.map((m) => (m.r === 'u' ? '👤 ' : m.r === 'm' ? '🧑‍💼 ' : '🤖 ') + esc(m.t)).join('\n').slice(-3000)
-    : '👤 ' + esc(last.t);
-  const text = head + '\n\n' + body + (reply ? '\n🤖 ' + esc(reply) : '') + '\n\n<i>Відповісти клієнту — реплай на це повідомлення</i>';
+    ? hist.filter((m) => m.r === 'u').slice(-4).map((m) => '👤 ' + esc(short(m.t, 200))).join('\n')
+    : '👤 ' + esc(short(last.t, 300));
+  const prodTxt = products.map((x) => '• <a href="' + esc(x.u) + '">' + esc(x.n + (x.s ? ' ' + x.s : '')) + '</a> — ' + x.p + ' грн').join('\n');
+  const text = head + '\n\n' + body + (reply ? '\n🤖 ' + esc(short(reply, 220)) : '') + (prodTxt ? '\n' + prodTxt : '') +
+    (urgent ? '\n\n<b>👉 Щоб відповісти клієнту: потягніть це повідомлення вліво (або ПКМ → «Відповісти») і напишіть текст.</b>' : '');
   const kv = salesKV(env);
   for (const id of chats(env)) {
     const r = await tgApi(env, 'sendMessage', { chat_id: id, text: text.slice(0, 4000), parse_mode: 'HTML', disable_web_page_preview: true, disable_notification: !urgent });
     if (kv && r && r.ok) await kv.put('tgm:' + r.result.message_id, sid, { expirationTtl: 172800 });
   }
-  return json({ ok: true, reply }, 200, origin);
+  return json({ ok: true, reply, products }, 200, origin);
 }
 
 async function chatPoll(url, env, origin) {
@@ -651,6 +673,7 @@ async function visit(req, env, origin) {
   try { b = await req.json(); } catch (e) { return json({ ok: false }, 400, origin); }
   const ip = req.headers.get('CF-Connecting-IP') || 'x';
   if (!(await tryonBump(env, 'visit:' + ip, 6))) return json({ ok: true }, 200, origin);
+  if (/^\s*404\b|не існує|не существует/i.test(String(b.now || ''))) return json({ ok: true }, 200, origin);
   const cf = req.cf || {};
   const pages = (Array.isArray(b.pages) ? b.pages : []).slice(-12).map((p) => '• ' + esc(clean(p.t, 120)) + (p.s ? ' (' + Math.round(p.s) + ' с)' : ''));
   const why = { cart: '🛒 додав у кошик', views: '👀 переглянув кілька товарів', long: '⏱ довго дивиться товар', back: '🔁 повернувся на сайт', quiz: '🧭 пройшов підбір' }[b.why] || '👀 активний відвідувач';
