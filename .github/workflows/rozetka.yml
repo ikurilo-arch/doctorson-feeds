@@ -77,6 +77,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push

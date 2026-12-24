@@ -1626,12 +1626,21 @@
     return __npwSpecsP;
   }
 
-  /* дата доставки: відправка в робочий день до 14:00, Нова пошта 1–2 дні; неділю пропускаємо */
-  function npwDeliveryDate() {
-    var d = new Date(), wd = d.getDay();
-    var ship = new Date(d);
-    if (wd === 0 || wd === 6 || d.getHours() >= 14) {
-      do { ship.setDate(ship.getDate() + 1); } while (ship.getDay() === 0 || ship.getDay() === 6);
+  /* дата доставки: відправка в робочий день до 14:00, Нова пошта 1–2 дні; неділю пропускаємо.
+   * Склади постачальників у свята не відвантажують (Ігор, 24.12.2026):
+   * FDM і Silence — 31.12–4.01; EGLO — 25.12, 31.12, 1.01, 4–5.01. */
+  var NPW_NOSHIP = {
+    fdm: ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'],
+    silence: ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'],
+    eglo: ['2026-12-25', '2026-12-31', '2027-01-01', '2027-01-04', '2027-01-05']
+  };
+  function npwYmd(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function npwDeliveryDate(brand) {
+    var off = NPW_NOSHIP[String(brand || '').toLowerCase().replace(/[^a-z]/g, '')] || [];
+    function bad(x) { return x.getDay() === 0 || x.getDay() === 6 || off.indexOf(npwYmd(x)) >= 0; }
+    var d = new Date(), ship = new Date(d);
+    if (bad(ship) || d.getHours() >= 14) {
+      do { ship.setDate(ship.getDate() + 1); } while (bad(ship));
     }
     var arr = new Date(ship); arr.setDate(arr.getDate() + 2);
     if (arr.getDay() === 0) arr.setDate(arr.getDate() + 1);
@@ -1693,9 +1702,13 @@
           var hh = Math.floor(Date.now() / 3600000);
           Promise.all([
             fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/order_only.json?h=' + hh).then(function (r) { return r.json(); }).catch(function () { return {}; }),
-            fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + hh).then(function (r) { return r.json(); }).catch(function () { return {}; })
+            fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + hh).then(function (r) { return r.json(); }).catch(function () { return {}; }),
+            npwCmpData()
           ]).then(function (res) {
             var oo = (res[0] && res[0].s) || {}, stk = (res[1] && res[1].s) || {};
+            var cd = res[2] || {}, sl = npwSlug(location.href), mk = (cd.m && cd.m[sl]) ? sl : (cd.u && cd.u[sl]);
+            var brand = mk && cd.m[mk] ? cd.m[mk].b : ((document.querySelector('.good-page__title') || {}).textContent || '').match(/FDM|Silence|EGLO/i);
+            if (brand && brand.length !== undefined && typeof brand !== 'string') brand = brand[0];
             function curId() {
               var i = [].filter.call(document.querySelectorAll('input[name="good_id"]'), function (x) { return !x.closest('.good, .npw-recs, .npw-rv'); })[0];
               return i && i.value;
@@ -1705,7 +1718,7 @@
               var id = curId();
               d.innerHTML = oo[id] && !stk[id]
                 ? '<i>✓</i><span><b>Під замовлення — безкоштовна доставка до 1 місяця</b><small>Привеземо напряму від виробника</small></span>'
-                : '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate() + '</b><small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span>';
+                : '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span>';
             }
             drawDel();
             document.addEventListener('click', function (ev) {
@@ -1866,9 +1879,215 @@
     }, true);
   }
 
+
+  /* ---------- doctorson: порівняння матраців (до 3) — картки каталогу, сторінка товару, квіз ----------
+   * Дані: np/compare.json (make_quiz.py, що 3 год): модель -> характеристики + розміри з живою ціною й наявністю.
+   * Список — localStorage npw_cmp; поділитися — ?npw_cmp=slug1,slug2&npw_sz=160×200; профіль з квізу — npw_profile. */
+  var __npwCmpP = null;
+  function npwCmpData() {
+    if (!__npwCmpP) __npwCmpP = fetch(NPW_BASE + 'compare.json?h=' + Math.floor(Date.now() / 3600000))
+      .then(function (r) { return r.json(); }).catch(function () { return { m: {} }; });
+    return __npwCmpP;
+  }
+  function npwSlug(href) {
+    try { var s = new URL(href, location.href).pathname.replace(/\/$/, '').split('/').pop(); } catch (e) { return ''; }
+    return s.replace(/-\d{2,3}-(?:x|h|х)-\d{3}(?:-[a-z0-9]{2})?$/, '');
+  }
+  function npwCmpKey(d, k) {   /* slug картки/сторінки -> ключ моделі в compare.json */
+    var u = d.u || {};
+    if (d.m && d.m[k]) return k;
+    if (u[k]) return u[k];
+    for (var x in u) if (x.indexOf(k + '-') === 0) return u[x];   /* сторінка-батько моделі */
+    return null;
+  }
+  function initCompare() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.__npwCmp) return;
+    window.__npwCmp = true;
+    var KEY = 'npw_cmp', MAX = 3;
+    function list() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
+    function save(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} draw(); }
+    function profile() { try { return JSON.parse(localStorage.getItem('npw_profile') || 'null') || {}; } catch (e) { return {}; } }
+    var st = el('style');
+    st.textContent =
+      '.npw-cb{display:inline-flex;align-items:center;gap:6px;margin:6px 0 2px;padding:5px 10px;border:1px solid #C5B584;border-radius:20px;background:transparent;color:#C5B584;font:inherit;font-size:13px;line-height:1.2;cursor:pointer;align-self:flex-start}' +
+      '.npw-cb.on{background:#C5B584;color:#111}' +
+      '.npw-cbar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:2147482000;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:30px;background:#111;border:1px solid #C5B584;color:#eee;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.4);max-width:calc(100% - 24px);box-sizing:border-box}' +
+      '.npw-cbar b{color:#C5B584}.npw-cbar button{border:0;border-radius:22px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer;background:#C5B584;color:#111;white-space:nowrap}' +
+      '.npw-cbar .npw-cx{background:none;color:#999;padding:4px 8px;font-size:20px}' +
+      '.npw-cm{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.6);overflow:auto;padding:12px;box-sizing:border-box}' +
+      '.npw-cm-b{position:relative;max-width:1020px;margin:0 auto;background:#fff;color:#222;border-radius:14px;padding:20px 16px 24px;font-size:14px;line-height:1.4}' +
+      '.npw-cm-b h3{margin:0 40px 4px 0;font-size:21px;color:#1d1d1b}.npw-cm-sub{color:#666;margin:0 0 12px}' +
+      '.npw-cm-x{position:absolute;top:10px;right:14px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#888}' +
+      '.npw-cm-tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px}' +
+      '.npw-cm-sz{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.npw-cm-sz button{padding:5px 9px;border:1px solid #ccc;border-radius:16px;background:#fff;color:#333;font:inherit;font-size:13px;cursor:pointer}' +
+      '.npw-cm-sz button.on{background:#1d1d1b;color:#fff;border-color:#1d1d1b}.npw-cm-dl{display:flex;align-items:center;gap:6px;cursor:pointer}.npw-cm-dl input{width:18px;height:18px;margin:0}' +
+      '.npw-cm-grid{display:grid;gap:0 10px}' +
+      '.npw-cm-h{text-align:center;padding-bottom:10px;position:relative}.npw-cm-h img{width:100% !important;max-width:150px;height:110px !important;object-fit:contain;display:block;margin:0 auto 6px}' +
+      '.npw-cm-h a.n{color:#1d1d1b;font-weight:700;text-decoration:none;display:block;min-height:2.8em}.npw-cm-h .br{color:#8a7a4a;font-size:12px;text-transform:uppercase;letter-spacing:.04em}' +
+      '.npw-cm-h .rm{position:absolute;top:0;right:0;border:0;background:#f1f1f1;border-radius:50%;width:26px;height:26px;cursor:pointer;color:#666}' +
+      '.npw-cm-l{grid-column:1/-1;font-size:12px;color:#777;text-transform:uppercase;letter-spacing:.04em;padding:10px 0 3px;border-top:1px solid #eee}' +
+      '.npw-cm-v{padding:2px 4px 8px;text-align:center;font-size:14px}.npw-cm-v.best{color:#1f7a3a;font-weight:700}.npw-cm-v.best:after{content:" ★";color:#C5B584}' +
+      '.npw-cm-v.fit{color:#1f7a3a}.npw-cm-v.no{color:#b03a2e}.npw-cm-v .o{color:#999;text-decoration:line-through;font-size:12px;display:block}' +
+      '.npw-cm-v .pr{font-size:18px;font-weight:800;color:#1d1d1b}.npw-cm-v .mo{display:block;font-size:12px;color:#666}' +
+      '.npw-cm-buy{display:inline-block;margin-top:4px;padding:9px 12px;border-radius:8px;background:#1d1d1b;color:#fff !important;text-decoration:none;font-weight:700;font-size:13px}' +
+      '.npw-cm-foot{margin-top:16px;padding:14px;border-radius:12px;background:#f7f5ee;display:flex;flex-wrap:wrap;gap:8px;align-items:center}' +
+      '.npw-cm-foot input{flex:1 1 150px;min-width:0;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:#222}' +
+      '.npw-cm-foot button{padding:11px 14px;border:0;border-radius:8px;font:inherit;font-weight:700;cursor:pointer;background:#C5B584;color:#111}' +
+      '.npw-cm-foot .sh{background:#fff;border:1px solid #C5B584}.npw-cm-msg{flex:1 1 100%;font-size:13px;color:#555}' +
+      '.npw-cm-diff .same{display:none}';
+    document.head.appendChild(st);
+
+    var bar = el('div', 'npw-cbar'); bar.style.display = 'none';
+    document.body.appendChild(bar);
+    function draw() {
+      var a = list();
+      document.querySelectorAll('.npw-cb').forEach(function (b) {
+        var on = a.indexOf(b.getAttribute('data-s')) >= 0, t = on ? '✓ У порівнянні' : '⇄ Порівняти';
+        if (b.classList.contains('on') !== on) b.classList.toggle('on', on);
+        if (b.textContent !== t) b.textContent = t;   /* без зайвих змін DOM — інакше інші спостерігачі зациклюються */
+      });
+      if (!a.length) { bar.style.display = 'none'; bar.removeAttribute('data-n'); return; }
+      bar.style.display = 'flex';
+      if (bar.getAttribute('data-n') === String(a.length)) return;
+      bar.setAttribute('data-n', String(a.length));
+      bar.innerHTML = '<span>Порівняння: <b>' + a.length + '</b> з ' + MAX + '</span>' +
+        '<button type="button" class="go">' + (a.length > 1 ? 'Порівняти' : 'Додайте ще модель') + '</button><button type="button" class="npw-cx" aria-label="Очистити">×</button>';
+      bar.querySelector('.go').onclick = function () { if (list().length > 1) open(); };
+      bar.querySelector('.npw-cx').onclick = function () { save([]); };
+    }
+    function toggle(s) {
+      var a = list(), i = a.indexOf(s);
+      if (i >= 0) a.splice(i, 1); else { a.push(s); if (a.length > MAX) a.shift(); }
+      save(a);
+    }
+    function isMattress(t) { return /матрац/i.test(t) && !/наматрац|підматрац|топер|чохол/i.test(t); }
+    function addBtn(where, slug, before) {
+      if (!slug || where.querySelector('.npw-cb')) return;
+      var b = el('button', 'npw-cb'); b.type = 'button'; b.setAttribute('data-s', slug);
+      b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); toggle(slug); });
+      if (before) where.insertBefore(b, before); else where.appendChild(b);
+      npwCmpData().then(function (d) { if (d.m && !npwCmpKey(d, slug)) b.remove(); });   /* немає даних — кнопку не показуємо */
+    }
+    function scan(root) {
+      var added = false;
+      (root.querySelectorAll ? root : document).querySelectorAll('.good .good__info').forEach(function (inf) {
+        var a = inf.querySelector('a.good__title'); if (!a || !isMattress(a.textContent)) return;
+        if (!inf.querySelector('.npw-cb')) { addBtn(inf, npwSlug(a.href), inf.querySelector('.good__price')); added = true; }
+      });
+      if (added) draw();
+    }
+    var h1 = document.querySelector('.good-page__title'), btns = document.querySelector('.good-page__buttons');
+    if (h1 && btns && isMattress(h1.textContent)) {
+      var w = el('div'); btns.after(w); addBtn(w, npwSlug(location.href));
+    }
+    scan(document);
+    new MutationObserver(function (m) { m.forEach(function (r) { r.addedNodes.forEach(function (n) { if (n.nodeType === 1 && !n.closest('.npw-cm,.npw-cbar')) scan(n); }); }); })
+      .observe(document.body, { childList: true, subtree: true });
+
+    var FIRM = { soft: "м'яка", medium: 'середня', firm: 'жорстка' };
+    var FT = { removable: 'знімний чохол', two_sided: 'двосторонній', zones: 'зони підтримки', ventilation: 'вентиляція', memory: 'memory foam', latex: 'латекс', horsehair: 'кінський волос', coconut: 'кокос', wool: 'вовна' };
+    function open(sz0) {
+      npwCmpData().then(function (d) {
+        var u = d.u || {}, keys = [];
+        list().forEach(function (k) { var r = npwCmpKey(d, k); if (r && keys.indexOf(r) < 0) keys.push(r); });
+        if (keys.length < 1) { alert('Немає даних для порівняння цих моделей. Зверніться до консультанта.'); return; }
+        var ms = keys.map(function (k) { return d.m[k]; });
+        var sizes = {}; ms.forEach(function (m) { Object.keys(m.s).forEach(function (z) { sizes[z] = (sizes[z] || 0) + 1; }); });
+        var zs = Object.keys(sizes).sort(function (a, b) { var x = a.split('×').map(Number), y = b.split('×').map(Number); return x[0] - y[0] || x[1] - y[1]; });
+        var pr = profile();
+        var sz = sz0 && sizes[sz0] ? sz0 : (pr.size && sizes[pr.size] ? pr.size : (zs.filter(function (z) { return sizes[z] === ms.length; }).indexOf('160×200') >= 0 ? '160×200' :
+          zs.slice().sort(function (a, b) { return sizes[b] - sizes[a]; })[0]));
+        var m = document.querySelector('.npw-cm') || el('div', 'npw-cm');
+        var n = ms.length, cols = 'repeat(' + n + ',minmax(0,1fr))';
+        function cell(cls, html) { return '<div class="npw-cm-v ' + (cls || '') + '">' + html + '</div>'; }
+        var rows = [];
+        function row(label, vals, bestIdx, extraCls) {
+          var same = vals.every(function (v) { return String(v.replace ? v.replace(/<[^>]+>/g, '') : v) === String(vals[0].replace ? vals[0].replace(/<[^>]+>/g, '') : vals[0]); });
+          rows.push('<div class="npw-cm-l' + (same && n > 1 ? ' same' : '') + '">' + label + '</div>' + vals.map(function (v, i) {
+            return cell((same && n > 1 ? 'same ' : '') + (bestIdx && bestIdx.indexOf(i) >= 0 && !same ? 'best ' : '') + ((extraCls && extraCls[i]) || ''), v || '—');
+          }).join(''));
+        }
+        function bestOf(nums, max) {
+          var ok = nums.filter(function (x) { return x != null; }); if (ok.length < 2) return [];
+          var b = max ? Math.max.apply(null, ok) : Math.min.apply(null, ok);
+          return nums.map(function (x, i) { return x === b ? i : -1; }).filter(function (i) { return i >= 0; });
+        }
+        var S = ms.map(function (x) { return x.s[sz]; });
+        var head = ms.map(function (x, i) {
+          var s = S[i], url = s ? s[5] : (x.s[Object.keys(x.s)[0]] || [])[5];
+          return '<div class="npw-cm-h"><button type="button" class="rm" data-k="' + keys[i] + '" aria-label="Прибрати">×</button>' +
+            (x.img ? '<img loading="lazy" src="' + x.img + '" alt="">' : '') + '<div class="br">' + (x.b || '') + '</div>' +
+            '<a class="n" href="' + (url || '#') + '">' + x.n.replace(/</g, '&lt;') + '</a></div>';
+        }).join('');
+        var prices = S.map(function (s) { return s ? s[1] : null; });
+        row('Ціна, ' + sz + ' см', S.map(function (s) {
+          return s ? (s[2] && s[2] > s[1] ? '<span class="o">' + fmtUAH(s[2]) + ' ₴</span>' : '') + '<span class="pr">' + fmtUAH(s[1]) + ' ₴</span>' +
+            (s[1] >= 3000 ? '<span class="mo">або від ' + fmtUAH(s[1] / 6) + ' ₴/міс</span>' : '') : 'немає цього розміру';
+        }), bestOf(prices, false));
+        row('Доставка', S.map(function (s) { return s ? (s[3] ? '✓ В наявності — отримаєте ' + npwDeliveryDate(ms[S.indexOf(s)].b) + (s[4] && s[4] <= 3 ? '<br><small>залишилось ' + s[4] + ' шт.</small>' : '') : 'Під замовлення, до 1 місяця') : '—'; }),
+          S.map(function (s, i) { return s && s[3] ? i : -1; }).filter(function (i) { return i >= 0 && S.some(function (x) { return x && !x[3]; }); }));
+        row('Конструкція', ms.map(function (x) { return x.t === 'spring' ? 'Пружинний' : 'Безпружинний'; }));
+        var wantF = pr.firmness && pr.firmness !== 'any' ? pr.firmness : null;
+        row('Жорсткість' + (wantF ? ' (ви обрали: ' + FIRM[wantF] + ')' : ''), ms.map(function (x) { return x.f.map(function (f) { return FIRM[f]; }).join(' / '); }),
+          null, ms.map(function (x) { return wantF ? (x.f.indexOf(wantF) >= 0 ? 'fit' : '') : ''; }));
+        row('Висота', ms.map(function (x) { return x.h ? x.h + ' см' : ''; }));
+        var wt = Number(pr.weight) || 0;
+        row('Навантаження на місце' + (wt ? ' (ваша вага ' + wt + ' кг)' : ''), ms.map(function (x) { return x.l ? 'до ' + x.l + ' кг' + (wt ? (x.l >= wt ? ' ✓' : ' ✕') : '') : 'уточнить консультант'; }),
+          bestOf(ms.map(function (x) { return x.l || null; }), true), ms.map(function (x) { return wt && x.l ? (x.l >= wt ? 'fit' : 'no') : ''; }));
+        row('Пружинний блок', ms.map(function (x) { return x.t === 'spring' ? (x.ft.indexOf('independent') >= 0 ? 'незалежний (Pocket)' : x.ft.indexOf('bonnell') >= 0 ? 'залежний (Bonnell)' : (x.pk || '')) : 'без пружин'; }));
+        row('Матеріали', ms.map(function (x) { return ['memory', 'latex', 'horsehair', 'coconut', 'wool'].filter(function (k) { return x.ft.indexOf(k) >= 0; }).map(function (k) { return FT[k]; }).join(', ') || x.mat; }));
+        row('Особливості', ms.map(function (x) { return ['zones', 'removable', 'two_sided', 'ventilation'].filter(function (k) { return x.ft.indexOf(k) >= 0; }).map(function (k) { return FT[k]; }).join(', '); }));
+        row('Гарантія', ms.map(function (x) { return x.w ? (x.w >= 12 ? x.w / 12 + (x.w / 12 === 1 ? ' рік' : x.w / 12 < 5 ? ' роки' : ' років') : x.w + ' міс.') : ''; }),
+          bestOf(ms.map(function (x) { return x.w || null; }), true));
+        row('Країна', ms.map(function (x) { return x.c || ''; }));
+        row('', S.map(function (s, i) { return s ? '<a class="npw-cm-buy" href="' + s[5] + '">Купити ' + sz + '</a>' : '<a class="npw-cm-buy" href="' + (ms[i].s[Object.keys(ms[i].s)[0]] || [])[5] + '">Інші розміри</a>'; }));
+        var diffOn = m.classList.contains('npw-cm-diff');
+        m.innerHTML = '<div class="npw-cm-b"><button type="button" class="npw-cm-x" aria-label="Закрити">×</button><h3>Порівняння матраців</h3>' +
+          '<p class="npw-cm-sub">Ціни й наявність оновлено ' + (d.date || '') + '. ★ — найкраще значення в рядку' + (wt ? ', ✓ — підходить під вашу вагу з квізу' : '') + '.</p>' +
+          '<div class="npw-cm-tools"><span class="npw-cm-sz">Розмір: ' + zs.map(function (z) { return '<button type="button" data-z="' + z + '"' + (z === sz ? ' class="on"' : '') + '>' + z + '</button>'; }).join('') + '</span>' +
+          '<label class="npw-cm-dl"><input type="checkbox" class="df"' + (diffOn ? ' checked' : '') + '> Тільки відмінності</label></div>' +
+          '<div class="npw-cm-grid" style="grid-template-columns:' + cols + '">' + head + '</div><div class="npw-cm-grid" style="grid-template-columns:' + cols + '">' + rows.join('') + '</div>' +
+          '<div class="npw-cm-foot"><div class="npw-cm-msg">Не можете обрати? Менеджер безкоштовно допоможе — надішліть порівняння, і вам передзвонять.</div>' +
+          '<input name="n" placeholder="Ім\'я" autocomplete="name"><input name="p" type="tel" placeholder="Телефон *" autocomplete="tel">' +
+          '<button type="button" class="snd">Надіслати менеджеру</button><button type="button" class="sh">Поділитися порівнянням</button></div></div>';
+        if (!m.parentNode) document.body.appendChild(m);
+        document.documentElement.style.overflow = 'hidden';
+        function close() { m.remove(); document.documentElement.style.overflow = ''; }
+        m.onclick = function (e) {
+          if (e.target === m || e.target.closest('.npw-cm-x')) return close();
+          var rm = e.target.closest('.rm');
+          if (rm) { var a = list(); a.splice(a.indexOf(rm.getAttribute('data-k')), 1); save(a); if (a.length) open(sz); else close(); }
+        };
+        m.querySelectorAll('.npw-cm-sz button').forEach(function (b) { b.onclick = function () { open(b.getAttribute('data-z')); }; });
+        m.querySelectorAll('.npw-cm-h img').forEach(function (i) { i.onerror = function () { i.style.visibility = 'hidden'; }; });
+        m.querySelector('.df').onchange = function () { m.classList.toggle('npw-cm-diff', this.checked); };
+        var msg = m.querySelector('.npw-cm-msg');
+        var link = location.origin + '/uk?npw_cmp=' + keys.join(',') + '&npw_sz=' + encodeURIComponent(sz);
+        m.querySelector('.sh').onclick = function () {
+          if (navigator.share) { navigator.share({ title: 'Порівняння матраців Doctor Son', url: link }).catch(function () {}); return; }
+          try { navigator.clipboard.writeText(link); msg.textContent = 'Посилання скопійовано — надішліть його в месенджер.'; } catch (e) { msg.textContent = link; }
+        };
+        m.querySelector('.snd').onclick = function () {
+          var ph = m.querySelector('[name=p]').value.trim();
+          if (ph.replace(/\D/g, '').length < 10) { msg.textContent = 'Вкажіть, будь ласка, номер телефону.'; msg.style.color = '#b03a2e'; return; }
+          var det = ['Порівнює (' + sz + '):'].concat(ms.map(function (x, i) { return '• ' + x.n + (S[i] ? ' — ' + fmtUAH(S[i][1]) + ' ₴' + (S[i][3] ? ', в наявності' : ', під замовлення') : ' — немає розміру'); }));
+          if (wt) det.push('Вага з квізу: ' + wt + ' кг');
+          det.push('Посилання: ' + link);
+          if (MONO_API) fetch(MONO_API + '/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true,
+            body: JSON.stringify({ site: 'son', lead: 'порівняння матраців', name: m.querySelector('[name=n]').value.trim(), phone: ph, details: det.join('\n'), items: [] }) }).catch(function () {});
+          msg.style.color = '#1f7a3a'; msg.textContent = 'Дякуємо! Менеджер зв\'яжеться з вами найближчим часом.';
+          this.disabled = true; this.textContent = 'Надіслано ✓';
+        };
+      });
+    }
+    var q = new URLSearchParams(location.search);
+    if (q.get('npw_cmp')) { save(q.get('npw_cmp').split(',').slice(0, MAX)); open(q.get('npw_sz')); }
+    draw();
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initLeads(); initFooterLegal(); initDecoWhy(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
