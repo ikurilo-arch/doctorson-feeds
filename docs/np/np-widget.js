@@ -2146,7 +2146,9 @@
       '.good-page-title{font-weight:600!important;font-size:42px!important;line-height:1.1!important;letter-spacing:-.4px;color:#00050D!important}' +
       '.good-page-price,.good-page-price *{font-weight:600!important;color:#00050D!important}' +
       '.header-nav-menu-link{font-size:17px!important;font-weight:500!important}' +
-      '.good-tile-name{font-size:16px!important;font-weight:500!important}' +
+      '.good-tile-name{font-size:16px!important;font-weight:500!important;line-height:1.3!important;height:auto!important;max-height:none!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden!important}' +
+      '.good-tile-name *{font-size:inherit!important;line-height:inherit!important}' +
+      '@media(max-width:639px){.good-tile-name{font-size:14px!important}}' +
       '@media(max-width:639px){.good-page-title{font-size:30px!important}}';
     document.head.appendChild(st);
   }
