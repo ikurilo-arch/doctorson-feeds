@@ -2016,6 +2016,33 @@
   }
 
   /* ---------- DoctorDeco, сторінка товару: «Чому Doctor Deco» + безкоштовний підбір ---------- */
+
+  /* ---------- DoctorDeco: текст «Про нас» на головній ----------
+   * Старий текст (наполовину російською, загальні фрази) в адмінці не редагується — замінюємо тут. */
+  function initDecoAbout() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
+    var box = document.querySelector('.about-us-text');
+    if (!box || box.getAttribute('data-npw')) return;
+    var ua = /^\/uk(\/|$)/.test(location.pathname);
+    var P = ua ? [
+      '<b>DoctorDeco</b> — інтернет-магазин світла, меблів і декору для дому. Ми офіційний дилер усіх брендів на сайті: Ideal Lux, EGLO, Schuller, Celesti, Nicolas, Actona, Nomon, Linie Design, Laskasas, Domkapa та інших.',
+      '<b>Понад 10 000 товарів у наявності</b> в Україні. Те, чого немає на складі, привеземо під замовлення напряму від виробника.',
+      '<b>Безкоштовно</b> підберемо світильники, меблі й декор під ваш інтер’єр і зробимо розрахунок освітлення за планом або фото приміщення. У Києві та Харкові безкоштовно приїдемо на об’єкт, в інші міста — за домовленістю. Монтаж і збирання — за окрему плату.',
+      'На сторінці товару натисніть <b>«Приміряти у себе»</b>: завантажте фото кімнати й побачите світильник чи меблі у своєму інтер’єрі ще до покупки.',
+      '<b>Оплата частинами</b> від monobank — до 6 платежів. Доставка по всій Україні. Для дизайнерів і архітекторів — спеціальні умови співпраці.',
+      'Працюємо онлайн: чат на сайті відповідає цілодобово, телефон <a href="tel:+380504033344">+38 (050) 403 33 44</a>.'
+    ] : [
+      '<b>DoctorDeco</b> — интернет-магазин света, мебели и декора для дома. Мы официальный дилер всех брендов на сайте: Ideal Lux, EGLO, Schuller, Celesti, Nicolas, Actona, Nomon, Linie Design, Laskasas, Domkapa и других.',
+      '<b>Более 10 000 товаров в наличии</b> в Украине. То, чего нет на складе, привезём под заказ напрямую от производителя.',
+      '<b>Бесплатно</b> подберём светильники, мебель и декор под ваш интерьер и сделаем расчёт освещения по плану или фото помещения. В Киеве и Харькове бесплатно приедем на объект, в другие города — по договорённости. Монтаж и сборка — за отдельную плату.',
+      'На странице товара нажмите <b>«Примерить у себя»</b>: загрузите фото комнаты и увидите светильник или мебель в своём интерьере ещё до покупки.',
+      '<b>Оплата частями</b> от monobank — до 6 платежей. Доставка по всей Украине. Для дизайнеров и архитекторов — специальные условия сотрудничества.',
+      'Работаем онлайн: чат на сайте отвечает круглосуточно, телефон <a href="tel:+380504033344">+38 (050) 403 33 44</a>.'
+    ];
+    box.innerHTML = P.map(function (t) { return '<p>' + t + '</p>'; }).join('');
+    box.setAttribute('data-npw', '1');
+  }
+
   function initDecoWhy() {
     if (!/doctordeco/.test(location.hostname) || document.querySelector('.npw-dwhy')) return;
     var btns = [].filter.call(document.querySelectorAll('.good-page-btn-wrap'), function (w) { return !w.closest('.mobile-price-fixed'); })[0];
@@ -2283,7 +2310,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
