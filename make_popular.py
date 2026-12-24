@@ -100,6 +100,20 @@ def main(src, dst, sales_file=None):
             a["x"] = x if x["a"] else (sorted(alt, key=lambda y: (y["s"] != "160x200", y["p"]))[0] if alt else None)
     top = [dict({k: v for k, v in a["x"].items() if k in ("id", "n", "u", "p", "i")}, c=a["c"])
            for a in sorted(agg.values(), key=lambda a: -a["c"]) if a["x"]][:8]
+    # Ігор 24.12: поки продажів мало — блок не порожніє: лишаємо попередні позиції й доповнюємо ними до 3+
+    try:
+        prev = json.load(open(dst, encoding="utf-8")).get("son", [])
+    except Exception:
+        prev = []
+    have = {model_key(t["u"]) for t in top}
+    for t in prev:
+        if len(top) >= 3:
+            break
+        if model_key(t["u"]) not in have:
+            top.append(t); have.add(model_key(t["u"]))
+    if not top:
+        print("popular: продажів немає й попереднього списку немає — файл не змінюю")
+        return
     with open(dst, "w", encoding="utf-8") as f:
         json.dump({"son": top}, f, ensure_ascii=False, separators=(",", ":"))
     print("popular:", [(t["n"], t["c"]) for t in top])
