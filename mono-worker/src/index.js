@@ -548,21 +548,28 @@ function chatPrompt() {
     'і додай у кінці відповіді мітку [MANAGER]. Не проси інших персональних даних.';
 }
 
+let CHAT_ERR = '';
 async function gemini(env, system, history) {
   const contents = history.map((m) => ({ role: m.r === 'u' ? 'user' : 'model', parts: [{ text: m.t }] }));
-  // «Думаючі» моделі витрачають ліміт токенів на роздуми — відповідь обривалась. Вимикаємо роздуми,
-  // а якщо модель такого параметра не знає — повторюємо без нього з більшим лімітом.
-  const call = (thinking) => fetch('https://generativelanguage.googleapis.com/v1beta/models/' + (env.CHAT_MODEL || CHAT_MODEL) + ':generateContent', {
+  // «Думаючі» моделі витрачають ліміт токенів на роздуми — вимикаємо роздуми.
+  // Якщо основна модель вичерпала ліміт (429) або недоступна — пробуємо легшу модель.
+  const call = (model, thinking) => fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
     method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
     body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents,
       generationConfig: Object.assign({ temperature: 0.4, maxOutputTokens: 3000 }, thinking ? { thinkingConfig: { thinkingBudget: 0 } } : {}) }),
   });
-  let r = await call(true);
-  if (r.status === 400) r = await call(false);
-  const j = await r.json().catch(() => ({}));
-  const t = ((((j.candidates || [])[0] || {}).content || {}).parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('').trim();
-  if (!r.ok || !t) console.log('chat gemini', r.status, JSON.stringify(j).slice(0, 300));
-  return t;
+  const models = [env.CHAT_MODEL || CHAT_MODEL, 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite'];
+  for (const model of models) {
+    let r = await call(model, true);
+    if (r.status === 400) r = await call(model, false);
+    const j = await r.json().catch(() => ({}));
+    const t = ((((j.candidates || [])[0] || {}).content || {}).parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('').trim();
+    if (r.ok && t) { CHAT_ERR = ''; return t; }
+    CHAT_ERR = model + ' ' + r.status + ' ' + String(((j.error || {}).status) || ((j.candidates || [])[0] || {}).finishReason || '').slice(0, 40);
+    console.log('chat gemini', CHAT_ERR, JSON.stringify(j).slice(0, 300));
+    if (r.ok) break; // модель відповіла, але порожньо — інша навряд допоможе
+  }
+  return '';
 }
 
 const PHONE_RE = /(\+?3?8?[\s(-]*0\d{2}[\s)-]*\d{3}[\s-]*\d{2}[\s-]*\d{2})/;
@@ -656,7 +663,7 @@ export default {
     const origin = req.headers.get('Origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
     if (url.pathname === '/health') {
-      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, chat: !!env.GEMINI_API_KEY, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
+      return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, chat: !!env.GEMINI_API_KEY, chat_err: CHAT_ERR || undefined, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
     }
     if (url.pathname === '/popular' && req.method === 'GET') return popular(url, env, origin);
     if (url.pathname === '/callback' && req.method === 'POST') return callback(req, env);
