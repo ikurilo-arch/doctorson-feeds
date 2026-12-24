@@ -73,6 +73,14 @@ def clean_description(desc):
 
 # ---------- назва ----------
 CAT_TYPE = [  # (слово в назві категорії / батьківської категорії, тип товару в назві)
+    # світло DoctorDeco (Rozetka 24.12.2026: «Ideal Lux Up ap1» — немає типу товару); вужчі ключі — першими
+    ("Стовпчики", "Вуличний світильник стовпчик"), ("Прожектор", "Прожектор вуличний"),
+    ("Вбудоване світло", "Вуличний вбудований світильник"), ("Вуличні світильники", "Вуличний світильник"),
+    ("Врізні", "Точковий світильник врізний"), ("Накладні", "Точковий світильник накладний"),
+    ("Точечні ліхтарики", "Точковий світильник"), ("Магнітних систем", "Магнітний трековий світильник"),
+    ("Трекова система", "Трековий світильник"), ("Світильник стельовий", "Стельовий світильник"),
+    ("Підсвічування картин", "Світильник для підсвічування картин"), ("Горщики", "Кашпо"),
+    ("Декоративні квіти", "Штучні квіти"),
     ("Безпружинні матраци", "Безпружинний матрац"), ("Пружинні матраци", "Пружинний матрац"),
     ("Подушки", "Подушка"), ("Наматрацники", "Наматрацник"), ("Топери", "Топер"), ("Ковдри", "Ковдра"),
     ("Стільці", "Стілець"), ("Обідні столи", "Обідній стіл"), ("Журнальні столики", "Журнальний столик"),
@@ -262,6 +270,64 @@ def name_params(o, name, text):
             break
 
 
+# EGLO декор приходить з німецькими назвами («KERZENHALTER Ø70X100 MAROMANDIA») і весь лежить у «Декор»,
+# тож фід підписував усе «Статуетка» (навіть фоторамки й свічки). Тип і категорію Rozetka беремо з німецького слова.
+EGLO_DECOR = [  # (початок слова, тип у назві, ключ категорії)
+    ("BILDERRAHMEN", "Фоторамка", "frames"), ("SCHALE", "Декоративна чаша", "bowls"),
+    ("TEELICHTHALTER", "Підсвічник для чайних свічок", "candleholders"), ("KERZENHALTER", "Свічник", "candleholders"),
+    ("KERZENSTÄNDER", "Свічник", "candleholders"), ("DEKO M.T-LICHTHALTER", "Підсвічник для чайних свічок", "candleholders"),
+    ("3X WINDLICHT", "Набір свічників", "candleholders"), ("WINDLICHT", "Свічник", "candleholders"),
+    ("LATERNE", "Декоративний ліхтар", "candleholders"), ("LED-KERZE", "Світлодіодна свічка", "candles"),
+    ("KERZE", "Свічка", "candles"), ("DEKO-KRUG", "Декоративний глечик", "vases"),
+    ("FILZTASCHE", "Повстяний кошик для зберігання", "baskets"), ("VASE", "Ваза", "vases"), ("DEKO-VASE", "Ваза", "vases"),
+]
+EGLO_CATS = {"frames": ("100901", "Фоторамки"), "bowls": ("100902", "Декоративні чаші"),
+             "candleholders": ("100903", "Свічники"), "candles": ("100904", "Свічки"),
+             "figures": ("100905", "Статуетки та фігурки"), "baskets": ("100906", "Кошики для зберігання"),
+             "vases": ("100045", None)}
+EGLO_COLORS = {"SCHWARZ": "чорний", "SW": "чорний", "WEISS": "білий", "GOLD": "золотий", "ANTIKGOLD": "античне золото",
+               "SILBER": "сріблястий", "NATUR": "натуральний", "BEIGE": "бежевий", "BRAUN": "коричневий",
+               "NICKEL": "нікель", "ROT": "червоний", "ROSA": "рожевий", "TITAN": "титан", "HOLZ": "дерево",
+               "GRAU": "сірий", "GRÜN": "зелений", "BLAU": "синій", "KUPFER": "мідь", "MESSING": "латунь"}
+
+
+def eglo_decor(o, root_cats, parent_id):
+    """Повертає True, якщо товар оброблено: нова назва «Тип EGLO Модель колір розміри» і своя категорія."""
+    nm = o.find("name")
+    raw = re.sub(r"(?i)^(статуетка\s+)?eglo\s+", "", (nm.text or "").strip())
+    up = raw.upper()
+    hit = next((x for x in EGLO_DECOR if up.startswith(x[0])), None)
+    tp, key = (hit[1], hit[2]) if hit else ("Статуетка", "figures")
+    words = raw.split()
+    model = words[-1].title() if words else ""
+    colors = []
+    for w in re.split(r"[\s/]+", up):
+        c = EGLO_COLORS.get(w)
+        if c and c not in colors:
+            colors.append(c)
+    dims = ""
+    m = re.search(r"(\d{2,4})X(\d{2,4})(?:X(\d{2,4}))?", up)
+    if m:
+        dims = "×".join(g for g in m.groups() if g) + " мм"
+    else:
+        h = re.search(r"H-(\d{2,4})", up)
+        d = re.search(r"Ø(\d{2,4})", up)
+        if h or d:
+            dims = " ".join(x for x in ((f"Ø{d.group(1)}" if d else ""), (f"висота {h.group(1)}" if h else "")) if x) + " мм"
+    pcs = re.search(r"(\d+)\s*STK", up)
+    extra = f"{pcs.group(1)} шт" if pcs else ("3 шт" if up.startswith("3X") else "")
+    nm.text = " ".join(x for x in (tp, "EGLO", model, " ".join(colors), dims, extra) if x)
+    cid, cname = EGLO_CATS[key]
+    if cname and cid not in root_cats:
+        el = ET.Element("category", id=cid, parentId=parent_id)
+        el.text = cname
+        root_cats[cid] = el
+    o.find("categoryId").text = cid
+    if colors:
+        add_param(o, "Колір", colors[0])
+    return True
+
+
 def build(src, dst, enrich_path=None):
     enrich = {}
     if enrich_path and os.path.exists(enrich_path):
@@ -284,8 +350,19 @@ def build(src, dst, enrich_path=None):
             if o.get("id") in BLOCK_IDS or norm_vendor(o.findtext("vendor")).lower() in BLOCK_VENDORS:
                 parent.remove(o)
                 stats["blocked_vendor"] += 1
+    # Rozetka 24.12.2026: «Відсутні фото у товарів» (Silence Vellure) — без фото товар не публікуємо
+    for parent in root.iter("offers"):
+        for o in list(parent):
+            if not [p for p in o.findall("picture") if (p.text or "").strip()]:
+                parent.remove(o)
+                stats["no_photo_skipped"] += 1
+    new_cats = {}
     offers = list(root.iter("offer"))
     for o in offers:
+        if o.get("id", "").startswith("D") and o.findtext("categoryId") in ("100043", "100045") \
+                and norm_vendor(o.findtext("vendor")).upper() == "EGLO":
+            eglo_decor(o, new_cats, cats["100043"].get("parentId") or "100004")
+            stats["eglo_decor"] += 1
         v = o.find("vendor")
         if v is not None:
             v.text = norm_vendor(v.text)
@@ -390,6 +467,10 @@ def build(src, dst, enrich_path=None):
             if new != nm.text:
                 stats["name_changed"] += 1
             nm.text = new
+    cat_parent = next(root.iter("categories"), None)
+    if cat_parent is not None:
+        for el in new_cats.values():
+            cat_parent.append(el)
     # унікальність назв: дублікати доповнюємо артикулом
     by = collections.defaultdict(list)
     for o in offers:
