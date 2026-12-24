@@ -52,6 +52,7 @@ jobs:
           python3 rozetka_clean.py docs/rozetka_uk.xml docs/rozetka_uk.xml docs/deco/enrich.json
           python3 epicentr_feed.py docs/rozetka_uk.xml docs/epicentr_uk.xml || echo "epicentr: пропущено"
           python3 merge_feeds.py docs/prom_uk.xml docs/deco/prom_uk.xml docs/prom_uk.xml
+          python3 prom_enrich.py docs/prom_uk.xml docs/rozetka_uk.xml docs/prom_uk.xml || echo "prom enrich: пропущено"
           # «Залишилось лише N шт.» на сторінках товарів обох сайтів
           python3 make_stock.py src/rozetka_uk.xml src/deco_rozetka.xml docs/np/stock.json || echo "stock: пропущено"
           # «З цим матрацом радимо» на doctorson: наматрацник + подушки за ціною матраца
