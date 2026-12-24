@@ -51,6 +51,7 @@ jobs:
           python3 merge_feeds.py docs/rozetka_uk.xml docs/deco/rozetka_uk.xml docs/rozetka_uk.xml
           python3 rozetka_clean.py docs/rozetka_uk.xml docs/rozetka_uk.xml docs/deco/enrich.json
           python3 epicentr_feed.py docs/rozetka_uk.xml docs/epicentr_uk.xml || echo "epicentr: пропущено"
+          python3 make_deco_index.py docs/deco/rozetka_uk.xml docs/np/deco_index.json || echo "deco index: пропущено"
           python3 merge_feeds.py docs/prom_uk.xml docs/deco/prom_uk.xml docs/prom_uk.xml
           python3 prom_enrich.py docs/prom_uk.xml docs/rozetka_uk.xml docs/prom_uk.xml || echo "prom enrich: пропущено"
           python3 prom_son.py docs/prom_uk.xml docs/prom_son_uk.xml || echo "prom son: пропущено"
@@ -81,6 +82,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/prom_son_uk.xml
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/prom_son_uk.xml docs/np/deco_index.json
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push

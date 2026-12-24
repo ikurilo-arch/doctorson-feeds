@@ -500,6 +500,41 @@ async function knowledge() {
   return KNOW.text;
 }
 
+let DECO = { t: 0, items: [] };
+async function decoItems() {
+  if (DECO.items.length && Date.now() - DECO.t < 3600000) return DECO.items;
+  try { const j = await fetch(FEEDS + 'deco_index.json').then((r) => r.json()); DECO = { t: Date.now(), items: j.items || [] }; } catch (e) { console.log('deco index', e); }
+  return DECO.items;
+}
+const STOP = new Set(['для', 'дляв', 'або', 'яка', 'який', 'яке', 'які', 'щоб', 'хочу', 'треба', 'потр', 'підб', 'шука', 'можн', 'буду', 'цей', 'цього', 'мене', 'нас', 'вас', 'дуже', 'есть', 'хоче', 'порад', 'ціна', 'скіл', 'купи', 'прив', 'добр', 'день']);
+function words(t) {
+  return String(t || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-яіїєґ0-9]+/gi, ' ').split(' ')
+    .filter((w) => w.length >= 3).map((w) => w.slice(0, 4)).filter((w) => !STOP.has(w));
+}
+async function decoSearch(text) {
+  const items = await decoItems(), q = [...new Set(words(text))];
+  if (!q.length) return '';
+  const scored = [];
+  for (const it of items) {
+    const name = words(it[0] + ' ' + it[1]), cat = words(it[2]), par = words(it[6]);
+    let sc = 0;
+    for (const w of q) sc += cat.includes(w) ? 3 : name.includes(w) ? 2 : par.includes(w) ? 1 : 0;
+    if (sc) scored.push([sc + (it[4] > 0 ? 0.5 : 0), it]);
+  }
+  scored.sort((a, b) => b[0] - a[0]);
+  return scored.slice(0, 15).map(([, it]) => [it[0], it[1], it[2], it[3] + ' грн', it[4] > 0 ? 'в наявності ' + it[4] + ' шт' : 'під замовлення/уточнити', it[6], it[5]].filter(Boolean).join(' | ')).join('\n');
+}
+const DECO_PHONE = '+38 (050) 403 33 44';
+function decoPrompt() {
+  return 'Ти — консультант інтернет-магазину DoctorDeco (doctordeco.com.ua): світло (люстри, світильники, торшери, споти), меблі (столи, стільці, банкетки) і декор. ' +
+    'Відповідай українською (або мовою клієнта), коротко й по-людськи: 1–4 речення, без markdown-зірочок. Не вигадуй ціни, наявність чи характеристики — бери лише з результатів пошуку нижче; ' +
+    'якщо підходящого немає, запропонуй безкоштовний підбір менеджером.\n' +
+    'ФАКТИ: продаж лише онлайн; понад 10 000 товарів у наявності; ми офіційний дилер усіх брендів на сайті. Безкоштовно: підбір товарів, розрахунок освітлення, ' +
+    'виїзд на об’єкт у Києві та Харкові (монтаж — платний). Дизайнерам і архітекторам — спеціальні умови. На сторінках світильників і меблів є «Приміряти у себе» — фото товару у вашому інтер’єрі. ' +
+    'Оплата частинами monobank до 6 платежів. Доставка по Україні. Телефон: ' + DECO_PHONE + '. Сьогодні: ' + kyivDate().slice(0, 10) + '.\n' +
+    'Коли клієнт хоче купити, просить розрахунок освітлення, виїзд, проєкт, опт/знижку, або ти не знаєш відповіді — попроси номер телефону і додай у кінці мітку [MANAGER]. Не проси інших персональних даних.';
+}
+
 function chatPrompt() {
   return 'Ти — консультант інтернет-магазину матраців Doctor Son (doctorson.com.ua), Київ. Відповідай українською (або мовою клієнта), ' +
     'коротко й по-людськи: 1–4 речення, без markdown-зірочок. Ніколи не вигадуй ціни, наявність, характеристики чи умови — бери лише з даних нижче; ' +
@@ -538,18 +573,24 @@ async function chat(req, env, origin) {
   const ip = req.headers.get('CF-Connecting-IP') || 'x';
   if (!(await tryonBump(env, 'chat:' + ip, CHAT_PER_IP)) || !(await tryonBump(env, 'chat:all', CHAT_PER_DAY)))
     return json({ ok: true, reply: 'Дякую! Щоб не чекати, напишіть, будь ласка, ваш номер телефону — менеджер передзвонить. Або телефонуйте ' + SON_PHONE + '.' }, 200, origin);
+  const siteTag = /doctordeco/.test(origin) ? 'DoctorDeco' : 'Doctor Son';
   let reply = '', handoff = false;
+  const deco = /doctordeco/.test(origin);
   if (!b.human && env.GEMINI_API_KEY) {
-    const ctx = await knowledge();
     const page = clean(b.page, 300);
-    reply = await gemini(env, chatPrompt() + '\n\n' + ctx + (page ? '\n\nКлієнт зараз на сторінці: ' + page : ''),
+    let sys;
+    if (deco) {
+      const found = await decoSearch(hist.filter((m) => m.r === 'u').slice(-3).map((m) => m.t).join(' ') + ' ' + page);
+      sys = decoPrompt() + '\n\nРЕЗУЛЬТАТИ ПОШУКУ В КАТАЛОЗІ ЗА ПИТАННЯМ КЛІЄНТА:\n' + (found || '(нічого не знайдено)');
+    } else sys = chatPrompt() + '\n\n' + await knowledge();
+    reply = await gemini(env, sys + (page ? '\n\nКлієнт зараз на сторінці: ' + page : ''),
       (function (h) { while (h.length && h[0].r !== 'u') h.shift(); return h; })(hist.filter((m) => m.r !== 'm')));
     if (/\[MANAGER\]/i.test(reply)) { handoff = true; reply = reply.replace(/\s*\[MANAGER\]\s*/gi, ' ').trim(); }
   }
   if (!reply && !b.human) reply = 'Передаю ваше питання менеджеру — він відповість тут найближчим часом. Можете також залишити номер телефону.';
   const phone = (PHONE_RE.exec(last.t) || [])[1];
   const cf = req.cf || {};
-  const head = (phone ? '📞 <b>Чат: клієнт залишив телефон ' + esc(phone) + '</b>' : handoff ? '🙋 <b>Чат: потрібен менеджер</b>' : b.human ? '💬 <b>Чат: клієнт пише менеджеру</b>' : '💬 <b>Чат на сайті</b>') +
+  const head = (phone ? '📞 <b>Чат: клієнт залишив телефон ' + esc(phone) + '</b>' : handoff ? '🙋 <b>Чат: потрібен менеджер</b>' : b.human ? '💬 <b>Чат: клієнт пише менеджеру</b>' : '💬 <b>Чат на сайті</b>') + ' · ' + siteTag +
     '\n🌐 ' + esc(clean(b.page, 200)) + (cf.city ? ' · ' + esc(cf.city) : '') + ' · #c' + sid.slice(0, 6);
   const body = (phone || handoff) && hist.length > 2
     ? hist.map((m) => (m.r === 'u' ? '👤 ' : m.r === 'm' ? '🧑‍💼 ' : '🤖 ') + esc(m.t)).join('\n').slice(-3000)
@@ -597,7 +638,7 @@ async function visit(req, env, origin) {
   const cf = req.cf || {};
   const pages = (Array.isArray(b.pages) ? b.pages : []).slice(-12).map((p) => '• ' + esc(clean(p.t, 120)) + (p.s ? ' (' + Math.round(p.s) + ' с)' : ''));
   const why = { cart: '🛒 додав у кошик', views: '👀 переглянув кілька товарів', long: '⏱ довго дивиться товар', back: '🔁 повернувся на сайт', quiz: '🧭 пройшов підбір' }[b.why] || '👀 активний відвідувач';
-  await tg(env, '🔥 <b>Гарячий відвідувач</b> — ' + why + '\n' +
+  await tg(env, '🔥 <b>Гарячий відвідувач</b> ' + (/doctordeco/.test(origin) ? 'DoctorDeco' : 'Doctor Son') + ' — ' + why + '\n' +
     [cf.city, cf.country].filter(Boolean).map(esc).join(', ') + (b.device ? ' · ' + esc(clean(b.device, 20)) : '') +
     (b.ref ? '\nПрийшов з: ' + esc(clean(b.ref, 120)) : '') + (b.visits > 1 ? '\nВізит №' + Math.min(99, parseInt(b.visits, 10) || 1) : '') +
     '\n' + pages.join('\n') + (b.now ? '\n📍 Зараз: ' + esc(clean(b.now, 200)) : ''));

@@ -1147,13 +1147,16 @@
   /* ---------- doctorson: власний чат-консультант (AI + менеджер у Telegram) замість Tawk ---------- */
   // Історія розмови — у sessionStorage браузера; на Worker іде лише поточна розмова. Tawk більше не вантажимо.
   function initLazyTawk() {
-    if (!/doctorson\.com\.ua$/.test(location.hostname) || window.__npwChat || !MONO_API) return;
+    if (!/(doctorson|doctordeco)\.com\.ua$/.test(location.hostname) || window.__npwChat || !MONO_API) return;
     window.__npwChat = true;
     // чат з'являється лише коли Worker уже вміє відповідати (/health → chat: true)
     fetch(MONO_API + '/health').then(function (r) { return r.json(); }).then(function (h) { if (h && h.chat) mountChat(); else loadTawkHidden(); }).catch(function () {});
   }
   function mountChat() {
-    var K = 'npwChat', st;
+    var DECO = /doctordeco/.test(location.hostname);
+    var TXT = DECO ? { title: 'Консультант DoctorDeco', sub: 'Підберемо світло, меблі й декор', hello: 'Вітаю! Я консультант DoctorDeco. Допоможу підібрати світильники, меблі чи декор, підкажу наявність і ціни. Розрахунок освітлення й підбір — безкоштовно. Що шукаєте?', quick: ['Підібрати люстру', 'Розрахунок освітлення', 'Оплата частинами'] }
+      : { title: 'Консультант Doctor Son', sub: 'Відповідаємо цілодобово · підберемо матрац', hello: 'Вітаю! Я консультант Doctor Son. Допоможу підібрати матрац, підкажу наявність, ціни й строки доставки. Що шукаєте?', quick: ['Підібрати матрац', 'Коли доставка?', 'Оплата частинами'] };
+    var K = 'npwChat', st; var DECO_ = /doctordeco/.test(location.hostname);
     try { st = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) { st = null; }
     if (!st || !st.sid) st = { sid: (Date.now().toString(36) + Math.random().toString(36).slice(2, 12)).replace(/[^a-z0-9]/g, ''), m: [], after: 0, human: 0, open: false };
     function save() { try { sessionStorage.setItem(K, JSON.stringify(st)); } catch (e) {} }
@@ -1174,7 +1177,7 @@
     document.head.appendChild(css);
     var btn = el('button', 'npwc-b', '💬'); btn.setAttribute('aria-label', 'Чат з консультантом'); btn.appendChild(el('i'));
     var pan = el('div', 'npwc-p');
-    var head = el('div', 'npwc-h'); var hb = el('div'); hb.appendChild(el('b', '', 'Консультант Doctor Son')); hb.appendChild(el('small', '', 'Відповідаємо цілодобово · підберемо матрац'));
+    var head = el('div', 'npwc-h'); var hb = el('div'); hb.appendChild(el('b', '', TXT.title)); hb.appendChild(el('small', '', TXT.sub));
     var x = el('button', 'npwc-x', '×'); x.setAttribute('aria-label', 'Закрити');
     head.appendChild(hb); head.appendChild(x);
     var list = el('div', 'npwc-l'), quick = el('div', 'npwc-q');
@@ -1182,18 +1185,18 @@
     ta.placeholder = 'Напишіть питання…'; send.type = 'submit'; send.setAttribute('aria-label', 'Надіслати');
     form.appendChild(ta); form.appendChild(send);
     pan.appendChild(head); pan.appendChild(list); pan.appendChild(quick); pan.appendChild(form);
-    ['Підібрати матрац', 'Коли доставка?', 'Оплата частинами'].forEach(function (q) {
+    TXT.quick.forEach(function (q) {
       var b = el('button', '', q); b.type = 'button'; b.onclick = function () { ask(q); }; quick.appendChild(b);
     });
     function linkify(node, text) {
       String(text).split(/(https?:\/\/[^\s)]+)/).forEach(function (part, i) {
-        if (i % 2) { var a = el('a', '', /doctorson\.com\.ua/.test(part) ? 'відкрити товар' : part); a.href = part; a.target = '_blank'; a.rel = 'noopener'; node.appendChild(a); }
+        if (i % 2) { var a = el('a', '', /doctor(son|deco)\.com\.ua/.test(part) ? 'відкрити товар' : part); a.href = part; a.target = '_blank'; a.rel = 'noopener'; node.appendChild(a); }
         else node.appendChild(document.createTextNode(part));
       });
     }
     function draw() {
       list.innerHTML = '';
-      var g = el('div', 'npwc-m a'); g.textContent = 'Вітаю! Я консультант Doctor Son. Допоможу підібрати матрац, підкажу наявність, ціни й строки доставки. Що шукаєте?';
+      var g = el('div', 'npwc-m a'); g.textContent = TXT.hello;
       list.appendChild(g);
       st.m.forEach(function (m) { var d = el('div', 'npwc-m ' + m.r); linkify(d, m.t); list.appendChild(d); });
       quick.style.display = st.m.length ? 'none' : '';
@@ -1257,12 +1260,12 @@
     try { v = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) { v = null; }
     if (!v) {
       var n = 1; try { n = (parseInt(localStorage.getItem('npwVisits'), 10) || 0) + 1; localStorage.setItem('npwVisits', String(n)); } catch (e) {}
-      var ref = document.referrer && !/doctorson\.com\.ua/.test(document.referrer) ? document.referrer.replace(/^https?:\/\//, '').split('/')[0] : '';
+      var ref = document.referrer && !/doctor(son|deco)\.com\.ua/.test(document.referrer) ? document.referrer.replace(/^https?:\/\//, '').split('/')[0] : '';
       var utm = /[?&]utm_source=([^&]+)/.exec(location.search); if (utm) ref = decodeURIComponent(utm[1]) + (ref ? ' / ' + ref : '');
       if (/[?&]gclid=/.test(location.search)) ref = 'Google Ads' + (ref ? ' / ' + ref : '');
       v = { pages: [], sent: false, visits: n, ref: ref || 'прямий захід' };
     }
-    var prod = !!document.querySelector('.good-page, [itemtype*="Product"], .product-page') || /\/catalog\/[^/]+\/[^/]+/.test(location.pathname);
+    var prod = !!document.querySelector('.good-page, [itemtype*="Product"], .product-page, .good-card-page, .product-info') || /\/catalog\/[^/]+\/[^/]+/.test(location.pathname);
     var t0 = Date.now(), title = (document.title || location.pathname).split('|')[0].trim().slice(0, 100);
     v.pages.push({ t: title, p: prod ? 1 : 0, s: 0 }); v.pages = v.pages.slice(-15);
     function save() { try { sessionStorage.setItem(K, JSON.stringify(v)); } catch (e) {} }
@@ -1278,7 +1281,7 @@
     else if (v.visits > 1 && products >= 1) fire('back');
     if (prod) setTimeout(function () { if (!document.hidden) fire('long'); }, 90000);
     document.addEventListener('click', function (e) {
-      if (e.target.closest && e.target.closest('.buy, .to-cart, [class*="cart"] button, button[class*="buy"], .btn-buy, [data-action*="cart"]')) fire('cart');
+      if (e.target.closest && e.target.closest('.buy, .to-cart, .good-btn_js, .add-to-cart, [class*="cart"] button, button[class*="buy"], .btn-buy, [data-action*="cart"]')) fire('cart');
     }, true);
     window.addEventListener('pagehide', function () { v.pages[v.pages.length - 1].s = (Date.now() - t0) / 1000; save(); });
   }
