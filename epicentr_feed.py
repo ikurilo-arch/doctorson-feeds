@@ -237,11 +237,15 @@ def build(src, dst):
         stats["params"] += len(params)
     # товари, що зникли з фіду (закінчились), лишаємо з «немає в наявності», щоб Епіцентр їх не продавав
     seen = {l.split('"')[1] for l in out if l.startswith("<offer id=")}
+    try:
+        known_ids = set(json.load(open(os.path.join(HERE, "epicentr", "known_ids.json"), encoding="utf-8")))
+    except Exception:
+        known_ids = set()
     if os.path.exists(dst):
         prev = open(dst, encoding="utf-8").read()
         for m_ in re.finditer(r'<offer id="(\d+)"[^>]*>(.*?)</offer>', prev, flags=re.S):
-            if m_.group(1) in seen:
-                continue
+            if m_.group(1) in seen or m_.group(1) in known_ids or "<name" not in m_.group(2):
+                continue  # короткі записи без назви Епіцентр не приймає — їх перебудуємо нижче
             body = re.sub(r"<availability>.*?</availability>", "<availability>out_of_stock</availability>", m_.group(2))
             body = re.sub(r"\s*<stock_quantity>\d+</stock_quantity>", "", body)
             out.append(f'<offer id="{m_.group(1)}" available="false">{body}</offer>')
@@ -251,12 +255,25 @@ def build(src, dst):
         known = json.load(open(os.path.join(HERE, "epicentr", "known_ids.json"), encoding="utf-8"))
     except Exception:
         known = {}
+    try:
+        names = json.load(open(os.path.join(HERE, "epicentr", "known_names.json"), encoding="utf-8"))
+    except Exception:
+        names = {}
+    CAT_NAMES = {"1725": "Матраци", "1740": "Подушки", "1785": "Наматрацники", "1731": "Ковдри"}
     seen = {l.split('"')[1] for l in out if l.startswith("<offer id=")}
     for kid, kprice in known.items():
         if kid in seen or not kprice:
             continue
+        km = names.get(kid) or {}
+        extra = ""
+        if km.get("c"):
+            extra += f'<category code="{km["c"]}">{e(CAT_NAMES.get(km["c"], ""))}</category>'
+        if km.get("p"):
+            extra += f"<picture>{e(km['p'])}</picture>"
+        if km.get("n"):
+            extra += f'<name lang="ua">{e(km["n"][:150])}</name>'
         out.append(f'<offer id="{html.escape(kid)}" available="false"><price>{kprice:g}</price>'
-                   "<availability>out_of_stock</availability></offer>")
+                   f"<availability>out_of_stock</availability>{extra}</offer>")
         stats["known_out_of_stock"] = stats.get("known_out_of_stock", 0) + 1
     out += ["</offers>", "</yml_catalog>"]
     with open(dst, "w", encoding="utf-8") as f:
