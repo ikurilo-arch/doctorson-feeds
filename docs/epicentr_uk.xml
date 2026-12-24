@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 19:25">
+<yml_catalog date="2026-12-24 20:31">
 <offers>
 <offer id="38" available="true">
 <price>3920</price>
@@ -33,7 +33,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -72,7 +72,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -109,7 +109,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -146,7 +146,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -184,7 +184,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -1489,7 +1489,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -1884,7 +1884,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -1920,7 +1920,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2232,7 +2232,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2361,7 +2361,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2400,7 +2400,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2439,7 +2439,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2474,7 +2474,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2514,7 +2514,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -2554,7 +2554,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -3002,7 +3002,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -3041,7 +3041,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="3e641b14ff7f422dbcd11c37fcc416b5">120 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -3080,7 +3080,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -3119,7 +3119,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -3158,7 +3158,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -3197,7 +3197,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4515,7 +4515,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4553,7 +4553,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4591,7 +4591,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4630,7 +4630,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4668,7 +4668,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -4707,7 +4707,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4746,7 +4746,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4785,7 +4785,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4823,7 +4823,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4861,7 +4861,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4898,7 +4898,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4937,7 +4937,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -4974,7 +4974,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -5010,7 +5010,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -5046,7 +5046,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -5084,7 +5084,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -5122,7 +5122,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6130,7 +6130,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6168,7 +6168,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6206,7 +6206,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6243,7 +6243,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6280,7 +6280,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6317,7 +6317,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6386,7 +6386,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6423,7 +6423,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6682,7 +6682,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6719,7 +6719,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="77f193dd769dcaa1feb5d3abfb473e03">150 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6757,7 +6757,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6795,7 +6795,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6833,7 +6833,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6938,7 +6938,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -6975,7 +6975,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7012,7 +7012,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7049,7 +7049,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7088,7 +7088,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7127,7 +7127,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7594,7 +7594,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7753,7 +7753,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -7947,7 +7947,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -8219,7 +8219,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -8258,7 +8258,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -8605,7 +8605,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -8679,7 +8679,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -9056,7 +9056,7 @@
 <attribute_set code="1725">Матраци</attribute_set>
 <param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
 <param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="466b9dce736404455b51699d64a93b22">на незалежних пружинах</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="358831c5cfbc8d3a0c74e3e6af5b31f1">190x200</param>

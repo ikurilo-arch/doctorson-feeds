@@ -95,7 +95,7 @@ def mattress_params(o, p, m):
                                          else "Pocket Spring") if spring else "немає"))
     if spring:
         out.append(opt("mattress", "4209", "на залежних пружинах" if "bonnel" in blk or ("залежн" in blk and "незалежн" not in blk)
-                       else "на незалежних пружинах"))
+                       else "Pocket"))  # «на незалежних пружинах» Епіцентр прибрав з довідника
     cat = p.get("_cat", "")
     out.append(opt("mattress", "16942", "топпер" if cat == "Топери" else "класичний"))
     w, l = num(p.get("Ширина")), num(p.get("Довжина"))
