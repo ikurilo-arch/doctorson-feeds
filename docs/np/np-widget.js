@@ -2149,8 +2149,54 @@
       '.good-tile-name{font-size:16px!important;font-weight:500!important;line-height:1.3!important;height:auto!important;max-height:none!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden!important}' +
       '.good-tile-name *{font-size:inherit!important;line-height:inherit!important}' +
       '@media(max-width:639px){.good-tile-name{font-size:14px!important}}' +
+      '@media(max-width:991px){.good-page-info>.good-page-title-price .good_status{display:flex!important;align-items:center;gap:6px;margin:8px 0 4px;flex-basis:100%}}' +
       '@media(max-width:639px){.good-page-title{font-size:24px!important;line-height:1.15!important}.mobile-price-fixed .good-page-title{font-size:16px!important;line-height:1.25!important}}';
     document.head.appendChild(st);
+  }
+
+  /* DoctorDeco: «Лампи до цього світильника» — лампочки в наявності з тим самим цоколем (docs/np/bulbs.json) */
+  function initDecoBulbs() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || document.querySelector('.npw-bulbs')) return;
+    var h1 = document.querySelector('.good-page-info h1.good-page-title') || document.querySelector('h1.good-page-title');
+    if (!h1) return;
+    var title = h1.textContent.replace(/Е/g, 'E');
+    if (/лампа|лампочк/i.test(title) && !/настільн|підлогов/i.test(title)) return;
+    var chars = (document.querySelector('[data-alias="goods-characteristics"]') || {}).textContent || '';
+    var txt = (title + ' ' + chars).replace(/Е/g, 'E');
+    var m = txt.match(/\b(E27|E14|GU10|GU5[.,]3|G9|G4|R7S)\b/i);
+    if (!m) return;
+    var sock = m[1].toUpperCase().replace(',', '.');
+    var cnt = (title.match(/\b[A-Z]{1,3}\/(\d{1,2})\b/) || chars.match(/Кількість\s+ламп\D{0,20}(\d{1,2})/i) || [])[1];
+    cnt = parseInt(cnt, 10) || 0;
+    var btns = [].filter.call(document.querySelectorAll('.good-page-btn-wrap'), function (w) { return !w.closest('.mobile-price-fixed'); })[0];
+    if (!btns) return;
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/bulbs.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(function (j) {
+      var list = (j.items || []).filter(function (r) { return r[0] === sock; });
+      if (!list.length || document.querySelector('.npw-bulbs')) return;
+      // різні за світлом: спершу тепле 2700–3000K, потім решта; не більше 4
+      list.sort(function (a, b) { var w = function (r) { return /2700|3000|2200/.test(r[1]) ? 0 : 1; }; return w(a) - w(b) || (a[3] || a[2]) - (b[3] || b[2]); });
+      list = list.slice(0, 4);
+      var css = el('style');
+      css.textContent = '.npw-bulbs{margin:22px 0 6px;padding:16px 18px;border:1px solid #E9EBE8;background:#fff}' +
+        '.npw-bulbs h3{margin:0 0 4px;font:600 17px/1.3 Onest,Arial,sans-serif;color:#00050D}.npw-bulbs p{margin:0 0 12px;font-size:14px;color:#555}' +
+        '.npw-bl{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #f0f0ee;color:#1a1a1a!important;text-decoration:none!important}' +
+        '.npw-bl img{width:52px;height:52px;object-fit:contain;flex:none;background:#fafafa}.npw-bl span{flex:1;font-size:14px;line-height:1.3}' +
+        '.npw-bl b{flex:none;font-size:15px;white-space:nowrap}.npw-bl s{display:block;font-size:12px;color:#999;font-weight:400}';
+      document.head.appendChild(css);
+      var box = el('div', 'npw-bulbs');
+      box.appendChild(el('h3', '', '💡 Лампи до цього світильника'));
+      box.appendChild(el('p', '', 'Цоколь ' + sock + (cnt > 1 ? ' · потрібно ' + cnt + ' лампи' : '') + '. Лампи в комплект не входять — ці є в наявності, додайте до замовлення.'));
+      list.forEach(function (r) {
+        var a = el('a', 'npw-bl'); a.href = r[5]; a.target = '_blank'; a.rel = 'noopener';
+        var im = el('img'); im.src = r[6]; im.alt = ''; im.loading = 'lazy'; im.onerror = function () { im.style.visibility = 'hidden'; };
+        a.appendChild(im);
+        a.appendChild(el('span', '', r[1].replace(/\(нов\.арт[^)]*\)\s*/i, '').replace(/\s*-\s*аналог\s+\d+/i, '').replace(/\s*1\s*шт\.?/i, '').replace(/^Світлодіодна лампа\s*(LED\s*)?/i, 'LED-лампа ').replace(/\s{2,}/g, ' ').trim()));
+        var pr = el('b', '', fmtUAH(r[3] || r[2]) + ' грн');
+        if (r[3]) pr.appendChild(el('s', '', fmtUAH(r[2]) + ' грн'));
+        a.appendChild(pr); box.appendChild(a);
+      });
+      btns.after(box);
+    }).catch(function () {});
   }
 
   function initDecoClocks() {
@@ -2461,7 +2507,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
