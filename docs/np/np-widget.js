@@ -1287,7 +1287,7 @@
       fetch(MONO_API + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ sid: st.sid, messages: st.m.slice(-20).map(function (m) { return { r: m.r, t: m.t }; }), page: (document.title || '') + ' — ' + location.pathname, human: st.human > Date.now() }) })
         .then(function (r) { return r.json(); })
-        .then(function (j) { if (j && j.reply) st.m.push({ r: 'a', t: j.reply, p: (j.products || []).slice(0, 3) }); })
+        .then(function (j) { if (j && j.reply) st.m.push({ r: 'a', t: j.reply, p: (j.products || []).slice(0, 3) }); if (j && j.wait) { st.wait = Date.now() + 30000; st.waitN = st.m.length; } })
         .catch(function () { st.m.push({ r: 'a', t: 'Зв’язок перервався. Спробуйте ще раз або телефонуйте +38 (050) 403 33 44.' }); })
         .then(function () { busy = false; st.last = Date.now(); save(); draw(); });
     }
@@ -1302,6 +1302,17 @@
       }).catch(function () {});
     }
     setInterval(function () { if (!document.hidden) poll(); }, 8000);
+    // Менеджер не відповів за 30 с — просимо телефон (один раз)
+    setInterval(function () {
+      if (!st.wait) return;
+      if (st.m.slice(st.waitN || 0).some(function (m) { return m.r === 'm'; })) { st.wait = 0; save(); return; }
+      if (!document.hidden) poll();
+      if (Date.now() < st.wait) return;
+      st.wait = 0;
+      st.m.push({ r: 'a', t: 'Менеджер зараз розмовляє з іншим клієнтом. Залиште, будь ласка, ваш номер телефону — передзвонимо найближчим часом. Або телефонуйте ' + '+38 (050) 403 33 44.' });
+      save(); draw();
+      if (!pan.classList.contains('on')) { pan.classList.add('on'); st.open = true; save(); }
+    }, 3000);
     function toggle(on) { pan.classList.toggle('on', on); st.open = on; save(); if (on) { draw(); setTimeout(function () { ta.focus(); }, 50); } }
     btn.onclick = function () { toggle(!pan.classList.contains('on')); };
     x.onclick = function () { toggle(false); };

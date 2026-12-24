@@ -627,6 +627,9 @@ async function chat(req, env, origin) {
   const failed = !reply && !b.human;
   if (!reply && !b.human) reply = 'Передаю ваше питання менеджеру — він відповість тут найближчим часом. Можете також залишити номер телефону.';
   const phone = (PHONE_RE.exec(last.t) || [])[1];
+  // Клієнт кличе менеджера: спершу чекаємо живу відповідь (30 с), телефон попросить сайт, якщо менеджер мовчить
+  const wait = !phone && (handoff || failed);
+  if (wait) reply = (reply.split(/(?<=[.!?])\s+/).filter((x) => !/телефон|номер/i.test(x)).join(' ').trim() + '\n\nПідключаю менеджера — він відповість тут, у чаті, протягом хвилини.').trim();
   const cf = req.cf || {};
   // Потрібна дія менеджера — гучне сповіщення з червоним заголовком; решта (бот відповів сам) — без звуку
   const urgent = !!(phone || handoff || b.human || failed);
@@ -640,13 +643,14 @@ async function chat(req, env, origin) {
     : '👤 ' + esc(short(last.t, 300));
   const prodTxt = products.map((x) => '• <a href="' + esc(x.u) + '">' + esc(x.n + (x.s ? ' ' + x.s : '')) + '</a> — ' + x.p + ' грн').join('\n');
   const text = head + '\n\n' + body + (reply ? '\n🤖 ' + esc(short(reply, 220)) : '') + (prodTxt ? '\n' + prodTxt : '') +
-    (urgent ? '\n\n<b>👉 Щоб відповісти клієнту: потягніть це повідомлення вліво (або ПКМ → «Відповісти») і напишіть текст.</b>' : '');
+    (urgent ? '\n\n<b>👉 Як відповісти: проведіть пальцем по цьому повідомленню вліво — внизу з’явиться «У відповідь Doctor Son». Напишіть текст і натисніть ➤ (на комп’ютері: правою кнопкою миші → «Відповісти»). Клієнт побачить відповідь у чаті на сайті.</b>' +
+      (wait ? '\n⏱ Якщо не відповісти за 30 секунд, чат попросить у клієнта номер телефону.' : '') : '');
   const kv = salesKV(env);
   for (const id of chats(env)) {
     const r = await tgApi(env, 'sendMessage', { chat_id: id, text: text.slice(0, 4000), parse_mode: 'HTML', disable_web_page_preview: true, disable_notification: !urgent });
     if (kv && r && r.ok) await kv.put('tgm:' + r.result.message_id, sid, { expirationTtl: 172800 });
   }
-  return json({ ok: true, reply, products }, 200, origin);
+  return json({ ok: true, reply, products, wait }, 200, origin);
 }
 
 async function chatPoll(url, env, origin) {
