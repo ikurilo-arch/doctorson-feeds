@@ -2149,7 +2149,7 @@
       '.good-tile-name{font-size:16px!important;font-weight:500!important;line-height:1.3!important;height:auto!important;max-height:none!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden!important}' +
       '.good-tile-name *{font-size:inherit!important;line-height:inherit!important}' +
       '@media(max-width:639px){.good-tile-name{font-size:14px!important}}' +
-      '@media(max-width:639px){.good-page-title{font-size:30px!important}}';
+      '@media(max-width:639px){.good-page-title{font-size:24px!important;line-height:1.15!important}.mobile-price-fixed .good-page-title{font-size:16px!important;line-height:1.25!important}}';
     document.head.appendChild(st);
   }
 
