@@ -6327,30 +6327,6 @@
         <param name="Призначення">Для дорослих</param>
         <param name="Гарантія">24 місяців</param>
       </offer>
-      <offer id="3083" available="true">
-        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-vellure-160200-sm</url>
-        <price>34375</price>
-        <stock_quantity>14</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>4</categoryId>
-        <pickup>true</pickup>
-        <delivery>true</delivery>
-        <name>Безпружинний матрац Silence Vellure 160×200 см</name>
-        <vendor>Silence</vendor>
-        <description />
-      </offer>
-      <offer id="3084" available="true">
-        <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-vellure-180200-sm</url>
-        <price>38709</price>
-        <stock_quantity>15</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>4</categoryId>
-        <pickup>true</pickup>
-        <delivery>true</delivery>
-        <name>Безпружинний матрац Silence Vellure 180×200 см</name>
-        <vendor>Silence</vendor>
-        <description />
-      </offer>
       <offer id="3085" available="true">
         <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-fdm-aveline-140200-sm</url>
         <price>17469</price>

@@ -13,7 +13,13 @@ SKIP = {"Тип товару", "Розмір матраца"}  # службов�
 def main(prom, roz, out):
     tree = ET.parse(prom)
     r = {o.get("id"): o for o in ET.parse(roz).getroot().iter("offer")}
-    added = descr = touched = 0
+    added = descr = touched = nopic = 0
+    # без фото Prom не бере товар у каталог (Silence Vellure, 25.12.2026) — не передаємо
+    for parent in tree.getroot().iter("offers"):
+        for o in list(parent):
+            if not [p for p in o.findall("picture") if (p.text or "").strip()]:
+                parent.remove(o)
+                nopic += 1
     for o in tree.getroot().iter("offer"):
         src = r.get(o.get("id"))
         if src is None:
@@ -36,7 +42,7 @@ def main(prom, roz, out):
     ET.indent(tree)
     with open(out, "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(tree.getroot(), encoding="unicode"))
-    print({"offers_enriched": touched, "params_added": added, "descr_added": descr})
+    print({"no_photo_skipped": nopic, "offers_enriched": touched, "params_added": added, "descr_added": descr})
 
 
 if __name__ == "__main__":
