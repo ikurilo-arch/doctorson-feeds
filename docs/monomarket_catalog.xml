@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-25 09:25">
+<Market date="2026-12-25 12:25">
  <offers>
   <offer>
    <id>38</id>
@@ -1589,6 +1589,40 @@
     <param name="Розмір матраца">90 x 200</param>
     <param name="Висота матраца">26</param>
     <param name="Жорсткість матраца">середня</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>2054</id>
+   <code>2054</code>
+   <vendor_code>BRN Пружинний Western Duo см</vendor_code>
+   <title>BRN Пружинний матрац Western Duo см Doctorson</title>
+   <category>Пружинні матраци</category>
+   <category_id>3</category_id>
+   <brand>BRN</brand>
+   <availability>Є в наявності</availability>
+   <description>&lt;h2&gt;Чому варто обрати Ортопедичний пружинний матрац Western Duo?&lt;/h2&gt;&lt;p&gt;Це матрац, переваги якого краще пояснювати через відчуття та щоденне користування, а не через сухий список матеріалів. У цій моделі конструкція орієнтована на щоденний комфорт і підтримку.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає матрац для щоденного сну й хоче зрозумілу різницю між просто «нормальним» спальним місцем і продуманішою підтримкою. Особливо варто звернути увагу, якщо для вас важливі комфорт поверхні, стабільність і те, як матрац реагує на тіло.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Важливо оцінити відчуття поверхні та те, наскільки воно відповідає вашим звичкам сну. Це не декоративні характеристики — це властивості, які мають сенс саме у щоденному користуванні.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За поєднання конструктивних рішень, які працюють разом. Якщо саме ці властивості відповідають вашим звичкам сну, д.&lt;/p&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/4kortopedichniy-prughinniy-matrac-western-duo-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розмір матраца">90 х 190</param>
+   </tags>
+  </offer>
+  <offer>
+   <id>2056</id>
+   <code>2056</code>
+   <vendor_code>BRN Пружинний Western Duo см</vendor_code>
+   <title>BRN Пружинний матрац Western Duo см Doctorson</title>
+   <category>Пружинні матраци</category>
+   <category_id>3</category_id>
+   <brand>BRN</brand>
+   <availability>Є в наявності</availability>
+   <description>&lt;h2&gt;Чому варто обрати Ортопедичний пружинний матрац Western Duo?&lt;/h2&gt;&lt;p&gt;Це матрац, переваги якого краще пояснювати через відчуття та щоденне користування, а не через сухий список матеріалів. У цій моделі конструкція орієнтована на щоденний комфорт і підтримку.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто обирає матрац для щоденного сну й хоче зрозумілу різницю між просто «нормальним» спальним місцем і продуманішою підтримкою. Особливо варто звернути увагу, якщо для вас важливі комфорт поверхні, стабільність і те, як матрац реагує на тіло.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Важливо оцінити відчуття поверхні та те, наскільки воно відповідає вашим звичкам сну. Це не декоративні характеристики — це властивості, які мають сенс саме у щоденному користуванні.&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За поєднання конструктивних рішень, які працюють разом. Якщо саме ці властивості відповідають вашим звичкам сну, д.&lt;/p&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;</description>
+   <image_link>
+    <picture>https://doctorson.com.ua/storage/market/big/7aortopedichniy-prughinniy-matrac-western-duo-doctorson-com-ua-cover.jpg</picture>
+   </image_link>
+   <tags>
+    <param name="Розмір матраца">90 x 200</param>
    </tags>
   </offer>
   <offer>
