@@ -2382,6 +2382,7 @@
     if (light) li.push('<li><i>☀</i><span><b>Безкоштовний розрахунок освітлення</b><small>За планом або фото кімнати · <a href="#svitlo" style="color:#9C8C5C">підібрати світло за 30 секунд</a></small></span></li>');
     li.push('<li><i>⌂</i><span><b>Безкоштовний виїзд на об\'єкт</b><small>Київ і Харків, інші міста — за домовленістю. Монтаж і збирання під ключ</small></span></li>');
     li.push('<li class="npw-dwhy-del"></li>');
+    li.push('<li class="npw-dwhy-ret" style="display:none"></li>');
     if (monoOn()) li.push('<li><i>₴</i><span><b>До 6 платежів без переплат</b><small>Покупка частинами monobank</small></span></li>');
     var box = el('div', 'npw-dwhy');
     box.innerHTML = '<div class="npw-dwhy-h">Чому Doctor Deco</div><ul>' + li.join('') + '</ul>' +
@@ -2398,6 +2399,11 @@
       d.innerHTML = inStock
         ? '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Товар на складі в Україні. Не встигли вчасно — даруємо 5% на наступну покупку</small></span>'
         : '<i>✓</i><span><b>Під замовлення — безкоштовна доставка, ' + term + '</b><small>Привеземо напряму від виробника</small></span>';
+      var rt = box.querySelector('.npw-dwhy-ret');   // гарантія повернення — для товарів зі складу
+      if (rt) {
+        rt.style.display = inStock ? '' : 'none';
+        rt.innerHTML = '<i>✓</i><span><b>14 днів на повернення — доставку назад оплачуємо ми</b><small>Не освітило, не вписалося чи не сподобалось — обміняємо або повернемо гроші</small></span>';
+      }
     }
     drawDel();
     document.addEventListener('click', function (ev) {
@@ -2405,6 +2411,16 @@
     });
   }
 
+
+  function initDecoCartTrust() {
+    if (!/doctordeco/.test(location.hostname) || !/\/cart\/?$/.test(location.pathname) || document.querySelector('.npw-cart-trust')) return;
+    var h = [].filter.call(document.querySelectorAll('h1,h2,h3,div,span'), function (e) { return e.children.length === 0 && /^Ваше замовлення$|^Ваш заказ$/.test(e.textContent.trim()); })[0];
+    if (!h) return;
+    var n = el('div', 'npw-cart-trust');
+    n.setAttribute('style', 'margin:10px 0 14px;padding:12px 14px;border:1px solid #e3dccd;border-radius:10px;background:#faf7f1;font-size:14px;line-height:1.45;color:#333');
+    n.innerHTML = '✓ <b>Безкоштовна доставка</b> по всій Україні<br>✓ <b>14 днів на повернення</b> товарів зі складу — доставку назад оплачуємо ми' + (monoOn() ? '<br>✓ Можна частинами — до 6 платежів без переплат' : '');
+    h.parentNode.insertBefore(n, h.nextSibling);
+  }
 
   /* ---------- DoctorDeco: «Затишок під ключ» — готові комплекти для кімнати під бюджет (дані: np/deco_rooms.json) ---------- */
   function npwRoomSet(room) {
@@ -2935,7 +2951,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
