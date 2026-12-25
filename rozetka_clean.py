@@ -518,6 +518,9 @@ def build(src, dst, enrich_path=None):
                 if pic and re.match(r"Картина", nm.text or ""):  # EGLO BILD 325X425 — мм
                     add_param(o, "Ширина", f"{int(pic.group(1)) / 10:g}", "см")
                     add_param(o, "Висота", f"{int(pic.group(2)) / 10:g}", "см")
+        for p in o.findall("picture"):  # мале фото (/small/) Rozetka показує порожнім — беремо велике
+            if p.text and "/storage/market/small/" in p.text:
+                p.text = p.text.replace("/storage/market/small/", "/storage/market/big/")
         for p in o.findall("picture")[15:]:  # Rozetka: не більше 15 фото
             o.remove(p)
         # меблі DoctorDeco без характеристик: колір з кінця назви, матеріал оббивки з опису
