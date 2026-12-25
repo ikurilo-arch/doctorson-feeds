@@ -1924,6 +1924,7 @@
           var rw = r10 === 1 && r100 !== 11 ? 'відгук' : (r10 >= 2 && r10 <= 4 && (r100 < 12 || r100 > 14) ? 'відгуки' : 'відгуків');
           if (rc) li.push('<li><i>★</i><span><b>' + rc + ' ' + rw + ', середня оцінка ' + Number(rv.avg || 5).toFixed(1).replace('.', ',') + '</b>' +
             '<small><a href="/uk/reviews">Читати відгуки покупців</a></small></span></li>');
+          if (/матрац|топер/i.test(document.title)) li.push('<li class="npw-why-night"></li>');
           li.push('<li><i>₴</i><span><b>До 6 платежів без переплат</b><small>Покупка частинами monobank</small></span></li>');
           li.push('<li><i>?</i><span><b>Підберемо матрац під вашу вагу</b><small>Безкоштовна консультація в Telegram або за телефоном</small></span></li>');
           box.innerHTML = '<div class="npw-why-h">Чому купують у Doctor Son</div><ul>' + li.join('') + '</ul>';
@@ -1950,9 +1951,18 @@
                 ? '<i>✓</i><span><b>Під замовлення — безкоштовна доставка до 1 місяця</b><small>Привеземо напряму від виробника</small></span>'
                 : '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span>';
             }
+            function drawNight() {   // «скільки коштує ніч сну»: навіть якщо за рік переїдете зі зйомної квартири
+              var d = box.querySelector('.npw-why-night'); if (!d) return;
+              var pe = document.querySelector('.good-page__price .good-page__price-new, .good-page__price-new') || document.querySelector('.good-page__price');
+              var pr = parseSum(pe && pe.textContent); if (!pr) { d.style.display = 'none'; return; }
+              var night = Math.round(pr / 365), hour = Math.max(1, Math.round(pr / 365 / 8));
+              d.style.display = '';
+              d.innerHTML = '<i>☾</i><span><b>≈ ' + night + ' ₴ за ніч — навіть якщо користуватись лише рік</b><small>Це ≈ ' + hour + ' ₴ за годину здорового сну. Знімаєте житло? Матрац переїде з вами в нову квартиру — а спите ви на ньому щоночі</small></span>';
+            }
+            drawNight();
             drawDel();
             document.addEventListener('click', function (ev) {
-              if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(drawDel, 80); setTimeout(drawDel, 600); }
+              if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(drawDel, 80); setTimeout(drawDel, 600); setTimeout(drawNight, 700); }
             });
           });
         });
@@ -2666,7 +2676,7 @@
     var sl = document.querySelector('.main-slider');
     if (sl && /^\/(uk|ru)?\/?$/.test(location.pathname) && !document.querySelector('.npw-rs-home')) {
       var box = el('div', 'npw-rs-home container');
-      box.setAttribute('style', 'margin:28px auto;padding:0 15px;box-sizing:border-box');
+      box.setAttribute('style', 'margin:48px auto 28px;padding:0 15px;box-sizing:border-box');
       var T2 = [['liv', '🛋', 'Вітальня'], ['bed', '🛏', 'Спальня'], ['', '💡', 'Підібрати світло']];
       box.innerHTML = '<div style="margin:0 0 22px;padding:20px 22px;border-radius:14px;background:#1d1d1b;color:#fff;line-height:1.45">' +
         '<div style="font-size:22px;font-weight:600;margin:0 0 6px">Вам не треба розбиратися в меблях і світлі</div>' +
@@ -2679,7 +2689,7 @@
         T2.map(function (t) {
           return '<button type="button" ' + (t[0] ? 'data-npw-rs="' + t[0] + '"' : 'data-npw-lq') + ' style="padding:22px 12px;border:1px solid #e3dccd;border-radius:14px;background:#faf7f1;font:inherit;font-size:17px;font-weight:600;color:#1d1d1b;cursor:pointer"><span style="display:block;font-size:34px;margin-bottom:6px">' + t[1] + '</span>' + t[2] + '</button>';
         }).join('') + '</div>';
-      var anchor = sl.closest('section') || sl; anchor.parentNode.insertBefore(box, anchor.nextSibling);
+      var anchor = sl.closest('.main-block') || sl.closest('section') || sl; anchor.parentNode.insertBefore(box, anchor.nextSibling);  // поза слайдером, щоб не заважати свайпу
     }
   }
 

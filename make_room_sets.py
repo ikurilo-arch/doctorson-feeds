@@ -19,7 +19,7 @@ ROOMS = {
         ('main', 'Стельовий світильник', {85, 86, 82, 76}, 1),
         ('bra', 'Бра біля ліжка', {33, 31, 32}, 2),
         ('lamp', 'Настільна лампа', {94, 92, 93}, 1),
-        ('bench', 'Банкетка', {136, 135}, 1),
+        ('chair', 'Крісло для читання', {54}, 1),
         ('mirror', 'Дзеркало', {109}, 1),
         ('rug', 'Килим', {5}, 1),
         ('clock', 'Годинник', {112}, 1),
@@ -66,7 +66,7 @@ def main(src, out):
                 part = pool[int(k * a):max(int(k * a) + 1, int(round(k * b)))]
                 part = sorted(part, key=lambda x: -x['q'])[:14]
                 tiers.append([x['id'] for x in part])
-            room['slots'].append({'k': sk, 'n': sname, 'qty': qty, 't': tiers, 'off': 1 if sk in ('rug', 'clock') else 0})
+            room['slots'].append({'k': sk, 'n': sname, 'qty': qty, 't': tiers, 'off': 1 if sk in ('rug', 'clock') or (rk == 'bed' and sk == 'chair') else 0})
         res[rk] = room
     used = {i for r in res.values() for s in r['slots'] for t in s['t'] for i in t}
     res['_items'] = {x['id']: {k: x[k] for k in ('n', 'p', 'u', 'i', 'col')} for x in items if x['id'] in used}
