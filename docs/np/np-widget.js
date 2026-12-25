@@ -2649,7 +2649,11 @@
         if (!t || bypass) return;
         e.preventDefault(); e.stopImmediatePropagation(); open();
       }, true);
-      function siteFilters() { m.remove(); var t = document.querySelector('.filter-sorting-title'); if (t) { bypass = true; t.click(); bypass = false; } }
+      function siteFilters() { m.remove(); document.body.classList.add('npw-sf'); var t = document.querySelector('.filter-sorting-title'); if (t) { bypass = true; t.click(); bypass = false; } }
+      // один фільтр: стару бічну панель сайту ховаємо (лишається доступною через «Показати також під замовлення»)
+      var hs = el('style'); hs.textContent = 'body:not(.npw-sf) .filter__holder.js-filter-block{display:none!important}' +
+        '@media(min-width:992px){body:not(.npw-sf) .js__goods_list{width:100%!important;max-width:100%!important;flex:1 1 100%!important}}';
+      document.head.appendChild(hs);
       var F = {}, sort = 'pop', shown = 24;
       function bk(x, f) {   // значення товару для фасету
         switch (f) {
