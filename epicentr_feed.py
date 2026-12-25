@@ -119,7 +119,7 @@ def mattress_params(o, p, m):
     two = "двосторон" in feats or "two_sided" in ft
     out.append(opt("mattress", "16950", "так" if two else "ні"))
     out.append(opt("mattress", "16956", "двухстороння" if two else "одностороння"))
-    if two and side:
+    if side:   # Епіцентр вимагає сторону 2 і для односторонніх (25.12.2026) — та сама жорсткість
         out.append(opt("mattress", "16958", side))
     out.append(opt("mattress", "16973", "так" if ("знімн" in feats or "removable" in ft) else "ні"))
     z = p.get("Кількість зон") or ""
@@ -128,10 +128,17 @@ def mattress_params(o, p, m):
     for key, code in ((("латекс",), "16961"), (("кокос",), "16960"), (("memory", "пам'ят", "пам’ят", "мемор"), "16963"),
                       (("hr", "високоеласт"), "16964"), (("піна", "пінопол", "поролон", "ппу", "foam"), "16962"),
                       (("вовн",), "16966"), (("холофайб", "холлофайб"), "16968")):
-        if any(k in fill for k in key):
-            out.append(opt("mattress", code, "так"))
-    if "рулон" in (o.findtext("name") or "").lower() or "roll" in (o.findtext("name") or "").lower():
-        out.append(opt("mattress", "16954", "так"))
+        # обов'язкові так/ні: явне «ні», коли матеріалу немає (інакше картка «заповнена частково»)
+        out.append(opt("mattress", code, "так" if any(k in fill for k in key) else "ні"))
+    out.append(opt("mattress", "16967", "так" if ("бавовн" in fill or "cotton" in fill) else "ні"))
+    nm = (o.findtext("name") or "").lower()
+    out.append(opt("mattress", "16954", "так" if ("рулон" in nm or "roll" in nm or "скруч" in nm) else "ні"))
+    txt = ((p.get("Матеріал чохла") or "") + " " + (o.findtext("description") or "")).lower()
+    cover = next((v for k, v in (("стретч-жакард", "стретч-жакард"), ("подвійн", "подвійний жакард"), ("жакард", "жакард"),
+                                 ("алое", "стретч з алое вера"), ("віскоз", "стретч із віскозою"), ("трикотаж", "трикотаж"),
+                                 ("стрейч", "стретч"), ("стретч", "стретч"), ("бамбук", "бамбук"), ("льон", "льон"),
+                                 ("бавовн", "бавовна"), ("мікрофібр", "мікрофібра")) if k in txt), "трикотаж")
+    out.append(opt("mattress", "4944", cover))
     kid = "дит" in (p.get("Призначення") or "").lower()
     out.append(opt("mattress", "16943", "для дітей" if kid else "для дорослих"))
     out.append(opt("mattress", "4739", "ортопедичний"))
