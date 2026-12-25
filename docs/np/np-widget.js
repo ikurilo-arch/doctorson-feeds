@@ -748,7 +748,6 @@
         '.good .good__img{display:block;aspect-ratio:4/3;background:#fff;overflow:hidden}' +
         '.good .good__img picture,.good .good__img img{display:block;width:100% !important;height:100% !important;object-fit:contain}' +
         '.good .good__info{display:flex;flex-direction:column;flex:1 1 auto}' +
-        '.good .good__rating{min-height:26px}' +
         '.good .good__title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em;line-height:1.3}' +
         '.good .good__desk{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;height:4.2em;line-height:1.4;margin-bottom:10px}' +
         '.good .good__price{margin-top:auto;white-space:nowrap;min-height:1.6em}' +
@@ -758,6 +757,7 @@
     var DESC = null, waiting = [];
     function fill(box, t) {
       try { var path = new URL(t.href).pathname; if (DESC && DESC[path]) { box.textContent = DESC[path]; box.removeAttribute('data-npw-clean'); clean(box); } } catch (e) {}
+      if (!box.textContent.trim()) spec(box);
     }
     // шаблонні фрази, що повторюються в десятках карток, — прибираємо, лишаємо конкретику про товар
     var GENERIC = /^(Це модель для тих|Підійде тим, хто шукає баланс|У Матрац |Це варіант для основного ліжка|Ця модель має сенс|Подушку варто обирати|Тут варто платити|Тут головне|Тут важливо не просто|Головне питання тут|У цієї моделі є конкретна логіка|Якщо порівнюєте|Цей матрац має сенс|Хороший вибір для тих|Цю модель варто розглядати|Також: під час вибору|Орієнтуйтеся на форму)/;
@@ -780,9 +780,17 @@
         var path = a ? a.pathname.replace(/^\/(uk|ru)\//, '/').replace(/\/$/, '') : '';
         var f = sp.specs && sp.specs[path];
         if (f) { box.textContent = f; return; }
+
         var parts = box.textContent.replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+/);
         var keep = parts.filter(function (x) { return x && !GENERIC.test(x); });
         if (keep.length < parts.length) box.textContent = keep.join(' ');
+        if (!box.textContent.trim()) {
+          var tl = ((g && g.querySelector('.good__title')) || {}).textContent || '', w = null, k;
+          for (k in (sp.warranty || {})) if (tl.toLowerCase().indexOf(k) !== -1) w = sp.warranty[k];
+          var ty = /безпружин/i.test(tl) ? 'Безпружинний матрац' : (/пружин/i.test(tl) ? 'Пружинний матрац' : '');
+          box.textContent = [ty, w ? 'гарантія ' + (w === 1 ? '1 рік' : (w < 5 ? w + ' роки' : w + ' років')) : '', 'оплата частинами до 6 платежів']
+            .filter(Boolean).join(' · ').replace(/^./, function (c) { return c.toUpperCase(); });
+        }
       });
     }
     function fix(root) {
@@ -818,21 +826,14 @@
     if (!document.getElementById('npw-polish')) {
       var st = el('style'); st.id = 'npw-polish';
       st.textContent =
-        '.good .good__rating{cursor:pointer}' +
-        '.good .good__rating:hover .good__rating-num{text-decoration:underline}' +
+        '.good .good__rating{display:none !important}' +
         '#company_reviews .global__title{font-size:clamp(22px,2.6vw,32px) !important;line-height:1.2}' +
         '#company_reviews .form__name{font-size:15px !important;margin-bottom:6px}' +
         '#company_reviews .form__input,#company_reviews textarea{font-size:15px !important}' +
         '#company_reviews .form__agree,#company_reviews label{font-size:14px}';
       document.head.appendChild(st);
     }
-    // зірки рейтингу в картці ведуть до відгуків товару
-    document.addEventListener('click', function (ev) {
-      var r = ev.target && ev.target.closest && ev.target.closest('.good .good__rating');
-      if (!r) return;
-      var a = r.closest('.good').querySelector('a.good__title, a.good__img');
-      if (a) { ev.preventDefault(); location.href = a.href.split('#')[0] + '#company_reviews'; }
-    });
+    // зірки в картках були лише в частини товарів і вели на форму «Залишити відгук» — ховаємо (Ігор, 25.12.2026)
     // «Оберіть розмір» замість назви моделі в списку розмірів
     var si = document.querySelector('.good-page__sizes .js_good_variants_select');
     if (si && !/\d/.test(si.textContent)) si.textContent = 'Оберіть розмір';
@@ -2034,6 +2035,73 @@
     }, true);
   }
 
+
+  /* ---------- doctorson: FAQ на головній — конкретні ціни, без Харкова; назва фільтра «Цінова категорія» (Ігор, 25.12.2026) ---------- */
+  function initSonFaq() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var ru = /^\/ru(\/|$)/.test(location.pathname);
+    var A = ru ? [
+      [/Сколько стоит/i, 'Цена зависит от размера, типа (пружинный или беспружинный) и бренда. Ориентир для размера 160×200:<br>• до 15 000 грн — EMM, FDM;<br>• 15 000–25 000 грн — Silence, JBM, EMM, FDM;<br>• 25 000–50 000 грн — BRN, Silence, Karibian Descanso;<br>• от 50 000 грн — Lordflex’s и Karibian Descanso ручной работы.<br>Односпальные 80–90 см примерно вдвое дешевле. Можно оплатить частями до 6 платежей (monobank).'],
+      [/Как правильно (вы|по)брать/i, 'Главное — вес и поза сна. До 60 кг подойдёт мягкий или средний матрас, 60–90 кг — средний, больше 90 кг — жёсткий или с усиленным блоком пружин. Если спите на боку — мягче, на спине или животе — жёстче. Проверить модель по весу можно в <a href="/ru/tablica-nesuschey-sposobonosti">таблице нагрузки</a>. Или <a href="#pidbir">оставьте телефон</a> — консультант бесплатно подберёт матрас из наличия, звоните +38 (050) 403 33 44.'],
+      [/Какой лучший/i, 'Универсального нет: лучший — тот, что подходит вашему весу и позе сна. Если болит спина — обычно выбирают средне-жёсткие модели на независимых пружинах. Самая долгая гарантия — Lordflex’s (10 лет), Karibian Descanso (3 года), Silence, FDM, BRN и JBM (2 года).']
+    ] : [
+      [/Скільки коштує/i, 'Ціна залежить від розміру, типу (пружинний чи безпружинний) і бренду. Орієнтир для розміру 160×200:<br>• до 15 000 грн — EMM, FDM;<br>• 15 000–25 000 грн — Silence, JBM, EMM, FDM;<br>• 25 000–50 000 грн — BRN, Silence, Karibian Descanso;<br>• від 50 000 грн — Lordflex’s і Karibian Descanso ручної роботи.<br>Односпальні 80–90 см приблизно вдвічі дешевші. Можна оплатити частинами до 6 платежів (monobank).'],
+      [/Як правильно (ви|по)брати/i, 'Головне — вага та поза сну. До 60 кг підійде м’який або середній матрац, 60–90 кг — середній, понад 90 кг — жорсткий або з посиленим блоком пружин. Якщо спите на боці — м’якший, на спині чи животі — жорсткіший. Перевірити модель за вагою можна в <a href="/uk/tablica-nesuschey-sposobonosti">таблиці навантаження</a>. Або <a href="#pidbir">залиште телефон</a> — консультант безкоштовно підбере матрац із наявності, телефонуйте +38 (050) 403 33 44.'],
+      [/Який найкращий/i, 'Універсального немає: найкращий — той, що підходить вашій вазі та позі сну. Якщо болить спина — зазвичай обирають середньо-жорсткі моделі на незалежних пружинах. Найдовша гарантія — Lordflex’s (10 років), Karibian Descanso (3 роки), Silence, FDM, BRN і JBM (2 роки).']
+    ];
+    document.querySelectorAll('.js_faq__item').forEach(function (it) {
+      var q = it.querySelector('.js_faq__question'), a = it.querySelector('.js_faq__answer');
+      if (!q || !a) return;
+      A.forEach(function (x) { if (x[0].test(q.textContent)) { a.innerHTML = x[1]; a.querySelectorAll('a').forEach(function (l) { l.style.cssText = 'color:#C5B584;text-decoration:underline'; }); } });
+    });
+    if (!ru) {
+      var fixLbl = function () {
+        document.querySelectorAll('button, span, div, p, label').forEach(function (e) {
+          if (e.children.length < 2) e.childNodes.forEach(function (n) {
+            if (n.nodeType === 3 && /Ценовая категория/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/Ценовая категория/g, 'Цінова категорія');
+          });
+        });
+      };
+      fixLbl();
+      var mo = new MutationObserver(function (m) { if (m.some(function (r) { return r.addedNodes.length; }) && document.querySelector('.js_filters__title')) fixLbl(); });
+      mo.observe(document.body, { childList: true, subtree: true });
+      setTimeout(function () { mo.disconnect(); }, 20000);
+    }
+  }
+
+
+  /* ---------- doctorson: сторінки каталогу, де лише товари з ціною 0 (їх ховаємо), прибираємо з пагінації (Ігор, 25.12.2026) ---------- */
+  function initSonEmptyPages() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var pg = document.querySelector('.global__pagi');
+    if (!pg) return;
+    function zeroOnly(doc) {
+      var ps = doc.querySelectorAll('.good .good__price');
+      if (!ps.length) return true;
+      return [].every.call(ps, function (p) { return /^\s*(від\s*)?0\s*грн/i.test(p.textContent.replace(/\s+/g, ' ')); });
+    }
+    function prevHref() { var a = pg.querySelector('.global__pagi-btn_prev a'); return a && a.href; }
+    // поточна сторінка порожня — на попередню
+    if (/[?&]page=\d/.test(location.search) && zeroOnly(document)) { var ph = prevHref(); if (ph) { location.replace(ph); return; } }
+    // перевіряємо останні сторінки з кінця, прибираємо порожні
+    var items = [].slice.call(pg.querySelectorAll('.global__pagi-item'));
+    (function check(i) {
+      if (i < 1) return;
+      var it = items[i], a = it.querySelector('a');
+      if (!a) return; // поточна сторінка — вже перевірена
+      fetch(a.href, { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (h) {
+        var d = new DOMParser().parseFromString(h, 'text/html');
+        if (!zeroOnly(d)) return;
+        it.remove();
+        var nx = pg.querySelector('.global__pagi-btn_next');
+        var last = pg.querySelector('.global__pagi-item:last-of-type');
+        if (nx && last && last.classList.contains('active')) nx.classList.add('disabled');
+        if (pg.querySelectorAll('.global__pagi-item').length < 2) pg.style.display = 'none';
+        check(i - 1);
+      }).catch(function () {});
+    })(items.length - 1);
+  }
+
   /* ---------- Підвал: «Юридична адреса» (продаж лише онлайн, шоурумів немає), посилання для дизайнерів ---------- */
   function initFooterLegal() {
     document.querySelectorAll('p').forEach(function (p) {
@@ -2552,7 +2620,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
