@@ -176,6 +176,8 @@ def mattress_params(o, p, m):
     out.append(opt("mattress", "16974", "вакуумне пакування" if rolled else "політеленовий пакет"))
     col = (p.get("Колір") or "").lower()
     out.append(opt("mattress", "12097", next((c for c in ("сірий", "бежевий", "чорний", "синій") if c[:3] in col), "білий")))
+    base_col = next((c for c in ("сірий", "бежевий", "чорний", "синій") if c[:3] in col), "білий")
+    out.append(opt("mattress", "78", base_col) or opt("mattress", "78", "білий"))
     out.append(opt("mattress", "14195", "14 днів з дня покупки"))
     out.append(opt("mattress", "16278", "ні"))
     kid = "дит" in (p.get("Призначення") or "").lower()
@@ -300,6 +302,10 @@ def build(src, dst):
         out.append('<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>')
         for code, pname, val in package(kind, p, m):
             out.append(f'<param paramcode="{code}" name="{pname}"><![CDATA[{val}]]></param>')
+        if kind == "mattress":
+            kg = next((v for c, _, v in package(kind, p, m) if c == "weight"), 0) / 1000
+            if kg:  # «Вага» товару (кг) — вага з упаковкою мінус ~1 кг
+                out.append(f'<param paramcode="762" name="Вага"><![CDATA[{max(1.0, round(kg - 1, 1))}]]></param>')
         out.append("</offer>")
         stats["offers"] += 1
         stats["params"] += len(params)
