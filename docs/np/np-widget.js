@@ -2380,12 +2380,27 @@
     li.push('<li><i>★</i><span><b>Підберемо за вас — безкоштовно</b><small>З наявності (понад 10 000 товарів) та під замовлення</small></span></li>');
     if (light) li.push('<li><i>☀</i><span><b>Безкоштовний розрахунок освітлення</b><small>За планом або фото кімнати</small></span></li>');
     li.push('<li><i>⌂</i><span><b>Безкоштовний виїзд на об\'єкт</b><small>Київ і Харків, інші міста — за домовленістю. Монтаж і збирання під ключ</small></span></li>');
-    li.push('<li><i>✓</i><span><b>Безкоштовна доставка до дверей</b><small>По всій Україні</small></span></li>');
+    li.push('<li class="npw-dwhy-del"></li>');
     if (monoOn()) li.push('<li><i>₴</i><span><b>До 6 платежів без переплат</b><small>Покупка частинами monobank</small></span></li>');
     var box = el('div', 'npw-dwhy');
     box.innerHTML = '<div class="npw-dwhy-h">Чому Doctor Deco</div><ul>' + li.join('') + '</ul>' +
       '<button type="button" class="npw-dwhy-go" data-npw-lead="pidbir">Отримати безкоштовний підбір</button>';
     btns.after(box);   // не в нижній закріпленій панелі телефона (.mobile-price-fixed)
+    /* доставка: у наявності — дата «отримаєте до …» (як на doctorson), під замовлення — чесний строк */
+    function drawDel() {
+      var d = box.querySelector('.npw-dwhy-del'); if (!d) return;
+      var st = document.querySelector('.good-page .good_status, .good_status');
+      var inStock = !st || /status_available/.test(st.className);
+      var b = brand.toLowerCase();
+      var term = /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : (/eglo/.test(b) ? 'до 1 місяця' : 'строк назве менеджер');
+      d.innerHTML = inStock
+        ? '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Товар на складі в Україні. Не встигли вчасно — даруємо 5% на наступну покупку</small></span>'
+        : '<i>✓</i><span><b>Під замовлення — безкоштовна доставка, ' + term + '</b><small>Привеземо напряму від виробника</small></span>';
+    }
+    drawDel();
+    document.addEventListener('click', function (ev) {
+      if (ev.target.closest && ev.target.closest('.js_variaty_good_input, [class*="variat"]')) { setTimeout(drawDel, 120); setTimeout(drawDel, 700); }
+    });
   }
 
 
