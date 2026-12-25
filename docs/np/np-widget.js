@@ -2454,7 +2454,7 @@
     if (!after || !document.querySelector('.good-page')) return;
     var ch = {};
     [].forEach.call(document.querySelectorAll('.goods-characteristics-item'), function (x) {
-      var t = x.textContent.replace(/\s+/g, ' ').trim(), m = t.match(/^(Висота|Діаметр|Матеріал|Склад|Ворс|Довжина)\s*:?\s*(.+)$/);
+      var t = x.textContent.replace(/\s+/g, ' ').trim(), m = t.match(/^(Висота|Діаметр|Матеріал|Склад|Ворс|Довжина|Ширина)\s*:?\s*(.+)$/);
       if (m) ch[m[1]] = m[2];
     });
     function cm(v) { var m = String(v || '').match(/([\d.,]+)\s*(mm|мм|cm|см)?/i); if (!m) return 0; var n = parseFloat(m[1].replace(',', '.')); n = /mm|мм/i.test(m[2] || '') ? n / 10 : n; return n > 300 ? n / 10 : n; }  // у частини карток мм підписані як cm
@@ -2495,10 +2495,54 @@
       var mat = (ch['Матеріал'] || ch['Склад'] || '') + ' ' + h1;
       box('Перш ніж купити килим', (/вовн|wool|шерст/i.test(mat) ? '⚠ Цей килим <b>з вовни</b>. Якщо в родині є алергія на шерсть — оберіть синтетику, віскозу чи бавовну. ' : 'Є алергія на шерсть, пил чи домашніх тварин? Обирайте <b>синтетику з коротким ворсом</b> — її легко чистити. ') +
         'Килим під диваном чи ліжком має заходити під них на <b>20–30 см</b>, під обіднім столом — виступати на <b>60 см</b> з кожного боку, щоб стільці не з’їжджали.', after);
-    } else if (/Обідні столи/.test(crumbs)) {
-      box('Скільки людей поміститься', 'На кожну людину потрібно <b>~60 см</b> краю столу. Від столу до стіни чи меблів залиште <b>90 см</b>, щоб відсунути стілець. Стіл Ø120 см — на 4 людини, 160×90 — на 6.', after);
+    } else if (/Обідні столи|Столи/.test(crumbs) && !/Журнальн|консол/i.test(crumbs + h1)) {
+      var bt = box('Скільки людей поміститься за столом', '', after); if (!bt) return;
+      var ct = bt.querySelector('.npw-adv-c');
+      function seats(shape, a, b) { return shape === 'r' ? Math.max(2, Math.floor(Math.PI * a / 60)) : Math.floor(a / 60) * 2 + (b >= 90 ? 2 : 0); }
+      var gp = (document.querySelector('.good-page') || document.body).cloneNode(true);
+      [].forEach.call(gp.querySelectorAll('[class*="npw-"], .goods-characteristics, script, style, form'), function (x) { x.remove(); });
+      var txt = (gp.textContent || '').replace(/\s+/g, ' ');
+      var mr = txt.match(/(?:Ø|діаметр\D{0,12})\s?(\d{2,3})\b/i), mq = null, ext2 = 0;
+      var re = /(\d{2,3})(?:\s*[–-]\s*(\d{2,3}))?\s*[×xх*]\s*(\d{2,3})/g, mm;
+      while ((mm = re.exec(txt))) { var L1 = +mm[1], W1 = +mm[3]; if (L1 >= 70 && L1 <= 320 && W1 >= 50 && W1 <= 150) { mq = [mm[0], L1, W1]; ext2 = +mm[2] || 0; break; } }
+      var chL = cm(ch['Довжина']), chD = cm(ch['Діаметр']);
+      if (mr && +mr[1] < 60) mr = null;
+      var ext = /розкладн/i.test(crumbs + h1), sh = 'q', A = 160, B = 90;
+      if (chD >= 60 && !chL) { sh = 'r'; A = Math.round(chD); mr = [0, A]; }
+      else if (mq) { A = mq[1]; B = mq[2]; mr = null; }
+      else if (mr) { sh = 'r'; A = +mr[1]; }
+      var extTo = ext2 || 0;
+      var known = !!(mr || mq);
+      function drawT() {
+        var n = seats(sh, A, B), room = sh === 'r' ? (A + 180) + '×' + (A + 180) : (A + 180) + '×' + (B + 180);
+        ct.innerHTML = (known ? '' : 'Оберіть розмір столу:<br>') +
+          '<button type="button" data-s="r" style="' + chip + (sh === 'r' ? ';background:#1d1d1b;color:#fff' : '') + '">Круглий</button><button type="button" data-s="q" style="' + chip + (sh === 'q' ? ';background:#1d1d1b;color:#fff' : '') + '">Прямокутний</button><br>' +
+          (sh === 'r' ? [90, 100, 120, 140, 160].map(function (d) { return '<button type="button" data-d="' + d + '" style="' + chip + (A === d ? ';background:#1d1d1b;color:#fff' : '') + '">Ø' + d + '</button>'; }).join('')
+            : [[120, 80], [140, 90], [160, 90], [180, 90], [200, 100], [240, 100]].map(function (d) { return '<button type="button" data-d="' + d.join('x') + '" style="' + chip + (A === d[0] && B === d[1] ? ';background:#1d1d1b;color:#fff' : '') + '">' + d[0] + '×' + d[1] + '</button>'; }).join('')) +
+          '<div style="margin-top:10px">За столом <b>' + (sh === 'r' ? 'Ø' + A : A + '×' + B) + ' см</b> зручно сидять <b>' + n + ' ' + (n < 5 ? 'людини' : 'людей') + '</b>' + (sh === 'q' && B >= 90 ? ' (з торців — по одному)' : '') + '.' +
+          (ext ? (extTo > A && sh === 'q' ? ' Розкладений до <b>' + extTo + ' см</b> — до <b>' + seats('q', extTo, B) + ' людей</b>.' : ' Розкладений — ще <b>+2–4 місця</b> для гостей.') : '') +
+          '<br>Кімната під стіл зі стільцями: щонайменше <b>' + room + ' см</b> (по 90 см з кожного боку, щоб відсунути стілець).</div>';
+        ct.querySelectorAll('[data-s]').forEach(function (x) { x.onclick = function () { sh = x.getAttribute('data-s'); A = sh === 'r' ? 120 : 160; B = 90; extTo = 0; drawT(); }; });
+        ct.querySelectorAll('[data-d]').forEach(function (x) { x.onclick = function () { var v = x.getAttribute('data-d').split('x'); A = +v[0]; B = +(v[1] || 0); extTo = 0; drawT(); }; });
+      }
+      drawT();
+    } else if (/Точков|Спрямоване|Трек/.test(crumbs)) {
+      box('Який кут світла потрібен', 'Кут розсіювання визначає, що освітить світильник: <b>8–15°</b> — вузький промінь, підсвітити картину, вазу чи нішу; <b>24–36°</b> — акцент на столі чи стільниці; <b>45–60°</b> — рівне загальне світло в кімнаті чи коридорі. ' +
+        'Точкові ставлять з кроком <b>~1–1,2 м</b> і не ближче 50 см до стіни. Не впевнені — <a href="#pidbir" style="color:#9C8C5C">розрахуємо безкоштовно</a>.', after);
     } else if (/Стільці|Крісла/.test(crumbs)) {
       box('Чи буде зручно', 'Звичайна висота сидіння — <b>45–48 см</b> при столі висотою 75 см. Між сидінням і стільницею має бути <b>~28–30 см</b>. Якщо стілець з підлокітниками — перевірте, щоб вони заходили під стіл.', after);
+    }
+    if (!document.querySelector('.npw-adv') && /Світло/.test(crumbs)) { var b0 = box('Порада від Doctor Svet', '', after); if (b0) b0.querySelector('.npw-adv-c').remove(); }
+    var adv = document.querySelector('.npw-adv');
+    if (adv && /Світло/.test(crumbs)) {
+      var kk = 0;
+      [].forEach.call(document.querySelectorAll('.goods-characteristics-item'), function (x) { var m = x.textContent.match(/Кольорова температура\D*(\d{4})/); if (m) kk = +m[1]; });
+      var kt = kk ? (kk <= 2800 ? 'тепле, затишне — для спальні й вітальні' : kk <= 3300 ? 'тепле-нейтральне — універсальне, добре для кухні та вітальні' : 'нейтральне, «робоче» — для кабінету, ванної, кухонної стільниці') : '';
+      var d = el('div'); d.setAttribute('style', 'margin-top:8px;padding-top:8px;border-top:1px dashed #e3dccd;font-size:13px;color:#555');
+      d.innerHTML = (kt ? 'Світло <b>' + kk + ' K</b> — ' + kt + '. ' : 'Вдома найкомфортніше <b>2700–3000 K</b> (тепле світло), для роботи — 4000 K. ') +
+        'Одна люстра на всю кімнату — застаріле рішення: затишок дають 2–3 рівні світла (основне + бра/торшер + підсвітка). ' +
+        '<a href="https://www.instagram.com/doctorsvet.com.ua/" target="_blank" rel="noopener" style="color:#9C8C5C">Більше порад у Doctor Svet</a> · <a href="#pidbir" style="color:#9C8C5C">безкоштовний розбір вашого світла</a>';
+      adv.appendChild(d);
     }
   }
 
