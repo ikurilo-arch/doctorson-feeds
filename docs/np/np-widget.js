@@ -2668,8 +2668,13 @@
       var box = el('div', 'npw-rs-home container');
       box.setAttribute('style', 'margin:28px auto;padding:0 15px;box-sizing:border-box');
       var T2 = [['liv', '🛋', 'Вітальня'], ['bed', '🛏', 'Спальня'], ['', '💡', 'Підібрати світло']];
-      box.innerHTML = '<div style="font-size:26px;font-weight:600;color:#1d1d1b;margin:0 0 4px">Що облаштовуємо?</div>' +
-        '<div style="color:#777;margin:0 0 14px">Готові комплекти для кімнати під ваш бюджет — світло, меблі й декор з наявності</div>' +
+      box.innerHTML = '<div style="margin:0 0 22px;padding:20px 22px;border-radius:14px;background:#1d1d1b;color:#fff;line-height:1.45">' +
+        '<div style="font-size:22px;font-weight:600;margin:0 0 6px">Вам не треба розбиратися в меблях і світлі</div>' +
+        '<div style="font-size:16px;color:#e8e2d3">Скажіть, яку кімнату облаштовуєте і скільки готові витратити — ми підберемо, порахуємо і привеземо до конкретної дати. ' +
+        '<b style="color:#C5B584">Не підійде — повернемо гроші за 14 днів</b> (товари зі складу).</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:14px;color:#C5B584"><span>✓ Безкоштовна доставка</span><span>✓ Дата доставки — одразу на сторінці</span><span>✓ Безкоштовний підбір дизайнером</span></div></div>' +
+        '<div style="font-size:26px;font-weight:600;color:#1d1d1b;margin:0 0 4px">Що облаштовуємо?</div>' +
+        '<div style="color:#777;margin:0 0 14px">Оберіть кімнату — покажемо готовий комплект під ваш бюджет: світло, меблі й декор з наявності</div>' +
         '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">' +
         T2.map(function (t) {
           return '<button type="button" ' + (t[0] ? 'data-npw-rs="' + t[0] + '"' : 'data-npw-lq') + ' style="padding:22px 12px;border:1px solid #e3dccd;border-radius:14px;background:#faf7f1;font:inherit;font-size:17px;font-weight:600;color:#1d1d1b;cursor:pointer"><span style="display:block;font-size:34px;margin-bottom:6px">' + t[1] + '</span>' + t[2] + '</button>';
