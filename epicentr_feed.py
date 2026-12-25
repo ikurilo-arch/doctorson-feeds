@@ -33,6 +33,9 @@ BRAND = {"lordflex's": "Lordflex’s", "lordflex’s": "Lordflex’s", "karibian
          "емм": "ЕММ", "сонлайн": "Сонлайн"}
 COUNTRY = {"Україна": "Україна", "Італія": "Італія", "Туреччина": "Туреччина", "Іспанія": "Іспанія",
            "Китай": "Китай"}
+BRAND_COUNTRY = {"karibian": "Іспанія", "fdm": "Україна", "visco": "Україна", "silence": "Україна", "emm": "Україна",
+                 "сонлайн": "Україна", "lordflex": "Італія"}
+BRAND_WARRANTY = {"emm": 1, "fdm": 2, "visco": 2, "silence": 2, "karibian": 3, "lordflex": 10, "brn": 2, "jbm": 2}
 ALLOWED_TAGS = ("p", "br", "b", "ul", "li", "table", "tr", "td")
 
 
@@ -123,7 +126,7 @@ def mattress_params(o, p, m):
         out.append(opt("mattress", "16958", side))
     out.append(opt("mattress", "16973", "так" if ("знімн" in feats or "removable" in ft) else "ні"))
     z = p.get("Кількість зон") or ""
-    out.append(opt("mattress", "16959", z.strip()))
+    out.append(opt("mattress", "16959", z.strip() or "1"))   # зон не вказано — суцільна (1 зона)
     fill = " ".join([p.get("Наповнювач") or "", " ".join(m.get("mt") or []) if isinstance(m.get("mt"), list) else (m.get("mt") or "")]).lower()
     for key, code in ((("латекс",), "16961"), (("кокос",), "16960"), (("memory", "пам'ят", "пам’ят", "мемор"), "16963"),
                       (("hr", "високоеласт"), "16964"), (("піна", "пінопол", "поролон", "ппу", "foam"), "16962"),
@@ -139,6 +142,22 @@ def mattress_params(o, p, m):
                                  ("стрейч", "стретч"), ("стретч", "стретч"), ("бамбук", "бамбук"), ("льон", "льон"),
                                  ("бавовн", "бавовна"), ("мікрофібр", "мікрофібра")) if k in txt), "трикотаж")
     out.append(opt("mattress", "4944", cover))
+    # нові обов'язкові поля набору 177 (довідник 25.12.2026)
+    out.append(opt("mattress", "16965", "так" if any(k in txt or k in fill for k in ("повст", "войлок", "фетр")) else "ні"))
+    out.append(opt("mattress", "16970", "так" if ("синтепон" in txt or "синтепон" in fill) else "ні"))
+    out.append(opt("mattress", "16971", "так" if any(k in txt for k in ("зима-літо", "зима/літо", "зима – літо", "літо-зима")) else "ні"))
+    out.append(opt("mattress", "16969", "так" if ("сизал" in txt or "сизал" in fill) else "ні"))
+    out.append(opt("mattress", "16951", "так" if "twin" in txt else "ні"))
+    out.append(opt("mattress", "16952", "ні"))
+    out.append(opt("mattress", "16953", "ні"))
+    out.append(opt("mattress", "16955", "ні"))
+    out.append(opt("mattress", "16972", "так" if "вологостійк" in txt else "ні"))
+    rolled = "рулон" in nm or "roll" in nm or "скруч" in nm
+    out.append(opt("mattress", "16974", "вакуумне пакування" if rolled else "політеленовий пакет"))
+    col = (p.get("Колір") or "").lower()
+    out.append(opt("mattress", "12097", next((c for c in ("сірий", "бежевий", "чорний", "синій") if c[:3] in col), "білий")))
+    out.append(opt("mattress", "14195", "14 днів з дня покупки"))
+    out.append(opt("mattress", "16278", "ні"))
     kid = "дит" in (p.get("Призначення") or "").lower()
     out.append(opt("mattress", "16943", "для дітей" if kid else "для дорослих"))
     out.append(opt("mattress", "4739", "ортопедичний"))
@@ -211,7 +230,12 @@ def build(src, dst):
         params.append(opt(kind, "brand", BRAND.get(vendor.lower().replace("’", "'"), BRAND.get(vendor.lower()))))
         if not params[-1]:
             stats["no_brand"] += 1
-        country = p.get("Країна-виробник") or m.get("c")
+        vl = vendor.lower()
+        country = p.get("Країна-виробник") or m.get("c") or next((c for b, c in BRAND_COUNTRY.items() if b in vl), None)
+        if not any(x and x[0] == "10159" for x in params):   # гарантія виробника (Ігор, 23.12.2026)
+            yrs = next((y for b, y in BRAND_WARRANTY.items() if b in vl or b in (o.findtext("name") or "").lower()), None)
+            if yrs:
+                params.append(opt(kind, "10159", months(yrs * 12)))
         params.append(opt(kind, "country_of_origin", COUNTRY.get(country)))
         params.append(opt(kind, "measure", "шт."))
         params = [x for x in params if x]
