@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 16:46">
+<yml_catalog date="2026-12-25 20:44">
 <offers>
 <offer id="38" available="true">
 <price>3920</price>
@@ -3103,7 +3103,7 @@
 <param paramcode="762" name="Вага"><![CDATA[43.1]]></param>
 </offer>
 <offer id="1933" available="true">
-<price>26500</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/q1ortopedichniy-prughinniy-matrac-majestic-doctorson-com-ua-cover.jpg</picture>
@@ -3228,7 +3228,7 @@
 <param paramcode="762" name="Вага"><![CDATA[61.0]]></param>
 </offer>
 <offer id="1969" available="true">
-<price>15950</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/liortopedichniy-bezprughinniy-matrac-elegant-doctorson-com-ua-cover.jpg</picture>
@@ -3289,7 +3289,7 @@
 <param paramcode="762" name="Вага"><![CDATA[29.8]]></param>
 </offer>
 <offer id="1970" available="true">
-<price>20540</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/wmortopedichniy-bezprughinniy-matrac-elegant-doctorson-com-ua-cover.jpg</picture>
@@ -3350,7 +3350,7 @@
 <param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
 </offer>
 <offer id="1984" available="true">
-<price>19900</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/zgortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg</picture>
@@ -3411,7 +3411,7 @@
 <param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
 </offer>
 <offer id="1985" available="true">
-<price>20900</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/wtortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg</picture>
@@ -9914,7 +9914,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 </offer>
 <offer id="2866" available="true">
-<price>22450</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/g2matrac-ergo-doctorson-com-ua-cover.jpg</picture>
@@ -9975,7 +9975,7 @@
 <param paramcode="762" name="Вага"><![CDATA[37.4]]></param>
 </offer>
 <offer id="2869" available="true">
-<price>21880</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/8umatrac-elite-doctorson-com-ua-cover.jpg</picture>
@@ -10036,7 +10036,7 @@
 <param paramcode="762" name="Вага"><![CDATA[35.8]]></param>
 </offer>
 <offer id="2870" available="true">
-<price>22650</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/b7matrac-elite-doctorson-com-ua-cover.jpg</picture>
@@ -10097,7 +10097,7 @@
 <param paramcode="762" name="Вага"><![CDATA[40.4]]></param>
 </offer>
 <offer id="2872" available="true">
-<price>28780</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/nnmatrac-king-firm-doctorson-com-ua-cover.jpg</picture>
@@ -10159,7 +10159,7 @@
 <param paramcode="762" name="Вага"><![CDATA[53.4]]></param>
 </offer>
 <offer id="2874" available="true">
-<price>32650</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/sjmatrac-king-firm-doctorson-com-ua-cover.jpg</picture>
@@ -10221,7 +10221,7 @@
 <param paramcode="762" name="Вага"><![CDATA[67.0]]></param>
 </offer>
 <offer id="2891" available="true">
-<price>23600</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/vgmatras-westport-doctorson-com-ua-cover.jpg</picture>
@@ -10283,7 +10283,7 @@
 <param paramcode="762" name="Вага"><![CDATA[39.6]]></param>
 </offer>
 <offer id="2892" available="true">
-<price>28900</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/wwmatras-westport-doctorson-com-ua-cover.jpg</picture>
@@ -10345,7 +10345,7 @@
 <param paramcode="762" name="Вага"><![CDATA[45.4]]></param>
 </offer>
 <offer id="2893" available="true">
-<price>31500</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/azmatras-westport-doctorson-com-ua-cover.jpg</picture>
@@ -10407,7 +10407,7 @@
 <param paramcode="762" name="Вага"><![CDATA[51.2]]></param>
 </offer>
 <offer id="2894" available="true">
-<price>32780</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/hematras-westport-doctorson-com-ua-cover.jpg</picture>
@@ -10469,7 +10469,7 @@
 <param paramcode="762" name="Вага"><![CDATA[57.0]]></param>
 </offer>
 <offer id="2895" available="true">
-<price>25980</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/ffbezshovni-ortopedichni-matraci-exuberant-doctorson-com-ua-cover.png</picture>
@@ -11022,7 +11022,7 @@
 <param paramcode="762" name="Вага"><![CDATA[6.6]]></param>
 </offer>
 <offer id="2921" available="true">
-<price>33800</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/zfmatrats-brn-royal-vogue-doctorson-com-ua-cover.jpg</picture>
@@ -11084,7 +11084,7 @@
 <param paramcode="762" name="Вага"><![CDATA[63.0]]></param>
 </offer>
 <offer id="2923" available="true">
-<price>26800</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/s5matrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
@@ -11146,7 +11146,7 @@
 <param paramcode="762" name="Вага"><![CDATA[57.5]]></param>
 </offer>
 <offer id="2924" available="true">
-<price>32890</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/dsmatrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
@@ -11208,7 +11208,7 @@
 <param paramcode="762" name="Вага"><![CDATA[61.4]]></param>
 </offer>
 <offer id="2925" available="true">
-<price>33980</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/ermatrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
@@ -11270,7 +11270,7 @@
 <param paramcode="762" name="Вага"><![CDATA[69.2]]></param>
 </offer>
 <offer id="2927" available="true">
-<price>29975</price>
+<price>980</price>
 <availability>in_stock</availability>
 <category code="1725">Матраци</category>
 <picture>https://doctorson.com.ua/storage/market/big/0lmatrats-brn-premium-doctorson-com-ua-cover.jpg</picture>
@@ -14960,6 +14960,126 @@
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[45600]]></param>
 <param paramcode="762" name="Вага"><![CDATA[44.6]]></param>
+</offer>
+<offer id="3083" available="true">
+<price>34375</price>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-vellure-160200-sm-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац Silence Vellure 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Silence Vellure — безпружинний матрац висотою 26 см з м'якою комфортною поверхнею та гелевим шаром Memory, що не перегрівається.</p><p>Висота: 26 см</p><p>Чохол: тканина Tencel + 2 см Soft foam</p><p>3 см Blue Memory Gel</p><p>3 см Memory Foam</p><p>5 см Hyper Soft Foam</p><p>12 см High Density Foam (основа)</p><p>Низ: трикотажна тканина + 1 см Hyper Soft Foam</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="no">ні</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="f918543481fb0dd9df8c8d8753d6e44b">трикотаж</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="oqruwknlqmvhwqjv">SILENCE</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="3084" available="true">
+<price>38709</price>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-vellure-180200-sm-doctorson-com-ua-cover.jpg</picture>
+<name lang="ua">Безпружинний матрац Silence Vellure 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Silence Vellure — безпружинний матрац висотою 26 см з м'якою комфортною поверхнею та гелевим шаром Memory, що не перегрівається.</p><p>Висота: 26 см</p><p>Чохол: тканина Tencel + 2 см Soft foam</p><p>3 см Blue Memory Gel</p><p>3 см Memory Foam</p><p>5 см Hyper Soft Foam</p><p>12 см High Density Foam (основа)</p><p>Низ: трикотажна тканина + 1 см Hyper Soft Foam</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="no">ні</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="f918543481fb0dd9df8c8d8753d6e44b">трикотаж</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="brand" name="Бренд" valuecode="oqruwknlqmvhwqjv">SILENCE</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
 </offer>
 <offer id="3085" available="true">
 <price>17469</price>
