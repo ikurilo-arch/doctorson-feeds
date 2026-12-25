@@ -40,7 +40,7 @@ jobs:
           if [ -s src/deco_rozetka.xml ] && [ -s src/deco_google.xml ]; then
             python3 build_deco.py src/deco_rozetka.xml src/deco_google.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json
             python3 make_bulbs.py src/deco_rozetka.xml src/deco_google.xml docs/np/bulbs.json || echo "bulbs: пропущено"
-            python3 make_light_quiz.py docs/deco/rozetka_uk.xml docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json || echo "light quiz: пропущено"
+            python3 make_light_quiz.py docs/deco/rozetka_uk.xml docs/np/deco_lights.json || echo "light quiz: пропущено"
             python3 make_room_sets.py docs/deco/rozetka_uk.xml docs/np/deco_rooms.json || echo "room sets: пропущено"
             python3 make_deco_filter.py docs/deco/rozetka_uk.xml docs/np/deco_filter.json || echo "deco filter: пропущено"
             if [ -s src/deco_mono.xml ] && [ -s src/deco_mono.json ]; then
@@ -90,6 +90,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/epicentr_stock.xml docs/prom_son_uk.xml docs/np/deco_index.json docs/google_son.xml docs/llms
+          git add docs/rozetka_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/epicentr_stock.xml docs/prom_son_uk.xml docs/np/deco_index.json docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json docs/google_son.xml docs/llms
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push
