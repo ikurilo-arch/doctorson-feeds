@@ -2422,6 +2422,86 @@
     h.parentNode.insertBefore(n, h.nextSibling);
   }
 
+  /* ---------- обидва сайти: «Порадник» — нюанси, про які клієнт не знає, перш ніж купити ---------- */
+  function initAdvisor() {
+    if (window.__npwAdv) return;
+    var son = /doctorson\.com\.ua$/.test(location.hostname), deco = /doctordeco/.test(location.hostname);
+    if (!son && !deco) return;
+    var HOME = 'npw_home', home = {};
+    try { home = JSON.parse(localStorage.getItem(HOME) || '{}') || {}; } catch (e) {}
+    function saveHome() { try { localStorage.setItem(HOME, JSON.stringify(home)); } catch (e) {} }
+    function box(title, html, after) {
+      if (!after || document.querySelector('.npw-adv')) return null;
+      var b = el('div', 'npw-adv');
+      b.setAttribute('style', 'margin:14px 0;padding:14px 16px;border:1px solid #e3dccd;border-left:4px solid #C5B584;border-radius:10px;background:#fffdf8;font-size:14px;line-height:1.5;color:#333');
+      b.innerHTML = '<div style="font-weight:700;color:#1d1d1b;margin-bottom:6px">💡 ' + title + '</div><div class="npw-adv-c"></div>';
+      b.querySelector('.npw-adv-c').innerHTML = html;
+      after.parentNode.insertBefore(b, after.nextSibling);
+      window.__npwAdv = true; return b;
+    }
+    var chip = 'display:inline-block;margin:6px 6px 0 0;padding:6px 12px;border:1px solid #ccc;border-radius:16px;background:#fff;font:inherit;font-size:13px;cursor:pointer;color:#1d1d1b';
+    if (son) {   // матрац: розмір — це спальне місце, а не габарит ліжка
+      if (!document.querySelector('.good-page__title') || !/матрац|топер/i.test(document.title)) return;
+      var sel = document.querySelector('.js_good_variants_select') || document.querySelector('.good-page__buttons');
+      box('Як не помилитися з розміром',
+        'Розмір матраца (напр. <b>160×200</b>) — це <b>спальне місце</b>, тобто внутрішній розмір рами або решітки ліжка, а <b>не загальний габарит</b> ліжка. ' +
+        'Поміряйте рулеткою всередині рами. Якщо сумніваєтесь — надішліть фото ліжка менеджеру, підкажемо.', sel && (sel.closest('.good-page__variants') || sel));
+      return;
+    }
+    var crumbs = ((document.querySelector('.breadcrumbs, [class*="bread"]') || {}).textContent || '').replace(/\s+/g, ' ');
+    var h1 = ((document.querySelector('h1') || {}).textContent || '');
+    var after = document.querySelector('.npw-dwhy') || document.querySelector('.good-page-btn-wrap');
+    if (!after || !document.querySelector('.good-page')) return;
+    var ch = {};
+    [].forEach.call(document.querySelectorAll('.goods-characteristics-item'), function (x) {
+      var t = x.textContent.replace(/\s+/g, ' ').trim(), m = t.match(/^(Висота|Діаметр|Матеріал|Склад|Ворс|Довжина)\s*:?\s*(.+)$/);
+      if (m) ch[m[1]] = m[2];
+    });
+    function cm(v) { var m = String(v || '').match(/([\d.,]+)\s*(mm|мм|cm|см)?/i); if (!m) return 0; var n = parseFloat(m[1].replace(',', '.')); n = /mm|мм/i.test(m[2] || '') ? n / 10 : n; return n > 300 ? n / 10 : n; }  // у частини карток мм підписані як cm
+    if (/Люстри|Підвіс/.test(crumbs) && !/Стельов/.test(crumbs)) {
+      var b = box('Чи підійде до вашої стелі?', '', after); if (!b) return;
+      var c = b.querySelector('.npw-adv-c');
+      function draw() {
+        var hh = cm(ch['Висота']), H = home.ceil;
+        var q = 'Яка у вас висота стелі?<br>' + [2.5, 2.7, 2.9, 3.2].map(function (v) { return '<button type="button" data-c="' + v + '" style="' + chip + (H === v ? ';background:#1d1d1b;color:#fff' : '') + '">' + String(v).replace('.', ',') + (v === 3.2 ? '+ м' : ' м') + '</button>'; }).join('');
+        if (!H) { c.innerHTML = q; }
+        else {
+          var t = '';
+          if (hh > 0 && hh <= 150) {
+            var left = Math.round((H * 100 - hh)) / 100;
+            t = 'Світильник займає <b>~' + Math.round(hh) + ' см</b> по висоті. Під ним залишиться <b>~' + String(left).replace('.', ',') + ' м</b>. ' +
+              (left >= 2.05 ? '✓ Під ним можна вільно ходити.' : left >= 1.6 ? '⚠ Ходити під ним незручно — вішайте <b>над столом, ліжком чи диваном</b> (над столом — 70–80 см від стільниці). Для центру кімнати краще стельовий світильник.' : '⚠ Для вашої стелі він завеликий. Краще стельовий світильник або підвіс із регульованим дротом.');
+          } else if (hh > 150) {
+            t = 'Висота регулюється (підвіс до ~' + Math.round(hh) + ' см) — дріт можна вкоротити під вашу стелю. Залиште під світильником не менше <b>2 м</b>, якщо під ним ходять, або <b>70–80 см</b> над столом.';
+          } else {
+            t = H <= 2.7 ? 'При стелі ' + String(H).replace('.', ',') + ' м під люстрою, де ходять, має лишатися <b>щонайменше 2 м</b> — тобто сам світильник до <b>' + Math.round(H * 100 - 205) + ' см</b>. Люстри «з ріжками» та довгі підвіси краще вішати над столом або ліжком, а в центр кімнати — стельовий.'
+              : 'При стелі ' + String(H).replace('.', ',') + ' м світильник може займати до <b>' + Math.round(H * 100 - 205) + ' см</b>, і під ним усе одно буде зручно ходити.';
+            t += ' Розміри цієї моделі уточнить менеджер.';
+          }
+          c.innerHTML = t + '<div style="margin-top:6px;color:#999;font-size:12px">Стеля ' + String(H).replace('.', ',') + ' м · <a href="#" data-r style="color:#9C8C5C">змінити</a></div>';
+        }
+        c.querySelectorAll('[data-c]').forEach(function (x) { x.onclick = function () { home.ceil = +x.getAttribute('data-c'); saveHome(); draw(); }; });
+        var r = c.querySelector('[data-r]'); if (r) r.onclick = function (e) { e.preventDefault(); delete home.ceil; saveHome(); draw(); };
+      }
+      draw();
+    } else if (/Бра/.test(crumbs)) {
+      box('Перш ніж купити', 'Бра вішають на висоті <b>1,6–1,8 м</b> від підлоги, біля ліжка — <b>70–90 см</b> над матрацом. Перевірте, чи є в стіні вивід дроту в цьому місці: якщо немає — оберіть бра з вимикачем і шнуром у розетку або підкажемо модель.', after);
+    } else if (/Ванн/.test(crumbs) || /ванн/i.test(h1)) {
+      box('Для ванної важливо', 'Біля ванни чи душу потрібен захист <b>IP44 і вище</b>. Над дзеркалом достатньо IP44, у душовій зоні — IP65.', after);
+    } else if (/Диван/.test(crumbs)) {
+      box('Розкладний чи ні?', 'Розкладний диван <b>завжди трохи жорсткіший і менш зручний для сидіння</b>, ніж нерозкладний: механізм забирає місце м’якого наповнення. ' +
+        'Якщо гості ночують раз на рік — краще зручний нерозкладний диван, а для гостей розкладне крісло чи якісний надувний матрац. Якщо спите на дивані щодня — тоді розкладний з ортопедичною основою.', after);
+    } else if (/Килим/.test(crumbs + h1)) {
+      var mat = (ch['Матеріал'] || ch['Склад'] || '') + ' ' + h1;
+      box('Перш ніж купити килим', (/вовн|wool|шерст/i.test(mat) ? '⚠ Цей килим <b>з вовни</b>. Якщо в родині є алергія на шерсть — оберіть синтетику, віскозу чи бавовну. ' : 'Є алергія на шерсть, пил чи домашніх тварин? Обирайте <b>синтетику з коротким ворсом</b> — її легко чистити. ') +
+        'Килим під диваном чи ліжком має заходити під них на <b>20–30 см</b>, під обіднім столом — виступати на <b>60 см</b> з кожного боку, щоб стільці не з’їжджали.', after);
+    } else if (/Обідні столи/.test(crumbs)) {
+      box('Скільки людей поміститься', 'На кожну людину потрібно <b>~60 см</b> краю столу. Від столу до стіни чи меблів залиште <b>90 см</b>, щоб відсунути стілець. Стіл Ø120 см — на 4 людини, 160×90 — на 6.', after);
+    } else if (/Стільці|Крісла/.test(crumbs)) {
+      box('Чи буде зручно', 'Звичайна висота сидіння — <b>45–48 см</b> при столі висотою 75 см. Між сидінням і стільницею має бути <b>~28–30 см</b>. Якщо стілець з підлокітниками — перевірте, щоб вони заходили під стіл.', after);
+    }
+  }
+
   /* ---------- DoctorDeco: «Затишок під ключ» — готові комплекти для кімнати під бюджет (дані: np/deco_rooms.json) ---------- */
   function npwRoomSet(room) {
     if (!document.getElementById('npw-rs-css')) {
@@ -2951,7 +3031,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
