@@ -2392,7 +2392,8 @@
       var st = document.querySelector('.good-page .good_status, .good_status');
       var inStock = !st || /status_available/.test(st.className);
       var b = brand.toLowerCase();
-      var term = /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : (/eglo/.test(b) ? 'до 1 місяця' : 'строк назве менеджер');
+      var term = /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /schuller/.test(b) ? 'до 1,5 місяця'
+        : /eglo|nomon|ideal/.test(b) ? 'до 1 місяця' : 'строк назве менеджер';
       d.innerHTML = inStock
         ? '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Товар на складі в Україні. Не встигли вчасно — даруємо 5% на наступну покупку</small></span>'
         : '<i>✓</i><span><b>Під замовлення — безкоштовна доставка, ' + term + '</b><small>Привеземо напряму від виробника</small></span>';
