@@ -2406,6 +2406,138 @@
   }
 
 
+  /* ---------- DoctorDeco: «Затишок під ключ» — готові комплекти для кімнати під бюджет (дані: np/deco_rooms.json) ---------- */
+  function npwRoomSet(room) {
+    if (!document.getElementById('npw-rs-css')) {
+      var st = el('style'); st.id = 'npw-rs-css';
+      st.textContent = '.npw-rs{position:fixed;inset:0;z-index:2147482980;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:10px}' +
+        '.npw-rs-b{position:relative;width:100%;max-width:860px;max-height:94vh;overflow:auto;background:#fff;color:#222;border-radius:14px;padding:22px 20px 0;font-size:15px;line-height:1.4;box-sizing:border-box}' +
+        '.npw-rs-x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#888}' +
+        '.npw-rs h3{margin:0 30px 4px 0;font-size:22px;color:#1d1d1b}.npw-rs .s{margin:0 0 14px;color:#777;font-size:14px}' +
+        '.npw-rs-rooms,.npw-rs-tiers{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}' +
+        '.npw-rs-rooms button,.npw-rs-tiers button{flex:1;min-width:120px;padding:11px 10px;border:1px solid #ddd;border-radius:10px;background:#faf7f1;font:inherit;cursor:pointer;color:#1d1d1b;line-height:1.25}' +
+        '.npw-rs-tiers button small{display:block;color:#9C8C5C;font-size:13px;margin-top:2px}' +
+        '.npw-rs-rooms button.on,.npw-rs-tiers button.on{background:#1d1d1b;color:#fff;border-color:#1d1d1b}.npw-rs-tiers button.on small{color:#C5B584}' +
+        '.npw-rs-l{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:640px){.npw-rs-l{grid-template-columns:repeat(2,1fr)}}' +
+        '.npw-rs-c{border:1px solid #eee;border-radius:10px;padding:8px;display:flex;flex-direction:column;font-size:13px;position:relative}' +
+        '.npw-rs-c.off{opacity:.45}.npw-rs-c em{font-style:normal;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9C8C5C;margin-bottom:4px}' +
+        '.npw-rs-c a{color:#222;text-decoration:none}.npw-rs-c img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}' +
+        '.npw-rs-c b{display:block;font-size:15px;margin:4px 0 6px;color:#1d1d1b}.npw-rs-c .bt{display:flex;gap:6px;margin-top:auto}' +
+        '.npw-rs-c .bt button{flex:1;padding:7px 4px;border:1px solid #ddd;border-radius:7px;background:#fff;font:inherit;font-size:12px;cursor:pointer;color:#1d1d1b}' +
+        '.npw-rs-f{position:sticky;bottom:0;background:#fff;border-top:1px solid #eee;margin:14px -20px 0;padding:12px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}' +
+        '.npw-rs-f .t{flex:1;min-width:180px}.npw-rs-f .t b{font-size:22px;color:#1d1d1b}.npw-rs-f .t small{display:block;color:#777}' +
+        '.npw-rs-go{padding:13px 20px;border:0;border-radius:8px;background:#1d1d1b;color:#fff;font:inherit;font-weight:700;cursor:pointer}' +
+        '.npw-rs-sv{padding:13px 14px;border:1px solid #ccc;border-radius:8px;background:#fff;font:inherit;cursor:pointer;color:#1d1d1b}' +
+        '.npw-rs-hl{border:0;background:none;color:#9C8C5C;text-decoration:underline;font:inherit;cursor:pointer;padding:0}';
+      document.head.appendChild(st);
+    }
+    var D = null, R = room || 'liv', T = 1, pick = {}, off = {};
+    var SAVE = 'npw_rs_saved';
+    try { var sv = JSON.parse(localStorage.getItem(SAVE) || 'null'); if (sv && !room) { R = sv.r; T = sv.t; pick = sv.p || {}; off = sv.o || {}; } } catch (e) {}
+    var m = el('div', 'npw-rs');
+    m.innerHTML = '<div class="npw-rs-b"><button type="button" class="npw-rs-x" aria-label="Закрити">×</button><div class="npw-rs-c0"><p class="s">Збираємо комплекти…</p></div></div>';
+    var C = m.querySelector('.npw-rs-c0');
+    m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-rs-x')) m.remove(); });
+    document.body.appendChild(m);
+    fetch(NPW_BASE + 'deco_rooms.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(function (j) { D = j; draw(); })
+      .catch(function () { C.innerHTML = '<p class="s">Не вдалося завантажити. Спробуйте пізніше.</p>'; });
+    function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+    function I(id) { return D._items[id]; }
+    function key(s) { return R + T + s.k; }
+    function cur(s) {   // обраний товар слоту: вручну або за кольором головного світильника
+      var list = s.t[T]; if (!list || !list.length) return null;
+      if (pick[key(s)] != null && list.indexOf(pick[key(s)]) >= 0) return pick[key(s)];
+      var main = D[R].slots[0], mc = main && main !== s ? (I(cur(main)) || {}).col : '';
+      if (mc) { for (var i = 0; i < list.length; i++) if (I(list[i]).col === mc) return list[i]; }
+      return list[0];
+    }
+    function isOff(s) { var k = key(s); return off[k] != null ? off[k] : !!s.off; }
+    function total(t) {
+      var keepT = T; T = t; var sum = 0;
+      D[R].slots.forEach(function (s) { var id = cur(s); if (id && !isOff(s)) sum += I(id).p * s.qty; });
+      T = keepT; return sum;
+    }
+    function draw() {
+      var rooms = Object.keys(D).filter(function (k) { return k[0] !== '_'; });
+      var names = ['Економ', 'Оптимум', 'Преміум'];
+      C.innerHTML = '<h3>Затишок під ключ</h3><p class="s">Готовий комплект для кімнати з наявності: світло, меблі й декор уже підібрані за стилем. Замініть будь-яку річ одним натиском.</p>' +
+        '<div class="npw-rs-rooms">' + rooms.map(function (k) { return '<button type="button" data-r="' + k + '"' + (k === R ? ' class="on"' : '') + '>' + D[k].n + '</button>'; }).join('') + '</div>' +
+        '<div class="npw-rs-tiers">' + names.map(function (n, i) { return '<button type="button" data-t="' + i + '"' + (i === T ? ' class="on"' : '') + '>' + n + '<small>' + fmt(total(i)) + ' ₴</small></button>'; }).join('') + '</div>' +
+        '<div class="npw-rs-l"></div>';
+      var L = C.querySelector('.npw-rs-l'), sum = 0, cnt = 0;
+      D[R].slots.forEach(function (s) {
+        var id = cur(s); if (!id) return; var x = I(id), o = isOff(s);
+        if (!o) { sum += x.p * s.qty; cnt += s.qty; }
+        var c = el('div', 'npw-rs-c' + (o ? ' off' : ''));
+        c.innerHTML = '<em>' + s.n + (s.qty > 1 ? ' × ' + s.qty : '') + '</em><a href="' + x.u + '" target="_blank" rel="noopener"><img loading="lazy" src="' + x.i + '" alt=""><span></span></a><b>' + fmt(x.p * s.qty) + ' ₴</b>' +
+          '<div class="bt">' + (o ? '<button type="button" data-a="on">+ Додати</button>' : (s.t[T].length > 1 ? '<button type="button" data-a="next">Інший варіант</button>' : '') + '<button type="button" data-a="off">Прибрати</button>') + '</div>';
+        c.querySelector('span').textContent = x.n;
+        c.querySelectorAll('[data-a]').forEach(function (b) {
+          b.onclick = function () {
+            var a = b.getAttribute('data-a'), k = key(s);
+            if (a === 'next') { var l = s.t[T]; pick[k] = l[(l.indexOf(id) + 1) % l.length]; }
+            else off[k] = a === 'off';
+            draw();
+          };
+        });
+        L.appendChild(c);
+      });
+      var f = el('div', 'npw-rs-f');
+      f.innerHTML = '<div class="t"><b>' + fmt(sum) + ' ₴</b><small>' + cnt + ' товарів' + (monoOn() ? ' · або ' + fmt(Math.ceil(sum / 6)) + ' ₴/міс × 6 без переплат' : '') + ' · безкоштовна доставка</small>' +
+        '<button type="button" class="npw-rs-hl">Хочу, щоб дизайнер підібрав під мою кімнату</button></div>' +
+        '<button type="button" class="npw-rs-sv">Зберегти</button><button type="button" class="npw-rs-go">Додати все в кошик</button>';
+      C.appendChild(f);
+      C.querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { R = b.getAttribute('data-r'); draw(); }; });
+      C.querySelectorAll('[data-t]').forEach(function (b) { b.onclick = function () { T = +b.getAttribute('data-t'); draw(); }; });
+      f.querySelector('.npw-rs-sv').onclick = function () {
+        try { localStorage.setItem(SAVE, JSON.stringify({ r: R, t: T, p: pick, o: off })); } catch (e) {}
+        this.textContent = '✓ Збережено'; };
+      f.querySelector('.npw-rs-hl').onclick = function () {
+        var ls = D[R].slots.filter(function (s) { return cur(s) && !isOff(s); }).map(function (s) { return I(cur(s)).n; });
+        m.remove(); npwLead('pidbir', 'Комплект «' + D[R].n + '», ' + names[T] + ', ~' + fmt(sum) + ' ₴: ' + ls.join('; ') + '. Хочу підбір під мою кімнату.');
+      };
+      f.querySelector('.npw-rs-go').onclick = function () {
+        var btn = this, ids = [];
+        D[R].slots.forEach(function (s) { var id = cur(s); if (id && !isOff(s)) for (var q = 0; q < s.qty; q++) ids.push(id); });
+        var $ = window.jQuery, rt = window.routes;
+        if (!$ || !rt || !rt.reloadGoodOrder) { location.href = I(ids[0]).u; return; }
+        btn.disabled = true; btn.textContent = 'Додаємо…';
+        var lang = document.documentElement.lang || 'uk';
+        (function next(i) {
+          if (i >= ids.length) {
+            $.post(rt.reloadTopCart, {}, function () {}).always(function () { location.href = (/^\/ru(\/|$)/.test(location.pathname) ? '/ru' : '/uk') + '/cart'; });
+            return;
+          }
+          $.ajax({ type: 'POST', url: rt.reloadGoodOrder, data: { good_id: ids[i], lang: lang } }).always(function () { btn.textContent = 'Додаємо ' + (i + 1) + '/' + ids.length; next(i + 1); });
+        })(0);
+      };
+    }
+  }
+  function initDecoRooms() {
+    if (!/doctordeco/.test(location.hostname) || window.__npwRs) return;
+    window.__npwRs = true; window.npwRoomSet = npwRoomSet;
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="#komplekt"], [data-npw-rs]');
+      if (!a) return; e.preventDefault();
+      npwRoomSet(a.getAttribute('data-npw-rs') || ((a.getAttribute('href') || '').match(/#komplekt-(\w+)/) || [])[1]);
+    }, true);
+    var h = location.hash.match(/^#komplekt(?:-(\w+))?/); if (h) setTimeout(function () { npwRoomSet(h[1]); }, 600);
+    // головна: «Що облаштовуємо?»
+    var sl = document.querySelector('.main-slider');
+    if (sl && /^\/(uk|ru)?\/?$/.test(location.pathname) && !document.querySelector('.npw-rs-home')) {
+      var box = el('div', 'npw-rs-home container');
+      box.setAttribute('style', 'margin:28px auto;padding:0 15px;box-sizing:border-box');
+      var T2 = [['liv', '🛋', 'Вітальня'], ['bed', '🛏', 'Спальня'], ['', '💡', 'Підібрати світло']];
+      box.innerHTML = '<div style="font-size:26px;font-weight:600;color:#1d1d1b;margin:0 0 4px">Що облаштовуємо?</div>' +
+        '<div style="color:#777;margin:0 0 14px">Готові комплекти для кімнати під ваш бюджет — світло, меблі й декор з наявності</div>' +
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">' +
+        T2.map(function (t) {
+          return '<button type="button" ' + (t[0] ? 'data-npw-rs="' + t[0] + '"' : 'data-npw-lq') + ' style="padding:22px 12px;border:1px solid #e3dccd;border-radius:14px;background:#faf7f1;font:inherit;font-size:17px;font-weight:600;color:#1d1d1b;cursor:pointer"><span style="display:block;font-size:34px;margin-bottom:6px">' + t[1] + '</span>' + t[2] + '</button>';
+        }).join('') + '</div>';
+      var anchor = sl.closest('section') || sl; anchor.parentNode.insertBefore(box, anchor.nextSibling);
+    }
+  }
+
   /* ---------- DoctorDeco: лампочки й комплектуючі — в кінець списку (самостійні товари першими) ---------- */
   var NPW_ACC_RE = /^(компонент|комплектуюч|світлодіодна лампа|лампа (?!настіл)|лампочк|led[- ]лампа|драйвер|трансформатор|блок живлення|з'?єднувач|конектор|коннектор|профіль|кріплення|заглушка|аксесуар|плафон|абажур|пульт|датчик|кабель|шнур|компонент)|світлодіодна лампа|трекової системи|магнітної системи|лампа e\d|лампа gu|лампа g\d/i;
   function initDecoAccLast() {
@@ -2803,7 +2935,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
