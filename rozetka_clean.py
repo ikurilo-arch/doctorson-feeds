@@ -388,7 +388,8 @@ EGLO_COLORS = {"SCHWARZ": "чорний", "SW": "чорний", "WEISS": "біл
 
 EGLO_DE = {"KRISTALL": "кришталь", "KLAR": "прозорий", "TRANSP": "прозорий", "TRANSPARENT": "прозорий",
            "CHROM": "хром", "NICKEL-MATT": "матовий нікель", "SATINIERT": "сатин", "OPAL": "опал",
-           "BETON": "бетон", "ANTHRAZIT": "антрацит", "ROSTFARBEN": "іржавий", "GLAS": "скло", "ALU": "алюміній"}
+           "BETON": "бетон", "ANTHRAZIT": "антрацит", "ROSTFARBEN": "іржавий", "GLAS": "скло", "ALU": "алюміній",
+           "CHAMPAGNER": "шампань", "METALL": "метал"}
 EGLO_SKIP = {"BILDERRAHMEN", "WANDUHR", "PFLANZE", "IM", "TOPF", "ORCHIDEE", "LED", "LED-DL", "DL", "HL", "WL", "TL", "SL", "DL"}
 
 
@@ -431,7 +432,8 @@ def eglo_name_ua(name):
 
 
 EGLO_DE_RE = re.compile(r"\b(BRAUN|KUPFER|SCHWARZ|WEISS|SILBER|NICKEL|MESSING|CHROM|GRAU|KLAR|HOLZ|NATUR|KRISTALL|"
-                        r"BILDERRAHMEN|WANDUHR|PFLANZE|ORCHIDEE|TOPF|GRÜN|TRANSP|SATINIERT|ANTHRAZIT)\b")
+                        r"BILDERRAHMEN|WANDUHR|PFLANZE|ORCHIDEE|TOPF|GRÜN|TRANSP|SATINIERT|ANTHRAZIT|BILD|SPIEGEL|HOCKER|ROSENBLÜTEN|"
+                        r"ÜBERTOPF|METALL|BEISTELLTISCH|GRÖSSEN|WANDREGAL|CHAMPAGNER|LED-HL)\b")
 
 
 def eglo_decor(o, root_cats, parent_id):
