@@ -173,9 +173,9 @@
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-ipoallergico-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-ipoallergico-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-ipoallergico-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-ipoallergico-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-ipoallergico-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-ipoallergico-doctorson-com-ua-2.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Ipoallergico</name>
@@ -196,7 +196,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/w2lady-memory.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/w2lady-memory.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Lordflex's Lady Memory 160×200 см</name>
@@ -226,7 +226,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/qbmatras-lordflexs-lady-piu-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/qbmatras-lordflexs-lady-piu-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Lordflex's Lady più 160×200 см</name>
@@ -257,7 +257,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/tumatras-lordflexs-lady-piu-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/tumatras-lordflexs-lady-piu-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Lordflex's Lady più 200×200 см</name>
@@ -288,7 +288,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/jmladysoft.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/jmladysoft.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Lordflex's Lady Soft 180×200 см</name>
@@ -320,7 +320,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zoobliomp.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zoobliomp.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Lordflex's Oblio MP 160×200 см</name>
@@ -348,7 +348,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ibmemory.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ibmemory.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Memory 180×200 см</name>
@@ -380,7 +380,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/kymelody.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/kymelody.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Melody 180×200 см</name>
@@ -409,7 +409,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/jdfitness.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/jdfitness.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Fitness 160×200 см</name>
@@ -438,7 +438,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/idmatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/idmatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Mariana's 90×200 см</name>
@@ -467,7 +467,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/02matras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/02matras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Mariana's 140×200 см</name>
@@ -496,7 +496,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/iumatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/iumatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Mariana's 180×200 см</name>
@@ -524,10 +524,10 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-2.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-3.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-molle-indipendenti-doctorson-com-ua-3.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Molle indipendenti</name>
@@ -548,9 +548,9 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-cervicale-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-cervicale-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-cervicale-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-cervicale-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-cervicale-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-cervicale-doctorson-com-ua-2.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Cervicale</name>
@@ -571,7 +571,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-lattice-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lattice-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Lattice</name>
@@ -592,7 +592,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-lattice-piu-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lattice-piu-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Lattice piu'</name>
@@ -613,9 +613,9 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-memory-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-memory-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-memory-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memory-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memory-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memory-doctorson-com-ua-2.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Memory</name>
@@ -636,10 +636,10 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-2.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-3.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-lordflexs-memory-doctorson-com-ua-3.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Memory piu'</name>
@@ -660,9 +660,9 @@
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-memo-ipo-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-memo-ipo-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-memo-ipo-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memo-ipo-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memo-ipo-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-memo-ipo-doctorson-com-ua-2.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Memo Ipo</name>
@@ -682,7 +682,7 @@
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zo6coprimaterassospugna-800x534.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zo6coprimaterassospugna-800x534.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник Lordflex's SPUGNA 160×200 см</name>
@@ -702,7 +702,7 @@
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/nq6coprimaterassospugna-800x534.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/nq6coprimaterassospugna-800x534.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник Lordflex's SPUGNA 180×200 см</name>
@@ -722,7 +722,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/xb547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/xb547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра пухова Dorelan CLIO CLASSICO 220×200 см</name>
@@ -742,7 +742,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/hj547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/hj547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра пухова Dorelan CLIO CLASSICO 220×250 см</name>
@@ -762,7 +762,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/sw5y547750.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/sw5y547750.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра гіпоалергенна Dorelan Myo 220×250 см</name>
@@ -783,7 +783,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zfbiosilk-principal.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zfbiosilk-principal.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Biosilk 160×200 см GK000121</name>
@@ -810,7 +810,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/znbiosilk-principal.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/znbiosilk-principal.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Biosilk 180×200 см</name>
@@ -837,7 +837,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bbbiosilk-principal.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bbbiosilk-principal.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Biosilk 200×200 см</name>
@@ -864,7 +864,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/namatrac-merino-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/namatrac-merino-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Merino 90×200 см</name>
@@ -893,7 +893,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dzmatrac-merino-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/dzmatrac-merino-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Merino 140×200 см</name>
@@ -922,7 +922,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zsmatrac-merino-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zsmatrac-merino-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Merino 160×200 см</name>
@@ -951,7 +951,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ttmatrac-merino-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ttmatrac-merino-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Merino 180×200 см</name>
@@ -980,7 +980,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/iiaddress-cooler.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/iiaddress-cooler.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Address cooler V4 90×200 см</name>
@@ -1009,7 +1009,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rgaddress-cooler.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rgaddress-cooler.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Address cooler V4 160×200 см</name>
@@ -1038,7 +1038,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/u7address-cooler.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/u7address-cooler.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Address cooler V4 180×200 см</name>
@@ -1067,7 +1067,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/5wmatrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/5wmatrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Iceberg cooler 160×200 см</name>
@@ -1095,7 +1095,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/m0matrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/m0matrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Iceberg cooler 180×200 см</name>
@@ -1123,7 +1123,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rnmatrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rnmatrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Iceberg cooler 200×200 см</name>
@@ -1151,7 +1151,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/p0lienv4.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/p0lienv4.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Linen V4 160×200 см</name>
@@ -1180,7 +1180,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rblienv4.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rblienv4.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Linen V4 180×200 см</name>
@@ -1209,7 +1209,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ykdamac-brown.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ykdamac-brown.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac brown 160×200 см</name>
@@ -1237,7 +1237,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/45damac-brown.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/45damac-brown.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac brown 180×200 см</name>
@@ -1265,7 +1265,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/3ndamacgrey.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/3ndamacgrey.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac grey 140×200 см</name>
@@ -1292,7 +1292,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/xpdamacgrey.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/xpdamacgrey.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac grey 160×200 см</name>
@@ -1319,7 +1319,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/hedamacgrey.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/hedamacgrey.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac grey 180×200 см</name>
@@ -1346,7 +1346,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ixdamacgrey.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ixdamacgrey.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac grey 200×200 см</name>
@@ -1373,7 +1373,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/qweleva.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/qweleva.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Eleva 160×200 см</name>
@@ -1401,7 +1401,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/avlagoon.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/avlagoon.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Lagoon 160×200 см</name>
@@ -1425,7 +1425,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zclagoon.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zclagoon.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Lagoon 180×200 см</name>
@@ -1449,7 +1449,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/d7kenzo.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/d7kenzo.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Kenzo 120×200 см</name>
@@ -1476,7 +1476,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/njevolution.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/njevolution.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso Evolution 180×200 см</name>
@@ -1503,10 +1503,10 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-dual-pillow-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-dual-pillow-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-dual-pillow-doctorson-com-ua-2.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-dual-pillow-doctorson-com-ua-3.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-dual-pillow-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-dual-pillow-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-dual-pillow-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-dual-pillow-doctorson-com-ua-3.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso Dual pillow</name>
@@ -1526,12 +1526,12 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-cooler-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/cooler1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/cooler2.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/cooler3.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/cooler4.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/cooler5.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-cooler-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cooler1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cooler2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cooler3.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cooler4.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cooler5.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso Cooler</name>
@@ -1551,11 +1551,11 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-gel-fresh-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/gel-fresh2.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/gel-fresh3.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/gel-fresh4.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/gel-fresh5.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-gel-fresh-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gel-fresh2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gel-fresh3.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gel-fresh4.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gel-fresh5.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso Gel-fresh</name>
@@ -1575,7 +1575,7 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-carbono-opcion-01-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-carbono-opcion-01-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso Carbono opcion 01</name>
@@ -1595,9 +1595,9 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-noe-opcion-02-doctorson-com-ua-cover.png</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-noe-opcion-02-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-noe-opcion-02-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-noe-opcion-02-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-noe-opcion-02-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-noe-opcion-02-doctorson-com-ua-2.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso Noe opcion 02</name>
@@ -1618,7 +1618,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/gdmatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gdmatras-lordflexs-marianas-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Mariana's 80×190 см</name>
@@ -1647,7 +1647,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/kimatras-tammy-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/kimatras-tammy-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Матрац Lordflex's TAMMY 90×200 см</name>
@@ -1673,7 +1673,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/tjmatras-tammy-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/tjmatras-tammy-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's TAMMY 160×200 см</name>
@@ -1701,7 +1701,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/la6coprimaterassospugna-800x534.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/la6coprimaterassospugna-800x534.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник Lordflex's SPUGNA 200×200 см</name>
@@ -1722,7 +1722,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/akdamac-brown.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/akdamac-brown.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac brown 140×200 см</name>
@@ -1750,7 +1750,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/nkdamac-brown.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/nkdamac-brown.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Damac brown 200×200 см</name>
@@ -1778,7 +1778,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/lilagoon.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/lilagoon.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Lagoon 140×200 см</name>
@@ -1802,7 +1802,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/lumatrac-mythos-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/lumatrac-mythos-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MYTHOS 180×200 см</name>
@@ -1828,7 +1828,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/q1ortopedichniy-prughinniy-matrac-majestic-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/q1ortopedichniy-prughinniy-matrac-majestic-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN MAJESTIC 200×200 см</name>
@@ -1851,7 +1851,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bkortopedichniy-prughinniy-matrac-agatha-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bkortopedichniy-prughinniy-matrac-agatha-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN AGATHA 200×200 см</name>
@@ -1873,7 +1873,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/liortopedichniy-bezprughinniy-matrac-elegant-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/liortopedichniy-bezprughinniy-matrac-elegant-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN Elegant 140×200 см</name>
@@ -1897,7 +1897,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wmortopedichniy-bezprughinniy-matrac-elegant-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wmortopedichniy-bezprughinniy-matrac-elegant-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN Elegant 160×200 см</name>
@@ -1921,7 +1921,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zgortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zgortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN Eclipse 160×200 см</name>
@@ -1946,7 +1946,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wtortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wtortopedichniy-bezprughinniy-matrac-eclipse-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN Eclipse 180×200 см</name>
@@ -1972,7 +1972,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zbmatrac-tammy-love-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zbmatrac-tammy-love-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Tammy Love 90×200 см</name>
@@ -2001,7 +2001,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/m8matrac-tammy-love-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/m8matrac-tammy-love-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Lordflex's Tammy Love 160×200 см</name>
@@ -2029,7 +2029,7 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-memory-eco-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-memory-eco-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Memory Eco</name>
@@ -2050,7 +2050,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mdortopedichniy-matrac-sonlayn-artist-hilma-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mdortopedichniy-matrac-sonlayn-artist-hilma-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ортопедичний матрац Сонлайн EMM Ukraine Artist HILMA 160×200 см</name>
@@ -2077,7 +2077,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/2xortopedichniy-matrac-artist-pikasso-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/2xortopedichniy-matrac-artist-pikasso-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ортопедичний матрац Сонлайн EMM Ukraine Artist PIKASSO 160×200 см</name>
@@ -2101,7 +2101,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/xymatrac-ortopedichniy-matras-arabeska-tiara-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/xymatrac-ortopedichniy-matras-arabeska-tiara-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Матрац ортопедичний EMM Ukraine Matras Arabeska Tiara 160×200 см</name>
@@ -2124,7 +2124,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/n6ortopedichniy-matrac-arabeska-boho-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/n6ortopedichniy-matrac-arabeska-boho-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ортопедичний матрац EMM Ukraine Arabeska Boho 160×200 см</name>
@@ -2147,7 +2147,7 @@
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-lordflexs-suite-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-lordflexs-suite-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Lordflex's Suite</name>
@@ -2167,7 +2167,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ermatrac-prestige-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ermatrac-prestige-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Prestige Ultra Natural 160×200 см</name>
@@ -2193,7 +2193,7 @@
         <stock_quantity>17</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/cimatrac-prestige-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cimatrac-prestige-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Prestige Ultra Natural 180×200 см</name>
@@ -2219,7 +2219,7 @@
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/fwsilence-velvet-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/fwsilence-velvet-ultra-soft-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Velvet Ultra Soft 160×200 см</name>
@@ -2245,7 +2245,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zdmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zdmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Imperium Ultra Premium 140×200 см</name>
@@ -2272,7 +2272,7 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/2dmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/2dmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Imperium Ultra Premium 160×200 см</name>
@@ -2299,7 +2299,7 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/tnmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/tnmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Imperium Ultra Premium 180×200 см</name>
@@ -2327,7 +2327,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rsmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rsmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Serenity Ultra Lightness 140×200 см</name>
@@ -2353,7 +2353,7 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vdmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vdmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Serenity Ultra Lightness 160×200 см</name>
@@ -2379,7 +2379,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/szmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/szmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Serenity Ultra Lightness 180×200 см</name>
@@ -2405,7 +2405,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ohmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ohmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Lavina Natural Comfort 140×200 см</name>
@@ -2431,7 +2431,7 @@
         <stock_quantity>28</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/8hmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/8hmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Lavina Natural Comfort 160×200 см</name>
@@ -2457,7 +2457,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/8xmatrac-silence-riviera-ultra-relaxation-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/8xmatrac-silence-riviera-ultra-relaxation-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Riviera Ultra Relaxation 160×200 см</name>
@@ -2484,7 +2484,7 @@
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-90-x-200-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrac-silence-elara-ultra-calm-90-x-200-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Elara Ultra Calm 90×200 см</name>
@@ -2510,7 +2510,7 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-120-x-200-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrac-silence-elara-ultra-calm-120-x-200-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Elara Ultra Calm 120×200 см</name>
@@ -2536,7 +2536,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-140-x-200-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrac-silence-elara-ultra-calm-140-x-200-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Elara Ultra Calm 140×200 см</name>
@@ -2562,7 +2562,7 @@
         <stock_quantity>30</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-160-x-200-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrac-silence-elara-ultra-calm-160-x-200-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Elara Ultra Calm 160×200 см</name>
@@ -2588,7 +2588,7 @@
         <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-180-x-200-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrac-silence-elara-ultra-calm-180-x-200-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Elara Ultra Calm 180×200 см</name>
@@ -2613,7 +2613,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/5lmatrac-silence-solar-ultra-quality-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/5lmatrac-silence-solar-ultra-quality-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Solar Ultra Quality 160×200 см</name>
@@ -2639,7 +2639,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/pmmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/pmmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац FDM Absoli 120×200 см</name>
@@ -2666,7 +2666,7 @@
         <stock_quantity>17</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/5vmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/5vmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац FDM Absoli 140×200 см</name>
@@ -2693,7 +2693,7 @@
         <stock_quantity>29</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/6cmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/6cmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац FDM Absoli 160×200 см</name>
@@ -2720,7 +2720,7 @@
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wsmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wsmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац FDM Absoli 180×200 см</name>
@@ -2747,7 +2747,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rnmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rnmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац FDM Absoli 200×200 см</name>
@@ -2774,7 +2774,7 @@
         <stock_quantity>18</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wfmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wfmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 90×200 см</name>
@@ -2802,7 +2802,7 @@
         <stock_quantity>24</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/u9matrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/u9matrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 120×200 см</name>
@@ -2830,7 +2830,7 @@
         <stock_quantity>19</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/2vmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/2vmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 140×200 см</name>
@@ -2858,7 +2858,7 @@
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bmmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bmmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 160×200 см</name>
@@ -2886,7 +2886,7 @@
         <stock_quantity>50</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/klmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/klmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 180×200 см</name>
@@ -2914,7 +2914,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/fmmatrac-star-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/fmmatrac-star-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Матрац FDM Star 160×200 см</name>
@@ -2939,7 +2939,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/2kmatrac-brize-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/2kmatrac-brize-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Brize 120×200 см</name>
@@ -2965,7 +2965,7 @@
         <stock_quantity>46</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/a6matrac-brize-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/a6matrac-brize-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Brize 160×200 см</name>
@@ -2991,7 +2991,7 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/3pmatrac-brize-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/3pmatrac-brize-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Brize 180×200 см</name>
@@ -3017,7 +3017,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/agmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/agmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Sirius 90×200 см</name>
@@ -3044,7 +3044,7 @@
         <stock_quantity>19</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/3ymatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/3ymatrac-sirius-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Sirius 120×200 см</name>
@@ -3071,7 +3071,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/homatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/homatrac-sirius-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Sirius 140×200 см</name>
@@ -3098,7 +3098,7 @@
         <stock_quantity>40</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mzmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mzmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Sirius 160×200 см</name>
@@ -3125,7 +3125,7 @@
         <stock_quantity>26</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bhmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bhmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Sirius 180×200 см</name>
@@ -3152,7 +3152,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/gzmatrac-desire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gzmatrac-desire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Desire 140×200 см</name>
@@ -3179,7 +3179,7 @@
         <stock_quantity>23</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/gnmatrac-desire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gnmatrac-desire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Desire 160×200 см</name>
@@ -3206,7 +3206,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rcmatrac-desire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rcmatrac-desire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Desire 180×200 см</name>
@@ -3233,7 +3233,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dymatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/dymatrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 80×190 см</name>
@@ -3260,7 +3260,7 @@
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/o5matrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/o5matrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 90×200 см</name>
@@ -3287,7 +3287,7 @@
         <stock_quantity>14</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zbmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zbmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 120×200 см</name>
@@ -3314,7 +3314,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rkmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rkmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 140×200 см</name>
@@ -3341,7 +3341,7 @@
         <stock_quantity>19</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/h0matrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/h0matrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 160×200 см</name>
@@ -3368,7 +3368,7 @@
         <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/56matrac-infiniti-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/56matrac-infiniti-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Infiniti 140×200 см</name>
@@ -3398,7 +3398,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/acmatrac-infiniti-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/acmatrac-infiniti-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Infiniti 160×200 см</name>
@@ -3428,7 +3428,7 @@
         <stock_quantity>45</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/w9fdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/w9fdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 120×190 см</name>
@@ -3448,7 +3448,7 @@
         <stock_quantity>46</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/jffdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/jffdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 120×200 см</name>
@@ -3468,7 +3468,7 @@
         <stock_quantity>88</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/c6fdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/c6fdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 140×190 см</name>
@@ -3488,7 +3488,7 @@
         <stock_quantity>71</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/7cfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/7cfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 140×200 см</name>
@@ -3508,7 +3508,7 @@
         <stock_quantity>171</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dmfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/dmfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 160×200 см</name>
@@ -3528,7 +3528,7 @@
         <stock_quantity>34</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/uhfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/uhfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 180×200 см</name>
@@ -3548,7 +3548,7 @@
         <stock_quantity>44</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/8wfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/8wfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер FDM Visco Top 200×200 см</name>
@@ -3567,7 +3567,7 @@
         <stock_quantity>67</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-fdm-orthomed-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-fdm-orthomed-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка FDM Orthomed</name>
@@ -3587,7 +3587,7 @@
         <stock_quantity>80</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-fdm-sandwich-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-fdm-sandwich-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка FDM Sandwich</name>
@@ -3607,7 +3607,7 @@
         <stock_quantity>51</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/nhfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/nhfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник FDM Protector 3D Premium Ultra Soft 90×200 см</name>
@@ -3626,7 +3626,7 @@
         <stock_quantity>28</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/6jfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/6jfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник FDM Protector 3D Premium Ultra Soft 120×200 см</name>
@@ -3645,7 +3645,7 @@
         <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wtfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wtfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник FDM Protector 3D Premium Ultra Soft 140×200 см</name>
@@ -3664,7 +3664,7 @@
         <stock_quantity>38</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/p6fdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/p6fdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник FDM Protector 3D Premium Ultra Soft 160×200 см</name>
@@ -3683,7 +3683,7 @@
         <stock_quantity>33</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/9qfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/9qfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник FDM Protector 3D Premium Ultra Soft 180×200 см</name>
@@ -3702,7 +3702,7 @@
         <stock_quantity>58</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>26</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wqfdm-protector-desert-touch-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wqfdm-protector-desert-touch-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Наматрацник FDM Protector Desert Touch 200×200 см</name>
@@ -3721,7 +3721,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/5rmatrac-biosilk-hz-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/5rmatrac-biosilk-hz-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso BIOSILK 160×200 см 2738</name>
@@ -3747,7 +3747,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/jqmatrac-autograf-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/jqmatrac-autograf-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso AUTOGRAF 160×200 см</name>
@@ -3772,7 +3772,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/4ymatrac-autograf-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/4ymatrac-autograf-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso AUTOGRAF 200×200 см</name>
@@ -3797,7 +3797,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rimatrac-brilliance-topper-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rimatrac-brilliance-topper-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso BRILLIANCE+ TOPPER 160×200 см</name>
@@ -3823,7 +3823,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/eumatrac-brilliance-topper-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/eumatrac-brilliance-topper-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso BRILLIANCE+ TOPPER 180×200 см</name>
@@ -3849,7 +3849,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/k3matrac-habitat-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/k3matrac-habitat-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso HABITAT 160×200 см</name>
@@ -3876,7 +3876,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/nvmatrac-organic-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/nvmatrac-organic-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso ORGANIC 180×200 см</name>
@@ -3902,7 +3902,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mnmatrac-coocum-nature-0m-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mnmatrac-coocum-nature-0m-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso COOCUM NATURE 160×190 см</name>
@@ -3928,7 +3928,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bimatrac-coocum-nature-0m-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bimatrac-coocum-nature-0m-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso COOCUM NATURE 160×200 см</name>
@@ -3954,7 +3954,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/gkmatrac-coocum-nature-0m-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gkmatrac-coocum-nature-0m-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso COOCUM NATURE 180×200 см</name>
@@ -3980,7 +3980,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/5xmatrac-ocean-nature-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/5xmatrac-ocean-nature-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso OCEAN NATURE 160×200 см</name>
@@ -4006,7 +4006,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rnmatrac-ocean-nature-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rnmatrac-ocean-nature-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso OCEAN NATURE 200×200 см</name>
@@ -4032,7 +4032,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ssmatrac-premium-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ssmatrac-premium-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso PREMIUM 2.0 COOLER 160×200 см</name>
@@ -4057,7 +4057,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/fzmatrac-magnificent-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/fzmatrac-magnificent-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso MAGNIFICENT 160×200 см</name>
@@ -4082,7 +4082,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/g4matrac-boutique-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/g4matrac-boutique-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso BOUTIQUE 180×200 см</name>
@@ -4108,7 +4108,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/eematarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/eematarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso SOLID FIRM 180×200 см</name>
@@ -4133,7 +4133,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/n3matarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/n3matarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso SOLID FIRM 200×200 см</name>
@@ -4158,7 +4158,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/tumatrac-orthopedic-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/tumatrac-orthopedic-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso ORTHOPEDIC 160×200 см</name>
@@ -4183,7 +4183,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/9zmatrac-orthopedic-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/9zmatrac-orthopedic-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso ORTHOPEDIC 180×200 см</name>
@@ -4208,7 +4208,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrac-sienna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrac-sienna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso SIENNA</name>
@@ -4232,7 +4232,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/xcmatrac-maximum-100-8y-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/xcmatrac-maximum-100-8y-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MAXIMUM 10.0 140×200 см</name>
@@ -4258,7 +4258,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/h0matrac-maximum-100-8y-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/h0matrac-maximum-100-8y-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MAXIMUM 10.0 160×200 см</name>
@@ -4284,7 +4284,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mnmatrac-maximum-100-8y-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mnmatrac-maximum-100-8y-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MAXIMUM 10.0 180×200 см</name>
@@ -4310,7 +4310,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/udmatrac-hedonist-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/udmatrac-hedonist-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso HEDONIST 160×200 см</name>
@@ -4337,7 +4337,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/izmatrac-hedonist-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/izmatrac-hedonist-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso HEDONIST 180×200 см</name>
@@ -4364,7 +4364,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/50matrac-hedonist-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/50matrac-hedonist-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso HEDONIST 200×200 см</name>
@@ -4391,7 +4391,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/nkmatrac-modal-v4-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/nkmatrac-modal-v4-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MODAL V4 180×200 см</name>
@@ -4418,7 +4418,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vamatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vamatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso SPINAL V4 120×200 см</name>
@@ -4443,7 +4443,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mrmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mrmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso SPINAL V4 140×200 см</name>
@@ -4468,7 +4468,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/jgmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/jgmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso SPINAL V4 160×190 см</name>
@@ -4493,7 +4493,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/njmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/njmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso SPINAL V4 180×200 см</name>
@@ -4518,7 +4518,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vtmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vtmatrac-spinal-v4-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso SPINAL V4 200×200 см</name>
@@ -4543,7 +4543,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/d6matrac-glow-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/d6matrac-glow-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso GLOW 180×200 см</name>
@@ -4567,7 +4567,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/fkmatrac-aqua-v3-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/fkmatrac-aqua-v3-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso AQUA V3 90×200 см</name>
@@ -4593,7 +4593,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/emmatrac-aqua-v3-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/emmatrac-aqua-v3-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso AQUA V3 120×200 см</name>
@@ -4619,7 +4619,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/4kmatrac-new-york-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/4kmatrac-new-york-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso NEW YORK 90×200 см</name>
@@ -4644,7 +4644,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ffmatrac-happy-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ffmatrac-happy-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso HAPPY 120×200 см</name>
@@ -4668,7 +4668,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mimatrac-heritage-doctorson-com-ua-cover.jpeg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mimatrac-heritage-doctorson-com-ua-cover.jpeg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso HERITAGE 160×200 см</name>
@@ -4695,7 +4695,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/8amatrac-comfort-doctorson-com-ua-cover.jpeg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/8amatrac-comfort-doctorson-com-ua-cover.jpeg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso COMFORT 160×200 см</name>
@@ -4723,7 +4723,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/yvmatrac-comfort-doctorson-com-ua-cover.jpeg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/yvmatrac-comfort-doctorson-com-ua-cover.jpeg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso COMFORT 180×200 см</name>
@@ -4751,8 +4751,8 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-black-grafito-medium-memory-doctorson-com-ua-cover.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-black-grafito-medium-memory-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-black-grafito-medium-memory-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-black-grafito-medium-memory-doctorson-com-ua-1.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso BLACK GRAFITO MEDIUM MEMORY</name>
@@ -4771,8 +4771,8 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-blue-comfort-soft-memory-doctorson-com-ua-cover.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-blue-comfort-soft-memory-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-blue-comfort-soft-memory-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-blue-comfort-soft-memory-doctorson-com-ua-1.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso BLUE COMFORT SOFT MEMORY</name>
@@ -4791,10 +4791,10 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-cervical-memory-doctorson-com-ua-cover.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-cervical-memory-doctorson-com-ua-1.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-cervical-memory-doctorson-com-ua-2.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-cervical-memory-doctorson-com-ua-3.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-cervical-memory-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-cervical-memory-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-cervical-memory-doctorson-com-ua-2.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-cervical-memory-doctorson-com-ua-3.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка Karibian Descanso CERVICAL MEMORY</name>
@@ -4813,8 +4813,8 @@
         <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-air-comfort-doctorson-com-ua-cover.jpg</picture>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-air-comfort-doctorson-com-ua-1.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-air-comfort-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-air-comfort-doctorson-com-ua-1.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка FDM AIR COMFORT</name>
@@ -4834,7 +4834,7 @@
         <stock_quantity>161</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>9</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/podushka-visco-gel-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/podushka-visco-gel-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Подушка FDM VISCO GEL</name>
@@ -4854,7 +4854,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/g2matrac-ergo-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/g2matrac-ergo-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN ERGO 160×200 см</name>
@@ -4878,7 +4878,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/8umatrac-elite-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/8umatrac-elite-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN ELITE 160×200 см</name>
@@ -4901,7 +4901,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/b7matrac-elite-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/b7matrac-elite-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN ELITE 180×200 см</name>
@@ -4924,7 +4924,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/nnmatrac-king-firm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/nnmatrac-king-firm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN KING FIRM 160×200 см</name>
@@ -4947,7 +4947,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/sjmatrac-king-firm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/sjmatrac-king-firm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN KING FIRM 200×200 см</name>
@@ -4970,7 +4970,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vgmatras-westport-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vgmatras-westport-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN Westport 140×200 см</name>
@@ -4993,7 +4993,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wwmatras-westport-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wwmatras-westport-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN Westport 160×200 см</name>
@@ -5016,7 +5016,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/azmatras-westport-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/azmatras-westport-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN Westport 180×200 см</name>
@@ -5039,7 +5039,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/hematras-westport-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/hematras-westport-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN Westport 200×200 см</name>
@@ -5062,7 +5062,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ffbezshovni-ortopedichni-matraci-exuberant-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ffbezshovni-ortopedichni-matraci-exuberant-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ортопедичні матраци BRN Exuberant 200×200 см</name>
@@ -5086,7 +5086,7 @@
         <stock_quantity>27</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/i3matrac-diora-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/i3matrac-diora-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence DIORA 160×200 см</name>
@@ -5113,7 +5113,7 @@
         <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/htmatrac-diora-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/htmatrac-diora-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence DIORA 180×200 см</name>
@@ -5140,7 +5140,7 @@
         <stock_quantity>20</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dwmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/dwmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Bliss 160×200 см</name>
@@ -5165,7 +5165,7 @@
         <stock_quantity>14</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ghmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ghmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Bliss 180×200 см</name>
@@ -5190,7 +5190,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rymatrac-laguna-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rymatrac-laguna-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM LAGUNA 140×200 см</name>
@@ -5218,7 +5218,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/anmatrac-laguna-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/anmatrac-laguna-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM LAGUNA 160×200 см</name>
@@ -5246,7 +5246,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/kfmatrac-laguna-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/kfmatrac-laguna-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM LAGUNA 180×200 см</name>
@@ -5273,7 +5273,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>27</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/matrats-topper-brn-gel-memory-160-h-190-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/matrats-topper-brn-gel-memory-160-h-190-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Топер BRN GEL MEMORY TOPPER 160×190 см</name>
@@ -5297,7 +5297,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/zfmatrats-brn-royal-vogue-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/zfmatrats-brn-royal-vogue-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN VOUGE 200×200 см</name>
@@ -5323,7 +5323,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/s5matrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/s5matrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN CLAREMONT 150×200 см</name>
@@ -5348,7 +5348,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dsmatrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/dsmatrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN CLAREMONT 160×200 см</name>
@@ -5373,7 +5373,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ermatrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ermatrats-brn-premium-claremont-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац BRN CLAREMONT 180×200 см</name>
@@ -5398,7 +5398,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/0lmatrats-brn-premium-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/0lmatrats-brn-premium-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац BRN PREMIUM 180×200 см</name>
@@ -5423,7 +5423,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/mydityachiy-matrats-brn-baby-junior-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/mydityachiy-matrats-brn-baby-junior-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Дитячий матрац BRN BABY JUNIOR 60×120 см</name>
@@ -5449,7 +5449,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/padityachiy-matrats-brn-baby-junior-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/padityachiy-matrats-brn-baby-junior-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Дитячий матрац BRN BABY JUNIOR 70×140 см</name>
@@ -5475,7 +5475,7 @@
         <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/wmmatrats-jbm-zen-25-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/wmmatrats-jbm-zen-25-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац JBM ZEN 140×200 см</name>
@@ -5499,7 +5499,7 @@
         <stock_quantity>173</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ufmatrats-jbm-zen-25-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ufmatrats-jbm-zen-25-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац JBM ZEN 160×200 см</name>
@@ -5523,7 +5523,7 @@
         <stock_quantity>60</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/smmatrats-jbm-zen-25-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/smmatrats-jbm-zen-25-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац JBM ZEN 180×200 см</name>
@@ -5547,7 +5547,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/hdmatrats-empire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/hdmatrats-empire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац JBM Empire 140×200 см</name>
@@ -5572,7 +5572,7 @@
         <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/m5matrats-empire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/m5matrats-empire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац JBM Empire 160×200 см</name>
@@ -5597,7 +5597,7 @@
         <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/cgmatrats-empire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cgmatrats-empire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац JBM Empire 180×200 см</name>
@@ -5623,7 +5623,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vsmatrats-samurai-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vsmatrats-samurai-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац JBM Samurai 140×200 см</name>
@@ -5647,7 +5647,7 @@
         <stock_quantity>29</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/upmatrats-samurai-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/upmatrats-samurai-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац JBM Samurai 160×200 см</name>
@@ -5671,7 +5671,7 @@
         <stock_quantity>20</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ogmatrats-samurai-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ogmatrats-samurai-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац JBM Samurai 180×200 см</name>
@@ -5695,7 +5695,7 @@
         <stock_quantity>18</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/dumatrac-tao-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/dumatrac-tao-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац JBM TAO 90×190 см</name>
@@ -5719,7 +5719,7 @@
         <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/w9matrac-tao-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/w9matrac-tao-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац JBM TAO 140×200 см</name>
@@ -5742,7 +5742,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/kovdra-puhova-dorelan-clio-classico-220-x-155-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/kovdra-puhova-dorelan-clio-classico-220-x-155-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра пухова Dorelan CLIO CLASSICO 220×155 см</name>
@@ -5762,7 +5762,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/kovdra-puhova-dorelan-clio-leggero-200-x-135-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/kovdra-puhova-dorelan-clio-leggero-200-x-135-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра гіпоалергенна Dorelan Myo 200×135 см</name>
@@ -5783,7 +5783,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>25</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/kovdra-puhova-dorelan-clio-leggero-220-x-155-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/kovdra-puhova-dorelan-clio-leggero-220-x-155-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Ковдра гіпоалергенна Dorelan Myo 220×155 см</name>
@@ -5804,7 +5804,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/utkenzo.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/utkenzo.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso Kenzo 90×190 см</name>
@@ -5831,7 +5831,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-advance-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-evolution-advance-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM Evolution ADVANCE 160×200 см</name>
@@ -5856,7 +5856,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-ambition-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-evolution-ambition-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM Evolution AMBITION 160×200 см</name>
@@ -5880,7 +5880,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-takego-big-roll-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-takego-big-roll-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM Take&amp;Go BIG ROLL 160×200 см</name>
@@ -5904,7 +5904,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-diamond-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-emm-diamond-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM DIAMOND 160×200 см</name>
@@ -5929,7 +5929,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-geometry-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-emm-geometry-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM GEOMETRY 160×200 см</name>
@@ -5954,7 +5954,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-emm-melange-2-v-1-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-emm-melange-2-v-1-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац EMM Ukraine EMM Melange 2 в 1 160×200 см</name>
@@ -5979,7 +5979,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-balance-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-melange-balance-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM Melange BALANCE 160×200 см</name>
@@ -6004,7 +6004,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-kokos-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-melange-kokos-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM Melange KOKOS 160×200 см</name>
@@ -6029,7 +6029,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-memory-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-emm-melange-memory-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац EMM Ukraine EMM Melange MEMORY 160×200 см</name>
@@ -6054,7 +6054,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-emm-melange-pocket-160200-sm-doctorson-com-ua-cover.png</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-emm-melange-pocket-160200-sm-doctorson-com-ua-cover.png</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац EMM Ukraine EMM Melange POCKET 160×200 см</name>
@@ -6078,7 +6078,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-120200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-120200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 120×200 см</name>
@@ -6103,7 +6103,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 160×200 см</name>
@@ -6128,7 +6128,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 180×200 см</name>
@@ -6153,7 +6153,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-200200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-grand-palace-v1-200200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso GRAND PALACE V1 200×200 см</name>
@@ -6178,7 +6178,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-karibian-descanso-the-unique-fr-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-karibian-descanso-the-unique-fr-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso THE UNIQUE FR 160×200 см</name>
@@ -6203,7 +6203,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-botanic-v7-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-botanic-v7-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso BOTANIC V7 160×200 см</name>
@@ -6228,7 +6228,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-botanic-v7-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-botanic-v7-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso BOTANIC V7 180×200 см</name>
@@ -6253,7 +6253,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-botanic-v7-200200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-botanic-v7-200200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso BOTANIC V7 200×200 см</name>
@@ -6278,7 +6278,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-continental-v5-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-continental-v5-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso CONTINENTAL V5 180×200 см</name>
@@ -6303,7 +6303,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-continental-v5-200200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-continental-v5-200200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso CONTINENTAL V5 200×200 см</name>
@@ -6328,7 +6328,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-eterna-v4-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-eterna-v4-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso ETERNA V4 180×200 см</name>
@@ -6354,7 +6354,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-karibian-descanso-innova-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-karibian-descanso-innova-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso INNOVA 160×200 см</name>
@@ -6379,7 +6379,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-karibian-descanso-innova-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/prughinniy-matrac-karibian-descanso-innova-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Karibian Descanso INNOVA 180×200 см</name>
@@ -6404,7 +6404,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-maison-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-maison-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MAISON 160×200 см</name>
@@ -6429,7 +6429,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-maison-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-maison-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso MAISON 180×200 см</name>
@@ -6454,7 +6454,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-tribal-v1-120200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-tribal-v1-120200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso TRIBAL V1 120×200 см</name>
@@ -6480,7 +6480,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-tribal-v1-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-tribal-v1-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso TRIBAL V1 160×200 см</name>
@@ -6506,7 +6506,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-karibian-descanso-tribal-v1-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-karibian-descanso-tribal-v1-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Karibian Descanso TRIBAL V1 180×200 см</name>
@@ -6533,7 +6533,7 @@
         <stock_quantity>30</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-riviera-prime-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Riviera Prime 160×200 см</name>
@@ -6557,7 +6557,7 @@
         <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-180200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-riviera-prime-180200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Riviera Prime 180×200 см</name>
@@ -6581,7 +6581,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bwmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bwmatrac-bliss-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Bliss 140×200 см</name>
@@ -6606,7 +6606,7 @@
         <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/cwmatrac-diora-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/cwmatrac-diora-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence DIORA 140×200 см</name>
@@ -6633,7 +6633,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/fzmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/fzmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Serenity Ultra Lightness 80×200 см</name>
@@ -6658,7 +6658,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/hmmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/hmmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац FDM Absoli 160×190 см</name>
@@ -6683,7 +6683,7 @@
         <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/gjmatrac-brize-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/gjmatrac-brize-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Brize 160×190 см</name>
@@ -6709,7 +6709,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/famatrac-sirius-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/famatrac-sirius-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Sirius 160×190 см</name>
@@ -6735,7 +6735,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/rgmatrac-silence-elara-ultra-calm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/rgmatrac-silence-elara-ultra-calm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Elara Ultra Calm 160×190 см</name>
@@ -6760,7 +6760,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/frmatrac-desire-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/frmatrac-desire-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Desire 160×190 см</name>
@@ -6786,7 +6786,7 @@
         <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/4zmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/4zmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 120×190 см</name>
@@ -6812,7 +6812,7 @@
         <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/9cmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/9cmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 160×190 см</name>
@@ -6838,7 +6838,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vwmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vwmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Fortuna 150×195 см</name>
@@ -6864,7 +6864,7 @@
         <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/9jmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/9jmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 140×190 см</name>
@@ -6890,7 +6890,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/csmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/csmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Alfa 160×190 см</name>
@@ -6915,7 +6915,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/ikmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/ikmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Пружинний матрац Silence Imperium Ultra Premium 190×200 см</name>
@@ -6940,7 +6940,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/vsmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/vsmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац Silence Lavina Natural Comfort 190×200 см</name>
@@ -6965,7 +6965,7 @@
         <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-fdm-aveline-140200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-fdm-aveline-140200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Aveline 140×200 см</name>
@@ -6987,7 +6987,7 @@
         <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-fdm-aveline-160200-sm-doctorson-com-ua-cover.jpg</picture>
+        <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-fdm-aveline-160200-sm-doctorson-com-ua-cover.jpg</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <name>Безпружинний матрац FDM Aveline 160×200 см</name>
