@@ -2274,7 +2274,7 @@
         '.npw-bl b{flex:none;font-size:15px;white-space:nowrap}.npw-bl s{display:block;font-size:12px;color:#999;font-weight:400}';
       document.head.appendChild(css);
       var box = el('div', 'npw-bulbs');
-      box.appendChild(el('h3', '', '💡 Лампи до цього світильника'));
+      box.appendChild(el('h3', '', 'Лампи до цього світильника'));
       box.appendChild(el('p', '', 'Цоколь ' + sock + (cnt > 1 ? ' · потрібно ' + cnt + ' лампи' : '') + '. Лампи в комплект не входять — ці є в наявності, додайте до замовлення.'));
       list.forEach(function (r) {
         var a = el('a', 'npw-bl'); a.href = r[5]; a.target = '_blank'; a.rel = 'noopener';
@@ -2444,7 +2444,7 @@
       if (!after || document.querySelector('.npw-adv')) return null;
       var b = el('div', 'npw-adv');
       b.setAttribute('style', 'margin:14px 0;padding:14px 16px;border:1px solid #e3dccd;border-left:4px solid #C5B584;border-radius:10px;background:#fffdf8;font-size:14px;line-height:1.5;color:#333');
-      b.innerHTML = '<div style="font-weight:700;color:#1d1d1b;margin-bottom:6px">💡 ' + title + '</div><div class="npw-adv-c"></div>';
+      b.innerHTML = '<div style="display:flex;align-items:center;gap:8px;font-weight:700;color:#1d1d1b;margin-bottom:6px"><span style="line-height:0">' + NPW_ICO('tip', 24) + '</span>' + title + '</div><div class="npw-adv-c"></div>';
       b.querySelector('.npw-adv-c').innerHTML = html;
       after.parentNode.insertBefore(b, after.nextSibling);
       window.__npwAdv = true; return b;
@@ -2556,6 +2556,130 @@
     }
   }
 
+  /* фірмові лінійні іконки (як іконки шапки сайту): чорна лінія + золотий акцент */
+  var NPW_ICO = (function () {
+    var G = '#C5B584';
+    function svg(w, body) { return '<svg width="' + w + '" height="' + w + '" viewBox="0 0 48 48" fill="none" stroke="#1d1d1b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + '</svg>'; }
+    var P = {
+      liv: '<path d="M8 30v-8a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v8"/><path d="M5 26a3 3 0 0 1 6 0v6h26v-6a3 3 0 0 1 6 0v10H5z"/><path d="M9 36v3M39 36v3"/><path d="M16 18v-4M32 18v-4" stroke="' + G + '"/>',
+      bed: '<path d="M6 38V12M42 38V26"/><path d="M6 30h36v-4a4 4 0 0 0-4-4H20v8"/><rect x="10" y="22" width="8" height="5" rx="2.5" stroke="' + G + '"/><path d="M6 34h36"/>',
+      lamp: '<path d="M24 4v10"/><path d="M14 26a10 10 0 0 1 20 0z"/><path d="M20 30a4 4 0 0 0 8 0" stroke="' + G + '"/><path d="M24 36v2M16 34l-2 2M32 34l2 2" stroke="' + G + '"/>',
+      kit: '<path d="M10 22h28v12a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"/><path d="M6 22h4M38 22h4"/><path d="M18 16c0-3 3-3 3-6M26 16c0-3 3-3 3-6" stroke="' + G + '"/>',
+      kid: '<circle cx="24" cy="27" r="11"/><circle cx="15" cy="15" r="4"/><circle cx="33" cy="15" r="4"/><circle cx="20" cy="25" r="1" stroke="' + G + '"/><circle cx="28" cy="25" r="1" stroke="' + G + '"/><path d="M21 31a4 4 0 0 0 6 0" stroke="' + G + '"/>',
+      bath: '<path d="M6 24h36v4a10 10 0 0 1-10 10H16A10 10 0 0 1 6 28z"/><path d="M12 24V10a4 4 0 0 1 8 0"/><path d="M14 38l-2 4M34 38l2 4"/><path d="M20 14v2M17 17v2M23 17v2" stroke="' + G + '"/>',
+      hall: '<path d="M12 42V6h24v36"/><path d="M6 42h36"/><circle cx="30" cy="25" r="1.5" stroke="' + G + '"/>',
+      off: '<rect x="8" y="10" width="32" height="20" rx="2"/><path d="M20 38h8M24 30v8"/><path d="M14 20h8" stroke="' + G + '"/>',
+      out: '<path d="M24 42V26"/><path d="M24 6c8 0 12 6 12 12s-5 9-12 9-12-3-12-9 4-12 12-12z"/><path d="M8 42h32"/><circle cx="38" cy="10" r="3" stroke="' + G + '"/>',
+      bulb: '<path d="M18 30c-3-2-6-6-6-11a12 12 0 0 1 24 0c0 5-3 9-6 11v4H18z"/><path d="M19 38h10M21 42h6"/><path d="M24 30v-8l-3-3M24 22l3-3" stroke="' + G + '"/>',
+      tip: '<path d="M18 30c-3-2-6-6-6-11a12 12 0 0 1 24 0c0 5-3 9-6 11v4H18z"/><path d="M19 38h10M21 42h6"/><path d="M24 30v-8l-3-3M24 22l3-3" stroke="' + G + '"/>',
+      filter: '<path d="M8 14h20M36 14h4M8 34h4M20 34h20"/><circle cx="32" cy="14" r="4" stroke="' + G + '"/><circle cx="16" cy="34" r="4" stroke="' + G + '"/><path d="M8 24h10M26 24h14"/><circle cx="22" cy="24" r="4"/>'
+    };
+    return function (k, w) { return P[k] ? svg(w || 40, P[k]) : ''; };
+  })();
+
+  /* ---------- DoctorDeco: власні фільтри (дані: np/deco_filter.json, make_deco_filter.py) ---------- */
+  function initDecoFilter() {
+    if (!/doctordeco/.test(location.hostname) || window.__npwF) return;
+    var dl = document.querySelector('.js_data_let'), top = document.querySelector('.sorting-top-block');
+    if (!dl || !top) return;
+    var CID = +dl.getAttribute('data-cat_id'); if (!CID) return;
+    window.__npwF = true;
+    fetch(NPW_BASE + 'deco_filter.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(function (J) {
+      var all = (J.d || []).filter(function (x) { return x.c.indexOf(CID) >= 0; });
+      if (all.length < 6) return;
+      var root = all[0].c[all[0].c.length - 1], light = root === 3, furn = root === 2;
+      var btn = el('button', 'npw-f-btn'); btn.type = 'button';
+      btn.setAttribute('style', 'display:flex;align-items:center;gap:10px;width:100%;margin:0 0 14px;padding:13px 16px;border:1px solid #1d1d1b;border-radius:10px;background:#fff;font:inherit;font-size:15px;cursor:pointer;color:#1d1d1b;text-align:left');
+      btn.innerHTML = '<span style="line-height:0">' + NPW_ICO('filter', 26) + '</span><span style="flex:1"><b>Фільтри</b> <span style="color:#777">— ' +
+        (light ? 'колір, цоколь, площа освітлення, для ванної' : furn ? 'колір, матеріал, розкладні, ціна' : 'колір, бренд, ціна') + ' · ' + all.length + ' товарів у наявності</span></span><span>›</span>';
+      top.parentNode.insertBefore(btn, top);
+      btn.onclick = function () { open(); };
+      var F = {}, sort = 'pop', shown = 24;
+      function bk(x, f) {   // значення товару для фасету
+        switch (f) {
+          case 't': return x.t; case 'col': return x.col; case 'b': return x.b; case 'base': return x.base; case 'mat': return x.mat;
+          case 'k': return !x.k ? '' : x.k === 1 ? '1 лампа' : x.k <= 3 ? '2–3 лампи' : x.k <= 6 ? '4–6 ламп' : '7 і більше';
+          case 'm2': return !x.m2 ? '' : x.m2 <= 10 ? 'до 10 м²' : x.m2 <= 20 ? '10–20 м²' : x.m2 <= 35 ? '20–35 м²' : 'понад 35 м²';
+          case 'ip': return x.ip >= 44 ? 'Для ванної та вулиці (IP44+)' : '';
+          case 'kel': return !x.kel ? '' : x.kel <= 3000 ? 'Тепле (до 3000 K)' : 'Нейтральне (4000 K+)';
+          case 'opt': return [x.dim ? 'Диммер' : '', x.rc ? 'Пульт' : '', x.ext ? 'Розкладний' : '', x.o ? 'Зі знижкою' : ''].filter(Boolean);
+          case 'pr': return x.p <= 3000 ? 'до 3 000 ₴' : x.p <= 8000 ? '3 000 – 8 000 ₴' : x.p <= 20000 ? '8 000 – 20 000 ₴' : 'понад 20 000 ₴';
+        }
+        return '';
+      }
+      var FAC = [['t', 'Тип'], ['pr', 'Ціна'], ['col', 'Колір']].concat(light ? [['m2', 'Освітить площу'], ['base', 'Цоколь'], ['k', 'Кількість ламп'], ['kel', 'Світло'], ['ip', 'Захист від вологи']] : furn ? [['mat', 'Матеріал']] : []).concat([['opt', 'Особливості'], ['b', 'Бренд']]);
+      var ORD = { pr: ['до 3 000 ₴', '3 000 – 8 000 ₴', '8 000 – 20 000 ₴', 'понад 20 000 ₴'], m2: ['до 10 м²', '10–20 м²', '20–35 м²', 'понад 35 м²'], k: ['1 лампа', '2–3 лампи', '4–6 ламп', '7 і більше'] };
+      function vals(x, f) { var v = bk(x, f); return Array.isArray(v) ? v : (v ? [v] : []); }
+      function pass(x, skip) {
+        for (var f in F) { if (f === skip || !F[f].length) continue; var v = vals(x, f); if (!F[f].some(function (a) { return v.indexOf(a) >= 0; })) return false; }
+        return true;
+      }
+      function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+      var m, L, R;
+      function open() {
+        if (!document.getElementById('npw-f-css')) {
+          var st = el('style'); st.id = 'npw-f-css';
+          st.textContent = '.npw-f{position:fixed;inset:0;z-index:2147482970;background:rgba(0,0,0,.5);display:flex;justify-content:flex-end}' +
+            '.npw-f-b{width:100%;max-width:1100px;height:100%;background:#fff;display:flex;flex-direction:column;font-size:14px;color:#222}' +
+            '.npw-f-h{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #eee}.npw-f-h b{flex:1;font-size:18px}' +
+            '.npw-f-h select{padding:8px;border:1px solid #ccc;border-radius:8px;font:inherit}.npw-f-x{border:0;background:none;font-size:28px;cursor:pointer;color:#888}' +
+            '.npw-f-w{flex:1;display:flex;min-height:0}.npw-f-l{width:270px;overflow:auto;padding:10px 18px;border-right:1px solid #eee;box-sizing:border-box}' +
+            '.npw-f-r{flex:1;overflow:auto;padding:14px 18px}.npw-f-l h4{margin:14px 0 6px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:#9C8C5C}' +
+            '.npw-f-l label{display:flex;gap:8px;align-items:center;padding:4px 0;cursor:pointer}.npw-f-l label span{flex:1}.npw-f-l label small{color:#999}' +
+            '.npw-f-l input{accent-color:#1d1d1b;width:17px;height:17px}.npw-f-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}' +
+            '.npw-f-g a{display:block;border:1px solid #eee;border-radius:10px;padding:8px;color:#222;text-decoration:none;font-size:13px;line-height:1.3}' +
+            '.npw-f-g img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;margin-bottom:6px}.npw-f-g b{display:block;font-size:16px;margin-top:4px;color:#1d1d1b}' +
+            '.npw-f-g s{color:#999;font-size:12px;margin-left:6px}.npw-f-g small{display:block;color:#2e7d32;margin-top:3px}' +
+            '.npw-f-more{display:block;margin:16px auto;padding:12px 22px;border:1px solid #1d1d1b;border-radius:8px;background:#fff;font:inherit;cursor:pointer}' +
+            '.npw-f-mb{display:none}@media(max-width:760px){.npw-f-l{display:none;position:absolute;inset:57px 0 60px;width:auto;background:#fff;z-index:2;border:0}.npw-f-l.on{display:block}' +
+            '.npw-f-mb{display:flex;gap:8px;padding:10px 14px;border-top:1px solid #eee}.npw-f-mb button{flex:1;padding:12px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;border:1px solid #1d1d1b;background:#fff}' +
+            '.npw-f-mb button.k{background:#1d1d1b;color:#fff}.npw-f-g{grid-template-columns:repeat(2,1fr)}.npw-f-b{position:relative}}';
+          document.head.appendChild(st);
+        }
+        m = el('div', 'npw-f');
+        m.innerHTML = '<div class="npw-f-b"><div class="npw-f-h"><b>Фільтри</b><select><option value="pop">Спершу популярні</option><option value="pa">Спершу дешевші</option><option value="pd">Спершу дорожчі</option></select><button type="button" class="npw-f-x" aria-label="Закрити">×</button></div>' +
+          '<div class="npw-f-w"><div class="npw-f-l"></div><div class="npw-f-r"></div></div><div class="npw-f-mb"><button type="button" class="fl">Фільтри</button><button type="button" class="k">Показати</button></div></div>';
+        L = m.querySelector('.npw-f-l'); R = m.querySelector('.npw-f-r');
+        m.querySelector('select').value = sort;
+        m.querySelector('select').onchange = function () { sort = this.value; shown = 24; draw(); };
+        m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-f-x')) m.remove(); });
+        m.querySelector('.fl').onclick = function () { L.classList.toggle('on'); };
+        m.querySelector('.k').onclick = function () { L.classList.remove('on'); R.scrollTop = 0; };
+        document.body.appendChild(m); draw();
+      }
+      function draw() {
+        var html = '';
+        FAC.forEach(function (fc) {
+          var f = fc[0], cnt = {};
+          all.forEach(function (x) { if (!pass(x, f)) return; vals(x, f).forEach(function (v) { cnt[v] = (cnt[v] || 0) + 1; }); });
+          var keys = Object.keys(cnt); if (keys.length < 2 && !(F[f] || []).length) return;
+          keys.sort(function (a, b) { var o = ORD[f]; return o ? o.indexOf(a) - o.indexOf(b) : cnt[b] - cnt[a]; });
+          html += '<h4>' + fc[1] + '</h4>' + keys.slice(0, f === 'b' || f === 't' ? 30 : 15).map(function (k) {
+            var on = (F[f] || []).indexOf(k) >= 0;
+            return '<label><input type="checkbox" data-f="' + f + '" value="' + k.replace(/"/g, '&quot;') + '"' + (on ? ' checked' : '') + '><span>' + k + '</span><small>' + cnt[k] + '</small></label>';
+          }).join('');
+        });
+        if (Object.keys(F).some(function (f) { return F[f].length; })) html = '<button type="button" class="npw-f-reset" style="margin:6px 0;border:0;background:none;color:#9C8C5C;text-decoration:underline;cursor:pointer;font:inherit;padding:0">Скинути всі фільтри</button>' + html;
+        L.innerHTML = html;
+        L.querySelectorAll('input[data-f]').forEach(function (i) {
+          i.onchange = function () { var f = i.getAttribute('data-f'); F[f] = F[f] || []; if (i.checked) F[f].push(i.value); else F[f] = F[f].filter(function (v) { return v !== i.value; }); shown = 24; draw(); };
+        });
+        var rs = L.querySelector('.npw-f-reset'); if (rs) rs.onclick = function () { F = {}; draw(); };
+        var res = all.filter(function (x) { return pass(x); });
+        res.sort(function (a, b) { return sort === 'pa' ? a.p - b.p : sort === 'pd' ? b.p - a.p : (b.q - a.q) || (a.p - b.p); });
+        m.querySelector('.k').textContent = 'Показати ' + res.length;
+        R.innerHTML = '<div style="margin:0 0 12px;color:#777">Знайдено <b style="color:#1d1d1b">' + res.length + '</b> товарів у наявності · безкоштовна доставка</div>' +
+          (res.length ? '<div class="npw-f-g">' + res.slice(0, shown).map(function (x) {
+            return '<a href="' + x.u + '"><img loading="lazy" src="' + x.i.replace('/market/big/', '/market/small/') + '" alt=""><span>' + x.n.replace(/</g, '') + '</span><b>' + fmt(x.p) + ' ₴' + (x.o ? '<s>' + fmt(x.o) + ' ₴</s>' : '') + '</b>' +
+              '<small>✓ Отримаєте ' + npwDeliveryDate(x.b) + '</small></a>';
+          }).join('') + '</div>' + (res.length > shown ? '<button type="button" class="npw-f-more">Показати ще ' + Math.min(24, res.length - shown) + '</button>' : '')
+            : '<p>Нічого не знайдено. <a href="#" class="npw-f-r0" style="color:#9C8C5C">Скинути фільтри</a> або <a href="#pidbir" style="color:#9C8C5C">попросіть дизайнера підібрати</a>.</p>');
+        var mo = R.querySelector('.npw-f-more'); if (mo) mo.onclick = function () { shown += 24; draw(); };
+        var r0 = R.querySelector('.npw-f-r0'); if (r0) r0.onclick = function (e) { e.preventDefault(); F = {}; draw(); };
+      }
+    }).catch(function () {});
+  }
+
   /* ---------- DoctorDeco: «Затишок під ключ» — готові комплекти для кімнати під бюджет (дані: np/deco_rooms.json) ---------- */
   function npwRoomSet(room) {
     if (!document.getElementById('npw-rs-css')) {
@@ -2619,7 +2743,7 @@
         var id = cur(s); if (!id) return; var x = I(id), o = isOff(s);
         if (!o) { sum += x.p * s.qty; cnt += s.qty; }
         var c = el('div', 'npw-rs-c' + (o ? ' off' : ''));
-        c.innerHTML = '<em>' + s.n + (s.qty > 1 ? ' × ' + s.qty : '') + '</em><a href="' + x.u + '" target="_blank" rel="noopener"><img loading="lazy" src="' + x.i + '" alt=""><span></span></a><b>' + fmt(x.p * s.qty) + ' ₴</b>' +
+        c.innerHTML = '<em>' + s.n + (s.qty > 1 ? ' × ' + s.qty : '') + '</em><a href="' + x.u + '" target="_blank" rel="noopener"><img loading="lazy" src="' + x.i.replace('/market/big/', '/market/small/') + '" alt=""><span></span></a><b>' + fmt(x.p * s.qty) + ' ₴</b>' +
           '<div class="bt">' + (o ? '<button type="button" data-a="on">+ Додати</button>' : (s.t[T].length > 1 ? '<button type="button" data-a="next">Інший варіант</button>' : '') + '<button type="button" data-a="off">Прибрати</button>') + '</div>';
         c.querySelector('span').textContent = x.n;
         c.querySelectorAll('[data-a]').forEach(function (b) {
@@ -2677,7 +2801,7 @@
     if (sl && /^\/(uk|ru)?\/?$/.test(location.pathname) && !document.querySelector('.npw-rs-home')) {
       var box = el('div', 'npw-rs-home container');
       box.setAttribute('style', 'margin:48px auto 28px;padding:0 15px;box-sizing:border-box');
-      var T2 = [['liv', '🛋', 'Вітальня'], ['bed', '🛏', 'Спальня'], ['', '💡', 'Підібрати світло']];
+      var T2 = [['liv', NPW_ICO('liv', 44), 'Вітальня'], ['bed', NPW_ICO('bed', 44), 'Спальня'], ['', NPW_ICO('bulb', 44), 'Підібрати світло']];
       box.innerHTML = '<div style="margin:0 0 22px;padding:20px 22px;border-radius:14px;background:#1d1d1b;color:#fff;line-height:1.45">' +
         '<div style="font-size:22px;font-weight:600;margin:0 0 6px">Вам не треба розбиратися в меблях і світлі</div>' +
         '<div style="font-size:16px;color:#e8e2d3">Скажіть, яку кімнату облаштовуєте і скільки готові витратити — ми підберемо, порахуємо і привеземо до конкретної дати. ' +
@@ -2728,7 +2852,7 @@
         '.npw-lq h3{margin:0 0 4px;font-size:21px;color:#1d1d1b}.npw-lq p.s{margin:0 0 16px;color:#777;font-size:14px}' +
         '.npw-lq-o{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}' +
         '.npw-lq-o button{padding:14px 10px;border:1px solid #ddd;border-radius:10px;background:#faf7f1;font:inherit;font-size:15px;cursor:pointer;color:#1d1d1b;text-align:center}' +
-        '.npw-lq-o button span{display:block;font-size:24px;margin-bottom:4px}' +
+        '.npw-lq-o button span{display:block;line-height:0;margin-bottom:6px}' +
         '@media (hover:hover){.npw-lq-o button:hover{border-color:#C5B584;background:#f3ecdc}}' +
         '.npw-lq-r{display:flex;align-items:center;gap:14px;margin:8px 0 18px}.npw-lq-r input{flex:1;accent-color:#C5B584}.npw-lq-r b{min-width:70px;font-size:22px}' +
         '.npw-lq-go{width:100%;padding:13px;border:0;border-radius:8px;background:#1d1d1b;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-top:6px}' +
@@ -2741,14 +2865,14 @@
       document.head.appendChild(st);
     }
     var ROOMS = [
-      ['liv', '🛋', 'Вітальня', 150, ['lyustra', 'stel'], ['bra', 'torsher']],
-      ['bed', '🛏', 'Спальня', 120, ['lyustra', 'stel'], ['bra', 'nastil']],
-      ['kit', '🍳', 'Кухня', 250, ['lyustra', 'tochk'], ['stel', 'bra']],
-      ['kid', '🧸', 'Дитяча', 200, ['stel', 'lyustra'], ['nastil', 'bra']],
-      ['bath', '🛁', 'Ванна', 200, ['stel', 'tochk', 'bra'], []],
-      ['hall', '🚪', 'Коридор', 100, ['stel', 'tochk'], ['bra']],
-      ['off', '💻', 'Кабінет', 300, ['stel', 'lyustra'], ['nastil', 'torsher']],
-      ['out', '🌳', 'Вулиця / тераса', 0, ['vul'], []]
+      ['liv', NPW_ICO('liv', 34), 'Вітальня', 150, ['lyustra', 'stel'], ['bra', 'torsher']],
+      ['bed', NPW_ICO('bed', 34), 'Спальня', 120, ['lyustra', 'stel'], ['bra', 'nastil']],
+      ['kit', NPW_ICO('kit', 34), 'Кухня', 250, ['lyustra', 'tochk'], ['stel', 'bra']],
+      ['kid', NPW_ICO('kid', 34), 'Дитяча', 200, ['stel', 'lyustra'], ['nastil', 'bra']],
+      ['bath', NPW_ICO('bath', 34), 'Ванна', 200, ['stel', 'tochk', 'bra'], []],
+      ['hall', NPW_ICO('hall', 34), 'Коридор', 100, ['stel', 'tochk'], ['bra']],
+      ['off', NPW_ICO('off', 34), 'Кабінет', 300, ['stel', 'lyustra'], ['nastil', 'torsher']],
+      ['out', NPW_ICO('out', 34), 'Вулиця / тераса', 0, ['vul'], []]
     ];
     var A = { room: null, area: 16, h: 1, budget: 0 }, data = null, step = 0;
     var m = el('div', 'npw-lq');
@@ -2852,7 +2976,7 @@
     if (top && /Світло|Свет/.test(crumbs + ' ' + ((document.querySelector('h1') || {}).textContent || '')) && !document.querySelector('.npw-lq-ban')) {
       var bn = el('div', 'npw-lq-ban');
       bn.setAttribute('style', 'display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 16px;padding:14px 18px;border:1px solid #e3dccd;border-radius:12px;background:#faf7f1;font-size:15px;line-height:1.35');
-      bn.innerHTML = '<span style="font-size:26px">💡</span><span style="flex:1;min-width:200px"><b style="color:#1d1d1b">Не знаєте, що обрати?</b><br><span style="color:#777">Підберемо світло для вашої кімнати за 30 секунд і порахуємо, скільки його потрібно</span></span>' +
+      bn.innerHTML = '<span style="line-height:0">' + NPW_ICO('bulb', 36) + '</span><span style="flex:1;min-width:200px"><b style="color:#1d1d1b">Не знаєте, що обрати?</b><br><span style="color:#777">Підберемо світло для вашої кімнати за 30 секунд і порахуємо, скільки його потрібно</span></span>' +
         '<button type="button" data-npw-lq style="padding:11px 18px;border:0;border-radius:8px;background:#1d1d1b;color:#fff;font:inherit;font-weight:600;cursor:pointer">Підібрати світло</button>';
       top.parentNode.insertBefore(bn, top);
     }
@@ -3090,7 +3214,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

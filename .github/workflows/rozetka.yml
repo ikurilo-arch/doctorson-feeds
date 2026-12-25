@@ -40,8 +40,9 @@ jobs:
           if [ -s src/deco_rozetka.xml ] && [ -s src/deco_google.xml ]; then
             python3 build_deco.py src/deco_rozetka.xml src/deco_google.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json
             python3 make_bulbs.py src/deco_rozetka.xml src/deco_google.xml docs/np/bulbs.json || echo "bulbs: пропущено"
-            python3 make_light_quiz.py docs/deco/rozetka_uk.xml docs/np/deco_lights.json docs/np/deco_rooms.json || echo "light quiz: пропущено"
+            python3 make_light_quiz.py docs/deco/rozetka_uk.xml docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json || echo "light quiz: пропущено"
             python3 make_room_sets.py docs/deco/rozetka_uk.xml docs/np/deco_rooms.json || echo "room sets: пропущено"
+            python3 make_deco_filter.py docs/deco/rozetka_uk.xml docs/np/deco_filter.json || echo "deco filter: пропущено"
             if [ -s src/deco_mono.xml ] && [ -s src/deco_mono.json ]; then
               python3 build_deco_mono.py src/deco_mono.xml src/deco_rozetka.xml src/deco_google.xml src/deco_mono.json docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json
             fi
