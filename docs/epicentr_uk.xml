@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 15:03">
+<yml_catalog date="2026-12-25 15:05">
 <offers>
 <offer id="38" available="true">
 <price>3920</price>
@@ -14,6 +14,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="64e983a679bcb7dd9a67dbb429047b39">вовна</param>
+<param paramcode="4073" name="Жорсткість" valuecode="95c9169d7a63d26c01f23e98c51ff718">середня</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="15f80fd32edd67e5964ae6731e32d8e6">вовняний</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -690,6 +700,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="64e983a679bcb7dd9a67dbb429047b39">вовна</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="15f80fd32edd67e5964ae6731e32d8e6">вовняний</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -712,6 +732,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="64e983a679bcb7dd9a67dbb429047b39">вовна</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="15f80fd32edd67e5964ae6731e32d8e6">вовняний</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -734,6 +764,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="20047948bb3124505bda5ba5358cd2a7">латекс</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -756,6 +796,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="20047948bb3124505bda5ba5358cd2a7">латекс</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -778,6 +828,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -800,6 +860,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -822,6 +892,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -2375,6 +2455,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="550bf315b1a106f74d3c52f7ff4dd780">гелевий</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -2397,6 +2487,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -2419,6 +2519,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="550bf315b1a106f74d3c52f7ff4dd780">гелевий</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -2441,6 +2551,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="730c619b67a56deebec06ce7c3ea4c1a">жорстка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -2463,6 +2583,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="20047948bb3124505bda5ba5358cd2a7">латекс</param>
+<param paramcode="4073" name="Жорсткість" valuecode="95c9169d7a63d26c01f23e98c51ff718">середня</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="833040cf42213bae2ed1f48e2bd19d4a">висока (пружна)</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -3372,6 +3502,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -3633,6 +3773,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="64e983a679bcb7dd9a67dbb429047b39">вовна</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="15f80fd32edd67e5964ae6731e32d8e6">вовняний</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="fcd24c68d0de0192eeb2cba6a2ab78ab">бавовна</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="26905478ffcc4cd8ae7c0647208617d1">Lordflex’s</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -6885,6 +7035,16 @@
 <param paramcode="4752" name="Вид подушки" valuecode="2b43965bb4b563cae6a95a12db6b46fe">класична</param>
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
+<param paramcode="4073" name="Жорсткість" valuecode="95c9169d7a63d26c01f23e98c51ff718">середня</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="1a89c72d1e39d96ba73a37ce8cc81887">синтетичний</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -6906,6 +7066,16 @@
 <param paramcode="4752" name="Вид подушки" valuecode="2b43965bb4b563cae6a95a12db6b46fe">класична</param>
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="1a89c72d1e39d96ba73a37ce8cc81887">синтетичний</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -9297,6 +9467,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -9319,6 +9499,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -9341,6 +9531,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="95c9169d7a63d26c01f23e98c51ff718">середня</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="24611ce5cf524785821f5c3acb2ddc3f">Karibian Descanso</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -9363,6 +9563,16 @@
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
 <param paramcode="4984" name="Наповнювач" valuecode="6d975470c43a43bc4af5322637c6a898">Memory foam</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="effbb1481e8e350084a2aff0cc7f5959">пінополіуретан</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="71ddf1317c597a92ad543ea776f714f8">так</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
@@ -9384,6 +9594,16 @@
 <param paramcode="4752" name="Вид подушки" valuecode="2b43965bb4b563cae6a95a12db6b46fe">класична</param>
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="2868" name="Вікова група" valuecode="09857ba2f81d8a7fd4370e2f2114abc6">для дорослих</param>
+<param paramcode="4073" name="Жорсткість" valuecode="7f21ba50252c94b45630159b4dc034c0">м’яка</param>
+<param paramcode="3978" name="Тип наповнювача" valuecode="1a89c72d1e39d96ba73a37ce8cc81887">синтетичний</param>
+<param paramcode="4815" name="Висота" valuecode="3fc64a57dddcefac622cf866a99fbd21">середня</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="e0ef16f87d72484b3865320dd99ec890">поліестер</param>
+<param paramcode="2417" name="Знімний чохол" valuecode="3fd238bd4566414a4975fed518e344be">ні</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4826" name="Дизайн" valuecode="6ede9ff8c2ed7abee1b4daf6b4f21e73">однотонний</param>
+<param paramcode="5344" name="Упаковка" valuecode="57d360e65cbfa1db9d39d788c2416c3e">пакет</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
 <param paramcode="brand" name="Бренд" valuecode="28e6f7b05f4a4ece977551188c6fef29">FDM</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>

@@ -208,6 +208,23 @@ def pillow_params(o, p, m):
         if any(k in descr for k in key):
             out.append(opt("pillow", "4984", val))
             break
+    # обов'язкові поля набору 760 (довідник 25.12.2026)
+    if not any(x and x[0] == "4073" for x in out):
+        fm = re.search(r"(м[’'`]як|жорстк|середн)", descr)
+        out.append(opt("pillow", "4073", {"м": "м’яка", "ж": "жорстка", "с": "середня"}[fm.group(1)[0]] if fm else "середня"))
+    filler = ("гелевий" if "гел" in descr else "пінополіуретан" if any(k in descr for k in ("memory", "пам'ят", "пам’ят", "піна", "латекс"))
+              else "вовняний" if "вовн" in descr else "пухо-перовий" if "пух" in descr else "синтетичний")
+    out.append(opt("pillow", "3978", filler))
+    out.append(opt("pillow", "4815", "низька (м`яка)" if "низьк" in descr else "висока (пружна)" if "висок" in descr else "середня"))
+    cover = next((v for k, v in (("тенсел", "тенсель"), ("бамбук", "бамбук"), ("віскоз", "віскоза"), ("мікрофібр", "мікрофібра"),
+                                 ("бавовн", "бавовна"), ("cotton", "бавовна"), ("поліест", "поліестер")) if k in descr), "поліестер")
+    out.append(opt("pillow", "4944", cover))
+    out.append(opt("pillow", "2417", "так" if "знімн" in descr else "ні"))
+    out.append(opt("pillow", "12097", "білий"))
+    out.append(opt("pillow", "4826", "однотонний"))
+    out.append(opt("pillow", "5344", "пакет"))
+    out.append(opt("pillow", "14195", "14 днів з дня покупки"))
+    out.append(opt("pillow", "16278", "ні"))
     return out
 
 
