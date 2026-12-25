@@ -77,6 +77,14 @@ def is_bulb(o):
     return bool(BULB_RE.search(n) or BULB_ANY.search(n) or PARTS_RE.search(n))
 
 
+def eglo_pic(o):
+    """EGLO-обкладинки залиті масово за артикулом (/storage/market/big/eglo-12345.jpg), а фід сайту їх не показує."""
+    vc = (o.findtext("vendor_code") or "").strip()
+    if re.fullmatch(r"(?i)EGLO-\d+", vc):
+        return ["https://doctordeco.com.ua/storage/market/big/" + vc.lower() + ".jpg"]
+    return []
+
+
 def in_stock(o):
     if is_bulb(o):
         return False
@@ -104,7 +112,7 @@ def offer_data(o, prices):
     if not base:
         return None
     pics = [p.text.replace("/storage/market/small/", "/storage/market/big/")
-            for p in o.findall("picture") if p.text]
+            for p in o.findall("picture") if p.text] or eglo_pic(o)
     return {
         "id": oid,
         "url": fix_url(o.findtext("url")),

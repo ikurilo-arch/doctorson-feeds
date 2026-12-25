@@ -12,7 +12,7 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-from build_deco import google_prices, in_stock, uah
+from build_deco import eglo_pic, is_bulb, google_prices, in_stock, uah
 
 WAREHOUSE = "7322706"
 
@@ -56,9 +56,9 @@ def new_offer(o, cats):
                      ("description", o.findtext("description") or "")):
         ET.SubElement(x, tag).text = val
     imgs = ET.SubElement(x, "image_link")
-    for p in o.findall("picture"):
-        if p.text:
-            ET.SubElement(imgs, "picture").text = p.text.replace("/storage/market/small/", "/storage/market/big/")
+    pics = [p.text.replace("/storage/market/small/", "/storage/market/big/") for p in o.findall("picture") if p.text]
+    for u in pics or eglo_pic(o):
+        ET.SubElement(imgs, "picture").text = u
     tags = ET.SubElement(x, "tags")
     for p in o.findall("param"):
         if p.text:
@@ -104,6 +104,16 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
     codes = []
     for o in offers_el.findall("offer"):
         code = o.findtext("code")
+        src = stock.get(code, (0, None))[1]
+        if src is not None and is_bulb(src):  # лампи й комплектуючі — тільки на сайті (Igor, 25.12)
+            offers_el.remove(o)
+            continue
+        imgs = o.find("image_link")
+        if src is not None and (imgs is None or not list(imgs)):
+            if imgs is None:
+                imgs = ET.SubElement(o, "image_link")
+            for u in eglo_pic(src):
+                ET.SubElement(imgs, "picture").text = u
         codes.append(code)
         add_tags(o, code)
     added = 0
