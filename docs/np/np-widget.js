@@ -1984,7 +1984,7 @@
   }
 
   /* ---------- Заявка (підбір / дизайнерам) → Telegram ---------- */
-  function npwLead(kind) {
+  function npwLead(kind, pre) {
     var deco = /doctordeco/.test(location.hostname);
     if (!document.getElementById('npw-lead-css')) {
       var st = el('style'); st.id = 'npw-lead-css';
@@ -2010,6 +2010,7 @@
       '<div class="npw-ld-e">Вкажіть номер телефону</div><textarea name="t"></textarea>' +
       '<button type="button" class="npw-ld-go">Надіслати заявку</button></div>';
     m.querySelector('h3').textContent = title; m.querySelector('p').textContent = sub; m.querySelector('textarea').placeholder = ph;
+    if (pre) m.querySelector('textarea').value = pre;
     function close() { m.remove(); if (/^#(pidbir|designer)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
     m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-ld-x')) close(); });
     m.querySelector('.npw-ld-go').addEventListener('click', function () {
@@ -2187,7 +2188,7 @@
         [].forEach.call(it.querySelectorAll('a.slider-btn, a.slider-img-link'), function (a) {
           a.href = c.href; a.target = '_self'; if (a.classList.contains('slider-btn')) a.textContent = c.b;
           a.setAttribute('aria-label', c.t);
-          if (c.href === '#calc') a.onclick = function (e) { e.preventDefault(); if (window.npwChatOpen) window.npwChatOpen(ua ? 'Хочу безкоштовний розрахунок освітлення' : 'Хочу бесплатный расчёт освещения'); };
+          if (c.href === '#calc') a.onclick = function (e) { e.preventDefault(); if (window.npwLightQuiz) window.npwLightQuiz(); else if (window.npwChatOpen) window.npwChatOpen(ua ? 'Хочу безкоштовний розрахунок освітлення' : 'Хочу бесплатный расчёт освещения'); };
         });
         var src = it.querySelector('picture source'), img = it.querySelector('picture img');
         if (src) src.srcset = IMG + c.img + '-d.webp';
@@ -2378,7 +2379,7 @@
     var li = [];
     li.push('<li><i>✓</i><span><b>Офіційний дилер' + (brand && brand.length < 40 ? ' ' + brand : '') + '</b><small>Оригінал із гарантією виробника</small></span></li>');
     li.push('<li><i>★</i><span><b>Підберемо за вас — безкоштовно</b><small>З наявності (понад 10 000 товарів) та під замовлення</small></span></li>');
-    if (light) li.push('<li><i>☀</i><span><b>Безкоштовний розрахунок освітлення</b><small>За планом або фото кімнати</small></span></li>');
+    if (light) li.push('<li><i>☀</i><span><b>Безкоштовний розрахунок освітлення</b><small>За планом або фото кімнати · <a href="#svitlo" style="color:#9C8C5C">підібрати світло за 30 секунд</a></small></span></li>');
     li.push('<li><i>⌂</i><span><b>Безкоштовний виїзд на об\'єкт</b><small>Київ і Харків, інші міста — за домовленістю. Монтаж і збирання під ключ</small></span></li>');
     li.push('<li class="npw-dwhy-del"></li>');
     if (monoOn()) li.push('<li><i>₴</i><span><b>До 6 платежів без переплат</b><small>Покупка частинами monobank</small></span></li>');
@@ -2404,6 +2405,148 @@
     });
   }
 
+
+  /* ---------- DoctorDeco: квіз «Підбір світла за 30 секунд» (дані: np/deco_lights.json, make_light_quiz.py) ---------- */
+  function npwLightQuiz() {
+    var ua = !/\/ru\//.test(location.pathname);
+    if (!document.getElementById('npw-lq-css')) {
+      var st = el('style'); st.id = 'npw-lq-css';
+      st.textContent = '.npw-lq{position:fixed;inset:0;z-index:2147482990;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:10px}' +
+        '.npw-lq-b{position:relative;width:100%;max-width:720px;max-height:94vh;overflow:auto;background:#fff;color:#222;border-radius:14px;padding:24px 22px;font-size:15px;line-height:1.45;box-sizing:border-box;font-family:Onest,inherit}' +
+        '.npw-lq-x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#888}' +
+        '.npw-lq-pg{height:4px;background:#eee;border-radius:2px;margin:0 30px 18px 0}.npw-lq-pg i{display:block;height:100%;background:#C5B584;border-radius:2px;transition:width .3s}' +
+        '.npw-lq h3{margin:0 0 4px;font-size:21px;color:#1d1d1b}.npw-lq p.s{margin:0 0 16px;color:#777;font-size:14px}' +
+        '.npw-lq-o{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}' +
+        '.npw-lq-o button{padding:14px 10px;border:1px solid #ddd;border-radius:10px;background:#faf7f1;font:inherit;font-size:15px;cursor:pointer;color:#1d1d1b;text-align:center}' +
+        '.npw-lq-o button span{display:block;font-size:24px;margin-bottom:4px}' +
+        '@media (hover:hover){.npw-lq-o button:hover{border-color:#C5B584;background:#f3ecdc}}' +
+        '.npw-lq-r{display:flex;align-items:center;gap:14px;margin:8px 0 18px}.npw-lq-r input{flex:1;accent-color:#C5B584}.npw-lq-r b{min-width:70px;font-size:22px}' +
+        '.npw-lq-go{width:100%;padding:13px;border:0;border-radius:8px;background:#1d1d1b;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-top:6px}' +
+        '.npw-lq-sum{background:#faf7f1;border:1px solid #e3dccd;border-radius:10px;padding:14px 16px;margin:0 0 16px}.npw-lq-sum b{color:#1d1d1b}' +
+        '.npw-lq-h{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#9C8C5C;margin:14px 0 8px}' +
+        '.npw-lq-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:560px){.npw-lq-g{grid-template-columns:repeat(2,1fr)}}' +
+        '.npw-lq-g a{display:block;border:1px solid #eee;border-radius:10px;padding:8px;color:#222;text-decoration:none;font-size:13px;line-height:1.3}' +
+        '.npw-lq-g img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;margin-bottom:6px}.npw-lq-g a b{display:block;font-size:15px;margin-top:4px;color:#1d1d1b}' +
+        '.npw-lq-g small{display:block;color:#9C8C5C;margin-top:2px}.npw-lq-back{border:0;background:none;color:#777;font:inherit;cursor:pointer;padding:0;margin-top:12px;text-decoration:underline}';
+      document.head.appendChild(st);
+    }
+    var ROOMS = [
+      ['liv', '🛋', 'Вітальня', 150, ['lyustra', 'stel'], ['bra', 'torsher']],
+      ['bed', '🛏', 'Спальня', 120, ['lyustra', 'stel'], ['bra', 'nastil']],
+      ['kit', '🍳', 'Кухня', 250, ['lyustra', 'tochk'], ['stel', 'bra']],
+      ['kid', '🧸', 'Дитяча', 200, ['stel', 'lyustra'], ['nastil', 'bra']],
+      ['bath', '🛁', 'Ванна', 200, ['stel', 'tochk', 'bra'], []],
+      ['hall', '🚪', 'Коридор', 100, ['stel', 'tochk'], ['bra']],
+      ['off', '💻', 'Кабінет', 300, ['stel', 'lyustra'], ['nastil', 'torsher']],
+      ['out', '🌳', 'Вулиця / тераса', 0, ['vul'], []]
+    ];
+    var A = { room: null, area: 16, h: 1, budget: 0 }, data = null, step = 0;
+    var m = el('div', 'npw-lq');
+    m.innerHTML = '<div class="npw-lq-b"><button type="button" class="npw-lq-x" aria-label="Закрити">×</button><div class="npw-lq-pg"><i></i></div><div class="npw-lq-c"></div></div>';
+    var C = m.querySelector('.npw-lq-c');
+    m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-lq-x')) m.remove(); });
+    document.body.appendChild(m);
+    fetch(NPW_BASE + 'deco_lights.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); })
+      .then(function (j) { data = (j && j.d) || []; if (step === 4) result(); }).catch(function () { data = []; });
+    function pg(n) { m.querySelector('.npw-lq-pg i').style.width = (n * 25) + '%'; }
+    function opts(title, sub, list, cb) {
+      C.innerHTML = '<h3></h3><p class="s"></p><div class="npw-lq-o"></div>';
+      C.querySelector('h3').textContent = title; C.querySelector('.s').textContent = sub;
+      list.forEach(function (o) {
+        var b = el('button'); b.type = 'button'; b.innerHTML = (o[0] ? '<span>' + o[0] + '</span>' : '') + o[1];
+        b.onclick = function () { cb(o[2]); }; C.querySelector('.npw-lq-o').appendChild(b);
+      });
+    }
+    function s1() {
+      step = 1; pg(1);
+      opts('Для якої кімнати світло?', 'Підберемо світильники з наявності й порахуємо, скільки світла потрібно', ROOMS.map(function (r) { return [r[1], r[2], r]; }),
+        function (r) { A.room = r; r[0] === 'out' ? s4() : s2(); });
+    }
+    function s2() {
+      step = 2; pg(2);
+      C.innerHTML = '<h3>Яка площа кімнати?</h3><p class="s">Приблизно — можна посунути повзунок</p>' +
+        '<div class="npw-lq-r"><input type="range" min="3" max="80" step="1"><b></b></div>' +
+        '<h3 style="font-size:17px">Висота стелі</h3><div class="npw-lq-o" style="margin-top:8px"></div>';
+      var r = C.querySelector('input'), o = C.querySelector('b'); r.value = A.area;
+      function upd() { A.area = +r.value; o.textContent = r.value + ' м²'; } r.oninput = upd; upd();
+      [['до 2,7 м', 1], ['2,7–3 м', 1.15], ['понад 3 м', 1.3]].forEach(function (h) {
+        var b = el('button'); b.type = 'button'; b.textContent = h[0]; b.onclick = function () { A.h = h[1]; s4(); };
+        C.querySelector('.npw-lq-o').appendChild(b);
+      });
+    }
+    function s4() {
+      step = 3; pg(3);
+      opts('Бюджет на основний світильник?', 'Покажемо варіанти в цих межах', [['', 'до 3 000 ₴', 3000], ['', '3 000 – 8 000 ₴', 8000], ['', '8 000 – 20 000 ₴', 20000], ['', 'понад 20 000 ₴', 1e9], ['', 'Не важливо', 0]],
+        function (v) { A.budget = v; step = 4; pg(4); data ? result() : (C.innerHTML = '<p class="s">Підбираємо…</p>'); });
+    }
+    function est(x) { return x.lm || { lyustra: 2400, stel: 1600, tochk: 400, bra: 450, torsher: 800, nastil: 450, vul: 600 }[x.t] || 500; }
+    function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+    function result() {
+      var R = A.room, out = R[0] === 'out', need = out ? 0 : Math.round(R[3] * A.area * A.h / 50) * 50;
+      var lo = A.budget === 8000 ? 3000 : A.budget === 20000 ? 8000 : A.budget === 1e9 ? 20000 : 0, hi = A.budget || 1e9;
+      function pool(types, l, h) {
+        return data.filter(function (x) { return types.indexOf(x.t) >= 0 && x.p >= l && x.p <= h && (R[0] !== 'bath' || x.w); });
+      }
+      var main = pool(R[4], lo, hi);
+      if (main.length < 3) main = pool(R[4], 0, hi);
+      if (main.length < 3) main = pool(R[4], 0, 1e9);
+      main.sort(function (a, b) {
+        if (!need) return b.q - a.q;
+        var fa = Math.abs(1 - Math.min(est(a) / need, 1.4)), fb = Math.abs(1 - Math.min(est(b) / need, 1.4));
+        return (fa - fb) || (b.q - a.q);
+      });
+      // різноманітність: не більше одного світильника з однієї серії
+      var seen = {}, pick = [];
+      main.forEach(function (x) { var k = x.n.split(' ').slice(0, 3).join(' ').toLowerCase(); if (pick.length < 3 && !seen[k]) { seen[k] = 1; pick.push(x); } });
+      var acc = [];
+      if (R[5].length) {
+        var ap = pool(R[5], 0, Math.max(hi * 0.6, 3000)); ap.sort(function (a, b) { return b.q - a.q; });
+        var per = {}; ap.forEach(function (x) { if (acc.length < 3 && (per[x.t] || 0) < 2) { per[x.t] = (per[x.t] || 0) + 1; acc.push(x); } });
+      }
+      var spots = 0;
+      if (need && pick[0] && pick[0].lm && pick[0].lm < need * 0.8) spots = Math.ceil((need - est(pick[0])) / 400);
+      var sum = out ? 'Для вулиці підібрали світильники з наявності. Розрахунок освітлення ділянки зробить дизайнер — безкоштовно.'
+        : 'Для кімнати <b>' + A.area + ' м²</b> (' + R[2].toLowerCase() + ') потрібно близько <b>' + fmt(need) + ' лм</b> — це приблизно <b>' + Math.max(1, Math.round(need / 800)) + ' LED-ламп по 9 Вт</b>.' +
+          (spots ? '<br>Порада: основний світильник + <b>' + spots + ' точкових</b> або бра, щоб світла вистачило в кутах.' : (A.area > 18 ? '<br>Для такої площі краще поєднати основний світильник із точковими чи бра — світло буде рівним по всій кімнаті.' : '<br>Основний світильник + бра чи торшер — і світла вистачить, і буде затишно.'));
+      function card(x, mainc) {
+        var cov = need && mainc && x.lm ? Math.min(100, Math.round(x.lm / need * 100)) : 0;
+        return '<a href="' + x.u + '"><img loading="lazy" src="' + x.i + '" alt=""><span>' + x.n.replace(/</g, '') + '</span><b>' + fmt(x.p) + ' ₴</b>' +
+          (cov ? '<small>≈ ' + cov + '% потрібного світла</small>' : '<small>В наявності</small>') + '</a>';
+      }
+      C.innerHTML = '<h3>Ваш підбір світла</h3><div class="npw-lq-sum">' + sum + '</div>' +
+        (pick.length ? '<div class="npw-lq-h">Основне світло</div><div class="npw-lq-g">' + pick.map(function (x) { return card(x, 1); }).join('') + '</div>' : '') +
+        (acc.length ? '<div class="npw-lq-h">Додаткове світло</div><div class="npw-lq-g">' + acc.map(function (x) { return card(x, 0); }).join('') + '</div>' : '') +
+        '<button type="button" class="npw-lq-go">Точний розрахунок від дизайнера — безкоштовно</button>' +
+        '<button type="button" class="npw-lq-back">Пройти ще раз</button>';
+      C.querySelector('.npw-lq-go').onclick = function () {
+        m.remove();
+        npwLead('pidbir', 'Підбір світла: ' + R[2] + (out ? '' : ', ' + A.area + ' м², стеля ' + (A.h === 1 ? 'до 2,7' : A.h === 1.15 ? '2,7–3' : 'понад 3') + ' м, потрібно ~' + fmt(need) + ' лм') +
+          (A.budget ? ', бюджет до ' + (A.budget === 1e9 ? 'понад 20 000' : fmt(A.budget)) + ' ₴' : ''));
+      };
+      C.querySelector('.npw-lq-back').onclick = s1;
+    }
+    s1();
+  }
+  function initDecoLightQuiz() {
+    if (!/doctordeco/.test(location.hostname) || window.__npwLq) return;
+    window.__npwLq = true;
+    window.npwLightQuiz = npwLightQuiz;
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href$="#svitlo"], [data-npw-lq]');
+      if (!a) return; e.preventDefault(); npwLightQuiz();
+    }, true);
+    if (location.hash === '#svitlo') setTimeout(npwLightQuiz, 600);
+    // банер над списком товарів у розділах світла
+    var crumbs = ((document.querySelector('.breadcrumbs, .breadcrumb, [class*="bread"]') || {}).textContent || '');
+    var top = document.querySelector('.sorting-top-block');
+    if (top && /Світло|Свет/.test(crumbs + ' ' + ((document.querySelector('h1') || {}).textContent || '')) && !document.querySelector('.npw-lq-ban')) {
+      var bn = el('div', 'npw-lq-ban');
+      bn.setAttribute('style', 'display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 16px;padding:14px 18px;border:1px solid #e3dccd;border-radius:12px;background:#faf7f1;font-size:15px;line-height:1.35');
+      bn.innerHTML = '<span style="font-size:26px">💡</span><span style="flex:1;min-width:200px"><b style="color:#1d1d1b">Не знаєте, що обрати?</b><br><span style="color:#777">Підберемо світло для вашої кімнати за 30 секунд і порахуємо, скільки його потрібно</span></span>' +
+        '<button type="button" data-npw-lq style="padding:11px 18px;border:0;border-radius:8px;background:#1d1d1b;color:#fff;font:inherit;font-weight:600;cursor:pointer">Підібрати світло</button>';
+      top.parentNode.insertBefore(bn, top);
+    }
+  }
 
   /* ---------- doctorson: квіз Smart Match v4 (живі ціни, заявка в Telegram) замість v3, якщо v4 уже завантажено ---------- */
   function initQuizV4() {
@@ -2637,7 +2780,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
