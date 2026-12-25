@@ -386,6 +386,54 @@ EGLO_COLORS = {"SCHWARZ": "чорний", "SW": "чорний", "WEISS": "біл
                "GRAU": "сірий", "GRÜN": "зелений", "BLAU": "синій", "KUPFER": "мідь", "MESSING": "латунь"}
 
 
+EGLO_DE = {"KRISTALL": "кришталь", "KLAR": "прозорий", "TRANSP": "прозорий", "TRANSPARENT": "прозорий",
+           "CHROM": "хром", "NICKEL-MATT": "матовий нікель", "SATINIERT": "сатин", "OPAL": "опал",
+           "BETON": "бетон", "ANTHRAZIT": "антрацит", "ROSTFARBEN": "іржавий", "GLAS": "скло", "ALU": "алюміній"}
+EGLO_SKIP = {"BILDERRAHMEN", "WANDUHR", "PFLANZE", "IM", "TOPF", "ORCHIDEE", "LED", "LED-DL", "DL", "HL", "WL", "TL", "SL", "DL"}
+
+
+def eglo_name_ua(name):
+    """Залишки німецьких слів у назвах EGLO (Rozetka 25.12.2026): «Тип EGLO Модель кольори N×цоколь розміри»."""
+    m = re.match(r"(.*?\bEGLO)\s+(.*)$", name)
+    if not m:
+        return name
+    head, rest = m.groups()
+    up = rest.upper()
+    toks = rest.split()
+    model = toks[-1].title() if toks else ""
+    if re.fullmatch(r"\d+", model) and len(toks) > 1:
+        model = toks[-2].title() + " " + model
+    if "/" in model or model.upper().replace("H-", "") in EGLO_COLORS:   # остання «модель» — це колір (штучні квіти)
+        model = "орхідея" if "ORCHIDEE" in up else ""
+    if re.search(r"\bTL/\d", up) and head.lower().startswith("статуетка"):
+        head = "Настільна лампа EGLO"
+    words = []
+    for w in re.split(r"[\s/]+", up):
+        w = w.strip(",.")
+        c = EGLO_COLORS.get(w) or EGLO_DE.get(w) or EGLO_COLORS.get(w.replace("H-", ""))
+        if c and c not in words:
+            words.append(c)
+    lamp = ""
+    lm = re.search(r"\b(?:LED-)?[A-Z]{2}/(\d+)\s+(E27|E14|GU10|G9|GX53|E40)\b", up)
+    if lm:
+        lamp = f"{lm.group(1)}×{lm.group(2)}"
+    elif re.search(r"\bLED\b|LED-", up):
+        lamp = "LED"
+    dims = ""
+    dm = re.search(r"(\d{2,4})X(\d{2,4})", up)
+    if dm:
+        dims = f"{dm.group(1)}×{dm.group(2)} мм"
+    else:
+        d = re.search(r"Ø(\d{2,4})", up); h = re.search(r"\bH-(\d{2,4})", up)
+        if d or h:
+            dims = " ".join(x for x in ((f"Ø{d.group(1)}" if d else ""), (f"висота {h.group(1)}" if h else "")) if x) + " мм"
+    return " ".join(x for x in (head, model, " ".join(words), lamp, dims) if x)
+
+
+EGLO_DE_RE = re.compile(r"\b(BRAUN|KUPFER|SCHWARZ|WEISS|SILBER|NICKEL|MESSING|CHROM|GRAU|KLAR|HOLZ|NATUR|KRISTALL|"
+                        r"BILDERRAHMEN|WANDUHR|PFLANZE|ORCHIDEE|TOPF|GRÜN|TRANSP|SATINIERT|ANTHRAZIT)\b")
+
+
 def eglo_decor(o, root_cats, parent_id):
     """Повертає True, якщо товар оброблено: нова назва «Тип EGLO Модель колір розміри» і своя категорія."""
     nm = o.find("name")
@@ -573,6 +621,9 @@ def build(src, dst, enrich_path=None):
             color_params(o)
         if nm is not None:
             new = build_name(nm.text, o.findtext("vendor"), chain)
+            if "EGLO" in new.upper() and EGLO_DE_RE.search(new.upper()):
+                new = eglo_name_ua(new)
+                stats["eglo_de_fixed"] += 1
             if new != nm.text:
                 stats["name_changed"] += 1
             nm.text = new
@@ -607,6 +658,8 @@ def build(src, dst, enrich_path=None):
             stats["descr_generated"] += 1
         for src, ua in (("name", "name_ua"), ("description", "description_ua")):
             el = o.find(src)
+            if src == "name" and el is not None and o.find(ua) is not None:
+                o.find(ua).text = el.text   # назва могла змінитись (повторний прогін)
             if el is not None and el.text and o.find(ua) is None:
                 new = ET.Element(ua); new.text = el.text
                 o.insert(list(o).index(el) + 1, new)
