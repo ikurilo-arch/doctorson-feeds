@@ -2058,7 +2058,8 @@
       var fixLbl = function () {
         document.querySelectorAll('button, span, div, p, label').forEach(function (e) {
           if (e.children.length < 2) e.childNodes.forEach(function (n) {
-            if (n.nodeType === 3 && /Ценовая категория/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/Ценовая категория/g, 'Цінова категорія');
+            if (n.nodeType === 3 && /Ценовая категория|Недорогие|Дорогие|Средние/.test(n.nodeValue))
+              n.nodeValue = n.nodeValue.replace(/Ценовая категория/g, 'Цінова категорія').replace(/Недорогие/g, 'Недорогі').replace(/Средние/g, 'Середні').replace(/(^|[^А-Яа-яІіЇї])Дорогие/g, '$1Дорогі');
           });
         });
       };
@@ -2189,8 +2190,8 @@
           if (c.href === '#calc') a.onclick = function (e) { e.preventDefault(); if (window.npwChatOpen) window.npwChatOpen(ua ? 'Хочу безкоштовний розрахунок освітлення' : 'Хочу бесплатный расчёт освещения'); };
         });
         var src = it.querySelector('picture source'), img = it.querySelector('picture img');
-        if (src) src.srcset = IMG + c.img + '-d.jpg';
-        if (img) { img.src = IMG + c.img + '-m.jpg'; img.alt = c.t; img.removeAttribute('srcset'); }
+        if (src) src.srcset = IMG + c.img + '-d.webp';
+        if (img) { img.src = IMG + c.img + '-m.webp'; img.alt = c.t; img.removeAttribute('srcset'); }
       });
     }
     apply(); setTimeout(apply, 1500); setTimeout(apply, 4000);
