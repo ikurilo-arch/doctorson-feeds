@@ -65,6 +65,20 @@ def fmt_cm(x):
     return (f"{x:g}".replace(".", ",") + " см") if x else None
 
 
+def snap(code, x, unit, down=False):
+    """Найближче значення з довідника Епіцентру (навантаження — не більше заявленого)."""
+    if not x:
+        return None
+    vals = []
+    for k in REF["177"][code]["opts"]:
+        mm = re.search(r"([\d,]+)", k)
+        if mm and k.endswith(unit.strip()):
+            vals.append((float(mm.group(1).replace(",", ".")), k))
+    if down:
+        vals = [v for v in vals if v[0] <= x] or vals
+    return min(vals, key=lambda v: abs(v[0] - x))[1] if vals else None
+
+
 def months(n):
     n = int(n)
     if n % 10 == 1 and n % 100 != 11:
@@ -107,12 +121,18 @@ def mattress_params(o, p, m):
         out.append(opt("mattress", "16945", fmt_cm(l)))
         out.append(opt("mattress", "3997", f"{w:g}x{l:g}"))
         out.append(opt("mattress", "10375", "односпальний" if w <= 90 else "полуторний" if w <= 120 else "двоспальний"))
-    h = num(p.get("Висота матраца")) or num(p.get("Товщина")) or m.get("h")
-    out.append(opt("mattress", "16946", fmt_cm(h)))
-    load = m.get("l") or num(p.get("Максимальне навантаження на спальне місце"))
+    dtx = re.sub(r"<[^>]+>", " ", o.findtext("description") or "").lower()
+    dh = re.search(r"висот\w*\s*(?:—|-|:)?\s*(\d{1,2})\s*см", dtx)
+    dl = re.search(r"(?:навантаж\w*[^0-9.]{0,30}|до\s)(\d{2,3})\s*кг", dtx)
+    h = num(p.get("Висота матраца")) or num(p.get("Товщина")) or m.get("h") or (int(dh.group(1)) if dh else None)
+    out.append(opt("mattress", "16946", fmt_cm(h) if opt("mattress", "16946", fmt_cm(h)) else snap("16946", h, " см")))
+    load = m.get("l") or num(p.get("Максимальне навантаження на спальне місце")) or (int(dl.group(1)) if dl else None)
     if load and load < 999:
-        out.append(opt("mattress", "16947", f"до {int(load)} кг"))
+        out.append(opt("mattress", "16947", snap("16947", load, " кг", down=True)))
     f = (p.get("Жорсткість матраца") or "").lower()
+    if not f:
+        fm = re.search(r"(м[’'`]як\w*|середн\w* жорстк\w*|жорстк\w*)", dtx)
+        f = fm.group(1) if fm else ""
     if not f and m.get("f"):
         f = {"soft": "м'як", "medium": "середн", "firm": "жорстк"}.get(m["f"][0], "")
     side = "жорсткий" if "жорстк" in f and "середньо" not in f else "м'який" if "м'як" in f or "м’як" in f else "середній" if f else None

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 14:54">
+<yml_catalog date="2026-12-25 15:03">
 <offers>
 <offer id="38" available="true">
 <price>3920</price>
@@ -846,6 +846,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -903,6 +904,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -960,6 +962,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -1017,6 +1020,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="58dab6bc45dec6cf33291d3ba47a326d">90x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="714bab1724f2464b025ace415f96a529">односпальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -1075,6 +1079,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -1133,6 +1138,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -1191,6 +1197,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -1604,6 +1611,7 @@
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -1662,6 +1670,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -1720,6 +1729,7 @@
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="9b43c8b76a8e141cd3dbf4dd1836a7fd">27 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -1778,6 +1788,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="9b43c8b76a8e141cd3dbf4dd1836a7fd">27 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -1836,6 +1847,7 @@
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="2600440f6efc9083419a8a78dd72f690">23 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -1894,6 +1906,7 @@
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="2600440f6efc9083419a8a78dd72f690">23 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -1952,6 +1965,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="2600440f6efc9083419a8a78dd72f690">23 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -2010,6 +2024,7 @@
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="2600440f6efc9083419a8a78dd72f690">23 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="yes">так</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="7874e966ac76b985c9acd1b68d3d8b24">двухстороння</param>
@@ -2068,6 +2083,7 @@
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="8a482ea8c78c4b43732240598e8813b7">24 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -2125,10 +2141,12 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
-<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16946" name="Висота" valuecode="8a482ea8c78c4b43732240598e8813b7">24 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
-<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -2182,10 +2200,12 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
-<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16946" name="Висота" valuecode="8a482ea8c78c4b43732240598e8813b7">24 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
-<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -2240,6 +2260,7 @@
 <param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
 <param paramcode="16946" name="Висота" valuecode="2600440f6efc9083419a8a78dd72f690">23 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -2643,6 +2664,7 @@
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="9b43c8b76a8e141cd3dbf4dd1836a7fd">27 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -2701,6 +2723,7 @@
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="9b43c8b76a8e141cd3dbf4dd1836a7fd">27 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -2758,10 +2781,12 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
-<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16946" name="Висота" valuecode="8a482ea8c78c4b43732240598e8813b7">24 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
-<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -2815,6 +2840,8 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="8a482ea8c78c4b43732240598e8813b7">24 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -6456,8 +6483,10 @@
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
 <param paramcode="3997" name="Розмір" valuecode="3b118665f4dd36dff7fa7cd6f6db1d9e">120x190</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6512,8 +6541,10 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6568,8 +6599,10 @@
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
 <param paramcode="3997" name="Розмір" valuecode="a5db9341964c27c606673644642c5905">140x190</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6624,8 +6657,10 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6680,8 +6715,10 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6736,8 +6773,10 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6792,8 +6831,10 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -6889,6 +6930,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -7183,6 +7225,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="49087deba0c73dced80e350c18b86b4a">32 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -7242,6 +7285,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -7779,6 +7823,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -7837,6 +7882,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8428,6 +8474,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8486,6 +8533,7 @@
 <param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8544,6 +8592,7 @@
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8602,6 +8651,7 @@
 <param paramcode="3997" name="Розмір" valuecode="a342fb0f01bd1f87ea185ebdb7788b08">160x190</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8660,6 +8710,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8718,6 +8769,7 @@
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8775,6 +8827,8 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="a0d122cf6a2156516842518b9aaa9704">20 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8833,6 +8887,7 @@
 <param paramcode="3997" name="Розмір" valuecode="58dab6bc45dec6cf33291d3ba47a326d">90x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="714bab1724f2464b025ace415f96a529">односпальний</param>
 <param paramcode="16946" name="Висота" valuecode="ddc6809494c12ecac706662917bb908f">15 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8891,6 +8946,7 @@
 <param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
 <param paramcode="16946" name="Висота" valuecode="ddc6809494c12ecac706662917bb908f">15 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -8949,6 +9005,7 @@
 <param paramcode="3997" name="Розмір" valuecode="58dab6bc45dec6cf33291d3ba47a326d">90x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="714bab1724f2464b025ace415f96a529">односпальний</param>
 <param paramcode="16946" name="Висота" valuecode="ed274390741305e8794afa268936596e">22 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -9007,6 +9064,7 @@
 <param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
 <param paramcode="16946" name="Висота" valuecode="16e14a1a025d5f7caa058c21be060c5a">18 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -9064,6 +9122,8 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -9121,6 +9181,8 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -9178,6 +9240,8 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -9642,6 +9706,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -9701,6 +9766,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -9760,6 +9826,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -9819,6 +9886,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="5ba8fde028e0f1b13298c44a3d6485ee">200x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -10356,8 +10424,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="4a3886d1b4caabe50ac8a353d20cec49">5 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -10413,8 +10483,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="49087deba0c73dced80e350c18b86b4a">32 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -10469,6 +10541,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="4ff0d8175cd11e26a9aa43bacdc93c68">150x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="fb604e7026ac08da93d4b1cc28ba02ba">36 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -10528,6 +10601,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="fb604e7026ac08da93d4b1cc28ba02ba">36 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -10587,6 +10661,7 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="fb604e7026ac08da93d4b1cc28ba02ba">36 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
@@ -10824,8 +10899,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -10882,8 +10959,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -10940,8 +11019,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="f4a96c57fdb7b08e118e9c3aee19f371">м&#x27;який</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="6811cd4358f6c80598972642f06ffd51">м&#x27;який</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -11476,6 +11557,7 @@
 <param paramcode="3997" name="Розмір" valuecode="0574a5ad8cfe183e239410536781be78">90x190</param>
 <param paramcode="10375" name="Спальне місце" valuecode="714bab1724f2464b025ace415f96a529">односпальний</param>
 <param paramcode="16946" name="Висота" valuecode="2600440f6efc9083419a8a78dd72f690">23 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -12372,8 +12454,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="498fb71675be9230bd1bfc4f1dc3f0ad">5</param>
 <param paramcode="16961" name="Латекс" valuecode="no">ні</param>
@@ -12429,8 +12513,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="14bdf9741edf244ca694a0102c2cc7a9">30 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="c53a99217e87e0edc25d7890ce98fdb9">7</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -12486,8 +12572,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="14bdf9741edf244ca694a0102c2cc7a9">30 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="c53a99217e87e0edc25d7890ce98fdb9">7</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -12543,8 +12631,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="14bdf9741edf244ca694a0102c2cc7a9">30 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="c53a99217e87e0edc25d7890ce98fdb9">7</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -12600,10 +12690,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
-<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
-<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="498fb71675be9230bd1bfc4f1dc3f0ad">5</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -12659,10 +12749,10 @@
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
-<param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
-<param paramcode="16958" name="Жорсткість сторони 2" valuecode="32f0ce57d499eb2fcbe510a22bbb107b">середній</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="498fb71675be9230bd1bfc4f1dc3f0ad">5</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -12717,6 +12807,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="6e752edc4d3e000eee08ab25e612661b">26 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -12892,9 +12983,12 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="c53a99217e87e0edc25d7890ce98fdb9">7</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -12948,9 +13042,12 @@
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16946" name="Висота" valuecode="439497a64cdb30e7368e92b0355f2d4d">28 см</param>
 <param paramcode="16947" name="Максимальне навантаження" valuecode="8298e7fa48eb9bdc86f254f4ea3850da">до 110 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
 <param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
 <param paramcode="16959" name="Кількість зон жорсткості" valuecode="c53a99217e87e0edc25d7890ce98fdb9">7</param>
 <param paramcode="16961" name="Латекс" valuecode="yes">так</param>
@@ -13005,6 +13102,7 @@
 <param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -13063,6 +13161,7 @@
 <param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
@@ -13121,6 +13220,7 @@
 <param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
 <param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
 <param paramcode="16946" name="Висота" valuecode="071b3c49cc783112ba5865cee8a75de6">25 см</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cf00529f83456be0a6149728bd3f436d">до 90 кг</param>
 <param paramcode="16957" name="Жорсткість сторони 1" valuecode="78483733dc7f059ac4dc12b2e9e31bb5">середній</param>
 <param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
 <param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
