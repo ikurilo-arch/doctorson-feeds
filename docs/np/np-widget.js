@@ -2599,6 +2599,38 @@
     document.head.appendChild(st);
   }
 
+  /* ---------- DoctorDeco: меню — назви груп у стилі айдентики (великі розріджені, золото) і клікабельні: «Люстри» = усі люстри ---------- */
+  function initDecoMenu() {
+    if (!/doctordeco/.test(location.hostname) || window.__npwMenu) return;
+    window.__npwMenu = true;
+    var map = {};
+    document.querySelectorAll('a.footer-menu-link').forEach(function (a) { var h = a.getAttribute('href') || ''; if (h && h[0] !== '#' && h.indexOf('filters=') < 0) map[a.textContent.trim().toLowerCase()] = h; });
+    var st = el('style');
+    st.textContent = '@media(min-width:992px){.header-nav-hover-title .header-nav-hover-link{font-size:13px!important;letter-spacing:.18em;text-transform:uppercase;color:#A8925A!important}' +
+      '.header-nav-hover-title a.header-nav-hover-link:hover,.header-nav-hover-title a.npw-mt:hover{color:#1d1d1b!important}}' +
+      '.npw-mall{font-weight:500}';
+    document.head.appendChild(st);
+    document.querySelectorAll('div.header-nav-hover-link').forEach(function (d) {
+      var name = d.textContent.trim(), href = map[name.toLowerCase()];
+      if (!href) return;
+      if (/^https?:/.test(href) === false) href = location.origin + href;
+      // комп'ютер: назва групи стає посиланням
+      d.innerHTML = '<a class="npw-mt" href="' + href + '" style="color:inherit;text-decoration:none">' + name + '</a>';
+      d.querySelector('a').addEventListener('click', function (e) {
+        if (window.innerWidth < 992) { e.preventDefault(); return; }   // на телефоні назва відкриває підменю, як і раніше
+        e.stopPropagation();
+      });
+      // телефон: перший пункт підменю «Усі …»
+      var wrap = d.closest('.header-nav-hover-item'); wrap = wrap && wrap.querySelector('.menu-children-wrap');
+      var first = wrap && wrap.querySelector('.menu-children-item');
+      if (first && !wrap.querySelector('.npw-mall')) {
+        var it = el('div', 'menu-children-item npw-mall-wrap');
+        it.innerHTML = '<a class="menu-children-link npw-mall" href="' + href + '">Усі: ' + name.toLowerCase() + ' →</a>';
+        first.parentNode.insertBefore(it, first);
+      }
+    });
+  }
+
   /* ---------- DoctorDeco: власні фільтри (дані: np/deco_filter.json, make_deco_filter.py) ---------- */
   function initDecoFilter() {
     if (!/doctordeco/.test(location.hostname) || window.__npwF) return;
@@ -3249,7 +3281,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
