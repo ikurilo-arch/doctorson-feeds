@@ -1344,7 +1344,17 @@
 
   /* «Гарячий відвідувач»: лічильник переглядів у браузері, одне повідомлення в Telegram за сесію */
   function initHotVisitor() {
-    var K = 'npwHot', v;
+    var K = 'npwHot', v, staff = /[?&#]staff=(\d)/.exec(location.search + location.hash);
+    try {
+      if (staff) {
+        if (staff[1] === '1') localStorage.setItem('npwStaff', '1'); else localStorage.removeItem('npwStaff');
+        var tip = document.createElement('div');
+        tip.textContent = staff[1] === '1' ? '✅ Цей пристрій позначено як «свій» — сповіщень «Гарячий відвідувач» про вас не буде' : 'Позначку «свій» знято';
+        tip.style.cssText = 'position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:2147483647;background:#00050D;color:#fff;padding:14px 20px;border-radius:10px;font:15px/1.4 sans-serif;max-width:90vw;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.3)';
+        (document.body || document.documentElement).appendChild(tip); setTimeout(function () { tip.remove(); }, 6000);
+      }
+      if (localStorage.getItem('npwStaff') === '1') return;
+    } catch (e) {}
     try { v = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) { v = null; }
     if (!v) {
       var n = 1; try { n = (parseInt(localStorage.getItem('npwVisits'), 10) || 0) + 1; localStorage.setItem('npwVisits', String(n)); } catch (e) {}
