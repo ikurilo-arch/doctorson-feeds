@@ -2406,6 +2406,29 @@
   }
 
 
+  /* ---------- DoctorDeco: лампочки й комплектуючі — в кінець списку (самостійні товари першими) ---------- */
+  var NPW_ACC_RE = /^(компонент|комплектуюч|світлодіодна лампа|лампа (?!настіл)|лампочк|led[- ]лампа|драйвер|трансформатор|блок живлення|з'?єднувач|конектор|коннектор|профіль|кріплення|заглушка|аксесуар|плафон|абажур|пульт|датчик|кабель|шнур|компонент)|світлодіодна лампа|трекової системи|магнітної системи|лампа e\d|лампа gu|лампа g\d/i;
+  function initDecoAccLast() {
+    if (!/doctordeco/.test(location.hostname)) return;
+    function sortList() {
+      document.querySelectorAll('.goods-tile-block .top-goods').forEach(function (box) {
+        var items = [].slice.call(box.children).filter(function (x) { return x.classList && x.classList.contains('js__good_tile'); });
+        var acc = items.filter(function (x) {
+          var img = x.querySelector('img[alt]'); var n = (img ? img.getAttribute('alt') : x.textContent || '').trim();
+          return NPW_ACC_RE.test(n);
+        });
+        if (!acc.length || acc.length === items.length) return;
+        if (acc.every(function (x, i) { return x === items[items.length - acc.length + i]; })) return;  // вже в кінці
+        acc.forEach(function (x) { box.appendChild(x); });
+      });
+    }
+    sortList();
+    var lst = document.querySelector('.js__goods_list') || document.querySelector('.goods-tile-block');
+    if (lst && window.MutationObserver) {
+      var t; new MutationObserver(function () { clearTimeout(t); t = setTimeout(sortList, 150); }).observe(lst, { childList: true, subtree: true });
+    }
+  }
+
   /* ---------- DoctorDeco: квіз «Підбір світла за 30 секунд» (дані: np/deco_lights.json, make_light_quiz.py) ---------- */
   function npwLightQuiz() {
     var ua = !/\/ru\//.test(location.pathname);
@@ -2780,7 +2803,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
