@@ -2079,9 +2079,9 @@
       ['Boho', 'паназійський ресторан і вокал-бар, Київ', ''],
       ['Boho Yosai', 'ресторан, Київ', ''],
       ['Sithai', 'ресторан сучасної азійської кухні, Харків', 'Sithai Modern Asian Cuisine'],
-      ['Audi', 'автосалон, Харків', ''],
-      ['Acura', 'автосалон, Харків', ''],
-      ['Mercedes-Benz', 'автосалон «Соллі Плюс», Харків', 'Офіційний дилер Mercedes-Benz']
+      ['Audi', 'автосалон, Харків', '', '', 'освітлення'],
+      ['Acura', 'автосалон, Харків', '', '', 'освітлення'],
+      ['Mercedes-Benz', 'автосалон «Соллі Плюс», Харків', 'Офіційний дилер Mercedes-Benz', '', 'меблі']
     ],
     what: 'меблі · декор · освітлення',
     cta: 'Хочу так само для свого закладу'
@@ -2125,7 +2125,7 @@
         var x = D.items[i];
         c.querySelector('.npw-bz-ph').textContent = x[0];
         if (x[3]) c.querySelector('.npw-bz-ph').style.backgroundImage = 'linear-gradient(transparent 50%,rgba(0,0,0,.6)),url(' + x[3] + ')';
-        c.querySelector('small').textContent = x[1]; c.querySelector('b').textContent = 'Поставили: ' + D.what; c.querySelector('p').textContent = x[2];
+        c.querySelector('small').textContent = x[1]; c.querySelector('b').textContent = 'Поставили: ' + (x[4] || D.what); c.querySelector('p').textContent = x[2];
         if (!x[2]) c.querySelector('p').remove();
       });
     } else {
