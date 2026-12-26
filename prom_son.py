@@ -1,5 +1,5 @@
 """Фід Prom кабінету «Doctor Son» (4248713): товари doctorson + DoctorDeco (id «D…», з 26.12 — за рішенням Ігоря), з характеристиками й описами.
-Запуск: python3 prom_son.py docs/prom_uk.xml docs/prom_son_uk.xml
+Запуск: python3 prom_son.py docs/prom_uk.xml docs/prom_son_uk.xml docs/rozetka_uk.xml
 """
 import re
 import sys
@@ -28,13 +28,20 @@ def deco_title(o):
     return (t + " " + (b + " " if b and b.lower() not in nm.lower() else "") + nm).strip()[:140]
 
 
+# найкращі назви DoctorDeco вже є у фіді Rozetka (rozetka_clean.py: тип + бренд + модель)
+ROZ = {}
+if len(sys.argv) > 3:
+    try:
+        ROZ = {x.get("id"): (x.findtext("name_ua") or "").strip() for x in ET.parse(sys.argv[3]).getroot().iter("offer")}
+    except Exception as e:
+        print("rozetka names:", e)
 n = 0
 for offers in tree.getroot().iter("offers"):
     for o in list(offers):
         if o.tag == "offer":
             n += 1
             if (o.get("id") or "").startswith("D"):
-                t = deco_title(o)
+                t = ROZ.get(o.get("id")) or deco_title(o)
                 if t:
                     o.find("name").text = t
             # Prom: «Відсутня назва українською» — назви й описи в нас українські, дублюємо в *_ua
