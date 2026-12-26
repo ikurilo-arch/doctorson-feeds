@@ -7,7 +7,8 @@ import xml.etree.ElementTree as ET
 G = "http://base.google.com/ns/1.0"
 ET.register_namespace("g", G)
 # корінь/підрозділ → категорія Google (за ключовими словами шляху)
-GC = [("Бра|Настінн", "Home & Garden > Lighting > Lighting Fixtures > Wall Light Fixtures"),
+GC = [("Годинник", "Home & Garden > Decor > Clocks"), ("Дзеркал", "Home & Garden > Decor > Mirrors"), ("Килим", "Home & Garden > Decor > Rugs"),
+      ("Бра|Настінн", "Home & Garden > Lighting > Lighting Fixtures > Wall Light Fixtures"),
       ("Люстр|Підвіс|Кришталев", "Home & Garden > Lighting > Lighting Fixtures > Chandeliers"),
       ("Стельов|Накладн|Врізн|Точеч|Вбудован|Трек|Магніт|Спрямован|Архітектур", "Home & Garden > Lighting > Lighting Fixtures > Ceiling Light Fixtures"),
       ("Торшер|Настільн", "Home & Garden > Lamps"),
