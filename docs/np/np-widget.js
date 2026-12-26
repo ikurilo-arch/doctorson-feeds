@@ -2600,6 +2600,30 @@
   }
 
   /* ---------- DoctorDeco: меню — назви груп у стилі айдентики (великі розріджені, золото) і клікабельні: «Люстри» = усі люстри ---------- */
+  /* ---------- DoctorDeco: Google Ads — тег і конверсія «Покупка» з сумою замовлення ---------- */
+  function initDecoAdsConv() {
+    if (!/doctordeco/.test(location.hostname) || window.__npwAds) return;
+    window.__npwAds = true;
+    var AW = 'AW-18656850060', SEND = 'AW-18656850060/Vqd4CIPT-tQdEIzho8BF', KEY = 'npw_ads_order';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    var sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + AW;
+    document.head.appendChild(sc);
+    window.gtag('js', new Date()); window.gtag('config', AW);
+    if (/order_confirmed|success-purchase/.test(location.pathname)) {
+      var o = null; try { o = JSON.parse(sessionStorage.getItem(KEY) || 'null'); sessionStorage.removeItem(KEY); } catch (e) {}
+      if (!o || Date.now() - (o.at || 0) > 60 * 60 * 1000) return;     // лише одне спрацювання на замовлення
+      window.gtag('event', 'conversion', { send_to: SEND, value: o.v || 1, currency: 'UAH', transaction_id: o.id });
+      return;
+    }
+    document.addEventListener('click', function (ev) {
+      if (!ev.target || !ev.target.closest || !ev.target.closest('#do_order_btn')) return;
+      var t = (document.querySelector('.cart-edit-all-sum-price') || {}).textContent || '';
+      var v = parseInt(t.replace(/[^\d]/g, ''), 10) || 0;
+      try { sessionStorage.setItem(KEY, JSON.stringify({ v: v, at: Date.now(), id: 'dd' + Date.now() })); } catch (e) {}
+    }, true);
+  }
+
   function initDecoMenu() {
     if (!/doctordeco/.test(location.hostname) || window.__npwMenu) return;
     window.__npwMenu = true;
@@ -3292,7 +3316,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
