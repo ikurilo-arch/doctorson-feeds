@@ -2067,14 +2067,14 @@
       ['Нестандартні розміри', 'Під ваші ліжка, а не навпаки. Скажіть розміри — порахуємо.'],
       ['Офіційна гарантія', 'Від 1 до 10 років залежно від бренду, напряму від виробника.']
     ],
-    own: { t: 'Наш проєкт', x: 'Готельно-ресторанний комплекс «Надія» 4*, Харків — матраци в номерах від Doctor Son' },
+    own: { t: 'Наш проєкт', x: 'Готельно-ресторанний комплекс «Надія» 4*, Харків — матраци в номерах від Doctor Son', img: ['nadia2.jpg', 'nadia1.jpg', 'nadia0.jpg'] },
     cta: 'Отримати пропозицію для об’єкта'
   };
   var BIZ_DECO = {
     h: 'Наші проєкти: світло, меблі й декор для бізнесу',
     lead: 'Понад 20 об’єктів у Києві, Харкові, Львові та регіонах: готелі, ресторани, клуби, автосалони, театр, шоуруми, храми й виробництва. Освітлення, меблі та декор від одного постачальника.',
     items: [
-      ['Надія 4*', 'готельно-ресторанний комплекс, Харків', 'Готель і ресторан', '', 'меблі · освітлення'],
+      ['Надія 4*', 'готельно-ресторанний комплекс, Харків', 'Готель і ресторан', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/nadia1.jpg', 'меблі · освітлення'],
       ['Театр ляльок', 'Харківський державний академічний театр ляльок ім. В. А. Афанасьєва', '', '', 'освітлення'],
       ['Mercedes-Benz', 'автосалон «Соллі Плюс», Харків', 'Офіційний дилер Mercedes-Benz', '', 'меблі'],
       ['Audi', 'автосалон, Харків', '', '', 'освітлення'],
@@ -2144,6 +2144,9 @@
     } else {
       m.querySelector('.npw-bz-hero b').textContent = D.hero.t; m.querySelector('.npw-bz-hero div').textContent = D.hero.x; m.querySelector('.npw-bz-hero i').textContent = D.hero.n;
       m.querySelector('.npw-bz-own b').textContent = D.own.t; m.querySelector('.npw-bz-own div').textContent = D.own.x;
+      var gal = el('div'); gal.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:16px';
+      D.own.img.forEach(function (f) { var im = el('img'); im.src = 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/' + f; im.alt = 'Готель «Надія» 4*, Харків'; im.loading = 'lazy'; im.style.cssText = 'width:100%;height:190px;object-fit:cover;border-radius:10px;display:block'; gal.appendChild(im); });
+      m.querySelector('.npw-bz-own').appendChild(gal);
       m.querySelectorAll('.npw-bz-c').forEach(function (c, i) { c.querySelector('h3').textContent = D.pts[i][0]; c.querySelector('p').textContent = D.pts[i][1]; });
     }
     function close() { m.remove(); document.documentElement.style.overflow = ''; if (/^#(biznes|proekty)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
