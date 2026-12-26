@@ -16,13 +16,21 @@ import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REF = json.load(open(os.path.join(HERE, "epicentr", "ref_light.json"), encoding="utf-8"))
+REF.update(json.load(open(os.path.join(HERE, "epicentr", "ref_furn.json"), encoding="utf-8")))
 NAMES = {"5627": "Люстри", "5628": "Бра", "5621": "Торшери", "5620": "Настільні лампи",
-         "5912": "Стельові світильники", "5891": "Точкові світильники"}
+         "5912": "Стельові світильники", "5891": "Точкові світильники",
+         "387": "Кухонні стільці", "4244": "Обідні столи", "4245": "Журнальні столики", "5336": "М'які крісла",
+         "7195": "Банкетки", "9738": "Консольні столики", "4264": "Дзеркала настінні", "2329": "Килими",
+         "1778": "Годинники настінні"}
+FURN = {"387", "4244", "4245", "5336", "7195", "9738", "4264", "2329", "1778"}
 # шлях категорії у фіді Rozetka → категорія Епіцентру; вуличне, трекове, підсвічування — поки ні
 ROZ = [("Світло/Люстри", "5627"), ("Світло/Бра/Підсвіч", None), ("Світло/Бра/Декоративне підсвіч", None),
        ("Світло/Бра", "5628"), ("Світло/Торшери", "5621"), ("Світло/Настільні лампи", "5620"),
-       ("Світло/Світильник стельовий", "5912"), ("Світло/Точечні ліхтарики", "5891")]
-BRAND = {"eglo": "Eglo", "ideal lux": "Ideal Lux", "tk lighting": "TK Lighting", "azzardo": "AZzardo",
+       ("Світло/Світильник стельовий", "5912"), ("Світло/Точечні ліхтарики", "5891"),
+       ("Меблі/Стільці", "387"), ("Меблі/Обідні столи", "4244"), ("Меблі/Журнальні столики", "4245"),
+       ("Меблі/Крісла", "5336"), ("Меблі/Пуфи та банкетки/Банкетки", "7195"), ("Меблі/Консолі", "9738"),
+       ("Аксесуари/Дзеркала", "4264"), ("Килими", "2329"), ("Аксесуари/Годинники", "1778")]
+BRAND = {"nicolas": "Nicolas", "ohra": "Ohra Home", "eglo": "Eglo", "ideal lux": "Ideal Lux", "tk lighting": "TK Lighting", "azzardo": "AZzardo",
          "zuma line": "Zuma Line", "nowodvorski": "Nowodvorski", "mantra": "Mantra", "faro": "Faro", "kanlux": "Kanlux"}
 COUNTRY = {"eglo": "Австрія", "ideal lux": "Італія", "schuller": "Іспанія", "nowodvorski": "Польща",
            "tk lighting": "Польща", "azzardo": "Польща", "zuma line": "Польща", "mantra": "Іспанія", "faro": "Іспанія"}
@@ -68,6 +76,102 @@ def dims(o, p):
     """Розміри в см. У Ideal Lux у фіді вони в мм (Mapa ap1 d15 → «Діаметр 150»)."""
     k = 0.1 if "ideal lux" in (o.findtext("vendor") or "").lower() else 1
     return {n: (round(num(p.get(n)) * k, 1) if num(p.get(n)) else None) for n in ("Висота", "Ширина", "Глибина", "Діаметр")}
+
+
+def pick(cat, code, *vals):
+    """Перше значення, яке є в довіднику (без різниці регістру)."""
+    a = REF[cat].get(code)
+    if not a:
+        return None
+    low = {k.lower(): k for k in a["opts"]}
+    for v in vals:
+        if v and v.lower() in low:
+            return opt(cat, code, low[v.lower()])
+    return None
+
+
+UPH = {"тканина": "тканина", "екошкіра": "екошкіра", "велюр": "велюр", "шкіра": "штучна шкіра", "рогожка": "рогожка"}
+
+
+def furn_params(cat, o, p, name, path):
+    low = name.lower()
+    out = []
+    vendor = (o.findtext("vendor") or "").strip().lower()
+    out.append(opt(cat, "brand", BRAND.get(vendor)))
+    col = (p.get("Колір") or "").lower()
+    grp = (p.get("Група кольорів") or "").lower()
+    leg = (p.get("Матеріал ніжок") or "").lower()
+    uph = UPH.get((p.get("Матеріал оббивки") or "").lower())
+    top = (p.get("Матеріал столешниці") or "").lower()
+    k = 0.1 if "ideal lux" in vendor else 1
+    H, W, Dp, L, Dia = (num(p.get(n)) for n in ("Висота", "Ширина", "Глибина", "Довжина", "Діаметр"))
+    mm = lambda v: int(round(v * 10)) if v else None
+    if cat in ("387", "4244", "4245", "5336", "7195", "4264"):
+        for code, v in (("4814", H), ("6455", W), ("5932", Dp), ("2471", L or (W if cat in ("4244", "4245") else None)), ("3968", Dia)):
+            if v:
+                out.append(raw(cat, code, mm(v)))
+    if cat == "387":
+        out.append(pick(cat, "10308", "металеві" if "метал" in leg else "дерев'яні" if "дерев" in leg else None))
+        out.append(pick(cat, "10343", "метал" if "метал" in leg else None))
+        out.append(pick(cat, "12992", leg))
+        out.append(pick(cat, "10350", uph))
+        out.append(pick(cat, "12097", grp))
+        out.append(pick(cat, "11997", col, grp))
+        out.append(pick(cat, "10347", "для кухні"))
+    elif cat == "4244":
+        out.append(pick(cat, "10307", "складні (розкладні)" if (p.get("Розкладний") or "").startswith("Так") else "обідній"))
+        form = (p.get("Форма стільниці") or "").lower() or ("кругла" if "Круглі" in path else "овальна" if "Овальні" in path else "прямокутна" if "Прямокутні" in path else "")
+        out.append(pick(cat, "2222", form))
+        out.append(pick(cat, "11996", top))
+        out.append(pick(cat, "10343", "метал" if "метал" in leg or "metal" in (p.get("Матеріал конструкції") or "") else None))
+        out.append(pick(cat, "12022", col, grp))
+        out.append(pick(cat, "10347", "для кухні"))
+    elif cat == "4245":
+        out.append(pick(cat, "10307", "журнальний столик"))
+        out.append(pick(cat, "2419", "прямокутна" if "Прямокутні" in path else "кругла" if "Круглі" in path else None))
+        out.append(pick(cat, "11996", top))
+        out.append(pick(cat, "10347", "журнальний"))
+    elif cat in ("5336", "7195"):
+        if cat == "5336":
+            out.append(pick(cat, "10306", "класичне крісло"))
+        out.append(pick(cat, "10350", uph))
+        out.append(pick(cat, "11997", col, grp))
+        out.append(pick(cat, "10343", "метал" if "метал" in leg else None))
+        out.append(pick(cat, "10347", "для дому"))
+    elif cat == "9738":
+        out.append(pick(cat, "17347", "прямий"))
+        out.append(pick(cat, "17348", "вітальня"))
+        out.append(raw(cat, "14513", mm(H)))
+        out.append(raw(cat, "14514", mm(W)))
+        out.append(raw(cat, "10527", Dp))
+        out.append(pick(cat, "17364", col))
+    elif cat == "2329":
+        m = re.search(r"(\d{2,3})\s*[×x/]\s*(\d{2,3})", name + " " + (p.get("Розмір") or ""))
+        if m:
+            out.append(raw(cat, "111", float(m.group(1))))
+            out.append(raw(cat, "2470", float(m.group(2))))
+        out.append(pick(cat, "7169", "прямокутна"))
+        out.append(pick(cat, "7232", grp, col))
+        out.append(pick(cat, "7172", (p.get("Матеріал") or "").split("|")[0].lower()))
+        out.append(pick(cat, "7275", "універсальний"))
+    elif cat == "1778":
+        out.append(pick(cat, "51", "годинник"))
+        out.append(pick(cat, "12320", "кварцові" if "кварц" in (p.get("Механізм") or "").lower() else None))
+        out.append(pick(cat, "78", col))
+        out.append(pick(cat, "13071", "для вітальні"))
+        if Dia:
+            out.append(raw(cat, "2195", Dia))
+    if cat == "4264":
+        out.append(pick(cat, "78", col))
+    kg = num(p.get("Вага"))
+    if kg and "762" in REF[cat]:
+        out.append(raw(cat, "762", kg))
+    vc = o.findtext("vendor_code")
+    if vc:
+        out.append(raw(cat, "producer_code", vc.strip()))
+    out.append(opt(cat, "14195", "14 днів з дня покупки"))
+    out.append(opt(cat, "measure", "шт."))
+    return [x for x in out if x]
 
 
 def params(cat, o, p, name):
@@ -132,12 +236,18 @@ def params(cat, o, p, name):
 
 def package(o, p):
     """Габарити з упаковкою (обов'язкові): розмір товару + 5 см, вага + 0,5 кг; без даних — 30×30×30 см, 2 кг."""
+    if "Килим" in (o.findtext("name_ua") or ""):   # килим їде скрученим рулоном
+        return [("width", "Ширина упаковки", 300), ("length", "Глибина упаковки", 300), ("height", "Висота упаковки", 2100),
+                ("weight", "Вага упаковки", 15000)]
     D = dims(o, p)
     h, w, d, dia = (D[k] for k in ("Висота", "Ширина", "Глибина", "Діаметр"))
     w = w or dia or 25
     d = d or dia or 25
     h = min(h or 25, 120)
-    kg = (num(p.get("Вага")) or 1.5) + 0.5
+    nm = (o.findtext("name_ua") or "").lower()
+    guess = next((v for k, v in (("стіл", 30), ("консоль", 25), ("крісло", 12), ("банкетка", 10), ("стілець", 7), ("дзеркало", 8),
+                                 ("годинник", 1.5)) if k in nm), 1.5)   # оцінка, коли ваги у фіді немає
+    kg = (num(p.get("Вага")) or guess) + 0.5
     return [("width", "Ширина упаковки", int((w + 5) * 10)), ("length", "Глибина упаковки", int((d + 5) * 10)),
             ("height", "Висота упаковки", int((h + 5) * 10)), ("weight", "Вага упаковки", int(kg * 1000))]
 
@@ -171,7 +281,7 @@ def build(src, dst):
         out.append(f'<name lang="ua">{e(name[:150])}</name>')
         out.append(f'<description lang="ua"><![CDATA[{clean_html(o.findtext("description_ua") or o.findtext("description") or "")}]]></description>')
         out.append(f'<attribute_set code="{cat}">{e(NAMES[cat])}</attribute_set>')
-        for code, pname, vcode, val in params(cat, o, p, name):
+        for code, pname, vcode, val in (furn_params(cat, o, p, name, path) if cat in FURN else params(cat, o, p, name)):
             if vcode:
                 out.append(f'<param paramcode="{code}" name="{e(pname)}" valuecode="{e(vcode)}">{e(val)}</param>')
             else:
