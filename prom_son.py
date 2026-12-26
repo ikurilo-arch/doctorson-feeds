@@ -10,6 +10,12 @@ for offers in tree.getroot().iter("offers"):
     for o in list(offers):
         if o.tag == "offer":
             n += 1
+            # Prom: «Відсутня назва українською» — назви й описи в нас українські, дублюємо в *_ua
+            for src, dst in (("name", "name_ua"), ("description", "description_ua")):
+                e = o.find(src)
+                if e is not None and o.find(dst) is None:
+                    ua = ET.Element(dst); ua.text = e.text
+                    o.insert(list(o).index(e) + 1, ua)
             for prm in o.findall("param"):
                 if prm.get("name") == "Розмір матраца":  # Prom: «повинна бути числом» — є Ширина/Довжина
                     o.remove(prm)
