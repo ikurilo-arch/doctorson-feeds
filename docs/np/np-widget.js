@@ -2084,7 +2084,7 @@
       ['Forsage', 'нічний клуб, Київ', 'Один із найвідоміших клубів столиці', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/forsage.jpg', ''],
       ['Boho', 'паназійський ресторан і вокал-бар, Київ', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/boho.jpg', ''],
       ['Yosai', 'ресторан, Київ', 'instagram.com/yosai.kyiv', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/yosai.jpg', ''],
-      ['Sithai', 'ресторан сучасної азійської кухні, Харків', 'Sithai Modern Asian Cuisine', '', ''],
+      ['Sithai', 'ресторан сучасної азійської кухні, Харків', 'Sithai Modern Asian Cuisine', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/sithai.jpg', ''],
       ['Традиція', 'ресторанний комплекс, Харків', '', '', 'освітлення'],
       ['Jord', 'ресторан, Харків', '', '', ''],
       ['Біла Хата', 'Коропове, Харківська область', '', '', 'освітлення'],
