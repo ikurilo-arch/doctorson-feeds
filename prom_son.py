@@ -36,6 +36,7 @@ if len(sys.argv) > 3:
         ROZ = {k: (x.findtext("name_ua") or "").strip() for k, x in ROZ_EL.items()}
     except Exception as e:
         print("rozetka names:", e)
+UNKNOWN_VENDORS = {"Linie Design", "Actona Group", "Ohra", "Celesti", "Сelesti"}
 n = 0
 for offers in tree.getroot().iter("offers"):
     for o in list(offers):
@@ -60,7 +61,11 @@ for offers in tree.getroot().iter("offers"):
             for prm in o.findall("param"):
                 if prm.get("name") == "Розмір матраца":  # Prom: «повинна бути числом» — є Ширина/Довжина
                     o.remove(prm)
+            for pic in o.findall("picture")[10:]:   # Prom: не більше 10 фото на товар
+                o.remove(pic)
             v = o.find("vendor")
+            if v is not None and (v.text or "").strip() in UNKNOWN_VENDORS:   # Prom: «Невідомий виробник» — бренд лишається в назві
+                o.remove(v); v = None
             if v is not None and (v.text or "").strip() == "EMM Ukraine":  # Prom: «Невідомий виробник»
                 v.text = "EMM"
 with open(sys.argv[2], "w", encoding="utf-8") as f:
