@@ -18,7 +18,11 @@ COL = [('чорн', 'Чорний'), ('black', 'Чорний'), ('антраци
 LM = {'E27': 800, 'E14': 470, 'GU10': 400, 'GU5.3': 400, 'G9': 350, 'G4': 150, 'R7S': 1500, 'GX53': 600}
 
 
-def main(src, out):
+U0 = 'https://doctordeco.com.ua/uk/'
+I0 = 'https://doctordeco.com.ua/storage/market/'
+
+
+def main(src, out, catalog='docs/np/deco_catalog.json'):
     r = ET.parse(src).getroot()
     cats = {c.get('id'): (c.get('parentId'), (c.text or '').strip()) for c in r.iter('category')}
 
@@ -32,23 +36,17 @@ def main(src, out):
     except Exception:
         enr = {}
     items = []
-    for o in r.iter('offer'):
-        cid = o.findtext('categoryId') or ''
+    seen = set()
+
+    def build(gid, n, url, pic, p, po, q, cid, vendor, par, av):
         ch = chain(cid)
-        if not ch:
-            continue
-        try:
-            p = int(float(o.findtext('price') or 0)); po = int(float(o.findtext('price_old') or 0))
-        except ValueError:
-            continue
-        if p <= 0:
-            continue
-        n = o.findtext('name') or ''
-        par = {k: v for k, v in enr.get(o.get('id'), [])}
-        par.update({x.get('name'): (x.text or '').strip() for x in o.findall('param')})
+        if not ch or p <= 0:
+            return
         root = cats[ch[-1]][1]
-        it = {'n': n[:90], 'u': o.findtext('url'), 'i': o.findtext('picture') or '', 'p': p, 'q': int(o.findtext('stock_quantity') or 0),
-              'c': [int(x) for x in ch], 't': cats[cid][1], 'b': o.findtext('vendor') or ''}
+        it = {'n': n[:90], 'u': url.replace(U0, ''), 'i': pic.replace(I0, '').replace('big/', 'small/'), 'p': p, 'q': q,
+              'c': [int(x) for x in ch], 't': cats[cid][1], 'b': vendor}
+        if not av:
+            it['a'] = 0                      # під замовлення
         if po > p:
             it['o'] = po
         txt = ' ' + ' '.join([par.get('Колір', ''), par.get('Група кольорів', ''), n]).lower() + ' '
@@ -65,7 +63,8 @@ def main(src, out):
             lm = int(mlm.group(1)) if mlm else (LM.get(base, 0) * k)
             if base:
                 it['base'] = base
-            it['k'] = k
+            if par or m:
+                it['k'] = k
             if lm:
                 it['m2'] = round(lm / 150)   # ~150 лм на м² для житлової кімнати
             ip = re.search(r'IP\s?(\d\d)', par.get('Рівень захисту', '') + ' ' + n)
@@ -85,9 +84,32 @@ def main(src, out):
             if re.search(r'розкладн', n + ' ' + cats[cid][1], re.I) or par.get('Механізм'):
                 it['ext'] = 1
         items.append(it)
+        seen.add(str(gid))
+
+    for o in r.iter('offer'):
+        try:
+            p = int(float(o.findtext('price') or 0)); po = int(float(o.findtext('price_old') or 0))
+        except ValueError:
+            continue
+        par = {k: v for k, v in enr.get(o.get('id'), [])}
+        par.update({x.get('name'): (x.text or '').strip() for x in o.findall('param')})
+        build(o.get('id'), o.findtext('name') or '', o.findtext('url') or '', o.findtext('picture') or '', p, po,
+              int(o.findtext('stock_quantity') or 0), o.findtext('categoryId') or '', o.findtext('vendor') or '', par, True)
+    nf = len(items)
+    # решта товарів сайту — з повного каталогу (crawl_deco.py): усі групи, усі бренди, і під замовлення
+    try:
+        cat = json.load(open(catalog, encoding='utf-8')).get('d', [])
+    except Exception:
+        cat = []
+    for x in cat:
+        if str(x['id']) in seen or not x.get('c'):
+            continue
+        cid = next((str(c) for c in x['c'] if str(c) in cats), '')
+        build(x['id'], x['n'], x['u'], x['i'], x['p'], x.get('o', 0), 1 if x.get('av') else 0, cid, x.get('b', ''), {}, x.get('av'))
+    print('з фіду', nf, '+ з каталогу', len(items) - nf)
     json.dump({'d': items, 'cats': {k: v[1] for k, v in cats.items()}}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('filter items', len(items))
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:])

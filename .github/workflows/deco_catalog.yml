@@ -1,0 +1,30 @@
+name: Повний каталог DoctorDeco (для фільтрів і Google)
+
+on:
+  schedule:
+    - cron: "43 1 * * *"     # щоночі, ~3:43 за Києвом (обхід ~1 год, по черзі з паузами)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Зібрати каталог зі сторінок сайту
+        run: |
+          pip install -q beautifulsoup4
+          python3 -u crawl_deco.py /tmp/deco_catalog.json
+          # захист: не затирати каталог, якщо сайт віддав мало товарів
+          python3 -c "import json; n=len(json.load(open('/tmp/deco_catalog.json'))['d']); print('товарів:', n); assert n > 5000"
+          cp /tmp/deco_catalog.json docs/np/deco_catalog.json
+      - name: Опублікувати
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/np/deco_catalog.json
+          git diff --cached --quiet || git commit -m "Каталог DoctorDeco"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 20; done

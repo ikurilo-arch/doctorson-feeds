@@ -2640,6 +2640,11 @@
     window.__npwF = true;
     fetch(NPW_BASE + 'deco_filter.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(function (J) {
       var all = (J.d || []).filter(function (x) { return x.c.indexOf(CID) >= 0; });
+      all.forEach(function (x) {   // у файлі скорочені адреси
+        if (x.u.indexOf('http') !== 0) x.u = 'https://doctordeco.com.ua/uk/' + x.u;
+        if (x.i && x.i.indexOf('http') !== 0) x.i = 'https://doctordeco.com.ua/storage/market/' + x.i;
+      });
+      function term(b) { b = String(b || '').toLowerCase(); return /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /schuller/.test(b) ? 'до 1,5 місяця' : /eglo|nomon|ideal/.test(b) ? 'до 1 місяця' : 'строк назве менеджер'; }
       if (all.length < 6) return;
       var root = all[0].c[all[0].c.length - 1], light = root === 3, furn = root === 2;
       // одна кнопка «Фільтри» — штатна кнопка сайту відкриває наші фільтри (штатні — за посиланням усередині)
@@ -2654,9 +2659,12 @@
       var hs = el('style'); hs.textContent = 'body:not(.npw-sf) .filter__holder.js-filter-block{display:none!important}' +
         '@media(min-width:992px){body:not(.npw-sf) .js__goods_list{width:100%!important;max-width:100%!important;flex:1 1 100%!important}}';
       document.head.appendChild(hs);
-      var F = {}, sort = 'pop', shown = 24;
+      var nIn = all.filter(function (x) { return x.a !== 0; }).length;
+      var F0 = nIn >= 6 ? { av: ['В наявності'] } : {};
+      var F = JSON.parse(JSON.stringify(F0)), sort = 'pop', shown = 24;
       function bk(x, f) {   // значення товару для фасету
         switch (f) {
+          case 'av': return x.a === 0 ? 'Під замовлення' : 'В наявності';
           case 't': return x.t; case 'col': return x.col; case 'b': return x.b; case 'base': return x.base; case 'mat': return x.mat;
           case 'k': return !x.k ? '' : x.k === 1 ? '1 лампа' : x.k <= 3 ? '2–3 лампи' : x.k <= 6 ? '4–6 ламп' : '7 і більше';
           case 'm2': return !x.m2 ? '' : x.m2 <= 10 ? 'до 10 м²' : x.m2 <= 20 ? '10–20 м²' : x.m2 <= 35 ? '20–35 м²' : 'понад 35 м²';
@@ -2667,8 +2675,8 @@
         }
         return '';
       }
-      var FAC = [['t', 'Тип'], ['pr', 'Ціна'], ['col', 'Колір']].concat(light ? [['m2', 'Освітить площу'], ['base', 'Цоколь'], ['k', 'Кількість ламп'], ['kel', 'Світло'], ['ip', 'Захист від вологи']] : furn ? [['mat', 'Матеріал']] : []).concat([['opt', 'Особливості'], ['b', 'Бренд']]);
-      var ORD = { pr: ['до 3 000 ₴', '3 000 – 8 000 ₴', '8 000 – 20 000 ₴', 'понад 20 000 ₴'], m2: ['до 10 м²', '10–20 м²', '20–35 м²', 'понад 35 м²'], k: ['1 лампа', '2–3 лампи', '4–6 ламп', '7 і більше'] };
+      var FAC = [['av', 'Наявність'], ['t', 'Тип'], ['pr', 'Ціна'], ['col', 'Колір']].concat(light ? [['m2', 'Освітить площу'], ['base', 'Цоколь'], ['k', 'Кількість ламп'], ['kel', 'Світло'], ['ip', 'Захист від вологи']] : furn ? [['mat', 'Матеріал']] : []).concat([['opt', 'Особливості'], ['b', 'Бренд']]);
+      var ORD = { av: ['В наявності', 'Під замовлення'], pr: ['до 3 000 ₴', '3 000 – 8 000 ₴', '8 000 – 20 000 ₴', 'понад 20 000 ₴'], m2: ['до 10 м²', '10–20 м²', '20–35 м²', 'понад 35 м²'], k: ['1 лампа', '2–3 лампи', '4–6 ламп', '7 і більше'] };
       function vals(x, f) { var v = bk(x, f); return Array.isArray(v) ? v : (v ? [v] : []); }
       function pass(x, skip) {
         for (var f in F) { if (f === skip || !F[f].length) continue; var v = vals(x, f); if (!F[f].some(function (a) { return v.indexOf(a) >= 0; })) return false; }
@@ -2719,21 +2727,20 @@
             return '<label><input type="checkbox" data-f="' + f + '" value="' + k.replace(/"/g, '&quot;') + '"' + (on ? ' checked' : '') + '><span>' + k + '</span><small>' + cnt[k] + '</small></label>';
           }).join('');
         });
-        if (Object.keys(F).some(function (f) { return F[f].length; })) html = '<button type="button" class="npw-f-reset" style="margin:6px 0;border:0;background:none;color:#9C8C5C;text-decoration:underline;cursor:pointer;font:inherit;padding:0">Скинути всі фільтри</button>' + html;
+        var nz = {}; Object.keys(F).forEach(function (f) { if (F[f].length) nz[f] = F[f]; });
+        if (JSON.stringify(nz) !== JSON.stringify(F0)) html = '<button type="button" class="npw-f-reset" style="margin:6px 0;border:0;background:none;color:#9C8C5C;text-decoration:underline;cursor:pointer;font:inherit;padding:0">Скинути всі фільтри</button>' + html;
         L.innerHTML = html;
         L.querySelectorAll('input[data-f]').forEach(function (i) {
           i.onchange = function () { var f = i.getAttribute('data-f'); F[f] = F[f] || []; if (i.checked) F[f].push(i.value); else F[f] = F[f].filter(function (v) { return v !== i.value; }); shown = 24; draw(); };
         });
-        L.insertAdjacentHTML('beforeend', '<p style="margin:22px 0 10px;font-size:13px;color:#888;line-height:1.45">Тут лише товари в наявності.<br><a href="#" class="npw-f-site" style="color:#9C8C5C">Показати також під замовлення</a></p>');
-        L.querySelector('.npw-f-site').onclick = function (e) { e.preventDefault(); siteFilters(); };
-        var rs = L.querySelector('.npw-f-reset'); if (rs) rs.onclick = function () { F = {}; draw(); };
+        var rs = L.querySelector('.npw-f-reset'); if (rs) rs.onclick = function () { F = JSON.parse(JSON.stringify(F0)); shown = 24; draw(); };
         var res = all.filter(function (x) { return pass(x); });
         res.sort(function (a, b) { return sort === 'pa' ? a.p - b.p : sort === 'pd' ? b.p - a.p : (b.q - a.q) || (a.p - b.p); });
         m.querySelector('.k').textContent = 'Показати ' + res.length;
-        R.innerHTML = '<div style="margin:0 0 12px;color:#777">Знайдено <b style="color:#1d1d1b">' + res.length + '</b> товарів у наявності · безкоштовна доставка</div>' +
+        R.innerHTML = '<div style="margin:0 0 12px;color:#777">Знайдено <b style="color:#1d1d1b">' + res.length + '</b> ' + (F.av && F.av.length === 1 && F.av[0] === 'В наявності' ? 'товарів у наявності' : 'товарів') + ' · безкоштовна доставка</div>' +
           (res.length ? '<div class="npw-f-g">' + res.slice(0, shown).map(function (x) {
             return '<a href="' + x.u + '"><img loading="lazy" src="' + x.i.replace('/market/big/', '/market/small/') + '" alt=""><span>' + x.n.replace(/</g, '') + '</span><b>' + fmt(x.p) + ' ₴' + (x.o ? '<s>' + fmt(x.o) + ' ₴</s>' : '') + '</b>' +
-              '<small>✓ Отримаєте ' + npwDeliveryDate(x.b) + '</small></a>';
+              (x.a === 0 ? '<small style="color:#777">Під замовлення · ' + term(x.b) + '</small></a>' : '<small>✓ Отримаєте ' + npwDeliveryDate(x.b) + '</small></a>');
           }).join('') + '</div>' + (res.length > shown ? '<button type="button" class="npw-f-more">Показати ще ' + Math.min(24, res.length - shown) + '</button>' : '')
             : '<p>Нічого не знайдено. <a href="#" class="npw-f-r0" style="color:#9C8C5C">Скинути фільтри</a> або <a href="#pidbir" style="color:#9C8C5C">попросіть дизайнера підібрати</a>.</p>');
         var mo = R.querySelector('.npw-f-more'); if (mo) mo.onclick = function () { shown += 24; draw(); };
