@@ -2080,7 +2080,8 @@
       ['Boho Yosai', 'ресторан, Київ', ''],
       ['Sithai', 'ресторан сучасної азійської кухні', 'Sithai Modern Asian Cuisine'],
       ['Audi', 'автосалон, Харків', ''],
-      ['Acura', 'автосалон, Харків', '']
+      ['Acura', 'автосалон, Харків', ''],
+      ['Mercedes-Benz', 'автосалон «Соллі Плюс», Харків', 'Офіційний дилер Mercedes-Benz']
     ],
     what: 'меблі · декор · освітлення',
     cta: 'Хочу так само для свого закладу'
@@ -2162,7 +2163,7 @@
       bizCss();
       var sp = el('div', 'npw-bz-strip');
       sp.innerHTML = '<span></span><a></a>';
-      sp.querySelector('span').innerHTML = deco ? 'Комплектуємо <b>ресторани, клуби й автосалони</b>: Saxon, Indigo, Forsage, Boho, Audi і Acura в Харкові' : 'Матраци <b>Lordflex’s</b> обрали Premier Palace 5* у Києві та Grand Hotel у Львові';
+      sp.querySelector('span').innerHTML = deco ? 'Комплектуємо <b>ресторани, клуби й автосалони</b>: Saxon, Indigo, Forsage, Boho, Mercedes-Benz, Audi і Acura в Харкові' : 'Матраци <b>Lordflex’s</b> обрали Premier Palace 5* у Києві та Grand Hotel у Львові';
       var sa = sp.querySelector('a'); sa.href = key; sa.textContent = deco ? 'Наші проєкти' : 'Для готелів і бізнесу';
       var wrap = el('div'); wrap.style.cssText = 'max-width:1200px;margin:0 auto;padding:0 15px;box-sizing:border-box';
       wrap.appendChild(sp); host.parentNode.insertBefore(wrap, host);
