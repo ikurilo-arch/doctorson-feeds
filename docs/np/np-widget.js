@@ -2115,8 +2115,12 @@
       '.npw-bz-pb{padding:14px 16px 18px}.npw-bz-pb small{display:block;color:#8a7a4f;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:12px;margin-bottom:4px}.npw-bz-pb p{margin:4px 0 0;color:#555;font-size:14px}' +
       '.npw-bz-go{display:inline-block;padding:15px 26px;border:0;border-radius:10px;background:#C5B584;color:#111;font:inherit;font-weight:700;font-size:17px;cursor:pointer}' +
       '.npw-bz-tel{margin-left:14px;color:#1d1d1b;font-weight:600;white-space:nowrap}' +
-      '.npw-bz-strip{margin:26px 0;padding:18px 20px;border-radius:14px;background:#1d1d1b;color:#fff;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}' +
-      '.npw-bz-strip b{color:#C5B584}.npw-bz-strip a{color:#111;background:#C5B584;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap}';
+      '.npw-bz-strip{margin:30px 0;padding:22px;border-radius:16px;background:#1d1d1b;color:#fff;display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:center}' +
+      '.npw-bz-k{display:block;color:#C5B584;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}.npw-bz-t{font-size:18px;line-height:1.45}.npw-bz-t b{color:#C5B584}' +
+      '.npw-bz-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.npw-bz-btns a,.npw-bz-btns button{font-family:inherit;font-weight:700;font-size:15px;line-height:1;padding:13px 18px;border-radius:9px;cursor:pointer;text-decoration:none;white-space:nowrap}' +
+      '.npw-bz-a1{background:#C5B584;color:#111;border:0}.npw-bz-a2{background:transparent;color:#fff;border:1px solid #C5B584}' +
+      '.npw-bz-im{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.npw-bz-im img{width:100%;height:150px;object-fit:cover;border-radius:10px;cursor:pointer;display:block}' +
+      '@media(max-width:760px){.npw-bz-strip{grid-template-columns:1fr}.npw-bz-im img{height:110px}.npw-bz-t{font-size:16px}}';
     document.head.appendChild(st);
   }
   var BIZ_IMG = 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/';
@@ -2202,15 +2206,24 @@
       var a = el('a', ((ul.querySelector('a') || {}).className || '') + ' npw-bzl', deco ? 'Наші проєкти' : 'Для готелів і бізнесу');
       a.href = key; li.appendChild(a); ul.insertBefore(li, ul.firstElementChild);
     }
-    // смужка на головній — над підвалом
-    if (/^\/(uk|ru)?\/?$/.test(location.pathname) && host && !document.querySelector('.npw-bz-strip')) {
+    // блок на головній — одразу після категорій (DoctorDeco) / після популярних товарів (Doctor Son), щоб його побачили
+    if (/^\/(uk|ru)?\/?$/.test(location.pathname) && !document.querySelector('.npw-bz-strip')) {
+      var anchor = document.querySelector(deco ? '.categories-block' : 'section.popular') || host;
+      if (!anchor) return;
       bizCss();
       var sp = el('div', 'npw-bz-strip');
-      sp.innerHTML = '<span></span><a></a>';
-      sp.querySelector('span').innerHTML = deco ? 'Понад 20 проєктів: <b>готель «Надія» 4*, театр ляльок, Mercedes-Benz, Audi, Acura</b>, ресторани й клуби Києва та Харкова' : 'Наші матраци — у номерах готелю <b>«Надія» 4*</b> і комплексу <b>«Біла Хата»</b>. Lordflex’s обрали Premier Palace 5* і Grand Hotel Львів';
-      var sa = sp.querySelector('a'); sa.href = key; sa.textContent = deco ? 'Наші проєкти' : 'Для готелів і бізнесу';
+      var pics = deco ? ['nadia1', 'mercedes', 'boho', 'yosai'] : ['nadia2', 'bilahata'];
+      sp.innerHTML = '<div class="npw-bz-st"><b class="npw-bz-k"></b><div class="npw-bz-t"></div><div class="npw-bz-btns"><a class="npw-bz-a1"></a><button type="button" class="npw-bz-a2"></button></div></div><div class="npw-bz-im">' +
+        pics.map(function (f) { return '<img loading="lazy" alt="" src="' + BIZ_IMG + f + '.jpg">'; }).join('') + '</div>';
+      sp.querySelector('.npw-bz-k').textContent = deco ? 'Для ресторанів, готелів і офісів' : 'Для готелів і апартаментів';
+      sp.querySelector('.npw-bz-t').innerHTML = deco ? 'Понад 20 об’єктів під ключ: <b>готель «Надія» 4*, театр ляльок, Mercedes-Benz, Audi</b>, ресторани й клуби Києва та Харкова. Світло, меблі й декор від одного постачальника.' : 'Наші матраци — у номерах готелю <b>«Надія» 4*</b> і комплексу <b>«Біла Хата»</b>. Підберемо на весь об’єкт і порахуємо ціну на партію.';
+      var sa = sp.querySelector('.npw-bz-a1'); sa.href = key; sa.textContent = deco ? 'Дивитися проєкти' : 'Для готелів і бізнесу';
+      var sb = sp.querySelector('.npw-bz-a2'); sb.textContent = 'Отримати пропозицію';
+      sb.addEventListener('click', function () { npwLead('biz'); });
+      sp.querySelectorAll('.npw-bz-im img').forEach(function (im) { im.addEventListener('click', bizOpen); });
       var wrap = el('div'); wrap.style.cssText = 'max-width:1200px;margin:0 auto;padding:0 15px;box-sizing:border-box';
-      wrap.appendChild(sp); host.parentNode.insertBefore(wrap, host);
+      wrap.appendChild(sp);
+      if (anchor === host) anchor.parentNode.insertBefore(wrap, anchor); else anchor.parentNode.insertBefore(wrap, anchor.nextSibling);
     }
   }
 
