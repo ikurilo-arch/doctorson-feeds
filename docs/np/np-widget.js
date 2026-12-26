@@ -2090,7 +2090,7 @@
       ['Біла Хата', 'заміський комплекс, Коропове, Харківська область', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/bilahata.jpg', 'освітлення'],
       ['ADS', 'офіс-шоурум у Харкові та шоурум у Львові', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/ads.jpg', 'освітлення'],
       ['La\'Posud', 'бутик елітного посуду, Харків', 'Мультибрендовий бутик (Villeroy & Boch та інші)', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/laposud.jpg', 'освітлення'],
-      ['Дім оптики', 'салон оптики, Київ', '', '', 'освітлення'],
+      ['Дім оптики', 'салон оптики, Київ', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/optyka.jpg', 'освітлення'],
       ['Ліцей № 132', 'навчальний заклад, Харків', 'Комунальний заклад «Харківський ліцей № 132 Харківської міської ради»', '', 'освітлення'],
       ['Новожанівський м\'ясокомбінат', 'виробництво, Харківська область', '', '', 'освітлення'],
       ['Стовп та основа правди', 'церква, Мала Олександрівка, Київська область', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/tserkva.jpg', 'освітлення'],
@@ -2123,7 +2123,7 @@
   var BIZ_GAL = {
     nadia1: ['nadia2', 'nadia0'], teatr: [], mercedes: ['mercedes2'], audi: [], mazda: [],
     saxon: ['saxon2'], indigo: ['indigo2'], forsage: ['forsage2'], boho: ['boho2'],
-    yosai: ['yosai2', 'yosai3'], sithai: ['sithai2'], tradytsiya: ['tradytsiya2', 'tradytsiya3', 'tradytsiya4'], jord: ['jord3', 'jord2'], tserkva: ['tserkva2', 'tserkva3', 'tserkva4'], bilahata: ['bilahata2', 'bilahata3', 'bilahata4'], ads: ['ads2', 'ads3', 'ads4'], laposud: ['laposud2', 'laposud3']
+    yosai: ['yosai2', 'yosai3'], sithai: ['sithai2'], tradytsiya: ['tradytsiya2', 'tradytsiya3', 'tradytsiya4'], jord: ['jord3', 'jord2'], tserkva: ['tserkva2', 'tserkva3', 'tserkva4'], bilahata: ['bilahata2', 'bilahata3', 'bilahata4'], ads: ['ads2', 'ads3', 'ads4'], laposud: ['laposud2', 'laposud3'], optyka: ['optyka2', 'optyka3']
   };
   function bizGal(list, title) {
     var i = 0, o = el('div');
