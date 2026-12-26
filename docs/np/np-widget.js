@@ -2076,7 +2076,7 @@
     items: [
       ['Надія 4*', 'готельно-ресторанний комплекс, Харків', 'Готель і ресторан', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/nadia1.jpg', 'меблі · освітлення'],
       ['Театр ляльок', 'Харківський державний академічний театр ляльок ім. В. А. Афанасьєва', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/teatr.jpg', 'освітлення'],
-      ['Mercedes-Benz', 'автосалон «Соллі Плюс», Харків', 'Офіційний дилер Mercedes-Benz', '', 'меблі'],
+      ['Mercedes-Benz', 'автосалон «Соллі Плюс», Харків', 'Офіційний дилер Mercedes-Benz', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/mercedes.jpg', 'меблі'],
       ['Audi', 'Audi Центр Харків Схід', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/audi.jpg', 'освітлення'],
       ['Acura', 'автосалон, Харків', 'Зараз у цьому салоні — Mazda', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/mazda.jpg', 'освітлення'],
       ['Saxon', 'клуб-ресторан, Київ', 'Три поверхи в середньовічному стилі з вітражами', '', ''],
