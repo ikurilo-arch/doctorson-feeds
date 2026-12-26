@@ -2067,6 +2067,7 @@
       ['Нестандартні розміри', 'Під ваші ліжка, а не навпаки. Скажіть розміри — порахуємо.'],
       ['Офіційна гарантія', 'Від 1 до 10 років залежно від бренду, напряму від виробника.']
     ],
+    own: { t: 'Наш проєкт', x: 'Готельно-ресторанний комплекс «Надія» 4*, Харків — матраци в номерах від Doctor Son' },
     cta: 'Отримати пропозицію для об’єкта'
   };
   var BIZ_DECO = {
@@ -2127,7 +2128,7 @@
       h += '<div class="npw-bz-g">' + D.items.map(function (x, i) {
         return '<div class="npw-bz-p"><div class="npw-bz-ph" data-i="' + i + '"></div><div class="npw-bz-pb"><small></small><b></b><p></p></div></div>'; }).join('') + '</div>';
     } else {
-      h += '<div class="npw-bz-hero"><b></b><div></div><i></i></div><div class="npw-bz-g">' + D.pts.map(function () { return '<div class="npw-bz-c"><h3></h3><p></p></div>'; }).join('') + '</div>';
+      h += '<div class="npw-bz-hero"><b></b><div></div><i></i></div><div class="npw-bz-hero npw-bz-own" style="background:#C5B584;color:#111"><b style="color:#111;opacity:.7"></b><div></div></div><div class="npw-bz-g">' + D.pts.map(function () { return '<div class="npw-bz-c"><h3></h3><p></p></div>'; }).join('') + '</div>';
     }
     h += '<button type="button" class="npw-bz-go"></button><a class="npw-bz-tel" href="tel:+380504033344">+38 (050) 403 33 44</a></div>';
     var m = el('div', 'npw-bz'); m.innerHTML = h;
@@ -2142,6 +2143,7 @@
       });
     } else {
       m.querySelector('.npw-bz-hero b').textContent = D.hero.t; m.querySelector('.npw-bz-hero div').textContent = D.hero.x; m.querySelector('.npw-bz-hero i').textContent = D.hero.n;
+      m.querySelector('.npw-bz-own b').textContent = D.own.t; m.querySelector('.npw-bz-own div').textContent = D.own.x;
       m.querySelectorAll('.npw-bz-c').forEach(function (c, i) { c.querySelector('h3').textContent = D.pts[i][0]; c.querySelector('p').textContent = D.pts[i][1]; });
     }
     function close() { m.remove(); document.documentElement.style.overflow = ''; if (/^#(biznes|proekty)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
@@ -2175,7 +2177,7 @@
       bizCss();
       var sp = el('div', 'npw-bz-strip');
       sp.innerHTML = '<span></span><a></a>';
-      sp.querySelector('span').innerHTML = deco ? 'Понад 20 проєктів: <b>готель «Надія» 4*, театр ляльок, Mercedes-Benz, Audi, Acura</b>, ресторани й клуби Києва та Харкова' : 'Матраци <b>Lordflex’s</b> обрали Premier Palace 5* у Києві та Grand Hotel у Львові';
+      sp.querySelector('span').innerHTML = deco ? 'Понад 20 проєктів: <b>готель «Надія» 4*, театр ляльок, Mercedes-Benz, Audi, Acura</b>, ресторани й клуби Києва та Харкова' : 'Наші матраци — у номерах готелю <b>«Надія» 4*</b> (Харків). Lordflex’s обрали Premier Palace 5* і Grand Hotel Львів';
       var sa = sp.querySelector('a'); sa.href = key; sa.textContent = deco ? 'Наші проєкти' : 'Для готелів і бізнесу';
       var wrap = el('div'); wrap.style.cssText = 'max-width:1200px;margin:0 auto;padding:0 15px;box-sizing:border-box';
       wrap.appendChild(sp); host.parentNode.insertBefore(wrap, host);
