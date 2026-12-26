@@ -2081,7 +2081,7 @@
       ['Acura', 'автосалон, Харків', 'Зараз у цьому салоні — Mazda', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/mazda.jpg', 'освітлення'],
       ['Saxon', 'клуб-ресторан, Київ', 'Три поверхи в середньовічному стилі з вітражами', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/saxon.jpg', ''],
       ['Indigo', 'клуб, ресторан і караоке, Київ', 'Кілька залів на різних поверхах', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/indigo.jpg', ''],
-      ['Forsage', 'нічний клуб, Київ', 'Один із найвідоміших клубів столиці', '', ''],
+      ['Forsage', 'нічний клуб, Київ', 'Один із найвідоміших клубів столиці', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/forsage.jpg', ''],
       ['Boho', 'паназійський ресторан і вокал-бар, Київ', '', '', ''],
       ['Yosai', 'ресторан, Київ', 'instagram.com/yosai.kyiv', '', ''],
       ['Sithai', 'ресторан сучасної азійської кухні, Харків', 'Sithai Modern Asian Cuisine', '', ''],
