@@ -2067,7 +2067,7 @@
       ['Нестандартні розміри', 'Під ваші ліжка, а не навпаки. Скажіть розміри — порахуємо.'],
       ['Офіційна гарантія', 'Від 1 до 10 років залежно від бренду, напряму від виробника.']
     ],
-    own: { t: 'Наш проєкт', x: 'Готельно-ресторанний комплекс «Надія» 4*, Харків — матраци в номерах від Doctor Son', img: ['nadia2.jpg', 'nadia1.jpg', 'nadia0.jpg'] },
+    own: { t: 'Наші проєкти', x: 'Готель «Надія» 4* (Харків) і заміський комплекс «Біла Хата» (Коропове) — матраци в номерах від Doctor Son', img: ['nadia2.jpg', 'nadia1.jpg', 'bilahata.jpg', 'bilahata2.jpg'] },
     cta: 'Отримати пропозицію для об’єкта'
   };
   var BIZ_DECO = {
@@ -2207,7 +2207,7 @@
       bizCss();
       var sp = el('div', 'npw-bz-strip');
       sp.innerHTML = '<span></span><a></a>';
-      sp.querySelector('span').innerHTML = deco ? 'Понад 20 проєктів: <b>готель «Надія» 4*, театр ляльок, Mercedes-Benz, Audi, Acura</b>, ресторани й клуби Києва та Харкова' : 'Наші матраци — у номерах готелю <b>«Надія» 4*</b> (Харків). Lordflex’s обрали Premier Palace 5* і Grand Hotel Львів';
+      sp.querySelector('span').innerHTML = deco ? 'Понад 20 проєктів: <b>готель «Надія» 4*, театр ляльок, Mercedes-Benz, Audi, Acura</b>, ресторани й клуби Києва та Харкова' : 'Наші матраци — у номерах готелю <b>«Надія» 4*</b> і комплексу <b>«Біла Хата»</b>. Lordflex’s обрали Premier Palace 5* і Grand Hotel Львів';
       var sa = sp.querySelector('a'); sa.href = key; sa.textContent = deco ? 'Наші проєкти' : 'Для готелів і бізнесу';
       var wrap = el('div'); wrap.style.cssText = 'max-width:1200px;margin:0 auto;padding:0 15px;box-sizing:border-box';
       wrap.appendChild(sp); host.parentNode.insertBefore(wrap, host);
