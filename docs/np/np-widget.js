@@ -2008,12 +2008,16 @@
         '.npw-ld-e{color:#c0392b;font-size:13px;margin:-4px 0 8px;display:none}.npw-ld-ok{text-align:center;padding:20px 0}';
       document.head.appendChild(st);
     }
-    var designer = kind === 'designer';
-    var title = designer ? 'Дизайнерам і архітекторам' : (deco ? 'Безкоштовний підбір за вас' : 'Безкоштовний підбір матраца');
-    var sub = designer ? 'Спеціальні умови для дизайнерів і архітекторів. Залиште контакти — менеджер розповість деталі.'
+    var designer = kind === 'designer', biz = kind === 'biz';
+    if (biz) designer = false;
+    var title = biz ? (deco ? 'Світло, меблі й декор для закладу' : 'Матраци для готелю чи бізнесу') : designer ? 'Дизайнерам і архітекторам' : (deco ? 'Безкоштовний підбір за вас' : 'Безкоштовний підбір матраца');
+    var sub = biz ? (deco ? 'Ресторан, кафе, клуб, готель чи офіс: розкажіть про об’єкт — підберемо освітлення, меблі й декор під ваш бюджет і розрахуємо ціну на весь проєкт.'
+        : 'Готель, хостел, апартаменти чи пансіонат: напишіть кількість номерів і розміри ліжок — підберемо матраци під ваш бюджет і порахуємо ціну на всю партію.')
+      : designer ? 'Спеціальні умови для дизайнерів і архітекторів. Залиште контакти — менеджер розповість деталі.'
       : (deco ? 'Розкажіть, що потрібно: кімната, площа, стиль, бюджет. Підберемо з наявності та під замовлення, розрахуємо освітлення. Фото чи план кімнати можна надіслати менеджеру в Telegram або Viber.'
         : 'Напишіть зріст, вагу, як спите і бюджет — підберемо 2–3 моделі.');
-    var ph = designer ? 'Студія / портфоліо, місто' : (deco ? 'Що потрібно: наприклад, світло у вітальню 20 м², сучасний стиль, до 40 000 ₴' : 'Зріст, вага, розмір ліжка, бюджет');
+    var ph = biz ? (deco ? 'Назва закладу, місто, що потрібно (світло / меблі / декор), площа' : 'Назва об’єкта, місто, кількість і розміри матраців, бюджет на один')
+      : designer ? 'Студія / портфоліо, місто' : (deco ? 'Що потрібно: наприклад, світло у вітальню 20 м², сучасний стиль, до 40 000 ₴' : 'Зріст, вага, розмір ліжка, бюджет');
     var m = el('div', 'npw-ld');
     m.innerHTML = '<div class="npw-ld-b"><button type="button" class="npw-ld-x" aria-label="Закрити">×</button><h3></h3><p></p>' +
       '<input name="n" placeholder="Ваше ім\'я" autocomplete="name"><input name="p" type="tel" placeholder="Телефон *" autocomplete="tel">' +
@@ -2021,13 +2025,13 @@
       '<button type="button" class="npw-ld-go">Надіслати заявку</button></div>';
     m.querySelector('h3').textContent = title; m.querySelector('p').textContent = sub; m.querySelector('textarea').placeholder = ph;
     if (pre) m.querySelector('textarea').value = pre;
-    function close() { m.remove(); if (/^#(pidbir|designer)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
+    function close() { m.remove(); if (/^#(pidbir|designer|biz-lead)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
     m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-ld-x')) close(); });
     m.querySelector('.npw-ld-go').addEventListener('click', function () {
       var ph = m.querySelector('[name=p]').value.trim();
       if (ph.replace(/\D/g, '').length < 10) { m.querySelector('.npw-ld-e').style.display = 'block'; return; }
       var h1 = document.querySelector('h1');
-      var o = { site: deco ? 'deco' : 'son', lead: designer ? 'дизайнер / архітектор' : 'безкоштовний підбір', name: m.querySelector('[name=n]').value.trim(), phone: ph,
+      var o = { site: deco ? 'deco' : 'son', lead: biz ? 'бізнес / HoReCa' : designer ? 'дизайнер / архітектор' : 'безкоштовний підбір', name: m.querySelector('[name=n]').value.trim(), phone: ph,
         details: ['Запит: ' + m.querySelector('[name=t]').value.trim(), 'Сторінка: ' + (h1 ? h1.textContent.trim() + ' — ' : '') + location.href.split('#')[0]].join('\n'), items: [] };
       if (MONO_API) fetch(MONO_API + '/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o), keepalive: true }).catch(function () {});
       m.querySelector('.npw-ld-b').innerHTML = '<button type="button" class="npw-ld-x" aria-label="Закрити">×</button><div class="npw-ld-ok"><h3>Дякуємо!</h3><p>Менеджер зв\'яжеться з вами найближчим часом.</p></div>';
@@ -2046,6 +2050,121 @@
     }, true);
   }
 
+
+
+  /* ---------- Для бізнесу (Ігор, 26.12.2026): Doctor Son — матраци для готелів (#biznes),
+   * DoctorDeco — «Наші проєкти» в ресторанах і клубах Києва (#proekty). Сторінка — повноекранний шар,
+   * посилання в підвалі та блок на головній. Заявка — тип 'biz' у npwLead (летить у Telegram). ---------- */
+  var BIZ_SON = {
+    h: 'Матраци для готелів, апартаментів і бізнесу',
+    lead: 'Підберемо матраци на весь об’єкт — від економ до люкс — і порахуємо ціну на партію.',
+    hero: { t: 'Матраци Lordflex’s обрали', x: 'Premier Palace 5* (Київ) · Grand Hotel (Львів) · Hotel Pierre 5* (Мілан) · Sofitel (Абіджан)', n: 'Doctor Son — офіційний дилер Lordflex’s в Україні' },
+    pts: [
+      ['57 років у готельному бізнесі', 'Lordflex’s з 1967 року має окремий Contract-підрозділ для готелів, курортів і яхт.'],
+      ['100% Made in Italy', 'Усе виробництво — на власній фабриці в Серра-де-Конті, Італія.'],
+      ['Вогнестійкі матеріали', 'Готельна лінія з сертифікатом Class 1 IM — те, що вимагають для готелів.'],
+      ['На будь-який бюджет', 'Не лише преміум: Karibian Descanso (Іспанія), BRN, Silence, FDM, EMM (Україна) — підберемо під ціну номера.'],
+      ['Нестандартні розміри', 'Під ваші ліжка, а не навпаки. Скажіть розміри — порахуємо.'],
+      ['Офіційна гарантія', 'Від 1 до 10 років залежно від бренду, напряму від виробника.']
+    ],
+    cta: 'Отримати пропозицію для об’єкта'
+  };
+  var BIZ_DECO = {
+    h: 'Наші проєкти: світло, меблі й декор для закладів Києва',
+    lead: 'Комплектуємо ресторани, клуби й готелі під ключ — освітлення, меблі та декор від одного постачальника.',
+    items: [
+      ['Saxon', 'клуб-ресторан, Київ', 'Три поверхи в середньовічному стилі з вітражами'],
+      ['Indigo', 'клуб, ресторан і караоке, Київ', 'Кілька залів на різних поверхах'],
+      ['Forsage', 'нічний клуб, Київ', 'Один із найвідоміших клубів столиці'],
+      ['Boho', 'паназійський ресторан і вокал-бар, Київ', ''],
+      ['Boho Yosai', 'ресторан, Київ', '']
+    ],
+    what: 'меблі · декор · освітлення',
+    cta: 'Хочу так само для свого закладу'
+  };
+  function bizCss() {
+    if (document.getElementById('npw-biz-css')) return;
+    var st = el('style'); st.id = 'npw-biz-css';
+    st.textContent = '.npw-bz{position:fixed;inset:0;z-index:2147482990;background:#f6f3ec;overflow:auto;color:#1d1d1b;font-size:16px;line-height:1.5}' +
+      '.npw-bz-in{max-width:1080px;margin:0 auto;padding:28px 18px 60px;box-sizing:border-box}' +
+      '.npw-bz-x{position:fixed;top:12px;right:16px;width:42px;height:42px;border:0;border-radius:50%;background:#1d1d1b;color:#fff;font-size:26px;line-height:42px;cursor:pointer;z-index:1}' +
+      '.npw-bz h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:8px 0 10px;font-weight:700}.npw-bz-lead{font-size:18px;color:#555;margin:0 0 26px;max-width:720px}' +
+      '.npw-bz-hero{background:#1d1d1b;color:#fff;border-radius:18px;padding:28px 24px;margin:0 0 26px}.npw-bz-hero b{display:block;color:#C5B584;font-size:15px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}' +
+      '.npw-bz-hero div{font-size:clamp(18px,2.6vw,26px);font-weight:600;line-height:1.35}.npw-bz-hero i{display:block;font-style:normal;color:#C5B584;margin-top:14px;font-size:15px}' +
+      '.npw-bz-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 28px}' +
+      '.npw-bz-c{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}.npw-bz-c h3{margin:0 0 6px;font-size:18px}.npw-bz-c p{margin:0;color:#555;font-size:15px}' +
+      '.npw-bz-p{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}.npw-bz-ph{height:190px;background:linear-gradient(135deg,#2b2a27,#5b4f3a);display:flex;align-items:flex-end;padding:16px;color:#fff;font-size:28px;font-weight:700;background-size:cover;background-position:center}' +
+      '.npw-bz-pb{padding:14px 16px 18px}.npw-bz-pb small{display:block;color:#8a7a4f;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:12px;margin-bottom:4px}.npw-bz-pb p{margin:4px 0 0;color:#555;font-size:14px}' +
+      '.npw-bz-go{display:inline-block;padding:15px 26px;border:0;border-radius:10px;background:#C5B584;color:#111;font:inherit;font-weight:700;font-size:17px;cursor:pointer}' +
+      '.npw-bz-tel{margin-left:14px;color:#1d1d1b;font-weight:600;white-space:nowrap}' +
+      '.npw-bz-strip{margin:26px 0;padding:18px 20px;border-radius:14px;background:#1d1d1b;color:#fff;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}' +
+      '.npw-bz-strip b{color:#C5B584}.npw-bz-strip a{color:#111;background:#C5B584;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap}';
+    document.head.appendChild(st);
+  }
+  function bizOpen() {
+    var deco = /doctordeco/.test(location.hostname);
+    if (document.querySelector('.npw-bz')) return;
+    bizCss();
+    var D = deco ? BIZ_DECO : BIZ_SON, h = '<button type="button" class="npw-bz-x" aria-label="Закрити">×</button><div class="npw-bz-in">';
+    h += '<h1></h1><p class="npw-bz-lead"></p>';
+    if (deco) {
+      h += '<div class="npw-bz-g">' + D.items.map(function (x, i) {
+        return '<div class="npw-bz-p"><div class="npw-bz-ph" data-i="' + i + '"></div><div class="npw-bz-pb"><small></small><b></b><p></p></div></div>'; }).join('') + '</div>';
+    } else {
+      h += '<div class="npw-bz-hero"><b></b><div></div><i></i></div><div class="npw-bz-g">' + D.pts.map(function () { return '<div class="npw-bz-c"><h3></h3><p></p></div>'; }).join('') + '</div>';
+    }
+    h += '<button type="button" class="npw-bz-go"></button><a class="npw-bz-tel" href="tel:+380504033344">+38 (050) 403 33 44</a></div>';
+    var m = el('div', 'npw-bz'); m.innerHTML = h;
+    m.querySelector('h1').textContent = D.h; m.querySelector('.npw-bz-lead').textContent = D.lead; m.querySelector('.npw-bz-go').textContent = D.cta;
+    if (deco) {
+      m.querySelectorAll('.npw-bz-p').forEach(function (c, i) {
+        var x = D.items[i];
+        c.querySelector('.npw-bz-ph').textContent = x[0];
+        if (x[3]) c.querySelector('.npw-bz-ph').style.backgroundImage = 'linear-gradient(transparent 50%,rgba(0,0,0,.6)),url(' + x[3] + ')';
+        c.querySelector('small').textContent = x[1]; c.querySelector('b').textContent = 'Поставили: ' + D.what; c.querySelector('p').textContent = x[2];
+        if (!x[2]) c.querySelector('p').remove();
+      });
+    } else {
+      m.querySelector('.npw-bz-hero b').textContent = D.hero.t; m.querySelector('.npw-bz-hero div').textContent = D.hero.x; m.querySelector('.npw-bz-hero i').textContent = D.hero.n;
+      m.querySelectorAll('.npw-bz-c').forEach(function (c, i) { c.querySelector('h3').textContent = D.pts[i][0]; c.querySelector('p').textContent = D.pts[i][1]; });
+    }
+    function close() { m.remove(); document.documentElement.style.overflow = ''; if (/^#(biznes|proekty)$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
+    m.querySelector('.npw-bz-x').addEventListener('click', close);
+    m.querySelector('.npw-bz-go').addEventListener('click', function () { npwLead('biz'); });
+    document.addEventListener('keydown', function k(e) { if (e.key === 'Escape' && !document.querySelector('.npw-ld')) { close(); document.removeEventListener('keydown', k); } });
+    document.documentElement.style.overflow = 'hidden';
+    document.body.appendChild(m);
+  }
+  function initBiz() {
+    var deco = /doctordeco/.test(location.hostname), son = /doctorson\.com\.ua$/.test(location.hostname);
+    if (!deco && !son) return;
+    var key = deco ? '#proekty' : '#biznes';
+    function hash() { if (location.hash === key) bizOpen(); }
+    window.addEventListener('hashchange', hash); hash();
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href$="' + key + '"]');
+      if (!a) return;
+      e.preventDefault(); bizOpen();
+    }, true);
+    // посилання в підвалі
+    var host = document.querySelector(deco ? 'footer' : 'footer.footer');
+    var ul = host && host.querySelector(deco ? '.footer-menu-content' : 'ul');
+    if (ul && ul.firstElementChild && !ul.querySelector('.npw-bzl')) {
+      var li = el(ul.firstElementChild.tagName.toLowerCase(), ul.firstElementChild.className);
+      var a = el('a', ((ul.querySelector('a') || {}).className || '') + ' npw-bzl', deco ? 'Наші проєкти' : 'Для готелів і бізнесу');
+      a.href = key; li.appendChild(a); ul.insertBefore(li, ul.firstElementChild);
+    }
+    // смужка на головній — над підвалом
+    if (/^\/(uk|ru)?\/?$/.test(location.pathname) && host && !document.querySelector('.npw-bz-strip')) {
+      bizCss();
+      var sp = el('div', 'npw-bz-strip');
+      sp.innerHTML = '<span></span><a></a>';
+      sp.querySelector('span').innerHTML = deco ? 'Комплектуємо <b>ресторани й клуби Києва</b>: Saxon, Indigo, Forsage, Boho' : 'Матраци <b>Lordflex’s</b> обрали Premier Palace 5* у Києві та Grand Hotel у Львові';
+      var sa = sp.querySelector('a'); sa.href = key; sa.textContent = deco ? 'Наші проєкти' : 'Для готелів і бізнесу';
+      var wrap = el('div'); wrap.style.cssText = 'max-width:1200px;margin:0 auto;padding:0 15px;box-sizing:border-box';
+      wrap.appendChild(sp); host.parentNode.insertBefore(wrap, host);
+    }
+  }
 
   /* ---------- doctorson: FAQ на головній — конкретні ціни, без Харкова; назва фільтра «Цінова категорія» (Ігор, 25.12.2026) ---------- */
   function initSonFaq() {
@@ -3316,7 +3435,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
