@@ -2073,6 +2073,7 @@
     h: 'Наші проєкти: світло, меблі й декор для бізнесу',
     lead: 'Комплектуємо ресторани, клуби, автосалони й готелі під ключ — освітлення, меблі та декор від одного постачальника.',
     items: [
+      ['Надія 4*', 'готельно-ресторанний комплекс, Харків', 'Готель і ресторан', '', 'меблі · освітлення'],
       ['Saxon', 'клуб-ресторан, Київ', 'Три поверхи в середньовічному стилі з вітражами'],
       ['Indigo', 'клуб, ресторан і караоке, Київ', 'Кілька залів на різних поверхах'],
       ['Forsage', 'нічний клуб, Київ', 'Один із найвідоміших клубів столиці'],
@@ -2163,7 +2164,7 @@
       bizCss();
       var sp = el('div', 'npw-bz-strip');
       sp.innerHTML = '<span></span><a></a>';
-      sp.querySelector('span').innerHTML = deco ? 'Комплектуємо <b>ресторани, клуби й автосалони</b>: Saxon, Indigo, Forsage, Boho, Mercedes-Benz, Audi і Acura в Харкові' : 'Матраци <b>Lordflex’s</b> обрали Premier Palace 5* у Києві та Grand Hotel у Львові';
+      sp.querySelector('span').innerHTML = deco ? 'Комплектуємо <b>готелі, ресторани, клуби й автосалони</b>: готель «Надія» 4*, Saxon, Indigo, Forsage, Boho, Mercedes-Benz, Audi і Acura в Харкові' : 'Матраци <b>Lordflex’s</b> обрали Premier Palace 5* у Києві та Grand Hotel у Львові';
       var sa = sp.querySelector('a'); sa.href = key; sa.textContent = deco ? 'Наші проєкти' : 'Для готелів і бізнесу';
       var wrap = el('div'); wrap.style.cssText = 'max-width:1200px;margin:0 auto;padding:0 15px;box-sizing:border-box';
       wrap.appendChild(sp); host.parentNode.insertBefore(wrap, host);
