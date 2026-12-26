@@ -2085,7 +2085,7 @@
       ['Boho', 'паназійський ресторан і вокал-бар, Київ', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/boho.jpg', ''],
       ['Yosai', 'ресторан, Київ', 'instagram.com/yosai.kyiv', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/yosai.jpg', ''],
       ['Sithai', 'ресторан сучасної азійської кухні, Харків', 'Sithai Modern Asian Cuisine', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/sithai.jpg', ''],
-      ['Традиція', 'ресторанний комплекс, Харків', '', '', 'освітлення'],
+      ['Традиція', 'ресторанний комплекс, Харків', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/tradytsiya.jpg', 'освітлення'],
       ['Jord', 'ресторан, Харків', '', '', ''],
       ['Біла Хата', 'Коропове, Харківська область', '', '', 'освітлення'],
       ['ADS', 'офіс-шоурум у Харкові та шоурум у Львові', '', '', 'освітлення'],
@@ -2119,6 +2119,25 @@
       '.npw-bz-strip b{color:#C5B584}.npw-bz-strip a{color:#111;background:#C5B584;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap}';
     document.head.appendChild(st);
   }
+  var BIZ_IMG = 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/';
+  var BIZ_GAL = {
+    nadia1: ['nadia2', 'nadia0'], teatr: [], mercedes: ['mercedes2'], audi: [], mazda: [],
+    saxon: ['saxon2'], indigo: ['indigo2'], forsage: ['forsage2'], boho: ['boho2'],
+    yosai: ['yosai2', 'yosai3'], sithai: ['sithai2'], tradytsiya: ['tradytsiya2', 'tradytsiya3', 'tradytsiya4']
+  };
+  function bizGal(list, title) {
+    var i = 0, o = el('div');
+    o.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px';
+    o.innerHTML = '<div style="color:#fff;font:600 16px system-ui;margin-bottom:10px"></div><img style="max-width:100%;max-height:78vh;border-radius:10px;object-fit:contain"><div style="margin-top:12px;display:flex;gap:10px"><button type="button">‹</button><button type="button">›</button><button type="button">✕</button></div>';
+    o.querySelectorAll('button').forEach(function (b) { b.style.cssText = 'width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer'; });
+    var t = o.querySelector('div'), im = o.querySelector('img'), b = o.querySelectorAll('button');
+    function show() { im.src = list[i]; im.alt = title; t.textContent = title + ' · ' + (i + 1) + '/' + list.length; }
+    b[0].onclick = function () { i = (i + list.length - 1) % list.length; show(); };
+    b[1].onclick = im.onclick = function () { i = (i + 1) % list.length; show(); };
+    b[2].onclick = function () { o.remove(); };
+    o.addEventListener('click', function (e) { if (e.target === o) o.remove(); });
+    show(); document.body.appendChild(o);
+  }
   function bizOpen() {
     var deco = /doctordeco/.test(location.hostname);
     if (document.querySelector('.npw-bz')) return;
@@ -2141,6 +2160,13 @@
         if (x[3]) c.querySelector('.npw-bz-ph').style.backgroundImage = 'linear-gradient(transparent 50%,rgba(0,0,0,.6)),url(' + x[3] + ')';
         c.querySelector('small').textContent = x[1]; c.querySelector('b').textContent = 'Поставили: ' + (x[4] || D.what); c.querySelector('p').textContent = x[2];
         if (!x[2]) c.querySelector('p').remove();
+        var g = x[3] && BIZ_GAL[x[3].split('/').pop().replace('.jpg', '')];
+        if (g) {
+          var ph = c.querySelector('.npw-bz-ph'); ph.style.cursor = 'zoom-in';
+          var n = el('span'); n.textContent = '📷 ' + (g.length + 1); n.style.cssText = 'position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:3px 8px;border-radius:20px';
+          ph.style.position = 'relative'; ph.appendChild(n);
+          ph.addEventListener('click', function () { bizGal([x[3]].concat(g.map(function (f) { return BIZ_IMG + f + '.jpg'; })), x[0]); });
+        }
       });
     } else {
       m.querySelector('.npw-bz-hero b').textContent = D.hero.t; m.querySelector('.npw-bz-hero div').textContent = D.hero.x; m.querySelector('.npw-bz-hero i').textContent = D.hero.n;
