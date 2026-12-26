@@ -35,7 +35,7 @@ def text(h, n=4900):
     return re.sub(r"\s*\n\s*", "\n", t).strip()[:n]
 
 
-def main(src, dst):
+def main(src, dst, catalog="docs/np/deco_catalog.json"):
     r = ET.parse(src).getroot()
     cats = {c.get("id"): (c.get("parentId"), (c.text or "").strip()) for c in r.iter("category")}
 
@@ -49,7 +49,24 @@ def main(src, dst):
     ET.SubElement(ch, "link").text = "https://doctordeco.com.ua/uk"
     ET.SubElement(ch, "description").text = "Світло, меблі та декор зі складу в Києві. Безкоштовна доставка по Україні"
     n = 0
-    for o in r.iter("offer"):
+    offers = list(r.iter("offer"))
+    # товари в наявності, яких немає в експорті сайту (без галочок маркетплейсів) — з повного каталогу crawl_deco.py
+    try:
+        import json
+        have = {o.get("id") for o in offers}
+        for x in json.load(open(catalog, encoding="utf-8")).get("d", []):
+            if not x.get("av") or x.get("p", 0) <= 0 or str(x["id"]) in have:
+                continue
+            o = ET.Element("offer", {"id": str(x["id"]), "available": "true"})
+            cid = next((str(c) for c in x.get("c", []) if str(c) in cats), "")
+            for k, v in (("name", x["n"]), ("price", str(x["p"])), ("url", x["u"]), ("picture", x["i"].replace("/market/small/", "/market/big/")),
+                         ("categoryId", cid), ("vendor", x.get("b", "")), ("price_old", str(x.get("o") or ""))):
+                ET.SubElement(o, k).text = v
+            if cid:
+                offers.append(o)
+    except Exception as e:
+        print("каталог не підключено:", e)
+    for o in offers:
         name = (o.findtext("name") or "").strip(); price = (o.findtext("price") or "").strip()
         url = (o.findtext("url") or "").strip(); pics = [p.text.strip() for p in o.findall("picture") if p.text]
         if not (name and price and url and pics) or float(price) <= 0 or o.get("available") != "true":
@@ -102,4 +119,4 @@ def main(src, dst):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:])
