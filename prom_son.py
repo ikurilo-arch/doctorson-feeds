@@ -29,10 +29,11 @@ def deco_title(o):
 
 
 # найкращі назви DoctorDeco вже є у фіді Rozetka (rozetka_clean.py: тип + бренд + модель)
-ROZ = {}
+ROZ, ROZ_EL = {}, {}
 if len(sys.argv) > 3:
     try:
-        ROZ = {x.get("id"): (x.findtext("name_ua") or "").strip() for x in ET.parse(sys.argv[3]).getroot().iter("offer")}
+        ROZ_EL = {x.get("id"): x for x in ET.parse(sys.argv[3]).getroot().iter("offer")}
+        ROZ = {k: (x.findtext("name_ua") or "").strip() for k, x in ROZ_EL.items()}
     except Exception as e:
         print("rozetka names:", e)
 n = 0
@@ -42,6 +43,12 @@ for offers in tree.getroot().iter("offers"):
             n += 1
             if (o.get("id") or "").startswith("D"):
                 t = ROZ.get(o.get("id")) or deco_title(o)
+                rz = ROZ_EL.get(o.get("id"))
+                if rz is not None and len(rz.findall("param")) > len(o.findall("param")):   # більше характеристик → краще в каталозі Prom
+                    for prm in o.findall("param"):
+                        o.remove(prm)
+                    for prm in rz.findall("param"):
+                        o.append(ET.fromstring(ET.tostring(prm)))
                 if t:
                     o.find("name").text = t
             # Prom: «Відсутня назва українською» — назви й описи в нас українські, дублюємо в *_ua
