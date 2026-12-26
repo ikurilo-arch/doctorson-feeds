@@ -2095,7 +2095,7 @@
       ['Новожанівський м\'ясокомбінат', 'виробництво, Харківська область', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/myaso.jpg', 'освітлення'],
       ['Стовп та основа правди', 'церква, Мала Олександрівка, Київська область', '', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/tserkva.jpg', 'освітлення'],
       ['Дім молитви', 'Малинівка, Чернівецька область', '', '', 'освітлення'],
-      ['АЗС', 'автозаправна станція, Гоща, Рівненська область', '', '', 'освітлення']
+      ['RAPID', 'електрозаправний комплекс і ресторан 430 м², Гоща, Рівненська область', 'Фото — візуалізація проєкту (Volska Design)', 'https://ikurilo-arch.github.io/doctorson-feeds/np/projects/rapid.jpg', 'освітлення']
     ],
     what: 'меблі · декор · освітлення',
     cta: 'Хочу так само для свого закладу'
@@ -2123,7 +2123,7 @@
   var BIZ_GAL = {
     nadia1: ['nadia2', 'nadia0'], teatr: [], mercedes: ['mercedes2'], audi: [], mazda: [],
     saxon: ['saxon2'], indigo: ['indigo2'], forsage: ['forsage2'], boho: ['boho2'],
-    yosai: ['yosai2', 'yosai3'], sithai: ['sithai2'], tradytsiya: ['tradytsiya2', 'tradytsiya3', 'tradytsiya4'], jord: ['jord3', 'jord2'], tserkva: ['tserkva2', 'tserkva3', 'tserkva4'], bilahata: ['bilahata2', 'bilahata3', 'bilahata4'], ads: ['ads2', 'ads3', 'ads4'], laposud: ['laposud2', 'laposud3'], optyka: ['optyka2', 'optyka3']
+    yosai: ['yosai2', 'yosai3'], sithai: ['sithai2'], tradytsiya: ['tradytsiya2', 'tradytsiya3', 'tradytsiya4'], jord: ['jord3', 'jord2'], tserkva: ['tserkva2', 'tserkva3', 'tserkva4'], bilahata: ['bilahata2', 'bilahata3', 'bilahata4'], ads: ['ads2', 'ads3', 'ads4'], laposud: ['laposud2', 'laposud3'], optyka: ['optyka2', 'optyka3'], rapid: ['rapid2', 'rapid3', 'rapid4']
   };
   function bizGal(list, title) {
     var i = 0, o = el('div');
