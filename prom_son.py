@@ -36,7 +36,7 @@ if len(sys.argv) > 3:
         ROZ = {k: (x.findtext("name_ua") or "").strip() for k, x in ROZ_EL.items()}
     except Exception as e:
         print("rozetka names:", e)
-UNKNOWN_VENDORS = {"Linie Design", "Actona Group", "Ohra", "Celesti", "Сelesti"}
+UNKNOWN_VENDORS = {"Dorelan", "Linie Design", "Actona Group", "Ohra", "Celesti", "Сelesti"}
 n = 0
 for offers in tree.getroot().iter("offers"):
     for o in list(offers):
@@ -52,6 +52,9 @@ for offers in tree.getroot().iter("offers"):
                         o.append(ET.fromstring(ET.tostring(prm)))
                 if t:
                     o.find("name").text = t
+            dsc = o.find("description")
+            if dsc is not None and not (dsc.text or "").strip():   # Prom: «Опис укр — не задано обов'язкове поле»
+                dsc.text = "<p>" + (o.findtext("name") or "").strip() + ". Офіційна гарантія, доставка по Україні.</p>"
             # Prom: «Відсутня назва українською» — назви й описи в нас українські, дублюємо в *_ua
             for src, dst in (("name", "name_ua"), ("description", "description_ua")):
                 e = o.find(src)
