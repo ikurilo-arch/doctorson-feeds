@@ -122,6 +122,8 @@ def params(cat, o, p, name):
     vc = o.findtext("vendor_code")
     if vc:
         out.append(raw(cat, "producer_code", vc.strip()))
+    if vendor in ("eglo", "ideal lux"):   # гарантія 12 міс. (Ігор, 26.12.2026)
+        out.append(raw(cat, "113", 12.0))
     out.append(raw(cat, "5609", 220.0))
     out.append(opt(cat, "14195", "14 днів з дня покупки"))
     out.append(opt(cat, "measure", "шт."))
