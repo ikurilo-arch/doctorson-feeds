@@ -105,7 +105,7 @@ UPH = {"тканина": "тканина", "екошкіра": "екошкіра
 def furn_params(cat, o, p, name, path):
     low = name.lower()
     out = []
-    vendor = (o.findtext("vendor") or "").strip().lower()
+    vendor = (o.findtext("vendor") or "").strip().lower().replace("-", " ")
     out.append(opt(cat, "brand", BRAND.get(vendor)))
     col = (p.get("Колір") or "").lower()
     grp = (p.get("Група кольорів") or "").lower()
@@ -193,7 +193,7 @@ def params(cat, o, p, name):
         out.append(opt(cat, "12798", "підвісна" if "підвісн" in low else "пристельова"))
     if cat == "5891":
         out.append(opt(cat, "6232", "вбудовуваний" if "врізн" in low or "вбудов" in low else "накладний"))
-    vendor = (o.findtext("vendor") or "").strip().lower()
+    vendor = (o.findtext("vendor") or "").strip().lower().replace("-", " ")
     out.append(opt(cat, "brand", BRAND.get(vendor)))
     out.append(opt(cat, "country_of_origin", COUNTRY.get(vendor)))
     col = (p.get("Колір") or "").lower() or next((c for c in COLORS if c in low), "")
@@ -285,7 +285,11 @@ def extra_params(cat, o, p, name, have):
     bc = base_color(col_src, name) or IMG_COL.get(o.get("id") or "")   # колір із фото — коли у фіді немає
     src = p.get("Джерело світла") or ""
     mw = re.search(r"(\d+)\s*[xх×]\s*(\d+(?:[.,]\d+)?)", p.get("MAX потужність ламп/діодів, Вт") or "", re.I) or \
-        re.search(r"(\d+)\s*[xх×]\s*(\d+(?:[.,]\d+)?)", src, re.I)
+        re.search(r"(\d+)\s*[xх×]\s*(\d+(?:[.,]\d+)?)", src, re.I) or \
+        re.search(r"/\s*(\d+)\s+(\d+(?:[.,]\d+)?)\s*W\b", o.findtext("description") or "", re.I)   # EGLO: «стельовий/3 60W E27»
+    dsock = re.search(r"/\s*\d+\s+\d+(?:[.,]\d+)?\s*W\s+([A-Z]{1,3}\d*(?:\.\d)?|LED)\b", o.findtext("description") or "", re.I)
+    if dsock:
+        src = src + " " + dsock.group(1)
     if "586" in a and "586" not in have:
         out.append(raw(cat, "586", float(mw.group(1)) if mw else 1.0))
     if mw and "587" in a and "587" not in have:
