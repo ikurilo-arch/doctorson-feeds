@@ -1594,6 +1594,18 @@
       }).catch(function () { box.remove(); });
   }
 
+  /* ---------- doctordeco: працюємо лише онлайн — прибираємо старі адреси шоурумів (Глибочицька / Клочківська) ---------- */
+  function initDecoOnline() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname)) return;
+    var T = 'Працюємо онлайн · доставка по всій Україні безкоштовно';
+    [].forEach.call(document.querySelectorAll('.social-mobile-name, .footer-address-name, .contact-address'), function (n) {
+      if (!/Глибочицька|Клочківська|Глубочицкая|Клочковская/.test(n.textContent)) return;
+      n.innerHTML = '<p>' + T + '</p>';
+      var h = n.parentNode && n.parentNode.querySelector('.contact-content-name');
+      if (h) h.textContent = 'Онлайн-магазин';
+    });
+  }
+
   /* ---------- doctorson, кошик: плашка «Комплект −7%», якщо всі товари комплекту в кошику ---------- */
   function initSonCartBundle() {
     if (!/doctorson\.com\.ua$/.test(location.hostname) || !/\/catalog\/cart\/?$/.test(location.pathname) || document.querySelector('.npw-bunote')) return;
@@ -3606,7 +3618,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
