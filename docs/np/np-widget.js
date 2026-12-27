@@ -1606,6 +1606,46 @@
     });
   }
 
+  /* ---------- обидва сайти: умови оплати/повернення — лише онлайн, брак за рахунок продавця ---------- */
+  function initPolicyPages() {
+    var path = location.pathname;
+    function each(sel, fn) { [].forEach.call(document.querySelectorAll(sel), fn); }
+    if (/garantiya-i-vozvrat/.test(path)) {
+      each('li', function (li) {
+        if (/неналежної якості транспортні витрати покриваються клієнтом/.test(li.textContent))
+          li.textContent = 'Транспортні витрати: при поверненні товару неналежної якості доставку оплачує продавець. При поверненні товару належної якості доставку оплачує покупець.';
+      });
+      each('p', function (p) {
+        if (/^\s*Повернення товару можна зробити за адресою, обумовленою продавцем/.test(p.textContent))
+          p.textContent = 'Зателефонуйте або напишіть нам (+38 050 403 33 44) — менеджер надішле адресу відділення Нової пошти для відправки. Ми працюємо онлайн, шоуруму немає.';
+      });
+    }
+    if (/oplata-i-dostavka/.test(path)) {
+      each('li', function (li) {
+        var t = li.textContent;
+        if (/Оплата в магазині|Оплата в шоурумі/.test(t)) li.parentNode.removeChild(li);
+        else if (/^\s*Оплата при доставці/.test(t))
+          li.innerHTML = '<span style="color:#c5b584"><strong>Оплата при отриманні:</strong></span> накладений платіж у відділенні або поштоматі Нової пошти — оглядаєте товар і тоді оплачуєте.';
+      });
+      if (/doctordeco\.com\.ua$/.test(location.hostname) && !document.getElementById('npw-returns')) {
+        var blocks = document.querySelectorAll('.addition_multicol_content'), last = blocks[blocks.length - 1];
+        if (last) {
+          var d = document.createElement('div');
+          d.id = 'npw-returns'; d.className = 'addition addition_multicol_content';
+          d.innerHTML = '<div class="additions_inner"><div class="additions_block"><h3 class="additions_title">Обмін та повернення</h3><div class="description" style="color:#000"><ul>' +
+            '<li><b>Товар належної якості</b> можна повернути або обміняти протягом 14 днів з дня отримання, якщо він не був у використанні та збережено товарний вигляд, упаковку й комплектність. Доставку в такому разі оплачує покупець.</li>' +
+            '<li><b>Товар неналежної якості (брак)</b> — повідомте нам протягом гарантійного строку й надішліть фото дефекту: замінимо товар або повернемо кошти, доставку оплачує продавець.</li>' +
+            '<li><b>Не підлягають поверненню</b> меблі та інші товари, виготовлені під індивідуальне замовлення (індивідуальний розмір, тканина, оздоблення).</li>' +
+            '<li><b>Кошти</b> повертаємо тим самим способом, яким було оплачено замовлення, у строки, встановлені законом.</li>' +
+            '<li><b>Гарантія:</b> світильники EGLO та Ideal Lux — 12 місяців, меблі Giorgio Casa — 12 місяців, на інші товари — гарантія виробника, вказана на сторінці товару.</li>' +
+            '<li><b>Як оформити:</b> +38 050 403 33 44 або Telegram — менеджер надішле інструкцію та адресу відділення Нової пошти. Ми працюємо онлайн, по всій Україні.</li>' +
+            '</ul></div></div></div>';
+          last.parentNode.insertBefore(d, last.nextSibling);
+        }
+      }
+    }
+  }
+
   /* ---------- doctorson, кошик: плашка «Комплект −7%», якщо всі товари комплекту в кошику ---------- */
   function initSonCartBundle() {
     if (!/doctorson\.com\.ua$/.test(location.hostname) || !/\/catalog\/cart\/?$/.test(location.pathname) || document.querySelector('.npw-bunote')) return;
@@ -3618,7 +3658,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
