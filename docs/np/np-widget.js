@@ -455,6 +455,10 @@
     noCall.addEventListener('change', sync);
     sec.appendChild(callLab);
     var bun = npwBundle(), bunNote = null;
+    var giftNote = el('div', 'npw-bunote'); giftNote.style.display = 'none';
+    giftNote.innerHTML = '🎁 <b>Подарунок за покупку на сайті</b>: наматрацник-протектор FDM Protector 3D розміру вашого матраца — покладемо в ту саму коробку.';
+    sec.appendChild(giftNote);
+    loadGift(function () { noCall.dispatchEvent(new Event('change')); });
     if (bun) { bunNote = el('div', 'npw-bunote'); bunNote.innerHTML = '🎁 <b>Комплект −7%</b>: знижка ' + bun.disc.toLocaleString('uk-UA') + ' ₴ — менеджер врахує її в підсумку при підтвердженні замовлення.'; sec.appendChild(bunNote); }
 
     var cBox = el('div', 'npw');
@@ -496,6 +500,9 @@
       var b = npwBundle();
       if (b) lines.push('🎁 КОМПЛЕКТ −7%: ' + b.names.join(' + ') + ' — знижка ' + b.disc + ' грн (врахувати в сумі!)');
       if (bunNote) bunNote.style.display = b ? '' : 'none';
+      var gf = npwGift();
+      if (gf) lines.push('🎁 ПОДАРУНОК (покупка на сайті): наматрацник FDM Protector 3D розміру матраца «' + gf.name + '» — постачальнику покласти в коробку');
+      giftNote.style.display = gf ? '' : 'none';
       if (comment.value.trim()) lines.push('Коментар: ' + comment.value.trim());
       hContent.value = lines.join('\n');
       npP.showDone(d.id === 'np' && npP.state.wh ? '✓ ' + where : '');
@@ -929,6 +936,47 @@
     var have = [].map.call(rows, function (g) { return norm(txt(g.querySelector('.modal__goods-title'))); });
     var ok = b.names.every(function (n) { var k = norm(n); return have.some(function (h) { return h && (h.indexOf(k) >= 0 || k.indexOf(h) >= 0); }); });
     return ok ? b : null;
+  }
+  /* Подарунок за покупку на сайті (doctorson): матрац FDM від 15 000 ₴ → наматрацник-протектор FDM 3D у подарунок */
+  var GIFT_MIN = 15000, GIFT = null, giftCbs = [];
+  function loadGift(cb) {
+    if (GIFT) return cb && cb();
+    if (cb) giftCbs.push(cb);
+    if (giftCbs.loading) return; giftCbs.loading = true;
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/gift_fdm.json?h=' + Math.floor(Date.now() / 3600000))
+      .then(function (r) { return r.json(); }).then(function (d) { GIFT = d; giftCbs.forEach(function (f) { f(); }); }).catch(function () {});
+  }
+  function npwGift() {
+    if (!GIFT || npwBundle()) return null;
+    var rows = document.querySelectorAll('.order__info .modal__goods-values');
+    for (var i = 0; i < rows.length; i++) {
+      var img = rows[i].querySelector('img'), f = img ? (img.getAttribute('src') || '').split('/').pop() : '';
+      if (GIFT.imgs.indexOf(f) < 0) continue;
+      var pr = rows[i].querySelector('.modal__goods-price');
+      if (Math.round(parseSum(pr ? pr.textContent : '')) < GIFT_MIN) continue;
+      return { name: txt(rows[i].querySelector('.modal__goods-title')).trim() };
+    }
+    return null;
+  }
+  function initSonGift() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var h1 = document.querySelector('.good-page__title'), btns = document.querySelector('.good-page__buttons'), priceBox = document.querySelector('.good-page__price');
+    if (!h1 || !btns || !priceBox) return;
+    var main = [].filter.call(document.querySelectorAll('input[name="good_id"]'), function (x) { return !x.closest('.good, .npw-recs, .npw-rv'); })[0];
+    if (!main) return;
+    loadGift(function () { if (GIFT.ids.indexOf(String(main.value)) >= 0) showGift(); });
+    function showGift() {
+    var box = document.createElement('div'); box.className = 'npw-gift';
+    box.style.cssText = 'margin:12px 0;padding:11px 13px;border-radius:10px;border:1px solid #C5B584;background:#1b1b1b;color:#eee;font-size:14px;line-height:1.4;max-width:440px';
+    box.innerHTML = '🎁 <b style="color:#C5B584">Купуйте на сайті — наматрацник у подарунок.</b><br>Замовляєте цей матрац тут, на doctorson.com.ua, — наматрацник-протектор FDM Protector 3D вашого розміру кладемо в ту саму коробку безкоштовно.';
+    btns.after(box);
+    function upd() {
+      var a = priceBox.querySelector('.action'); var p = Math.round(parseSum((a || priceBox).textContent));
+      box.style.display = p >= GIFT_MIN ? '' : 'none';
+    }
+    upd();
+    document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(upd, 100); setTimeout(upd, 700); } });
+    }
   }
   function collectSon() {
     var form = document.querySelector('form.js_form[data-form="order"]');
@@ -3658,7 +3706,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
