@@ -308,6 +308,7 @@ async function botName(env, origin) {
 const LEAD_FEEDS = ['12363923829123294511', '4558874288927313917', '17672045813491771572', '10884482457206392685',
   '17630054514193947307', '16869594148662130046', '17950814620117755415', '14986818191842644399']
   .map((id) => 'https://www.google.com/alerts/feeds/14283848659862220027/' + id);
+const LEAD_SKIP = /^(сон|матрац|ортопедические подушки|.*@.*)$/i;   // теми для статей, не для пошуку клієнтів
 function unent(t) {
   return String(t || '').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
     .replace(/&#39;|&#039;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
@@ -323,7 +324,7 @@ async function leadItems() {
         const real = /[?&]url=([^&]+)/.exec(link);
         if (real) link = decodeURIComponent(real[1]);
         const title = unent(unent((e.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]));
-        if (title && link) out.push({ topic, title, link });
+        if (title && link && !LEAD_SKIP.test(topic)) out.push({ topic, title, link });
       }
     } catch (e) { /* одне оповіщення не завадить іншим */ }
   }
@@ -349,6 +350,46 @@ async function leadsCron(env) {
     msg += block;
   }
   if (msg) await tg(env, msg);
+}
+
+/* ---------- Новини ШІ для Claude: YouTube @AIGeniy + Telegram t.me/AIGeniyUkr → KV, /ai-news (щотижневий розбір) ---------- */
+async function aiItems(kv) {
+  const out = [];
+  try {
+    const h = await (await fetch('https://t.me/s/AIGeniyUkr', { headers: { 'User-Agent': 'Mozilla/5.0' } })).text();
+    for (const b of h.split('class="tgme_widget_message_wrap').slice(1)) {
+      const post = (b.match(/data-post="([^"]+)"/) || [])[1];
+      const txt = unent(((b.match(/class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/) || [])[1] || '').replace(/<br\s*\/?>/g, '\n'));
+      const date = (b.match(/datetime="([^"]+)"/) || [])[1] || '';
+      if (post && txt) out.push({ src: 'telegram', id: 'tg:' + post, date, title: txt.split('\n')[0].slice(0, 160), text: txt.slice(0, 1500), link: 'https://t.me/' + post });
+    }
+  } catch (e) { /* ignore */ }
+  try {
+    let ch = kv ? await kv.get('ai:yt-channel') : null;
+    if (!ch) {
+      const pg = await (await fetch('https://www.youtube.com/@AIGeniy', { headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'uk' } })).text();
+      ch = (pg.match(/"(?:channelId|externalId)":"(UC[\w-]{20,})"/) || pg.match(/channel\/(UC[\w-]{20,})/) || [])[1];
+      if (ch && kv) await kv.put('ai:yt-channel', ch);
+    }
+    if (ch) {
+      const x = await (await fetch('https://www.youtube.com/feeds/videos.xml?channel_id=' + ch)).text();
+      for (const e of x.split('<entry>').slice(1)) {
+        const vid = (e.match(/<yt:videoId>([^<]+)/) || [])[1];
+        out.push({ src: 'youtube', id: 'yt:' + vid, date: (e.match(/<published>([^<]+)/) || [])[1] || '',
+          title: unent((e.match(/<title>([\s\S]*?)<\/title>/) || [])[1]), text: unent((e.match(/<media:description>([\s\S]*?)<\/media:description>/) || [])[1]).slice(0, 1500),
+          link: 'https://www.youtube.com/watch?v=' + vid });
+      }
+    }
+  } catch (e) { /* ignore */ }
+  return out;
+}
+async function aiCron(env) {
+  const kv = salesKV(env);
+  if (!kv) return;
+  const list = JSON.parse((await kv.get('ai:list')) || '[]');
+  const have = new Set(list.map((i) => i.id));
+  for (const it of await aiItems(kv)) if (!have.has(it.id)) { it.seen = new Date().toISOString().slice(0, 10); list.unshift(it); }
+  await kv.put('ai:list', JSON.stringify(list.slice(0, 120)));
 }
 
 function salesKV(env) { return env.KV || env.TRYON_KV || null; }
@@ -747,6 +788,11 @@ export default {
     const url = new URL(req.url);
     const origin = req.headers.get('Origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
+    if (url.pathname === '/ai-news' && req.method === 'GET') {
+      if (url.searchParams.get('refresh')) await aiCron(env);
+      const kv = salesKV(env);
+      return json({ items: JSON.parse((kv && await kv.get('ai:list')) || '[]') }, 200, origin);
+    }
     if (url.pathname === '/leads' && req.method === 'GET') return json({ items: await leadItems() }, 200, origin);
     if (url.pathname === '/health') {
       return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, chat: !!env.GEMINI_API_KEY, chat_err: CHAT_ERR || undefined, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
@@ -771,5 +817,6 @@ export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil(careCron(env));
     ctx.waitUntil(leadsCron(env));
+    ctx.waitUntil(aiCron(env));
   },
 };
