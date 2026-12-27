@@ -137,6 +137,9 @@
     st.id = 'npw-style';
     st.textContent =
       '.npw{position:relative;width:100%;margin-bottom:12px}#delivery_2 .npw.cart-input-wrap{margin-bottom:18px}' +
+      '.npw-qc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.npw-qc button{padding:5px 11px;border:1px solid #bbb;border-radius:16px;background:#fff;color:#222;font-size:13px;cursor:pointer}' +
+      '.npw-qc button:hover{border-color:#C5B584;background:#faf7ee}.npw-call{display:flex;gap:8px;align-items:flex-start;margin:4px 0 12px;font-size:14px;cursor:pointer}.npw-call input{margin-top:3px}' +
+      '.npw-bunote{margin:0 0 12px;padding:10px 12px;border-radius:10px;background:#f6f1e1;border:1px solid #C5B584;color:#222;font-size:14px}' +
       '.npw label{display:block;font-size:14px;margin-bottom:6px}' +
       '.npw input{width:100%;box-sizing:border-box}' +
       '.npw-list{position:absolute;left:0;right:0;top:100%;z-index:50;background:#fff;border:1px solid #C5B584;' +
@@ -254,7 +257,7 @@
       }).catch(function () { npDown(); city.render([], 'Нова пошта не відповідає — впишіть місто й відділення вручну'); });
     }, 250));
 
-    city.onPick(function (it) {
+    function chooseCity(it) {
       state.city = it; state.wh = null;
       if (wh) {
         wh.input.disabled = false; wh.input.value = '';
@@ -262,7 +265,26 @@
         loadWh(''); wh.input.focus();
       }
       changed();
-    });
+    }
+    city.onPick(chooseCity);
+    /* Швидкий вибір великих міст — один дотик замість набору */
+    if (withWh) {
+      var qc = el('div', 'npw-qc');
+      ['Київ', 'Харків', 'Дніпро', 'Одеса', 'Львів'].forEach(function (n) {
+        var b = el('button', null, n); b.type = 'button';
+        b.onclick = function () {
+          city.input.value = n; city.hide();
+          np('searchSettlements', { CityName: n, Limit: '5', Page: '1' }).then(function (r) {
+            var a = ((r && r.data && r.data[0] && r.data[0].Addresses) || []).filter(function (x) { return x.Warehouses > 0 && x.DeliveryCity; });
+            var x = a.filter(function (x) { return x.MainDescription === n; })[0] || a[0];
+            if (!x) { city.input.dispatchEvent(new Event('input')); return; }
+            city.input.value = x.Present; chooseCity({ label: x.Present, ref: x.DeliveryCity });
+          }).catch(function () { npDown(); });
+        };
+        qc.appendChild(b);
+      });
+      city.input.parentNode.insertBefore(qc, city.input);
+    }
 
     var whReq = 0;
     function loadWh(q) {
@@ -331,6 +353,20 @@
     p.wh.box.classList.add('cart-input-wrap');
     wrap.parentNode.insertBefore(p.city.box, wrap);
     wrap.parentNode.insertBefore(p.wh.box, wrap);
+
+    /* «Не передзвонюйте» — дописуємо в коментар замовлення при натисканні «Оформити» */
+    var oc = document.getElementById('order_comment');
+    if (oc && !form.querySelector('.npw-call')) {
+      var callLab = el('label', 'npw-call'), noCall = el('input'); noCall.type = 'checkbox';
+      callLab.appendChild(noCall); callLab.appendChild(el('span', null, 'Не передзвонюйте — одразу збирайте й відправляйте замовлення'));
+      (oc.closest('.cart-input-wrap') || oc).before(callLab);
+      var MARK = 'НЕ ПЕРЕДЗВОНЮВАТИ — одразу відправити. ';
+      document.addEventListener('click', function (ev) {
+        if (!(ev.target && ev.target.closest && ev.target.closest('#do_order_btn'))) return;
+        oc.value = oc.value.replace(MARK, '');
+        if (noCall.checked) oc.value = MARK + oc.value;
+      }, true);
+    }
 
     /* Не даємо оформити замовлення з доставкою НП без вибраного відділення */
     function guard(ev) {
@@ -414,6 +450,13 @@
       SON_PAYMENT[SON_PAYMENT.length - 1].wrap.after(monoBox.box);
     }
 
+    var callLab = el('label', 'npw-call'); var noCall = el('input'); noCall.type = 'checkbox';
+    callLab.appendChild(noCall); callLab.appendChild(el('span', null, 'Не передзвонюйте — одразу збирайте й відправляйте замовлення'));
+    noCall.addEventListener('change', sync);
+    sec.appendChild(callLab);
+    var bun = npwBundle(), bunNote = null;
+    if (bun) { bunNote = el('div', 'npw-bunote'); bunNote.innerHTML = '🎁 <b>Комплект −7%</b>: знижка ' + bun.disc.toLocaleString('uk-UA') + ' ₴ — менеджер врахує її в підсумку при підтвердженні замовлення.'; sec.appendChild(bunNote); }
+
     var cBox = el('div', 'npw');
     var comment = el('textarea'); comment.placeholder = 'Коментар до замовлення (необовʼязково)';
     comment.addEventListener('input', sync);
@@ -449,6 +492,10 @@
       }
       if (monoBox) monoBox.box.style.display = pay.id === 'mono' ? 'block' : 'none';
       var lines = ['Доставка: ' + d.label + (where ? ' — ' + where : ''), 'Оплата: ' + payText];
+      lines.push(noCall.checked ? 'Підтвердження: НЕ передзвонювати — одразу відправити' : 'Підтвердження: передзвонити');
+      var b = npwBundle();
+      if (b) lines.push('🎁 КОМПЛЕКТ −7%: ' + b.names.join(' + ') + ' — знижка ' + b.disc + ' грн (врахувати в сумі!)');
+      if (bunNote) bunNote.style.display = b ? '' : 'none';
       if (comment.value.trim()) lines.push('Коментар: ' + comment.value.trim());
       hContent.value = lines.join('\n');
       npP.showDone(d.id === 'np' && npP.state.wh ? '✓ ' + where : '');
@@ -869,6 +916,19 @@
     if (!r) return '';
     var l = r.closest('label') || (r.id && document.querySelector('label[for="' + r.id + '"]'));
     return txt(l || r.parentElement);
+  }
+  /* Комплект −7% (doctorson): зберігається при «Купити комплект»; дійсний 3 дні й лише поки всі товари в кошику */
+  var BUNDLE_KEY = 'npw_bundle';
+  function npwBundle() {
+    var b = null;
+    try { b = JSON.parse(localStorage.getItem(BUNDLE_KEY) || 'null'); } catch (e) {}
+    if (!b || Date.now() - (b.at || 0) > 3 * 864e5) return null;
+    var rows = document.querySelectorAll('.order__info .modal__goods-values');
+    if (!rows.length) return b;
+    var norm = function (t) { return String(t || '').toLowerCase().replace(/[^a-zа-яіїєґ0-9]+/gi, ''); };
+    var have = [].map.call(rows, function (g) { return norm(txt(g.querySelector('.modal__goods-title'))); });
+    var ok = b.names.every(function (n) { var k = norm(n); return have.some(function (h) { return h && (h.indexOf(k) >= 0 || k.indexOf(h) >= 0); }); });
+    return ok ? b : null;
   }
   function collectSon() {
     var form = document.querySelector('form.js_form[data-form="order"]');
@@ -1465,6 +1525,10 @@
         '.npw-rec-n{font-size:13px;line-height:1.3;color:#eee;min-height:2.6em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}' +
         '.npw-rec-p{font-size:15px;font-weight:700;color:#fff}' +
         '.npw-rec-b{margin-top:auto;text-align:center;padding:6px 4px;border-radius:8px;background:#C5B584;color:#111;font-size:13px;font-weight:600}' +
+        '.npw-bun{margin-top:12px;padding:12px;border-radius:10px;background:#1b1b1b;border:1px dashed #C5B584;max-width:440px}' +
+        '.npw-bun-t{font-size:14px;color:#eee;margin-bottom:6px}.npw-bun-p{margin-bottom:10px;color:#fff}.npw-bun-p s{color:#888;font-size:14px}' +
+        '.npw-bun-p b{font-size:20px;margin:0 6px}.npw-bun-p span{display:inline-block;padding:2px 8px;border-radius:6px;background:#c62828;color:#fff;font-size:13px;font-weight:600}' +
+        '.npw-bun-go{width:100%;padding:11px;border:0;border-radius:8px;background:#C5B584;color:#111;font-size:15px;font-weight:700;cursor:pointer}.npw-bun-go:disabled{opacity:.7}' +
         '@media (hover:hover){.npw-rec:hover{border-color:#C5B584}}';
       document.head.appendChild(st);
     }
@@ -1497,15 +1561,61 @@
               prot = (d.tiers[ti - k] && d.tiers[ti - k].prot[sz]) || (d.tiers[ti + k] && d.tiers[ti + k].prot[sz]);
             }
           }
+          var pick = (prot ? [prot] : []).concat(t.pil.slice(0, prot ? 1 : 2)).filter(function (i) { return d.items[i] && d.items[i].a !== false; });
           var html = (prot ? card(prot, 'Наматрацник') : '') + t.pil.slice(0, prot ? 1 : 2).map(function (i) { return card(i, 'Подушка'); }).join('');
-          box.innerHTML = html ? '<h3>З цим матрацом радимо</h3><div class="npw-recs-list">' + html + '</div>' : '';
+          var full = p + pick.reduce(function (a, i) { return a + d.items[i].p; }, 0), disc = Math.round(full * 0.07);
+          var bun = pick.length ? '<div class="npw-bun"><div class="npw-bun-t">Матрац + ' + pick.map(function (i) { return i === prot ? 'наматрацник' : 'подушка'; }).join(' + ') + '</div>' +
+            '<div class="npw-bun-p"><s>' + full.toLocaleString('uk-UA') + ' ₴</s> <b>' + (full - disc).toLocaleString('uk-UA') + ' ₴</b> <span>−7% · економія ' + disc.toLocaleString('uk-UA') + ' ₴</span></div>' +
+            '<button type="button" class="npw-bun-go">Купити комплект −7%</button></div>' : '';
+          box.innerHTML = html ? '<h3>З цим матрацом радимо</h3><div class="npw-recs-list">' + html + '</div>' + bun : '';
           box.style.display = html ? '' : 'none';
+          var go = box.querySelector('.npw-bun-go');
+          if (go) go.onclick = function () {
+            var main = [].filter.call(document.querySelectorAll('input[name="good_id"]'), function (x) { return !x.closest('.good, .npw-recs, .npw-rv'); })[0];
+            var $ = window.jQuery, rt = window.routes;
+            if (!main || !$ || !rt || !rt.addToCart) { location.href = d.items[pick[0]].u; return; }
+            var ids = [main.value].concat(pick), names = [title.trim()].concat(pick.map(function (i) { return d.items[i].n; }));
+            go.disabled = true; go.textContent = 'Додаємо…';
+            (function next(k) {
+              if (k >= ids.length) {
+                try { localStorage.setItem(BUNDLE_KEY, JSON.stringify({ ids: ids, names: names, full: full, disc: disc, at: Date.now() })); } catch (e) {}
+                if (typeof gtag === 'function') try { gtag('event', 'add_to_cart', { items: ids.map(function (x) { return { item_id: x }; }), value: full - disc, currency: 'UAH' }); } catch (e) {}
+                location.href = (/^\/ru(\/|$)/.test(location.pathname) ? '/ru' : '/uk') + '/catalog/cart';
+                return;
+              }
+              $.post(rt.addToCart, { good_id: ids[k] }).always(function () { go.textContent = 'Додаємо ' + (k + 1) + '/' + ids.length; next(k + 1); });
+            })(0);
+          };
         }
         draw();
         document.addEventListener('click', function (ev) {
           if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(draw, 100); setTimeout(draw, 700); }
         });
       }).catch(function () { box.remove(); });
+  }
+
+  /* ---------- doctorson, кошик: плашка «Комплект −7%», якщо всі товари комплекту в кошику ---------- */
+  function initSonCartBundle() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || !/\/catalog\/cart\/?$/.test(location.pathname) || document.querySelector('.npw-bunote')) return;
+    var b = null;
+    try { b = JSON.parse(localStorage.getItem(BUNDLE_KEY) || 'null'); } catch (e) {}
+    if (!b || Date.now() - (b.at || 0) > 3 * 864e5) return;
+    var page = document.body.innerText.replace(/\s+/g, ' ');
+    if (!b.ids.every(function (id) { return new RegExp('Код:\\s*' + id + '\\b').test(page); })) {
+      initSonCartBundle.n = (initSonCartBundle.n || 0) + 1;
+      if (initSonCartBundle.n < 6) setTimeout(initSonCartBundle, 1200);
+      return;
+    }
+    css();
+    var n = el('div', 'npw-bunote');
+    n.innerHTML = '🎁 <b>Комплект −7%</b>: економія <b>' + b.disc.toLocaleString('uk-UA') + ' ₴</b> — до сплати <b>' + (b.full - b.disc).toLocaleString('uk-UA') +
+      ' ₴</b>. Менеджер врахує знижку при підтвердженні замовлення.';
+    var tot = document.querySelector('.cart__total, .cart-total, [class*="cart"] [class*="total"]');
+    var btn = [].filter.call(document.querySelectorAll('a, button'), function (x) { return /оформити замовлення|оформить заказ/i.test(x.textContent); })[0];
+    if (btn && btn.closest('a')) btn = btn.closest('a');
+    var host = (btn && btn.parentNode) || tot;
+    if (host) host.insertBefore(n, btn && btn.parentNode === host ? btn : host.firstChild); else return;
+    n.style.marginTop = '12px';
   }
 
   /* ---------- doctorson: слайдер не дублює товари, якщо їх менше, ніж місць (напр. 2 «Популярні» на 3 місця) ---------- */
@@ -3496,7 +3606,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
