@@ -304,6 +304,53 @@ async function botName(env, origin) {
 }
 
 /* ---------- Продажі для «Популярних товарів» ---------- */
+/* ---------- Пошук клієнтів: Google Оповіщення (RSS) → щоденний список у Telegram (Ігор, 27.12.2026) ---------- */
+const LEAD_FEEDS = ['12363923829123294511', '4558874288927313917', '17672045813491771572', '10884482457206392685',
+  '17630054514193947307', '16869594148662130046', '17950814620117755415', '14986818191842644399']
+  .map((id) => 'https://www.google.com/alerts/feeds/14283848659862220027/' + id);
+function unent(t) {
+  return String(t || '').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&#39;|&#039;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
+}
+async function leadItems() {
+  const out = [];
+  for (const f of LEAD_FEEDS) {
+    try {
+      const x = await (await fetch(f, { headers: { 'User-Agent': 'Mozilla/5.0 (doctordeco-leads)' } })).text();
+      const topic = unent((x.match(/<title>([\s\S]*?)<\/title>/) || [])[1]).replace(/^Google Alert - /, '').replace(/^Оповіщення Google – /, '');
+      for (const e of x.split('<entry>').slice(1)) {
+        let link = unent((e.match(/<link[^>]*href="([^"]+)"/) || [])[1]);
+        const real = /[?&]url=([^&]+)/.exec(link);
+        if (real) link = decodeURIComponent(real[1]);
+        const title = unent(unent((e.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]));
+        if (title && link) out.push({ topic, title, link });
+      }
+    } catch (e) { /* одне оповіщення не завадить іншим */ }
+  }
+  return out;
+}
+async function leadsCron(env) {
+  const kv = salesKV(env);
+  if (!kv || !env.TG_BOT_TOKEN) return;
+  const fresh = [];
+  for (const it of await leadItems()) {
+    const k = 'lead:' + (await sign(it.link, 'lead')).slice(0, 24);
+    if (await kv.get(k)) continue;
+    await kv.put(k, '1', { expirationTtl: 60 * 86400 });
+    fresh.push(it);
+  }
+  if (!fresh.length) return;
+  const by = {};
+  for (const it of fresh) (by[it.topic] = by[it.topic] || []).push(it);
+  let msg = '🔎 <b>Нові можливі клієнти (Google Оповіщення): ' + fresh.length + '</b>\n';
+  for (const [t, list] of Object.entries(by)) {
+    const block = '\n<b>' + esc(t) + '</b>\n' + list.map((i) => '• <a href="' + esc(i.link) + '">' + esc(i.title.slice(0, 140)) + '</a>').join('\n') + '\n';
+    if ((msg + block).length > 3800) { await tg(env, msg); msg = ''; }
+    msg += block;
+  }
+  if (msg) await tg(env, msg);
+}
+
 function salesKV(env) { return env.KV || env.TRYON_KV || null; }
 const SALES_KEEP_DAYS = 90;
 
@@ -700,6 +747,7 @@ export default {
     const url = new URL(req.url);
     const origin = req.headers.get('Origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
+    if (url.pathname === '/leads' && req.method === 'GET') return json({ items: await leadItems() }, 200, origin);
     if (url.pathname === '/health') {
       return json({ ok: !!(env.MONO_STORE_ID && env.MONO_SECRET), telegram: !!env.TG_BOT_TOKEN, chats: chats(env).length, chat: !!env.GEMINI_API_KEY, chat_err: CHAT_ERR || undefined, tryon: !!env.GEMINI_API_KEY, tryon_kv: !!env.TRYON_KV, sales_kv: !!salesKV(env) }, 200, origin);
     }
@@ -722,5 +770,6 @@ export default {
   },
   async scheduled(event, env, ctx) {
     ctx.waitUntil(careCron(env));
+    ctx.waitUntil(leadsCron(env));
   },
 };
