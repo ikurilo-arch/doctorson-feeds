@@ -9,6 +9,13 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 WAREHOUSE = "7322706"
+# гарантія виробника, місяців (Ігор 23.12.2026); Monomarket: поле warranty_period, місяці (підтримка 27.12.2026)
+WARRANTY = {"emm": 12, "fdm": 24, "silence": 24, "karibian": 36, "lordflex": 120, "brn": 24, "jbm": 24, "armona": 12}
+
+
+def warranty(vendor):
+    v = (vendor or "").lower()
+    return next((m for k, m in WARRANTY.items() if k in v), 0)
 DELIVERY = [{"method": m, "price": 0} for m in
             ("nova-post:branch", "nova-post:cargo_branch", "nova-post:postomat", "courier:nova-post")]
 
@@ -34,7 +41,7 @@ def site_offers(path):
         stock = int(float(o.findtext("stock_quantity") or 0))
         if o.get("available") != "true":
             stock = 0
-        out[o.get("id")] = (round(float(price)), round(float(old)) if old else None, stock)
+        out[o.get("id")] = (round(float(price)), round(float(old)) if old else None, stock, o.findtext("vendor"))
     return out
 
 
@@ -44,7 +51,7 @@ def build(catalog_path, prom_path, base_json, out_path):
     base = {x["code"]: x["price"] for x in json.load(open(base_json, encoding="utf-8"))["data"]}
     data, instock = [], 0
     for code in catalog_codes(catalog_path):
-        price, old, stock = site.get(code, (None, None, 0))
+        price, old, stock, vendor = site.get(code, (None, None, 0, None))
         if price is None:
             price = base.get(code) or 0
         if old is not None and old <= price:
@@ -59,7 +66,7 @@ def build(catalog_path, prom_path, base_json, out_path):
             "stock": stock if avail else 0,
             "warehouses": [{"id": WAREHOUSE, "stock": stock if avail else 0}],
             "warranty_type": "no",
-            "warranty_period": 0,
+            "warranty_period": warranty(vendor),
             "max_pay_in_parts": 8,
             "days_to_dispatch": 3,
             "delivery_methods": DELIVERY,

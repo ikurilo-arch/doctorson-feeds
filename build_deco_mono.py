@@ -146,7 +146,7 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
             "stock": q if avail else 0,
             "warehouses": [{"id": WAREHOUSE, "stock": q if avail else 0}],
             "warranty_type": tmpl.get("warranty_type", "no"),
-            "warranty_period": tmpl.get("warranty_period", 0),
+            "warranty_period": 12 if o is not None and (o.findtext("vendor") or "").strip().lower() in ("eglo", "ideal lux") else 0,
             "max_pay_in_parts": tmpl.get("max_pay_in_parts", 3),
             "days_to_dispatch": tmpl.get("days_to_dispatch", 3),
             "delivery_methods": tmpl.get("delivery_methods", []),
