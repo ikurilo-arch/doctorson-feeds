@@ -17,6 +17,15 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 REF = json.load(open(os.path.join(HERE, "epicentr", "ref_light.json"), encoding="utf-8"))
 REF.update(json.load(open(os.path.join(HERE, "epicentr", "ref_furn.json"), encoding="utf-8")))
+# Бра (набір 1561): обов'язкові «Матеріал плафонів і підвісок» і «Колір виробу» — довідник значень у Епіцентру спільний
+# для атрибута, тож беремо значення з інших категорій світла (налаштування атрибутів, скрін Ігоря 27.12.2026)
+for _code in ("6065", "3361"):
+    _u = {}
+    for _c in ("5627", "5912", "5621", "5620"):
+        if _code in REF[_c]:
+            _u.setdefault("name", REF[_c][_code]["name"]); _u.setdefault("type", REF[_c][_code]["type"])
+            _u.setdefault("opts", {}).update(REF[_c][_code]["opts"])
+    REF["5628"].setdefault(_code, _u)
 NAMES = {"5627": "Люстри", "5628": "Бра", "5621": "Торшери", "5620": "Настільні лампи",
          "5912": "Стельові світильники", "5891": "Точкові світильники",
          "387": "Кухонні стільці", "4244": "Обідні столи", "4245": "Журнальні столики", "5336": "М'які крісла",
@@ -306,7 +315,17 @@ def extra_params(cat, o, p, name, have):
             r = pick(cat, code, f, "кругла")
         elif n == "Тип лампи":
             sock = re.search(r"\b(E27|E14|GU10|GU5\.3|G9|G4|GX53|R7S|E40|MR16)\b", src + " " + name, re.I)
-            r = pick(cat, code, "лампа розжарювання (змінна)" if sock else "вбудований LED-модуль (незмінний)")
+            r = pick(cat, code, "лампа розжарювання (змінна)", "лампа розжарювання", "світлодіодна (LED)") if sock else \
+                pick(cat, code, "вбудований LED-модуль (незмінний)", "вбудований світлодіод (LED)", "світлодіодна (LED)")
+        elif n == "Вид вимикача":
+            r = pick(cat, code, *(("на дроті", "кнопка", "на корпусі") if cat in ("5620", "5621") else ("без вимикача", "кнопка", "на корпусі")))
+        elif n == "Матеріал плафонів і підвісок":
+            t = low + " " + (o.findtext("description") or "").lower()[:1500]
+            m = next((v for k, v in (("кришт", "кришталь"), ("crystal", "кришталь"), ("абажур", "текстиль"), ("тканин", "текстиль"),
+                                     ("текстил", "текстиль"), ("ротанг", "ротанг"), ("бамбук", "бамбук"), ("керамі", "кераміка"),
+                                     ("дерев", "дерево"), ("папер", "папір"), ("скл", "скло"), ("glass", "скло"), ("акрил", "акрил"),
+                                     ("пластик", "пластик")) if k in t), None)
+            r = pick(cat, code, m, "метал")
         elif n == "Кількість ламп освітлення" and x["type"] == "select":
             k = int(mw.group(1)) if mw else 1
             r = pick(cat, code, "10 і більше" if k >= 10 else str(k))
