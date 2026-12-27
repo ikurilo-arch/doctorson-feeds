@@ -265,12 +265,22 @@ def base_color(*texts):
     return None
 
 
+IMG_COL = json.load(open("epicentr/img_colors.json", encoding="utf-8")) if os.path.exists("epicentr/img_colors.json") else {}
+
+
 def extra_params(cat, o, p, name, have):
     a = REF[cat]
     out = []
     low = name.lower()
     col_src = p.get("Колір") or p.get("Група кольорів") or ""
-    bc = base_color(col_src, name)
+    bc = base_color(col_src, name) or IMG_COL.get(o.get("id") or "")   # колір із фото — коли у фіді немає
+    src = p.get("Джерело світла") or ""
+    mw = re.search(r"(\d+)\s*[xх×]\s*(\d+(?:[.,]\d+)?)", p.get("MAX потужність ламп/діодів, Вт") or "", re.I) or \
+        re.search(r"(\d+)\s*[xх×]\s*(\d+(?:[.,]\d+)?)", src, re.I)
+    if "586" in a and "586" not in have:
+        out.append(raw(cat, "586", float(mw.group(1)) if mw else 1.0))
+    if mw and "587" in a and "587" not in have:
+        out.append(raw(cat, "587", float(mw.group(2).replace(",", "."))))
     for code, x in a.items():
         if code in have or not x.get("opts"):
             continue
@@ -294,9 +304,11 @@ def extra_params(cat, o, p, name, have):
                                      ("каскад", "каскадна"), ("павук", "павук"), ("молекул", "молекула"), ("куля", "куля"), ("sfera", "куля"),
                                      ("globe", "куля"), ("конус", "конусна"), ("квадрат", "квадратна"), ("square", "квадратна")) if k in low), None)
             r = pick(cat, code, f, "кругла")
+        elif n == "Тип лампи":
+            sock = re.search(r"\b(E27|E14|GU10|GU5\.3|G9|G4|GX53|R7S|E40|MR16)\b", src + " " + name, re.I)
+            r = pick(cat, code, "лампа розжарювання (змінна)" if sock else "вбудований LED-модуль (незмінний)")
         elif n == "Кількість ламп освітлення" and x["type"] == "select":
-            m = re.search(r"(\d+)\s*[xх×]", p.get("Джерело світла") or "")
-            k = int(m.group(1)) if m else 1
+            k = int(mw.group(1)) if mw else 1
             r = pick(cat, code, "10 і більше" if k >= 10 else str(k))
         if r:
             out.append(r)
