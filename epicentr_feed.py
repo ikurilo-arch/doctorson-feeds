@@ -100,8 +100,19 @@ def load_compare():
     return by_id
 
 
+# Дані від Ігоря 28.12.2026 (на сайті їх немає): висота / жорсткість сторін
+MATTRESS_FIX = {
+    "aveline": {"h": 24, "f1": "середній", "f2": "м'який", "two": True},
+    "visco top": {"h": 5},
+    "riviera prime": {"f1": "середній"},
+    "exuberant": {"h": 26, "f1": "середній"},
+}
+
+
 def mattress_params(o, p, m):
     out = []
+    _nm = (o.findtext("name") or "").lower()
+    fix = next((v for k, v in MATTRESS_FIX.items() if k in _nm), {})
     t = (p.get("Тип матраца") or "").lower()
     spring = "пружин" in t and "безпружин" not in t
     if m.get("t") and not t:
@@ -124,7 +135,7 @@ def mattress_params(o, p, m):
     dtx = re.sub(r"<[^>]+>", " ", o.findtext("description") or "").lower()
     dh = re.search(r"висот\w*\s*(?:—|-|:)?\s*(\d{1,2})\s*см", dtx)
     dl = re.search(r"(?:навантаж\w*[^0-9.]{0,30}|до\s)(\d{2,3})\s*кг", dtx)
-    h = num(p.get("Висота матраца")) or num(p.get("Товщина")) or m.get("h") or (int(dh.group(1)) if dh else None)
+    h = num(p.get("Висота матраца")) or num(p.get("Товщина")) or m.get("h") or (int(dh.group(1)) if dh else None) or fix.get("h")
     out.append(opt("mattress", "16946", fmt_cm(h) if opt("mattress", "16946", fmt_cm(h)) else snap("16946", h, " см")))
     load = m.get("l") or num(p.get("Максимальне навантаження на спальне місце")) or (int(dl.group(1)) if dl else None)
     if load and load < 999:
@@ -136,14 +147,16 @@ def mattress_params(o, p, m):
     if not f and m.get("f"):
         f = {"soft": "м'як", "medium": "середн", "firm": "жорстк"}.get(m["f"][0], "")
     side = "жорсткий" if "жорстк" in f and "середньо" not in f else "м'який" if "м'як" in f or "м’як" in f else "середній" if f else None
+    if fix.get("f1"):
+        side = fix["f1"]
     out.append(opt("mattress", "16957", side))
     feats = (p.get("Особливості") or "").lower()
     ft = m.get("ft") or []
-    two = "двосторон" in feats or "two_sided" in ft
+    two = "двосторон" in feats or "two_sided" in ft or fix.get("two", False)
     out.append(opt("mattress", "16950", "так" if two else "ні"))
     out.append(opt("mattress", "16956", "двухстороння" if two else "одностороння"))
     if side:   # Епіцентр вимагає сторону 2 і для односторонніх (25.12.2026) — та сама жорсткість
-        out.append(opt("mattress", "16958", side))
+        out.append(opt("mattress", "16958", fix.get("f2") or side))
     out.append(opt("mattress", "16973", "так" if ("знімн" in feats or "removable" in ft) else "ні"))
     z = p.get("Кількість зон") or ""
     out.append(opt("mattress", "16959", z.strip() or "1"))   # зон не вказано — суцільна (1 зона)
