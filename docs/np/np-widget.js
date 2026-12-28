@@ -2570,14 +2570,17 @@
   function initDecoSlider() {
     if (!/doctordeco\.com\.ua$/.test(location.hostname) || !document.querySelector('.main-slider')) return;
     var ua = !/^\/ru(\/|$)/.test(location.pathname), L = ua ? '/uk' : '/ru', IMG = 'https://ikurilo-arch.github.io/doctorson-feeds/np/banners/';
+    var OC = npwOccasion(ua);
     var S = {
       'SUPERNOVA CHANDELIER': { img: 'eglo', href: L + '/eglo',
         t: ua ? 'Світло EGLO зі складу в Києві' : 'Свет EGLO со склада в Киеве',
         d: ua ? 'Люстри, бра, стельові та вуличні світильники австрійського бренду EGLO — сотні моделей у наявності, відправимо одразу.' : 'Люстры, бра, потолочные и уличные светильники австрийского бренда EGLO — сотни моделей в наличии, отправим сразу.',
         b: ua ? 'Обрати світильник' : 'Выбрать светильник' },
       'DIAMOND EMERALD SIDEBOARD': { img: 'gift', href: '#podarunok',   // слайд №2 — підбір подарунка (Ігор, 28.12.2026)
-        t: ua ? 'Не знаєте, що подарувати?' : 'Не знаете, что подарить?',
-        d: ua ? 'Оберіть, кому подарунок і на яку суму, — покажемо світильники, годинники й декор, які є в наявності. Або подаруйте сертифікат: отримувач обере сам.' : 'Выберите, кому подарок и на какую сумму, — покажем светильники, часы и декор, которые есть в наличии. Или подарите сертификат: получатель выберет сам.',
+        t: OC ? (ua ? 'Подарунок до ' : 'Подарок к ') + OC.gen + '?' : (ua ? 'Не знаєте, що подарувати?' : 'Не знаете, что подарить?'),
+        d: (OC ? (OC.days <= 3 ? (ua ? 'До свята ' + (OC.days ? OC.days + ' дн.' : 'сьогодні') + ' — подаруйте сертифікат: приходить одразу, отримувач обере сам. ' : 'До праздника ' + (OC.days ? OC.days + ' дн.' : 'сегодня') + ' — подарите сертификат: приходит сразу, получатель выберет сам. ')
+              : (ua ? 'До свята ' + OC.days + ' дн. — встигнемо доставити. ' : 'До праздника ' + OC.days + ' дн. — успеем доставить. ')) : '') +
+           (ua ? 'Оберіть, кому і на яку суму, — покажемо світильники, годинники й декор з наявності.' : 'Выберите, кому и на какую сумму, — покажем светильники, часы и декор из наличия.'),
         b: ua ? 'Підібрати подарунок' : 'Подобрать подарок' },
       'Fortuny': { img: 'calc', href: '#calc',
         t: ua ? 'Безкоштовний розрахунок освітлення' : 'Бесплатный расчёт освещения',
@@ -2969,6 +2972,17 @@
       out: '<path d="M24 42V26"/><path d="M24 6c8 0 12 6 12 12s-5 9-12 9-12-3-12-9 4-12 12-12z"/><path d="M8 42h32"/><circle cx="38" cy="10" r="3" stroke="' + G + '"/>',
       bulb: '<path d="M18 30c-3-2-6-6-6-11a12 12 0 0 1 24 0c0 5-3 9-6 11v4H18z"/><path d="M19 38h10M21 42h6"/><path d="M24 30v-8l-3-3M24 22l3-3" stroke="' + G + '"/>',
       tip: '<path d="M18 30c-3-2-6-6-6-11a12 12 0 0 1 24 0c0 5-3 9-6 11v4H18z"/><path d="M19 38h10M21 42h6"/><path d="M24 30v-8l-3-3M24 22l3-3" stroke="' + G + '"/>',
+      gift: '<rect x="8" y="18" width="32" height="22"/><path d="M6 12h36v6H6zM24 12v28"/><path d="M24 12c-4-6-11-6-11-1s7 1 11 1c4 0 11 4 11-1s-7-5-11 1" stroke="' + G + '"/>',
+      fem: '<circle cx="24" cy="16" r="8"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14"/><path d="M30 9c3 1 5 3 5 6" stroke="' + G + '"/>',
+      male: '<circle cx="24" cy="15" r="8"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14"/><path d="M24 29l-3 5 3 8 3-8z" stroke="' + G + '"/>',
+      love: '<path d="M24 40S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 22-17 22z"/><path d="M15 17a4 4 0 0 1 4-4" stroke="' + G + '"/>',
+      work: '<rect x="6" y="14" width="36" height="26"/><path d="M18 14V9h12v5"/><path d="M6 25h36" stroke="' + G + '"/>',
+      home: '<path d="M8 22L24 9l16 13"/><path d="M12 19v21h24V19"/><path d="M21 40V29h6v11" stroke="' + G + '"/>',
+      self: '<path d="M24 6l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z"/><circle cx="24" cy="24" r="3" stroke="' + G + '"/>',
+      tree: '<path d="M24 6l10 14h-5l8 11H11l8-11h-5z"/><path d="M24 31v9M18 40h12"/><circle cx="24" cy="6" r="1.5" stroke="' + G + '"/>',
+      cake: '<rect x="8" y="24" width="32" height="16"/><path d="M8 31c4 3 8-3 12 0s8 3 12 0 6-2 8 0"/><path d="M16 24v-6M24 24v-6M32 24v-6" /><path d="M16 14v1M24 14v1M32 14v1" stroke="' + G + '"/>',
+      rings: '<circle cx="18" cy="28" r="10"/><circle cx="30" cy="28" r="10"/><path d="M27 12l3-4 3 4-3 3z" stroke="' + G + '"/>',
+      cal: '<rect x="7" y="10" width="34" height="30"/><path d="M7 18h34M16 6v8M32 6v8"/><path d="M15 26h4M15 32h4M23 26h4M31 26h4" stroke="' + G + '"/>',
       filter: '<path d="M8 14h20M36 14h4M8 34h4M20 34h20"/><circle cx="32" cy="14" r="4" stroke="' + G + '"/><circle cx="16" cy="34" r="4" stroke="' + G + '"/><path d="M8 24h10M26 24h14"/><circle cx="22" cy="24" r="4"/>'
     };
     return function (k, w) { return P[k] ? svg(w || 40, P[k]) : ''; };
@@ -3462,6 +3476,25 @@
   /* ---------- «Підбір подарунка» на обох сайтах: кому + бюджет → товари в наявності (docs/np/gifts.json, make_gifts.py) ----------
    * Відкривається з банера №2 слайдера, за посиланням #podarunok або window.npwGiftQuiz() */
   var NPW_CERT = { s: '', d: '' };   // сторінки категорії «Подарункові сертифікати» (заповнюються після імпорту)
+  /* Найближче свято для підбору подарунка й банера (дати 2027; щороку переглядати) */
+  function npwOccasion(ua) {
+    var T = function (u, r) { return ua ? u : r; }, now = new Date(), y = now.getFullYear();
+    function nth(m, wd, n) { var d = new Date(y, m, 1); var c = 0; while (true) { if (d.getDay() === wd && ++c === n) return d; d.setDate(d.getDate() + 1); } }
+    var L = [
+      [new Date(y, 0, 7), T('Різдво за старим стилем', 'Рождество по старому стилю'), T('Різдва', 'Рождества')],
+      [new Date(y, 1, 14), T('День закоханих', 'День влюблённых'), T('Дня закоханих', 'Дня влюблённых')],
+      [new Date(y, 2, 8), T('8 Березня', '8 Марта'), T('8 Березня', '8 Марта')],
+      [nth(4, 0, 2), T('День матері', 'День матери'), T('Дня матері', 'Дня матери')],
+      [nth(5, 0, 3), T('День батька', 'День отца'), T('Дня батька', 'Дня отца')],
+      [new Date(y, 9, 1), T('День захисників і захисниць', 'День защитников и защитниц'), T('Дня захисників', 'Дня защитников')],
+      [new Date(y, 11, 6), T('День святого Миколая', 'День святого Николая'), T('Миколая', 'Николая')],
+      [new Date(y, 11, 25), T('Різдво', 'Рождество'), T('Різдва', 'Рождества')],
+      [new Date(y, 11, 31), T('Новий рік', 'Новый год'), T('Нового року', 'Нового года')]
+    ];
+    var today = new Date(y, now.getMonth(), now.getDate()), best = null;
+    L.forEach(function (o) { var d = Math.round((o[0] - today) / 864e5); if (d >= 0 && d <= 30 && (!best || d < best.days)) best = { name: o[1], gen: o[2], days: d }; });
+    return best;
+  }
   function npwGiftQuiz() {
     if (document.querySelector('.npw-gq')) return;
     var deco = /doctordeco/.test(location.hostname), site = deco ? 'd' : 's';
@@ -3476,7 +3509,9 @@
         '.npw-gq h3{margin:0 0 4px;font-size:22px;color:#00050D}.npw-gq p.s{margin:0 0 16px;color:#777;font-size:14px}' +
         '.npw-gq-o{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}' +
         '.npw-gq-o button{padding:15px 10px;border:1px solid #e3dccd;border-radius:10px;background:#faf7f1;font:inherit;font-size:15px;cursor:pointer;color:#00050D}' +
-        '.npw-gq-o button span{display:block;font-size:26px;line-height:1;margin-bottom:6px}' +
+        '.npw-gq-o button span{display:block;line-height:0;margin-bottom:8px}.npw-gq-o button small{display:block;color:#9C8C5C;font-size:12px;margin-top:3px}' +
+        '.npw-gq-rush{background:#00050D;color:#E9EBE8;padding:12px 14px;margin:0 0 14px;font-size:14px}' +
+        '.npw-gq-o button svg{width:34px!important;height:34px!important;display:inline-block}.npw-gq-b,.npw-gq-b *{border-radius:0!important}.npw-gq-o button{letter-spacing:.02em}' +
         '@media (hover:hover){.npw-gq-o button:hover{border-color:#C5B584;background:#f3ecdc}}' +
         '.npw-gq-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:560px){.npw-gq-g{grid-template-columns:repeat(2,1fr)}}' +
         '.npw-gq-g a{display:block;border:1px solid #eee;border-radius:10px;padding:8px;color:#222;text-decoration:none;font-size:13px;line-height:1.3}' +
@@ -3487,10 +3522,15 @@
         '.npw-gq-f button.p{background:#00050D;color:#fff}.npw-gq-back{border:0;background:none;color:#777;font:inherit;cursor:pointer;padding:0;margin-top:12px;text-decoration:underline}';
       document.head.appendChild(st);
     }
-    var WHO = [['🌷', T('Мамі / жінці', 'Маме / женщине'), 'm'], ['🎩', T('Татові / чоловікові', 'Папе / мужчине'), 'd'], ['❤️', T('Коханій людині', 'Любимому человеку'), 'l'],
-      ['💼', T('Колезі / керівнику', 'Коллеге / руководителю'), 'c'], ['🏡', T('На новосілля', 'На новоселье'), 'h'], ['✨', T('Собі', 'Себе'), 's']];
+    var I = function (k) { return NPW_ICO(k, 34); };
+    var WHO = [[I('fem'), T('Мамі / жінці', 'Маме / женщине'), 'm'], [I('male'), T('Татові / чоловікові', 'Папе / мужчине'), 'd'], [I('love'), T('Коханій людині', 'Любимому человеку'), 'l'],
+      [I('work'), T('Колезі / керівнику', 'Коллеге / руководителю'), 'c'], [I('home'), T('На новосілля', 'На новоселье'), 'h'], [I('self'), T('Собі', 'Себе'), 's']];
+    var OCC = npwOccasion(ua);
+    var WHY = [].concat(OCC ? [[I('tree'), T('До ', 'К ') + OCC.gen + '<small>' + (OCC.days ? T('через ', 'через ') + OCC.days + T(' дн.', ' дн.') : T('сьогодні', 'сегодня')) + '</small>', 'occ']] : [],
+      [[I('cake'), T('День народження', 'День рождения'), 'bd'], [I('rings'), T('Річниця / весілля', 'Годовщина / свадьба'), 'ann'],
+       [I('home'), T('Новосілля', 'Новоселье'), 'house'], [I('gift'), T('Просто так', 'Просто так'), 'none']]);
     var BUD = [[T('до 1 500 ₴', 'до 1 500 ₴'), 1500], [T('до 3 000 ₴', 'до 3 000 ₴'), 3000], [T('до 5 000 ₴', 'до 5 000 ₴'), 5000], [T('до 10 000 ₴', 'до 10 000 ₴'), 10000], [T('Без обмежень', 'Без ограничений'), 1e9]];
-    var A = { who: null, b: 0 }, data = null, shown = 0, list = [];
+    var A = { who: null, b: 0, why: null }, data = null, shown = 0, list = [];
     var m = el('div', 'npw-gq');
     m.innerHTML = '<div class="npw-gq-b"><button type="button" class="npw-gq-x" aria-label="Закрити">×</button><div class="npw-gq-c"></div></div>';
     var C = m.querySelector('.npw-gq-c');
@@ -3509,7 +3549,8 @@
         b.onclick = function () { cb(o[2]); }; C.querySelector('.npw-gq-o').appendChild(b);
       });
     }
-    function s1() { A.who = null; A.b = 0; opts(T('Кому шукаємо подарунок?', 'Кому ищем подарок?'), T('Покажемо лише те, що є в наявності — відправимо швидко', 'Покажем только то, что есть в наличии — отправим быстро'), WHO, function (w) { A.who = w; s2(); }); }
+    function s0() { A.who = null; A.b = 0; A.why = null; opts(T('До якого свята подарунок?', 'К какому празднику подарок?'), T('Покажемо лише те, що є в наявності, і підкажемо, чи встигне доставка', 'Покажем только то, что есть в наличии, и подскажем, успеет ли доставка'), WHY, function (w) { A.why = w; if (w === 'house') { A.who = 'h'; s2(); } else s1(); }); }
+    function s1() { opts(T('Кому шукаємо подарунок?', 'Кому ищем подарок?'), '', WHO, function (w) { A.who = w; s2(); }); }
     function s2() { opts(T('На яку суму?', 'На какую сумму?'), '', BUD.map(function (b) { return ['', b[0], b[1]]; }), function (b) { A.b = b; result(); }); }
     function pick() {
       var top = A.b, lo = top >= 1e9 ? 0 : top * 0.35;
@@ -3526,8 +3567,10 @@
       if (!data) { C.innerHTML = '<p class="s">' + T('Підбираємо…', 'Подбираем…') + '</p>'; return; }
       list = pick(); shown = 0;
       var w = WHO.filter(function (x) { return x[2] === A.who; })[0], b = BUD.filter(function (x) { return x[1] === A.b; })[0];
+      var rush = (A.why === 'occ' && OCC && OCC.days <= 3) ? '<p class="npw-gq-rush">' + T('До ', 'До ') + OCC.gen + ' ' + (OCC.days ? OCC.days + T(' дн.', ' дн.') : T('— сьогодні', '— сегодня')) +
+        T(' — посилка може не встигнути. Подарунковий сертифікат приходить одразу після оплати, а отримувач обере сам.', ' — посылка может не успеть. Подарочный сертификат приходит сразу после оплаты, а получатель выберет сам.') + '</p>' : '';
       C.innerHTML = '<p class="npw-gq-k">' + T('Підбір подарунка', 'Подбор подарка') + '</p><h3>' + T('Ось що можна подарувати', 'Вот что можно подарить') + '</h3>' +
-        '<p class="s">' + w[1] + ' · ' + b[0] + ' · ' + T('усе в наявності', 'всё в наличии') + '</p><div class="npw-gq-g"></div>' +
+        '<p class="s">' + w[1] + ' · ' + b[0] + ' · ' + T('усе в наявності', 'всё в наличии') + '</p>' + rush + '<div class="npw-gq-g"></div>' +
         '<div class="npw-gq-f"><button type="button" class="m">' + T('Показати ще', 'Показать ещё') + '</button><button type="button" class="p">' + T('Допоможіть обрати', 'Помогите выбрать') + '</button></div>' +
         '<button type="button" class="npw-gq-back">' + T('← Змінити відповіді', '← Изменить ответы') + '</button>';
       var cert = NPW_CERT[site];
@@ -3542,7 +3585,7 @@
         close(); var q = T('Допоможіть підібрати подарунок: ', 'Помогите подобрать подарок: ') + w[1].toLowerCase() + ', ' + b[0];
         if (window.npwChatOpen) window.npwChatOpen(q);
       };
-      C.querySelector('.npw-gq-back').onclick = s1;
+      C.querySelector('.npw-gq-back').onclick = s0;
       if (!list.length) C.querySelector('.npw-gq-g').insertAdjacentHTML('beforeend', '<p class="s" style="grid-column:1/-1">' + T('Під ці умови зараз нічого немає в наявності — спробуйте інший бюджет або напишіть нам, підберемо.', 'Под эти условия сейчас ничего нет в наличии — попробуйте другой бюджет или напишите нам, подберём.') + '</p>');
     }
     function more() {
@@ -3558,7 +3601,7 @@
       shown += 9;
       var mb = C.querySelector('.npw-gq-f .m'); if (mb) mb.style.display = shown >= list.length ? 'none' : '';
     }
-    s1();
+    s0();
   }
   /* doctorson: слайд №2 головного слайдера — «Подарунок здорового сну» (відкриває підбір подарунка) */
   function initSonGiftSlide() {
@@ -3579,6 +3622,15 @@
         '<source media="(max-width: 575px)" srcset="' + IMG + 'm-' + lg + '.webp" type="image/webp">' +
         '<img class="img_resp" src="' + IMG + 'd-' + lg + '.webp" width="1920" height="810" loading="lazy" style="cursor:pointer" alt="' +
         (ua ? 'Підбір подарунка Doctor Son' : 'Подбор подарка Doctor Son') + '"></picture></div><div class="slider__text"></div>';
+      var OC = npwOccasion(ua);
+      if (OC) {
+        var bd = el('div', 'npw-gs-badge');
+        bd.textContent = (ua ? 'Подарунок до ' : 'Подарок к ') + OC.gen + ' · ' + (OC.days ? (ua ? 'через ' : 'через ') + OC.days + ' дн.' : (ua ? 'сьогодні' : 'сегодня'));
+        n.querySelector('.slider__image').appendChild(bd);
+        if (!document.getElementById('npw-gs-css')) { var cs = el('style'); cs.id = 'npw-gs-css';
+          cs.textContent = '.slider__image{position:relative}.npw-gs-badge{position:absolute;left:7.8%;top:8%;background:#C5B584;color:#00050D;font:600 clamp(12px,1.2vw,20px)/1 Onest,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.7em 1.1em;pointer-events:none}' +
+            '@media(max-width:575px){.npw-gs-badge{left:0;right:0;top:0;text-align:center;font-size:10px;padding:.55em 1em}}'; document.head.appendChild(cs); }
+      }
       w.insertBefore(n, orig[1] || null);
       try { if (sw.params.loop) sw.loopCreate(); sw.update(); if (sw.slideToLoop) sw.slideToLoop(sw.realIndex || 0, 0, false); } catch (x) {}
     })();
