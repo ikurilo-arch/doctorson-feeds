@@ -104,6 +104,9 @@ CHEAP_ONLY_SITE = {"kanlux": 200}   # бренд → мін. ціна для м�
 
 def too_cheap(o, price):
     """Дешеві товари цих брендів не йдуть на маркетплейси: після комісії й доставки нічого не лишається."""
+    # Подарункові сертифікати продаються лише на сайті (Ігор, 28.12.2026)
+    if "сертифікат" in (o.findtext("name") or "").lower() or "сертификат" in (o.findtext("name") or "").lower():
+        return True
     lim = CHEAP_ONLY_SITE.get((o.findtext("vendor") or "").strip().lower())
     return bool(lim and price and price < lim)
 
