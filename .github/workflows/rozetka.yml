@@ -35,6 +35,7 @@ jobs:
           python3 make_gift.py docs/rozetka_uk.xml docs/np/gift_fdm.json || echo "gift: пропущено"
           python3 build_monomarket.py src/mono_catalog.xml,src/mono_live.xml src/prom_uk.xml src/mono_base.json docs/monomarket_offers.json
           python3 build_prom.py src/prom_uk.xml docs/prom_uk.xml
+          mkdir -p docs/son && cp docs/prom_uk.xml docs/son/prom_uk.xml
           python3 build_mono_catalog.py src/mono_live.xml src/prom_uk.xml docs/monomarket_catalog.xml
           # DoctorDeco: окремі фіди + додаємо до фідів doctorson (один магазин на Rozetka і Prom)
           mkdir -p docs/deco
