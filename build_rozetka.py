@@ -69,6 +69,8 @@ def build(roz_path, prom_path, out_path):
         c = o.find("currencyId")
         if c is not None:
             c.text = "UAH"
+    from fix_codes import fix_vendor_codes
+    fix_vendor_codes(root)
     ET.indent(tree)
     write_xml(tree, out_path)
     return fixed, missing

@@ -35,6 +35,8 @@ def build(src, out):
             else:
                 offers.remove(o)
                 dropped += 1
+    from fix_codes import fix_vendor_codes
+    fix_vendor_codes(tree.getroot())
     write_xml(tree, out)
     return kept, dropped
 
