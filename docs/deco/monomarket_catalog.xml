@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-28 11:32">
+<Market date="2026-12-28 20:44">
   <offers>
     <offer>
       <id>48</id>
@@ -33470,21 +33470,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20249</id>
-      <code>20249</code>
-      <vendor_code>Elstead Lighting Настільна лампа ARUM-LILY-TL</vendor_code>
-      <title>Elstead Lighting Настільна лампа ARUM-LILY-TL Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Elstead Lighting ARUM-LILY-TL. Бренд Elstead Lighting (Велика Британія). Розміри: висота 62 см, діаметр 41 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/arum-lily-tl.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20250</id>
       <code>20250</code>
       <vendor_code>Elstead Lighting Настінний світильник BATH-AUSTEN1-PN IP44</vendor_code>
@@ -33526,21 +33511,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting BATH-WS1 IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 36 см, ширина 12 см, глибина 11,3 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/bath-ws1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20253</id>
-      <code>20253</code>
-      <vendor_code>Elstead Lighting Вуличний настінний світильник BL21-BLACK-E27</vendor_code>
-      <title>Elstead Lighting Вуличний настінний світильник BL21-BLACK-E27 Doctordeco</title>
-      <category>Настінні</category>
-      <category_id>134</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний настінний світильник Elstead Lighting BL21-BLACK-E27. Бренд Elstead Lighting (Велика Британія). Розміри: висота 29,4 см, ширина 15 см, глибина 22,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/bl21-black-e27.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -33631,21 +33601,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting CRT2-SILVER-GOLD. Бренд Elstead Lighting (Велика Британія). Розміри: висота 29,5 см, ширина 26 см, глибина 14 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/crt2-silver-gold.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20260</id>
-      <code>20260</code>
-      <vendor_code>Elstead Lighting Люстра CRT3-SILVER-GOLD</vendor_code>
-      <title>Elstead Lighting Люстра CRT3-SILVER-GOLD Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting CRT3-SILVER-GOLD. Бренд Elstead Lighting (Велика Британія). Розміри: висота 44 см, діаметр 36 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/crt3-silver-gold.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -33770,36 +33725,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20269</id>
-      <code>20269</code>
-      <vendor_code>Elstead Lighting Люстра FE-BOTANIC-4P</vendor_code>
-      <title>Elstead Lighting Люстра FE-BOTANIC-4P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-BOTANIC-4P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 28,2 см, діаметр 49,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-botanic-4p.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20270</id>
-      <code>20270</code>
-      <vendor_code>Elstead Lighting Люстра FE-BOTANIC-F-S</vendor_code>
-      <title>Elstead Lighting Люстра FE-BOTANIC-F-S Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-BOTANIC-F-S. Бренд Elstead Lighting (Велика Британія). Розміри: висота 13,7 см, діаметр 35,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-botanic-f-s.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20271</id>
       <code>20271</code>
       <vendor_code>Elstead Lighting Настінний світильник FE-BRIANNA1-BB</vendor_code>
@@ -33815,21 +33740,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20272</id>
-      <code>20272</code>
-      <vendor_code>Elstead Lighting Люстра FE-BRIANNA9-BB</vendor_code>
-      <title>Elstead Lighting Люстра FE-BRIANNA9-BB Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-BRIANNA9-BB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 64,5 см, діаметр 75,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-brianna9-bb.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20273</id>
       <code>20273</code>
       <vendor_code>Elstead Lighting Настінний світильник FE-CONCORD2-BATH IP44</vendor_code>
@@ -33841,51 +33751,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting FE-CONCORD2-BATH IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 25,7 см, ширина 35,6 см, глибина 15,2 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/fe-concord2-bath.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20274</id>
-      <code>20274</code>
-      <vendor_code>Elstead Lighting Настільна лампа FE-GRANDEUR-TL</vendor_code>
-      <title>Elstead Lighting Настільна лампа FE-GRANDEUR-TL Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Elstead Lighting FE-GRANDEUR-TL. Бренд Elstead Lighting (Велика Британія). Розміри: висота 78,1 см, ширина 43,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-grandeur-tl.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20275</id>
-      <code>20275</code>
-      <vendor_code>Elstead Lighting Люстра FE-HOLLOWAY-4P-B</vendor_code>
-      <title>Elstead Lighting Люстра FE-HOLLOWAY-4P-B Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-HOLLOWAY-4P-B. Бренд Elstead Lighting (Велика Британія). Розміри: висота 50,8 см, ширина 47,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-holloway-4p-b.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20276</id>
-      <code>20276</code>
-      <vendor_code>Elstead Lighting Люстра FE-JOPLIN-MP</vendor_code>
-      <title>Elstead Lighting Люстра FE-JOPLIN-MP Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-JOPLIN-MP. Бренд Elstead Lighting (Велика Британія). Розміри: висота 20,3 см, діаметр 20,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-joplin-mp.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34010,21 +33875,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20285</id>
-      <code>20285</code>
-      <vendor_code>Elstead Lighting Люстра FE-PICKERING-LANE-SF</vendor_code>
-      <title>Elstead Lighting Люстра FE-PICKERING-LANE-SF Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-PICKERING-LANE-SF. Бренд Elstead Lighting (Велика Британія). Розміри: висота 42,7 см, діаметр 25,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-pickering-lane-sf.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20286</id>
       <code>20286</code>
       <vendor_code>Elstead Lighting Люстра FE-PICKERING-LANE-SF-PN</vendor_code>
@@ -34036,21 +33886,6 @@
       <description>&lt;p&gt;Люстра Elstead Lighting FE-PICKERING-LANE-SF-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 42,7 см, ширина 25,4 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/fe-pickering-lane-sf-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20287</id>
-      <code>20287</code>
-      <vendor_code>Elstead Lighting Люстра FE-PROSPECT-PARK-4P</vendor_code>
-      <title>Elstead Lighting Люстра FE-PROSPECT-PARK-4P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-PROSPECT-PARK-4P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 41,6 см, діаметр 46,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-prospect-park-4p.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34145,81 +33980,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20294</id>
-      <code>20294</code>
-      <vendor_code>Elstead Lighting Люстра FE-ADAMS-3P-BRZ</vendor_code>
-      <title>Elstead Lighting Люстра FE-ADAMS-3P-BRZ Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-ADAMS-3P-BRZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 54,9 см, діаметр 37,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-adams-3p-brz.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20295</id>
-      <code>20295</code>
-      <vendor_code>Elstead Lighting Стельовий світильник FE-ALLIER-F-LW</vendor_code>
-      <title>Elstead Lighting Стельовий світильник FE-ALLIER-F-LW Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Elstead Lighting FE-ALLIER-F-LW. Бренд Elstead Lighting (Велика Британія). Розміри: висота 17,8 см, діаметр 33 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-allier-f-lw.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20296</id>
-      <code>20296</code>
-      <vendor_code>Elstead Lighting Люстра FE-ARABESQUE4</vendor_code>
-      <title>Elstead Lighting Люстра FE-ARABESQUE4 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-ARABESQUE4. Бренд Elstead Lighting (Велика Британія). Розміри: висота 71,8 см, діаметр 58,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-arabesque4.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20297</id>
-      <code>20297</code>
-      <vendor_code>Elstead Lighting Люстра FE-BASKIN-P-B-PN</vendor_code>
-      <title>Elstead Lighting Люстра FE-BASKIN-P-B-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-BASKIN-P-B-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 27,3 см, діаметр 22,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-baskin-p-b-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20298</id>
-      <code>20298</code>
-      <vendor_code>Elstead Lighting Люстра FE-BELLINI-P</vendor_code>
-      <title>Elstead Lighting Люстра FE-BELLINI-P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-BELLINI-P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 40,5 см, діаметр 22,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-bellini-p.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20299</id>
       <code>20299</code>
       <vendor_code>Elstead Lighting Настінний світильник FE-BELLINI-W3</vendor_code>
@@ -34250,36 +34010,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20301</id>
-      <code>20301</code>
-      <vendor_code>Elstead Lighting Люстра FE-DEWITT5</vendor_code>
-      <title>Elstead Lighting Люстра FE-DEWITT5 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-DEWITT5. Бренд Elstead Lighting (Велика Британія). Розміри: висота 73,7 см, діаметр 63,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-dewitt5.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20302</id>
-      <code>20302</code>
-      <vendor_code>Elstead Lighting Люстра FE-DEWITT9</vendor_code>
-      <title>Elstead Lighting Люстра FE-DEWITT9 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-DEWITT9. Бренд Elstead Lighting (Велика Британія). Розміри: висота 85,1 см, діаметр 77,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-dewitt9.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20303</id>
       <code>20303</code>
       <vendor_code>Elstead Lighting Настінний світильник FE-DRAWING-ROOM2</vendor_code>
@@ -34291,36 +34021,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting FE-DRAWING-ROOM2. Бренд Elstead Lighting (Велика Британія). Розміри: висота 61 см, ширина 36,8 см, глибина 18,4 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/fe-drawing-room2.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20304</id>
-      <code>20304</code>
-      <vendor_code>Elstead Lighting Стельовий світильник FE-HARROW-F</vendor_code>
-      <title>Elstead Lighting Стельовий світильник FE-HARROW-F Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Elstead Lighting FE-HARROW-F. Бренд Elstead Lighting (Велика Британія). Розміри: висота 16,5 см, діаметр 34,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-harrow-f.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20305</id>
-      <code>20305</code>
-      <vendor_code>Elstead Lighting Люстра FE-HOUNSLOW-P-PN</vendor_code>
-      <title>Elstead Lighting Люстра FE-HOUNSLOW-P-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-HOUNSLOW-P-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 34 см, діаметр 16,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-hounslow-p-pn.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34351,21 +34051,6 @@
       <description>&lt;p&gt;Люстра Elstead Lighting FE-LUCIA-P-C. Бренд Elstead Lighting (Велика Британія). Розміри: висота 20 см, діаметр 31,8 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/fe-lucia-p-c.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20308</id>
-      <code>20308</code>
-      <vendor_code>Elstead Lighting Люстра FE-LUCIA-P-D</vendor_code>
-      <title>Elstead Lighting Люстра FE-LUCIA-P-D Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting FE-LUCIA-P-D. Бренд Elstead Lighting (Велика Британія). Розміри: висота 34,5 см, діаметр 17,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/fe-lucia-p-d.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34535,21 +34220,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20320</id>
-      <code>20320</code>
-      <vendor_code>Elstead Lighting Настінний світильник HK-BOLLA1</vendor_code>
-      <title>Elstead Lighting Настінний світильник HK-BOLLA1 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-BOLLA1. Бренд Elstead Lighting (Велика Британія). Розміри: висота 21,6 см, ширина 19,7 см, глибина 22,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-bolla1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20321</id>
       <code>20321</code>
       <vendor_code>Elstead Lighting Люстра HK-BOLLA3</vendor_code>
@@ -34561,51 +34231,6 @@
       <description>&lt;p&gt;Люстра Elstead Lighting HK-BOLLA3. Бренд Elstead Lighting (Велика Британія). Розміри: висота 49 см, діаметр 57,2 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/hk-bolla3.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20322</id>
-      <code>20322</code>
-      <vendor_code>Elstead Lighting Люстра HK-COLLIER-SF-M</vendor_code>
-      <title>Elstead Lighting Люстра HK-COLLIER-SF-M Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-COLLIER-SF-M. Бренд Elstead Lighting (Велика Британія). Розміри: висота 29,3 см, діаметр 55,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-collier-sf-m.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20323</id>
-      <code>20323</code>
-      <vendor_code>Elstead Lighting Люстра HK-CONGRESS4-B-BC</vendor_code>
-      <title>Elstead Lighting Люстра HK-CONGRESS4-B-BC Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-CONGRESS4-B-BC. Бренд Elstead Lighting (Велика Британія). Розміри: висота 36,2 см, діаметр 66,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-congress4-b-bc.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20324</id>
-      <code>20324</code>
-      <vendor_code>Elstead Lighting Люстра HK-GENTRY-P-M-PW</vendor_code>
-      <title>Elstead Lighting Люстра HK-GENTRY-P-M-PW Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-GENTRY-P-M-PW. Бренд Elstead Lighting (Велика Британія). Розміри: висота 49,4 см, діаметр 29,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-gentry-p-m-pw.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34655,111 +34280,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20328</id>
-      <code>20328</code>
-      <vendor_code>Elstead Lighting Люстра HK-NEST-P-B-SL</vendor_code>
-      <title>Elstead Lighting Люстра HK-NEST-P-B-SL Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-NEST-P-B-SL. Бренд Elstead Lighting (Велика Британія). Розміри: висота 59,7 см, діаметр 61 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-nest-p-b-sl.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20329</id>
-      <code>20329</code>
-      <vendor_code>Elstead Lighting Настінний світильник HK-PLYMOUTH1</vendor_code>
-      <title>Elstead Lighting Настінний світильник HK-PLYMOUTH1 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-PLYMOUTH1. Бренд Elstead Lighting (Велика Британія). Розміри: висота 35,6 см, ширина 16,5 см, глибина 19 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plymouth1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20330</id>
-      <code>20330</code>
-      <vendor_code>Elstead Lighting Люстра HK-PLYMOUTH3</vendor_code>
-      <title>Elstead Lighting Люстра HK-PLYMOUTH3 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-PLYMOUTH3. Бренд Elstead Lighting (Велика Британія). Розміри: висота 64,1 см, діаметр 46,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plymouth3.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20331</id>
-      <code>20331</code>
-      <vendor_code>Elstead Lighting Люстра HK-PLYMOUTH6</vendor_code>
-      <title>Elstead Lighting Люстра HK-PLYMOUTH6 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-PLYMOUTH6. Бренд Elstead Lighting (Велика Британія). Розміри: висота 61,6 см, діаметр 70,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plymouth6.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20332</id>
-      <code>20332</code>
-      <vendor_code>Elstead Lighting Люстра HK-PLYMOUTH8-P</vendor_code>
-      <title>Elstead Lighting Люстра HK-PLYMOUTH8-P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-PLYMOUTH8-P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 111,5 см, діаметр 61 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plymouth8-p.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20333</id>
-      <code>20333</code>
-      <vendor_code>Elstead Lighting Люстра HK-PLYMOUTH9</vendor_code>
-      <title>Elstead Lighting Люстра HK-PLYMOUTH9 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-PLYMOUTH9. Бренд Elstead Lighting (Велика Британія). Розміри: висота 82,5 см, діаметр 70,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plymouth9.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20334</id>
-      <code>20334</code>
-      <vendor_code>Elstead Lighting Люстра HK-WALDEN-4P</vendor_code>
-      <title>Elstead Lighting Люстра HK-WALDEN-4P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-WALDEN-4P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 95,3 см, діаметр 40,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-walden-4p.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20335</id>
       <code>20335</code>
       <vendor_code>Elstead Lighting Люстра HK-WEXLEY-5P-HB</vendor_code>
@@ -34790,66 +34310,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20337</id>
-      <code>20337</code>
-      <vendor_code>Elstead Lighting Люстра HK-ZELDA-SF-PN</vendor_code>
-      <title>Elstead Lighting Люстра HK-ZELDA-SF-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-ZELDA-SF-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 31,8 см, діаметр 37,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-zelda-sf-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20338</id>
-      <code>20338</code>
-      <vendor_code>Elstead Lighting Настінний світильник HK-ZELDA1-PN</vendor_code>
-      <title>Elstead Lighting Настінний світильник HK-ZELDA1-PN Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-ZELDA1-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 29,8 см, ширина 14 см, глибина 14,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-zelda1-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20339</id>
-      <code>20339</code>
-      <vendor_code>Elstead Lighting Люстра HK-ZELDA5-PN</vendor_code>
-      <title>Elstead Lighting Люстра HK-ZELDA5-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-ZELDA5-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 47,6 см, діаметр 68,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-zelda5-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20340</id>
-      <code>20340</code>
-      <vendor_code>Elstead Lighting Люстра HK-AMELIA-P-M-DZ</vendor_code>
-      <title>Elstead Lighting Люстра HK-AMELIA-P-M-DZ Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-AMELIA-P-M-DZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 35,6 см, діаметр 32,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-amelia-p-m-dz.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20341</id>
       <code>20341</code>
       <vendor_code>Elstead Lighting Настінний світильник HK-AVON1-BATH IP44</vendor_code>
@@ -34861,96 +34321,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-AVON1-BATH IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 19,1 см, ширина 18,4 см, глибина 15,9 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/hk-avon1-bath.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20342</id>
-      <code>20342</code>
-      <vendor_code>Elstead Lighting Люстра HK-CAMBRIDGE-F-B</vendor_code>
-      <title>Elstead Lighting Люстра HK-CAMBRIDGE-F-B Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-CAMBRIDGE-F-B. Бренд Elstead Lighting (Велика Британія). Розміри: висота 31,5 см, діаметр 36,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-cambridge-f-b.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20343</id>
-      <code>20343</code>
-      <vendor_code>Elstead Lighting Настінний світильник HK-CARABEL2</vendor_code>
-      <title>Elstead Lighting Настінний світильник HK-CARABEL2 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-CARABEL2. Бренд Elstead Lighting (Велика Британія). Розміри: висота 27,3 см, ширина 32,4 см, глибина 15,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-carabel2.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20344</id>
-      <code>20344</code>
-      <vendor_code>Elstead Lighting Люстра HK-CONGRESS4-A-CM</vendor_code>
-      <title>Elstead Lighting Люстра HK-CONGRESS4-A-CM Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-CONGRESS4-A-CM. Бренд Elstead Lighting (Велика Британія). Розміри: висота 40,6 см, діаметр 68,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-congress4-a-cm.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20345</id>
-      <code>20345</code>
-      <vendor_code>Elstead Lighting Люстра HK-CONGRESS4-C-CM</vendor_code>
-      <title>Elstead Lighting Люстра HK-CONGRESS4-C-CM Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-CONGRESS4-C-CM. Бренд Elstead Lighting (Велика Британія). Розміри: висота 39,4 см, ширина 71,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-congress4-c-cm.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20346</id>
-      <code>20346</code>
-      <vendor_code>Elstead Lighting Люстра HK-CONGRESS-P-A-BC</vendor_code>
-      <title>Elstead Lighting Люстра HK-CONGRESS-P-A-BC Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-CONGRESS-P-A-BC. Бренд Elstead Lighting (Велика Британія). Розміри: висота 17,8 см, діаметр 20,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-congress-p-a-bc.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20347</id>
-      <code>20347</code>
-      <vendor_code>Elstead Lighting Люстра HK-CONGRESS-P-A-CM</vendor_code>
-      <title>Elstead Lighting Люстра HK-CONGRESS-P-A-CM Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-CONGRESS-P-A-CM. Бренд Elstead Lighting (Велика Британія). Розміри: висота 17,8 см, діаметр 20,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-congress-p-a-cm.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34970,81 +34340,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20349</id>
-      <code>20349</code>
-      <vendor_code>Elstead Lighting Люстра HK-GEMMA-P-C-VBZ</vendor_code>
-      <title>Elstead Lighting Люстра HK-GEMMA-P-C-VBZ Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-GEMMA-P-C-VBZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 40 см, діаметр 54 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-gemma-p-c-vbz.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20350</id>
-      <code>20350</code>
-      <vendor_code>Elstead Lighting Люстра HK-GENTRY-P-L-PW</vendor_code>
-      <title>Elstead Lighting Люстра HK-GENTRY-P-L-PW Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-GENTRY-P-L-PW. Бренд Elstead Lighting (Велика Британія). Розміри: висота 63,7 см, діаметр 35,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-gentry-p-l-pw.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20351</id>
-      <code>20351</code>
-      <vendor_code>Elstead Lighting Настінний світильник HK-LANZA2</vendor_code>
-      <title>Elstead Lighting Настінний світильник HK-LANZA2 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-LANZA2. Бренд Elstead Lighting (Велика Британія). Розміри: висота 28,9 см, ширина 25,4 см, глибина 10,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-lanza2.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20352</id>
-      <code>20352</code>
-      <vendor_code>Elstead Lighting Настінний світильник HK-MIDDLEFIELD1</vendor_code>
-      <title>Elstead Lighting Настінний світильник HK-MIDDLEFIELD1 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-MIDDLEFIELD1. Бренд Elstead Lighting (Велика Британія). Розміри: висота 41,9 см, ширина 12,7 см, глибина 17,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-middlefield1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20353</id>
-      <code>20353</code>
-      <vendor_code>Elstead Lighting Люстра HK-MIDDLEFIELD5</vendor_code>
-      <title>Elstead Lighting Люстра HK-MIDDLEFIELD5 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-MIDDLEFIELD5. Бренд Elstead Lighting (Велика Британія). Розміри: висота 81,3 см, діаметр 50,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-middlefield5.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20354</id>
       <code>20354</code>
       <vendor_code>Elstead Lighting Настінний світильник HK-PLANT-BATH-PZ IP44</vendor_code>
@@ -35056,36 +34351,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting HK-PLANT-BATH-PZ IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 22 см, ширина 12,4 см, глибина 16,5 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/hk-plant-bath-pz.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20355</id>
-      <code>20355</code>
-      <vendor_code>Elstead Lighting Люстра HK-PLANT3-PL</vendor_code>
-      <title>Elstead Lighting Люстра HK-PLANT3-PL Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-PLANT3-PL. Бренд Elstead Lighting (Велика Британія). Розміри: висота 81 см, діаметр 54,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plant3-pl.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20356</id>
-      <code>20356</code>
-      <vendor_code>Elstead Lighting Люстра HK-PLANT4-P-PZ</vendor_code>
-      <title>Elstead Lighting Люстра HK-PLANT4-P-PZ Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-PLANT4-P-PZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 78 см, діаметр 31,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-plant4-p-pz.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -35120,21 +34385,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20359</id>
-      <code>20359</code>
-      <vendor_code>Elstead Lighting Люстра HK-SUSSEX-SF</vendor_code>
-      <title>Elstead Lighting Люстра HK-SUSSEX-SF Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-SUSSEX-SF. Бренд Elstead Lighting (Велика Британія). Розміри: висота 38,1 см, діаметр 40,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-sussex-sf.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20360</id>
       <code>20360</code>
       <vendor_code>Elstead Lighting Вуличний настінний світильник HK-WABASH2-M IP44</vendor_code>
@@ -35146,21 +34396,6 @@
       <description>&lt;p&gt;Вуличний настінний світильник Elstead Lighting HK-WABASH2-M IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 34,9 см, ширина 20,7 см, глибина 25,8 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/hk-wabash2-m.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20361</id>
-      <code>20361</code>
-      <vendor_code>Elstead Lighting Люстра HK-ZELDA8-VS</vendor_code>
-      <title>Elstead Lighting Люстра HK-ZELDA8-VS Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting HK-ZELDA8-VS. Бренд Elstead Lighting (Велика Британія). Розміри: висота 66,7 см, діаметр 96,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/hk-zelda8-vs.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -35195,36 +34430,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20364</id>
-      <code>20364</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-DERYN1-DAG</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-DERYN1-DAG Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-DERYN1-DAG. Бренд Elstead Lighting (Велика Британія). Розміри: висота 25,5 см, діаметр 11,4 см, глибина 13,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-deryn1-dag.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20365</id>
-      <code>20365</code>
-      <vendor_code>Elstead Lighting Люстра KL-DERYN5-DAG</vendor_code>
-      <title>Elstead Lighting Люстра KL-DERYN5-DAG Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-DERYN5-DAG. Бренд Elstead Lighting (Велика Британія). Розміри: висота 53,7 см, діаметр 61,1 см, глибина 61,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-deryn5-dag.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20366</id>
       <code>20366</code>
       <vendor_code>Elstead Lighting Люстра KL-LACEY-SFM-AP</vendor_code>
@@ -35255,36 +34460,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20368</id>
-      <code>20368</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-LACEY1-MB</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-LACEY1-MB Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-LACEY1-MB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 27,3 см, ширина 12,7 см, глибина 17,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-lacey1-mb.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20369</id>
-      <code>20369</code>
-      <vendor_code>Elstead Lighting Люстра KL-LACEY5-MB</vendor_code>
-      <title>Elstead Lighting Люстра KL-LACEY5-MB Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-LACEY5-MB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 65,6 см, діаметр 63,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-lacey5-mb.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20370</id>
       <code>20370</code>
       <vendor_code>Elstead Lighting Настінний світильник KL-MONA-S-CLP IP44</vendor_code>
@@ -35300,21 +34475,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20371</id>
-      <code>20371</code>
-      <vendor_code>Elstead Lighting Люстра KL-ROSWELL-P-B</vendor_code>
-      <title>Elstead Lighting Люстра KL-ROSWELL-P-B Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-ROSWELL-P-B. Бренд Elstead Lighting (Велика Британія). Розміри: висота 17,8 см, діаметр 48,9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-roswell-p-b.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20372</id>
       <code>20372</code>
       <vendor_code>Elstead Lighting Люстра KL-WAVERLY5-NBR</vendor_code>
@@ -35326,126 +34486,6 @@
       <description>&lt;p&gt;Люстра Elstead Lighting KL-WAVERLY5-NBR. Бренд Elstead Lighting (Велика Британія). Розміри: висота 71,1 см, діаметр 66 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/kl-waverly5-nbr.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20373</id>
-      <code>20373</code>
-      <vendor_code>Elstead Lighting Люстра KL-AHRENDALE-MP</vendor_code>
-      <title>Elstead Lighting Люстра KL-AHRENDALE-MP Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-AHRENDALE-MP. Бренд Elstead Lighting (Велика Британія). Розміри: висота 33 см, діаметр 15,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-ahrendale-mp.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20374</id>
-      <code>20374</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-AHRENDALE1</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-AHRENDALE1 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-AHRENDALE1. Бренд Elstead Lighting (Велика Британія). Розміри: висота 25,4 см, ширина 19,1 см, глибина 9,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-ahrendale1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20375</id>
-      <code>20375</code>
-      <vendor_code>Elstead Lighting Люстра KL-AHRENDALE4</vendor_code>
-      <title>Elstead Lighting Люстра KL-AHRENDALE4 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-AHRENDALE4. Бренд Elstead Lighting (Велика Британія). Розміри: висота 76,2 см, діаметр 61 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-ahrendale4.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20376</id>
-      <code>20376</code>
-      <vendor_code>Elstead Lighting Стельовий світильник KL-BRINLEY-F-OZ</vendor_code>
-      <title>Elstead Lighting Стельовий світильник KL-BRINLEY-F-OZ Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Elstead Lighting KL-BRINLEY-F-OZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 20,1 см, діаметр 28,2 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-brinley-f-oz.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20377</id>
-      <code>20377</code>
-      <vendor_code>Elstead Lighting Люстра KL-BRINLEY3-OZ</vendor_code>
-      <title>Elstead Lighting Люстра KL-BRINLEY3-OZ Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-BRINLEY3-OZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 19,7 см, діаметр 21,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-brinley3-oz.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20378</id>
-      <code>20378</code>
-      <vendor_code>Elstead Lighting Люстра KL-BRINLEY6-NI</vendor_code>
-      <title>Elstead Lighting Люстра KL-BRINLEY6-NI Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-BRINLEY6-NI. Бренд Elstead Lighting (Велика Британія). Розміри: висота 19,7 см, діаметр 30,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-brinley6-ni.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20379</id>
-      <code>20379</code>
-      <vendor_code>Elstead Lighting Люстра KL-EMORY-P-S-CLP</vendor_code>
-      <title>Elstead Lighting Люстра KL-EMORY-P-S-CLP Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-EMORY-P-S-CLP. Бренд Elstead Lighting (Велика Британія). Розміри: висота 26,3 см, діаметр 45,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-emory-p-s-clp.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20380</id>
-      <code>20380</code>
-      <vendor_code>Elstead Lighting Люстра KL-EVERLY-P-S-OZ</vendor_code>
-      <title>Elstead Lighting Люстра KL-EVERLY-P-S-OZ Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-EVERLY-P-S-OZ. Бренд Elstead Lighting (Велика Британія). Розміри: висота 38,7 см, діаметр 26,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-everly-p-s-oz.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -35495,36 +34535,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20384</id>
-      <code>20384</code>
-      <vendor_code>Elstead Lighting Люстра KL-SALDANA8</vendor_code>
-      <title>Elstead Lighting Люстра KL-SALDANA8 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-SALDANA8. Бренд Elstead Lighting (Велика Британія). Розміри: висота 36,2 см, ширина 91,4 см, глибина 50,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-saldana8.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20385</id>
-      <code>20385</code>
-      <vendor_code>Elstead Lighting Люстра KL-SILVER-CORAL-P-A</vendor_code>
-      <title>Elstead Lighting Люстра KL-SILVER-CORAL-P-A Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting KL-SILVER-CORAL-P-A. Бренд Elstead Lighting (Велика Британія). Розміри: висота 17,5 см, діаметр 46,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-silver-coral-p-a.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20386</id>
       <code>20386</code>
       <vendor_code>Elstead Lighting Настільна лампа LENA-TL-S-BLUE</vendor_code>
@@ -35555,81 +34565,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20388</id>
-      <code>20388</code>
-      <vendor_code>Elstead Lighting Вуличний стовпчик NR4-BLK</vendor_code>
-      <title>Elstead Lighting Вуличний стовпчик NR4-BLK Doctordeco</title>
-      <category>Стовпчики до 70см</category>
-      <category_id>96</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний стовпчик Elstead Lighting NR4-BLK. Бренд Elstead Lighting (Велика Британія). Розміри: висота 109 см, діаметр 18,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/nr4-blk.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20389</id>
-      <code>20389</code>
-      <vendor_code>Elstead Lighting Вуличний підвісний світильник NR9-BLK</vendor_code>
-      <title>Elstead Lighting Вуличний підвісний світильник NR9-BLK Doctordeco</title>
-      <category>Підвісні</category>
-      <category_id>99</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний підвісний світильник Elstead Lighting NR9-BLK. Бренд Elstead Lighting (Велика Британія). Розміри: висота 39,5 см, діаметр 18,4 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/nr9-blk.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20390</id>
-      <code>20390</code>
-      <vendor_code>Elstead Lighting Люстра OLD-PARK-PB</vendor_code>
-      <title>Elstead Lighting Люстра OLD-PARK-PB Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting OLD-PARK-PB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 23 см, ширина 32 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/old-park-pb.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20391</id>
-      <code>20391</code>
-      <vendor_code>Elstead Lighting Люстра OLD-PARK-AB</vendor_code>
-      <title>Elstead Lighting Люстра OLD-PARK-AB Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting OLD-PARK-AB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 23 см, ширина 32 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/old-park-ab.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20392</id>
-      <code>20392</code>
-      <vendor_code>Elstead Lighting Люстра OLD-PARK-PN</vendor_code>
-      <title>Elstead Lighting Люстра OLD-PARK-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting OLD-PARK-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 23 см, ширина 32 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/old-park-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20393</id>
       <code>20393</code>
       <vendor_code>Elstead Lighting Настінний світильник OV1-BLK-GOLD</vendor_code>
@@ -35656,21 +34591,6 @@
       <description>&lt;p&gt;Вуличний настінний світильник Elstead Lighting PH1-S-OB IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 43 см, ширина 17 см, глибина 24 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/ph1-s-ob.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20395</id>
-      <code>20395</code>
-      <vendor_code>Elstead Lighting Підсвітка для картин PL1-20-PC</vendor_code>
-      <title>Elstead Lighting Підсвітка для картин PL1-20-PC Doctordeco</title>
-      <category>Підсвічування картин</category>
-      <category_id>37</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Підсвітка для картин Elstead Lighting PL1-20-PC. Бренд Elstead Lighting (Велика Британія). Розміри: висота 13,5 см, ширина 36 см, глибина 20 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl1-20-pc.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -35720,21 +34640,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20399</id>
-      <code>20399</code>
-      <vendor_code>Elstead Lighting Настільна лампа PV-SL-PN</vendor_code>
-      <title>Elstead Lighting Настільна лампа PV-SL-PN Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Elstead Lighting PV-SL-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 59 см, ширина 21 см, глибина 21 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/pv-sl-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20400</id>
       <code>20400</code>
       <vendor_code>Elstead Lighting Настінний світильник QN-KARLEE2</vendor_code>
@@ -35746,21 +34651,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting QN-KARLEE2. Бренд Elstead Lighting (Велика Британія). Розміри: висота 38,1 см, ширина 27,9 см, глибина 18,3 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/qn-karlee2.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20401</id>
-      <code>20401</code>
-      <vendor_code>Elstead Lighting Люстра QN-KARLEE3</vendor_code>
-      <title>Elstead Lighting Люстра QN-KARLEE3 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QN-KARLEE3. Бренд Elstead Lighting (Велика Британія). Розміри: висота 46,4 см, діаметр 45,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qn-karlee3.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -35975,171 +34865,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20416</id>
-      <code>20416</code>
-      <vendor_code>Elstead Lighting Настінний світильник QZ-BARBOUR1-PN</vendor_code>
-      <title>Elstead Lighting Настінний світильник QZ-BARBOUR1-PN Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting QZ-BARBOUR1-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 67,6 см, діаметр 20,3 см, глибина 23 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-barbour1-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20417</id>
-      <code>20417</code>
-      <vendor_code>Elstead Lighting Настінний світильник QZ-BARBOUR1-WS</vendor_code>
-      <title>Elstead Lighting Настінний світильник QZ-BARBOUR1-WS Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting QZ-BARBOUR1-WS. Бренд Elstead Lighting (Велика Британія). Розміри: висота 67,6 см, діаметр 20,3 см, глибина 23 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-barbour1-ws.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20418</id>
-      <code>20418</code>
-      <vendor_code>Elstead Lighting Люстра QZ-CONFETTI-P-S</vendor_code>
-      <title>Elstead Lighting Люстра QZ-CONFETTI-P-S Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-CONFETTI-P-S. Бренд Elstead Lighting (Велика Британія). Розміри: висота 22,9 см, діаметр 20,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-confetti-p-s.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20419</id>
-      <code>20419</code>
-      <vendor_code>Elstead Lighting Настільна лампа QZ-FROG-TL</vendor_code>
-      <title>Elstead Lighting Настільна лампа QZ-FROG-TL Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Elstead Lighting QZ-FROG-TL. Бренд Elstead Lighting (Велика Британія). Розміри: висота 13,2 см, ширина 22 см, глибина 22,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-frog-tl.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20420</id>
-      <code>20420</code>
-      <vendor_code>Elstead Lighting Люстра QZ-GRIFFIN-SFM-PN</vendor_code>
-      <title>Elstead Lighting Люстра QZ-GRIFFIN-SFM-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-GRIFFIN-SFM-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 35,6 см, діаметр 53,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-griffin-sfm-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20421</id>
-      <code>20421</code>
-      <vendor_code>Elstead Lighting Люстра QZ-HOLLISTER-SF-BB</vendor_code>
-      <title>Elstead Lighting Люстра QZ-HOLLISTER-SF-BB Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-HOLLISTER-SF-BB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 26,8 см, діаметр 31,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-hollister-sf-bb.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20422</id>
-      <code>20422</code>
-      <vendor_code>Elstead Lighting Люстра QZ-HOLLISTER-SF-PN</vendor_code>
-      <title>Elstead Lighting Люстра QZ-HOLLISTER-SF-PN Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-HOLLISTER-SF-PN. Бренд Elstead Lighting (Велика Британія). Розміри: висота 26,8 см, діаметр 31,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-hollister-sf-pn.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20423</id>
-      <code>20423</code>
-      <vendor_code>Elstead Lighting Настільна лампа QZ-JENKINS-TL-BB</vendor_code>
-      <title>Elstead Lighting Настільна лампа QZ-JENKINS-TL-BB Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Elstead Lighting QZ-JENKINS-TL-BB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 62,6 см, діаметр 33,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-jenkins-tl-bb.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20424</id>
-      <code>20424</code>
-      <vendor_code>Elstead Lighting Люстра QZ-KAMI-F</vendor_code>
-      <title>Elstead Lighting Люстра QZ-KAMI-F Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-KAMI-F. Бренд Elstead Lighting (Велика Британія). Розміри: висота 15,1 см, ширина 42,1 см, глибина 42,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-kami-f.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20425</id>
-      <code>20425</code>
-      <vendor_code>Elstead Lighting Люстра QZ-KAMI-P</vendor_code>
-      <title>Elstead Lighting Люстра QZ-KAMI-P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-KAMI-P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 26,7 см, ширина 50,8 см, глибина 50,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-kami-p.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20426</id>
-      <code>20426</code>
-      <vendor_code>Elstead Lighting Настінний світильник QZ-KAMI-WU</vendor_code>
-      <title>Elstead Lighting Настінний світильник QZ-KAMI-WU Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting QZ-KAMI-WU. Бренд Elstead Lighting (Велика Британія). Розміри: висота 17,8 см, ширина 36,8 см, глибина 14 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-kami-wu.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20427</id>
       <code>20427</code>
       <vendor_code>Elstead Lighting Люстра QZ-LAKESIDE4-P-B</vendor_code>
@@ -36151,21 +34876,6 @@
       <description>&lt;p&gt;Люстра Elstead Lighting QZ-LAKESIDE4-P-B. Бренд Elstead Lighting (Велика Британія). Розміри: висота 66,1 см, діаметр 40,6 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/qz-lakeside4-p-b.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20428</id>
-      <code>20428</code>
-      <vendor_code>Elstead Lighting Торшер QZ-LARISSA-FL</vendor_code>
-      <title>Elstead Lighting Торшер QZ-LARISSA-FL Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Elstead Lighting QZ-LARISSA-FL. Бренд Elstead Lighting (Велика Британія). Розміри: висота 157,5 см, ширина 45,7 см, глибина 45,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-larissa-fl.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -36215,21 +34925,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20432</id>
-      <code>20432</code>
-      <vendor_code>Elstead Lighting Люстра QZ-TRILOGY-3P</vendor_code>
-      <title>Elstead Lighting Люстра QZ-TRILOGY-3P Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-TRILOGY-3P. Бренд Elstead Lighting (Велика Британія). Розміри: висота 50,8 см, діаметр 40,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-trilogy-3p.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20433</id>
       <code>20433</code>
       <vendor_code>Elstead Lighting Стельовий світильник QZ-TRILOGY-FM-BN</vendor_code>
@@ -36260,21 +34955,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20435</id>
-      <code>20435</code>
-      <vendor_code>Elstead Lighting Люстра QZ-WHITNEY-SF</vendor_code>
-      <title>Elstead Lighting Люстра QZ-WHITNEY-SF Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-WHITNEY-SF. Бренд Elstead Lighting (Велика Британія). Розміри: висота 40,9 см, діаметр 40,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-whitney-sf.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20436</id>
       <code>20436</code>
       <vendor_code>Elstead Lighting Вуличний настінний світильник QZ-BEDFORD2-S IP44</vendor_code>
@@ -36286,81 +34966,6 @@
       <description>&lt;p&gt;Вуличний настінний світильник Elstead Lighting QZ-BEDFORD2-S IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 32,2 см, ширина 17,8 см, глибина 20,3 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/qz-bedford2-s.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20437</id>
-      <code>20437</code>
-      <vendor_code>Elstead Lighting Люстра QZ-EMERY-P-M-IS</vendor_code>
-      <title>Elstead Lighting Люстра QZ-EMERY-P-M-IS Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-EMERY-P-M-IS. Бренд Elstead Lighting (Велика Британія). Розміри: висота 28,4 см, ширина 34,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-emery-p-m-is.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20438</id>
-      <code>20438</code>
-      <vendor_code>Elstead Lighting Люстра QZ-LAGUNA-SF</vendor_code>
-      <title>Elstead Lighting Люстра QZ-LAGUNA-SF Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-LAGUNA-SF. Бренд Elstead Lighting (Велика Британія). Розміри: висота 30,5 см, діаметр 40,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-laguna-sf.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20439</id>
-      <code>20439</code>
-      <vendor_code>Elstead Lighting Настінний світильник QZ-MARQUETTE1</vendor_code>
-      <title>Elstead Lighting Настінний світильник QZ-MARQUETTE1 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting QZ-MARQUETTE1. Бренд Elstead Lighting (Велика Британія). Розміри: висота 54,6 см, ширина 21,6 см, глибина 19,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-marquette1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20440</id>
-      <code>20440</code>
-      <vendor_code>Elstead Lighting Люстра QZ-MARQUETTE6-B</vendor_code>
-      <title>Elstead Lighting Люстра QZ-MARQUETTE6-B Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Elstead Lighting QZ-MARQUETTE6-B. Бренд Elstead Lighting (Велика Британія). Розміри: висота 105,4 см, діаметр 52,1 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-marquette6-b.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20441</id>
-      <code>20441</code>
-      <vendor_code>Elstead Lighting Стельовий світильник QZ-NEW-HARBOR-SF</vendor_code>
-      <title>Elstead Lighting Стельовий світильник QZ-NEW-HARBOR-SF Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Elstead Lighting QZ-NEW-HARBOR-SF. Бренд Elstead Lighting (Велика Британія). Розміри: висота 26,7 см, ширина 45,7 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-new-harbor-sf.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -36406,21 +35011,6 @@
       <description>&lt;p&gt;Настільна лампа Elstead Lighting TF-ALDERLEY-TL-L. Бренд Elstead Lighting (Велика Британія). Розміри: висота 50,4 см, діаметр 30,4 см, глибина 30,4 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/tf-alderley-tl-l.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20445</id>
-      <code>20445</code>
-      <vendor_code>Elstead Lighting Підсвітка для картин WINCHFIELD-PLL-AB-MB</vendor_code>
-      <title>Elstead Lighting Підсвітка для картин WINCHFIELD-PLL-AB-MB Doctordeco</title>
-      <category>Підсвічування картин</category>
-      <category_id>37</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Підсвітка для картин Elstead Lighting WINCHFIELD-PLL-AB-MB. Бренд Elstead Lighting (Велика Британія). Розміри: висота 12,7 см, ширина 70,3 см, глибина 31,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/winchfield-pll-ab-mb.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -39290,21 +37880,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20637</id>
-      <code>20637</code>
-      <vendor_code>Trio Торшер Paris Ii 400200108</vendor_code>
-      <title>Trio Торшер Paris Ii 400200108 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Paris Ii 400200108. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 160 см, діаметр 50 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/400200108.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20638</id>
       <code>20638</code>
       <vendor_code>Trio Торшер Claas 400400107</vendor_code>
@@ -39680,21 +38255,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20663</id>
-      <code>20663</code>
-      <vendor_code>Trio Торшер Shanghai 427511802</vendor_code>
-      <title>Trio Торшер Shanghai 427511802 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Shanghai 427511802. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×18 Вт, 2000 лм, 3000 K. Розміри: висота 210 см, ширина 62 см, глибина 200 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/427511802.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20664</id>
       <code>20664</code>
       <vendor_code>Trio Торшер Keaton 440210180</vendor_code>
@@ -39811,36 +38371,6 @@
       <description>&lt;p&gt;Настільна лампа Trio Flexo 5028010-47. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 30 см, ширина 8,2 см, глибина 30 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/5028010-47.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20672</id>
-      <code>20672</code>
-      <vendor_code>Trio Настільна лампа Tajo 5029010-01</vendor_code>
-      <title>Trio Настільна лампа Tajo 5029010-01 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Tajo 5029010-01. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 73,5 см, глибина 51 см, діаметр 16,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/5029010-01.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20673</id>
-      <code>20673</code>
-      <vendor_code>Trio Настільна лампа Tajo 5029010-47</vendor_code>
-      <title>Trio Настільна лампа Tajo 5029010-47 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Tajo 5029010-47. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 73,5 см, глибина 51 см, діаметр 16,8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/5029010-47.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -40145,21 +38675,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20694</id>
-      <code>20694</code>
-      <vendor_code>Trio Настільна лампа Ventura 529990107</vendor_code>
-      <title>Trio Настільна лампа Ventura 529990107 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Ventura 529990107. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4 Вт, 350 лм, 3000 K. Розміри: висота 29 см, діаметр 15,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/529990107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20695</id>
       <code>20695</code>
       <vendor_code>Trio Настільна лампа Travis 545310131</vendor_code>
@@ -40220,51 +38735,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20699</id>
-      <code>20699</code>
-      <vendor_code>Trio Настільна лампа Curtis 579790104</vendor_code>
-      <title>Trio Настільна лампа Curtis 579790104 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Curtis 579790104. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4 Вт, 400 лм, 3000 K. Розміри: висота 35 см, ширина 18 см, глибина 15 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/579790104.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20700</id>
-      <code>20700</code>
-      <vendor_code>Trio Настільна лампа Curtis 579790107</vendor_code>
-      <title>Trio Настільна лампа Curtis 579790107 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Curtis 579790107. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4 Вт, 400 лм, 3000 K. Розміри: висота 35 см, ширина 18 см, глибина 15 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/579790107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20701</id>
-      <code>20701</code>
-      <vendor_code>Trio Настільна лампа Curtis 579790108</vendor_code>
-      <title>Trio Настільна лампа Curtis 579790108 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Curtis 579790108. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4 Вт, 400 лм, 3000 K. Розміри: висота 35 см, ширина 18 см, глибина 15 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/579790108.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20702</id>
       <code>20702</code>
       <vendor_code>Trio Настільна лампа Curtis 579790132</vendor_code>
@@ -40306,21 +38776,6 @@
       <description>&lt;p&gt;Стельовий світильник Trio Zandor 603500331. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 3 (лампи не входять до комплекту). Розміри: висота 15 см, діаметр 40 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/603500331.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20705</id>
-      <code>20705</code>
-      <vendor_code>Trio Стельовий світильник Hotel 603900301</vendor_code>
-      <title>Trio Стельовий світильник Hotel 603900301 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Hotel 603900301. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 3 (лампи не входять до комплекту). Розміри: висота 17 см, діаметр 50 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/603900301.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -40955,126 +39410,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20748</id>
-      <code>20748</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650000106</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650000106 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650000106. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, ширина 8 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650000106.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20749</id>
-      <code>20749</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650000107</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650000107 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650000107. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, ширина 8 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650000107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20750</id>
-      <code>20750</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650000131</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650000131 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650000131. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, ширина 8 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650000131.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20751</id>
-      <code>20751</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650000132</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650000132 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650000132. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, ширина 8 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650000132.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20752</id>
-      <code>20752</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650100106</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650100106 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650100106. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, діаметр 8,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650100106.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20753</id>
-      <code>20753</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650100108</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650100108 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650100108. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, діаметр 8,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650100108.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20754</id>
-      <code>20754</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650100131</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650100131 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650100131. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, діаметр 8,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650100131.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20755</id>
-      <code>20755</code>
-      <vendor_code>Trio Врізний точковий світильник Jura 650100132</vendor_code>
-      <title>Trio Врізний точковий світильник Jura 650100132 Doctordeco</title>
-      <category>Врізні</category>
-      <category_id>20</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Врізний точковий світильник Trio Jura 650100132. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 7 см, діаметр 8,3 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/650100132.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20756</id>
       <code>20756</code>
       <vendor_code>Trio Врізний точковий світильник Kenai 651500131</vendor_code>
@@ -41675,36 +40010,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20796</id>
-      <code>20796</code>
-      <vendor_code>Trio Спот Marley 802400107</vendor_code>
-      <title>Trio Спот Marley 802400107 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Marley 802400107. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 15 см, ширина 12 см, глибина 12 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/802400107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20797</id>
-      <code>20797</code>
-      <vendor_code>Trio Спот Marley 802400132</vendor_code>
-      <title>Trio Спот Marley 802400132 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Marley 802400132. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 15 см, ширина 12 см, глибина 12 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/802400132.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20798</id>
       <code>20798</code>
       <vendor_code>Trio Спот Marley 802400165</vendor_code>
@@ -41761,21 +40066,6 @@
       <description>&lt;p&gt;Спот Trio Marley 802400204. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 2 (лампи не входять до комплекту). Розміри: висота 15 см, ширина 30 см, глибина 9 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/802400204.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20802</id>
-      <code>20802</code>
-      <vendor_code>Trio Спот Marley 802400232</vendor_code>
-      <title>Trio Спот Marley 802400232 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Marley 802400232. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 2 (лампи не входять до комплекту). Розміри: висота 15 см, ширина 30 см, глибина 9 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/802400232.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -42260,36 +40550,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20835</id>
-      <code>20835</code>
-      <vendor_code>Trio Спот Levisto 871010107</vendor_code>
-      <title>Trio Спот Levisto 871010107 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Levisto 871010107. Бренд Trio (Німеччина). Розміри: висота 19 см, діаметр 10 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/871010107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20836</id>
-      <code>20836</code>
-      <vendor_code>Trio Спот Levisto 871010108</vendor_code>
-      <title>Trio Спот Levisto 871010108 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Levisto 871010108. Бренд Trio (Німеччина). Розміри: висота 14,5 см, ширина 10 см, глибина 19 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/871010108.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20837</id>
       <code>20837</code>
       <vendor_code>Trio Спот Ligara 8911211-07</vendor_code>
@@ -42425,66 +40685,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20846</id>
-      <code>20846</code>
-      <vendor_code>Trio Люстра Reality Orient R13473006</vendor_code>
-      <title>Trio Люстра Reality Orient R13473006 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Orient R13473006. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 150 см, діаметр 42 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r13473006.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20847</id>
-      <code>20847</code>
-      <vendor_code>Trio Настінний світильник Reality Flower R20012017</vendor_code>
-      <title>Trio Настінний світильник Reality Flower R20012017 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Trio Reality Flower R20012017. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 2 (лампи не входять до комплекту). Розміри: висота 22 см, діаметр 38 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r20012017.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20848</id>
-      <code>20848</code>
-      <vendor_code>Trio Настінний світильник Reality Scissor R20321031</vendor_code>
-      <title>Trio Настінний світильник Reality Scissor R20321031 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Trio Reality Scissor R20321031. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: глибина 53 см, діаметр 15 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r20321031.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20849</id>
-      <code>20849</code>
-      <vendor_code>Trio Настінний світильник Reality Scissor R20321078</vendor_code>
-      <title>Trio Настінний світильник Reality Scissor R20321078 Doctordeco</title>
-      <category>Настінний світильник</category>
-      <category_id>33</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Trio Reality Scissor R20321078. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: глибина 53 см, діаметр 15 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r20321078.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20850</id>
       <code>20850</code>
       <vendor_code>Trio Настінний світильник Reality Enzo R20781732</vendor_code>
@@ -42571,21 +40771,6 @@
       <description>&lt;p&gt;Вуличний світильник Trio Reality Molina R22052142 IP54. Бренд Trio (Німеччина). Джерело світла: вбудований LED 2×4,6 Вт, 550 лм, 3000 K. Розміри: висота 13,2 см, ширина 9,6 см, глибина 10,7 см. Ступінь захисту IP54. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r22052142.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20856</id>
-      <code>20856</code>
-      <vendor_code>Trio Настільна лампа Reality Viper R22398101</vendor_code>
-      <title>Trio Настільна лампа Reality Viper R22398101 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Viper R22398101. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3 Вт, 400 лм, 3000 K. Розміри: висота 35 см, ширина 6,2 см, глибина 33 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r22398101.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -42770,126 +40955,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20869</id>
-      <code>20869</code>
-      <vendor_code>Trio Люстра Reality Jimmy R30121002</vendor_code>
-      <title>Trio Люстра Reality Jimmy R30121002 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Jimmy R30121002. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 127 см, діаметр 31 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30121002.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20870</id>
-      <code>20870</code>
-      <vendor_code>Trio Підвісний світильник Reality Butterfly R30214017</vendor_code>
-      <title>Trio Підвісний світильник Reality Butterfly R30214017 Doctordeco</title>
-      <category>Підвіси</category>
-      <category_id>82</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Підвісний світильник Trio Reality Butterfly R30214017. Бренд Trio (Німеччина). Джерело світла: цоколь G9 × 4 (лампи не входять до комплекту). Розміри: висота 150 см, діаметр 50 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30214017.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20871</id>
-      <code>20871</code>
-      <vendor_code>Trio Люстра Reality Tommy R30334001</vendor_code>
-      <title>Trio Люстра Reality Tommy R30334001 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Tommy R30334001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 150 см, ширина 75 см, глибина 12 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30334001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20872</id>
-      <code>20872</code>
-      <vendor_code>Trio Підвісний світильник Reality Tommy R30334079</vendor_code>
-      <title>Trio Підвісний світильник Reality Tommy R30334079 Doctordeco</title>
-      <category>Підвіси</category>
-      <category_id>82</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Підвісний світильник Trio Reality Tommy R30334079. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 150 см, ширина 75 см, глибина 12 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30334079.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20873</id>
-      <code>20873</code>
-      <vendor_code>Trio Люстра Reality Will R30421001</vendor_code>
-      <title>Trio Люстра Reality Will R30421001 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Will R30421001. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 150 см, діаметр 36 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30421001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20874</id>
-      <code>20874</code>
-      <vendor_code>Trio Люстра Reality Will R30421007</vendor_code>
-      <title>Trio Люстра Reality Will R30421007 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Will R30421007. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 150 см, діаметр 36 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30421007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20875</id>
-      <code>20875</code>
-      <vendor_code>Trio Люстра Reality Will R30421062</vendor_code>
-      <title>Trio Люстра Reality Will R30421062 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Will R30421062. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 150 см, діаметр 36 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30421062.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20876</id>
-      <code>20876</code>
-      <vendor_code>Trio Люстра Reality Pumpkin R30473001</vendor_code>
-      <title>Trio Люстра Reality Pumpkin R30473001 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Pumpkin R30473001. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 150 см, діаметр 30 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r30473001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20877</id>
       <code>20877</code>
       <vendor_code>Trio Підвісний світильник Reality Cameron R30654001</vendor_code>
@@ -42980,21 +41045,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20883</id>
-      <code>20883</code>
-      <vendor_code>Trio Люстра Reality Course R32051107</vendor_code>
-      <title>Trio Люстра Reality Course R32051107 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Course R32051107. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×27,5 Вт, 3150 лм, 3000 K. Розміри: висота 150 см, діаметр 60 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r32051107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20884</id>
       <code>20884</code>
       <vendor_code>Trio Підвісний світильник Reality Course R32051131</vendor_code>
@@ -43025,36 +41075,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20886</id>
-      <code>20886</code>
-      <vendor_code>Trio Торшер Reality Gerry R40063107</vendor_code>
-      <title>Trio Торшер Reality Gerry R40063107 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Gerry R40063107. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 2 (лампи не входять до комплекту); цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 180 см, діаметр 34 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r40063107.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20887</id>
-      <code>20887</code>
-      <vendor_code>Trio Торшер Reality Gerry R40063124</vendor_code>
-      <title>Trio Торшер Reality Gerry R40063124 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Gerry R40063124. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 2 (лампи не входять до комплекту); цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 180 см, діаметр 34 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r40063124.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20888</id>
       <code>20888</code>
       <vendor_code>Trio Торшер Reality Bolivia R40081080</vendor_code>
@@ -43066,36 +41086,6 @@
       <description>&lt;p&gt;Торшер Trio Reality Bolivia R40081080. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 171 см, ширина 35 см, глибина 111 см, діаметр 35 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r40081080.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20889</id>
-      <code>20889</code>
-      <vendor_code>Trio Торшер Reality Bamboo R40122001</vendor_code>
-      <title>Trio Торшер Reality Bamboo R40122001 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Bamboo R40122001. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 2 (лампи не входять до комплекту). Розміри: висота 130 см, ширина 25 см, глибина 25 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r40122001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20890</id>
-      <code>20890</code>
-      <vendor_code>Trio Торшер Reality Gravis R40172001</vendor_code>
-      <title>Trio Торшер Reality Gravis R40172001 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Gravis R40172001. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 2 (лампи не входять до комплекту). Розміри: висота 123 см, діаметр 35 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r40172001.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -43126,21 +41116,6 @@
       <description>&lt;p&gt;Торшер Trio Reality Owen R40192007. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту); цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 160 см, ширина 36 см, глибина 43 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r40192007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20893</id>
-      <code>20893</code>
-      <vendor_code>Trio Торшер Reality Leavy R40463001</vendor_code>
-      <title>Trio Торшер Reality Leavy R40463001 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Leavy R40463001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 180 см, діаметр 70 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r40463001.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -43280,66 +41255,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20903</id>
-      <code>20903</code>
-      <vendor_code>Trio Торшер Reality Brasilia R46031006</vendor_code>
-      <title>Trio Торшер Reality Brasilia R46031006 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Brasilia R46031006. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 180 см, ширина 30 см, глибина 110 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r46031006.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20904</id>
-      <code>20904</code>
-      <vendor_code>Trio Торшер Reality Recife R46041032</vendor_code>
-      <title>Trio Торшер Reality Recife R46041032 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Recife R46041032. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 155 см, ширина 25 см, глибина 75 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r46041032.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20905</id>
-      <code>20905</code>
-      <vendor_code>Trio Торшер Reality Tommy R46330501</vendor_code>
-      <title>Trio Торшер Reality Tommy R46330501 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Tommy R46330501. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 5 (лампи не входять до комплекту). Розміри: висота 200 см, ширина 30 см, глибина 71,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r46330501.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20906</id>
-      <code>20906</code>
-      <vendor_code>Trio Торшер Reality Tommy R46330579</vendor_code>
-      <title>Trio Торшер Reality Tommy R46330579 Doctordeco</title>
-      <category>Стійка</category>
-      <category_id>88</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Торшер Trio Reality Tommy R46330579. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 5 (лампи не входять до комплекту). Розміри: висота 200 см, ширина 30 см, глибина 71,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r46330579.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20907</id>
       <code>20907</code>
       <vendor_code>Trio Торшер Reality Tommy R46331001</vendor_code>
@@ -43475,36 +41390,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20916</id>
-      <code>20916</code>
-      <vendor_code>Trio Настільна лампа Reality Jerry R50491001</vendor_code>
-      <title>Trio Настільна лампа Reality Jerry R50491001 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Jerry R50491001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 28,5 см, діаметр 13 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50491001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20917</id>
-      <code>20917</code>
-      <vendor_code>Trio Настільна лампа Reality Jerry R50491011</vendor_code>
-      <title>Trio Настільна лампа Reality Jerry R50491011 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Jerry R50491011. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 28,5 см, діаметр 13 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50491011.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20918</id>
       <code>20918</code>
       <vendor_code>Trio Настільна лампа Reality Jerry R50491080</vendor_code>
@@ -43565,66 +41450,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20922</id>
-      <code>20922</code>
-      <vendor_code>Trio Настільна лампа Reality Luxor R50621079</vendor_code>
-      <title>Trio Настільна лампа Reality Luxor R50621079 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Luxor R50621079. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 26 см, діаметр 18 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50621079.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20923</id>
-      <code>20923</code>
-      <vendor_code>Trio Настільна лампа Reality Luxor R50621089</vendor_code>
-      <title>Trio Настільна лампа Reality Luxor R50621089 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Luxor R50621089. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 26 см, діаметр 18 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50621089.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20924</id>
-      <code>20924</code>
-      <vendor_code>Trio Настільна лампа Reality Luxor R50631079</vendor_code>
-      <title>Trio Настільна лампа Reality Luxor R50631079 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Luxor R50631079. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 35 см, діаметр 24 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50631079.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20925</id>
-      <code>20925</code>
-      <vendor_code>Trio Настільна лампа Reality Luxor R50631089</vendor_code>
-      <title>Trio Настільна лампа Reality Luxor R50631089 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Luxor R50631089. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 35 см, діаметр 24 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50631089.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20926</id>
       <code>20926</code>
       <vendor_code>Trio Настільна лампа Reality Esna R50651025</vendor_code>
@@ -43636,21 +41461,6 @@
       <description>&lt;p&gt;Настільна лампа Trio Reality Esna R50651025. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 31 см, діаметр 16,5 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r50651025.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20927</id>
-      <code>20927</code>
-      <vendor_code>Trio Настільна лампа Reality Jelly R50701187</vendor_code>
-      <title>Trio Настільна лампа Reality Jelly R50701187 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Jelly R50701187. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×6 Вт, 5 лм. Розміри: висота 36 см, діаметр 12,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50701187.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -43790,21 +41600,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20937</id>
-      <code>20937</code>
-      <vendor_code>Trio Настільна лампа Reality Pike R50831087</vendor_code>
-      <title>Trio Настільна лампа Reality Pike R50831087 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Pike R50831087. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 28 см, діаметр 16 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r50831087.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20938</id>
       <code>20938</code>
       <vendor_code>Trio Настільна лампа Reality Mala R50941044</vendor_code>
@@ -43940,111 +41735,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20947</id>
-      <code>20947</code>
-      <vendor_code>Trio Настільна лампа Reality Viper R52391101</vendor_code>
-      <title>Trio Настільна лампа Reality Viper R52391101 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Viper R52391101. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3 Вт, 350 лм, 3000 K. Розміри: висота 31,8 см, ширина 13,5 см, глибина 35,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52391101.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20948</id>
-      <code>20948</code>
-      <vendor_code>Trio Настільна лампа Reality Viper R52391102</vendor_code>
-      <title>Trio Настільна лампа Reality Viper R52391102 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Viper R52391102. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3 Вт, 350 лм, 3000 K. Розміри: висота 31,8 см, ширина 13,5 см, глибина 35,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52391102.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20949</id>
-      <code>20949</code>
-      <vendor_code>Trio Настільна лампа Reality Viper R52391187</vendor_code>
-      <title>Trio Настільна лампа Reality Viper R52391187 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Viper R52391187. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3 Вт, 350 лм, 3000 K. Розміри: висота 31,8 см, ширина 13,5 см, глибина 35,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52391187.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20950</id>
-      <code>20950</code>
-      <vendor_code>Trio Настільна лампа Reality Rennes R52411106</vendor_code>
-      <title>Trio Настільна лампа Reality Rennes R52411106 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Rennes R52411106. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4 Вт, 400 лм, 3000 K. Розміри: висота 40 см, ширина 11,5 см, глибина 18 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52411106.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20951</id>
-      <code>20951</code>
-      <vendor_code>Trio Настільна лампа Reality Boa R52431101</vendor_code>
-      <title>Trio Настільна лампа Reality Boa R52431101 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Boa R52431101. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3,5 Вт, 350 лм, 3000 K. Розміри: висота 36 см, ширина 11 см, глибина 25 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52431101.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20952</id>
-      <code>20952</code>
-      <vendor_code>Trio Настільна лампа Reality Boa R52431187</vendor_code>
-      <title>Trio Настільна лампа Reality Boa R52431187 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Boa R52431187. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3,5 Вт, 350 лм, 3000 K. Розміри: висота 36 см, ширина 11 см, глибина 25 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52431187.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20953</id>
-      <code>20953</code>
-      <vendor_code>Trio Настільна лампа Reality Globe R52481106</vendor_code>
-      <title>Trio Настільна лампа Reality Globe R52481106 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Globe R52481106. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×7 Вт, 600 лм. Розміри: висота 20 см, ширина 17,5 см, глибина 12 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52481106.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20954</id>
       <code>20954</code>
       <vendor_code>Trio Настільна лампа Reality Kiko R52501101</vendor_code>
@@ -44056,36 +41746,6 @@
       <description>&lt;p&gt;Настільна лампа Trio Reality Kiko R52501101. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4,5 Вт, 500 лм, 3000 K. Розміри: висота 34 см, глибина 20 см, діаметр 12 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r52501101.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20955</id>
-      <code>20955</code>
-      <vendor_code>Trio Настільна лампа Reality Arras R52711101</vendor_code>
-      <title>Trio Настільна лампа Reality Arras R52711101 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Arras R52711101. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×4 Вт, 400 лм, 3000 K. Розміри: висота 38 см, ширина 11,5 см, глибина 22 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52711101.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20956</id>
-      <code>20956</code>
-      <vendor_code>Trio Настільна лампа Reality Cobra R52721187</vendor_code>
-      <title>Trio Настільна лампа Reality Cobra R52721187 Doctordeco</title>
-      <category>Декоративні</category>
-      <category_id>94</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настільна лампа Trio Reality Cobra R52721187. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×3,5 Вт, 400 лм, 3000 K. Розміри: висота 32 см, ширина 13 см, глибина 27 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r52721187.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -44401,81 +42061,6 @@
       <description>&lt;p&gt;Настільна лампа Trio Reality Nevada R57941132. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×5 Вт, 450 лм. Розміри: висота 38 см, ширина 35 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r57941132.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20978</id>
-      <code>20978</code>
-      <vendor_code>Trio Стельовий світильник Reality Flower R60014017</vendor_code>
-      <title>Trio Стельовий світильник Reality Flower R60014017 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Flower R60014017. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 25 см, діаметр 51 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60014017.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20979</id>
-      <code>20979</code>
-      <vendor_code>Trio Люстра Reality Colmar R60023007</vendor_code>
-      <title>Trio Люстра Reality Colmar R60023007 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Colmar R60023007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 25 см, діаметр 47 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60023007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20980</id>
-      <code>20980</code>
-      <vendor_code>Trio Люстра Reality Antibes R60173007</vendor_code>
-      <title>Trio Люстра Reality Antibes R60173007 Doctordeco</title>
-      <category>Сучасні</category>
-      <category_id>76</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Люстра Trio Reality Antibes R60173007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 20 см, діаметр 47 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60173007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20981</id>
-      <code>20981</code>
-      <vendor_code>Trio Стельовий світильник Reality Butterfly R60213017</vendor_code>
-      <title>Trio Стельовий світильник Reality Butterfly R60213017 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Butterfly R60213017. Бренд Trio (Німеччина). Джерело світла: цоколь G9 × 3 (лампи не входять до комплекту). Розміри: висота 28,5 см, діаметр 45 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60213017.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20982</id>
-      <code>20982</code>
-      <vendor_code>Trio Стельовий світильник Reality Leavy R60461001</vendor_code>
-      <title>Trio Стельовий світильник Reality Leavy R60461001 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Leavy R60461001. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 58 см, діаметр 38 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60461001.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -45440,21 +43025,6 @@
       <tags />
     </offer>
     <offer>
-      <id>21047</id>
-      <code>21047</code>
-      <vendor_code>Trio Стельовий світильник Reality Hikari R67611100</vendor_code>
-      <title>Trio Стельовий світильник Reality Hikari R67611100 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Hikari R67611100. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×45 Вт, 5300 лм, 4000 K. Розміри: висота 10 см, діаметр 74 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r67611100.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>21048</id>
       <code>21048</code>
       <vendor_code>Trio Стельовий світильник Reality Gravity R67693800</vendor_code>
@@ -45590,261 +43160,6 @@
       <tags />
     </offer>
     <offer>
-      <id>21057</id>
-      <code>21057</code>
-      <vendor_code>Trio Спот Reality Mars R80011007</vendor_code>
-      <title>Trio Спот Reality Mars R80011007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Mars R80011007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 19,5 см, діаметр 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80011007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21058</id>
-      <code>21058</code>
-      <vendor_code>Trio Спот Reality Mars R80012007</vendor_code>
-      <title>Trio Спот Reality Mars R80012007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Mars R80012007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 2 (лампи не входять до комплекту). Розміри: висота 21 см, ширина 25 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80012007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21059</id>
-      <code>21059</code>
-      <vendor_code>Trio Спот Reality Mars R80013907</vendor_code>
-      <title>Trio Спот Reality Mars R80013907 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Mars R80013907. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 22 см, ширина 45 см, глибина 31,5 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80013907.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21060</id>
-      <code>21060</code>
-      <vendor_code>Trio Спот Reality Mars R80014007</vendor_code>
-      <title>Trio Спот Reality Mars R80014007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Mars R80014007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 21 см, ширина 60 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80014007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21061</id>
-      <code>21061</code>
-      <vendor_code>Trio Спот Reality Colmar R80021007</vendor_code>
-      <title>Trio Спот Reality Colmar R80021007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Colmar R80021007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 15 см, ширина 8 см, глибина 16 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80021007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21062</id>
-      <code>21062</code>
-      <vendor_code>Trio Спот Reality Colmar R80022007</vendor_code>
-      <title>Trio Спот Reality Colmar R80022007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Colmar R80022007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 2 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 39 см, глибина 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80022007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21063</id>
-      <code>21063</code>
-      <vendor_code>Trio Спот Reality Nina R80163002</vendor_code>
-      <title>Trio Спот Reality Nina R80163002 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Nina R80163002. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 21 см, ширина 58 см, глибина 11 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80163002.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21064</id>
-      <code>21064</code>
-      <vendor_code>Trio Спот Reality Antibes R80171007</vendor_code>
-      <title>Trio Спот Reality Antibes R80171007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Antibes R80171007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 17 см, ширина 11 см, глибина 12 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80171007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21065</id>
-      <code>21065</code>
-      <vendor_code>Trio Спот Reality Antibes R80172007</vendor_code>
-      <title>Trio Спот Reality Antibes R80172007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Antibes R80172007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 2 (лампи не входять до комплекту). Розміри: висота 20 см, ширина 27,5 см, глибина 11 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80172007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21066</id>
-      <code>21066</code>
-      <vendor_code>Trio Спот Reality Antibes R80174007</vendor_code>
-      <title>Trio Спот Reality Antibes R80174007 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Antibes R80174007. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 20 см, ширина 69,5 см, глибина 11 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80174007.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21067</id>
-      <code>21067</code>
-      <vendor_code>Trio Спот Reality Tommy R80331001</vendor_code>
-      <title>Trio Спот Reality Tommy R80331001 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80331001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 12 см, глибина 17,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80331001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21068</id>
-      <code>21068</code>
-      <vendor_code>Trio Спот Reality Tommy R80331079</vendor_code>
-      <title>Trio Спот Reality Tommy R80331079 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80331079. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 1 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 12 см, глибина 17,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80331079.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21069</id>
-      <code>21069</code>
-      <vendor_code>Trio Спот Reality Tommy R80332001</vendor_code>
-      <title>Trio Спот Reality Tommy R80332001 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80332001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 2 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 28 см, глибина 17,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80332001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21070</id>
-      <code>21070</code>
-      <vendor_code>Trio Спот Reality Tommy R80332079</vendor_code>
-      <title>Trio Спот Reality Tommy R80332079 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80332079. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 2 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 28 см, глибина 17,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80332079.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21071</id>
-      <code>21071</code>
-      <vendor_code>Trio Спот Reality Tommy R80333979</vendor_code>
-      <title>Trio Спот Reality Tommy R80333979 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80333979. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 19 см, діаметр 25 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80333979.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21072</id>
-      <code>21072</code>
-      <vendor_code>Trio Спот Reality Tommy R80334001</vendor_code>
-      <title>Trio Спот Reality Tommy R80334001 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80334001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 70 см, глибина 17,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80334001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21073</id>
-      <code>21073</code>
-      <vendor_code>Trio Спот Reality Tommy R80334079</vendor_code>
-      <title>Trio Спот Reality Tommy R80334079 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Tommy R80334079. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 4 (лампи не входять до комплекту). Розміри: висота 19 см, ширина 70 см, глибина 17,6 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80334079.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>21074</id>
       <code>21074</code>
       <vendor_code>Trio Спот Reality Brest R80591006</vendor_code>
@@ -45886,21 +43201,6 @@
       <description>&lt;p&gt;Спот Trio Reality Brest R80593006. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 20,5 см, ширина 58 см, глибина 9 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r80593006.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21077</id>
-      <code>21077</code>
-      <vendor_code>Trio Спот Reality Paris R80911087</vendor_code>
-      <title>Trio Спот Reality Paris R80911087 Doctordeco</title>
-      <category>Спрямоване світло</category>
-      <category_id>32</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Спот Trio Reality Paris R80911087. Бренд Trio (Німеччина). Джерело світла: цоколь GU10 × 1 (лампи не входять до комплекту). Розміри: висота 11 см, діаметр 8 см. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r80911087.jpg</picture>
       </image_link>
       <tags />
     </offer>
