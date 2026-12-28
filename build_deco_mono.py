@@ -114,12 +114,17 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
                 imgs = ET.SubElement(o, "image_link")
             for u in eglo_pic(src):
                 ET.SubElement(imgs, "picture").text = u
+        if imgs is None or not list(imgs):   # без фото Monomarket товар не приймає («Немає фото»)
+            offers_el.remove(o)
+            continue
         codes.append(code)
         add_tags(o, code)
     added = 0
     for code, (q, o) in stock.items():
         if q > 0 and code not in codes:
             x = new_offer(o, cats)
+            if x.find("image_link") is None or not list(x.find("image_link")):
+                continue
             add_tags(x, code)
             offers_el.append(x)
             codes.append(code)
