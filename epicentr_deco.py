@@ -356,6 +356,12 @@ def package(o, p):
             ("height", "Висота упаковки", int((h + 5) * 10)), ("weight", "Вага упаковки", int(kg * 1000))]
 
 
+try:
+    EGLO_SPECS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "epicentr", "eglo_specs.json"), encoding="utf-8"))
+except Exception:
+    EGLO_SPECS = {}
+
+
 def build(src, dst):
     root = ET.parse(src).getroot()
     C = {c.get("id"): (c.get("parentId"), (c.text or "").strip()) for c in root.iter("category")}
@@ -371,6 +377,11 @@ def build(src, dst):
             continue
         p = {x.get("name"): (x.text or "").strip() for x in o.findall("param")}
         name = (o.findtext("name_ua") or o.findtext("name") or "").strip()
+        if (o.findtext("vendor") or "").strip().lower() == "eglo":   # характеристики, які надіслав EGLO (28.12.2026)
+            art = next((a for a in re.findall(r"\b(\d{5,6})\b", name + " " + (o.findtext("vendor_code") or "")) if a in EGLO_SPECS), None)
+            for k, v in EGLO_SPECS.get(art, {}).items():
+                if not p.get(k):
+                    p[k] = v
         pics = [x.text.strip().replace("/storage/market/small/", "/storage/market/big/") for x in o.findall("picture") if x.text]
         avail = o.get("available") == "true"
         out.append(f'<offer id="{e(oid)}" available="{"true" if avail else "false"}">')
