@@ -1,4 +1,4 @@
-"""Прибирає з фідів сайту порожні картки «new» (створені помилковим імпортом XLS), щоб вони не пішли на маркетплейси.
+"""Прибирає з фідів сайту порожні картки «new» і подарункові сертифікати (створені помилковим імпортом XLS), щоб вони не пішли на маркетплейси.
 Запуск: python3 drop_junk.py файл.xml [файл.xml ...]"""
 import re, sys
 for f in sys.argv[1:]:
@@ -10,7 +10,9 @@ for f in sys.argv[1:]:
     def cut(m):
         global n
         name = re.search(r"<name(?:_ua)?>\s*(.*?)\s*</name(?:_ua)?>", m.group(0), re.S)
-        if name and name.group(1).strip().lower() in ("new", ""):
+        nm = name.group(1).strip().lower() if name else None
+        # порожні «new» і подарункові сертифікати (лише на сайті, Ігор 28.12.2026)
+        if nm is not None and (nm in ("new", "") or "сертифікат" in nm or "сертификат" in nm):
             n += 1
             return ""
         return m.group(0)
