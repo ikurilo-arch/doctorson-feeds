@@ -3513,9 +3513,9 @@
         '.npw-gq-rush{background:#00050D;color:#E9EBE8;padding:12px 14px;margin:0 0 14px;font-size:14px}' +
         '.npw-gq-o button svg{width:34px!important;height:34px!important;display:inline-block}.npw-gq-b,.npw-gq-b *{border-radius:0!important}.npw-gq-o button{letter-spacing:.02em}' +
         '@media (hover:hover){.npw-gq-o button:hover{border-color:#C5B584;background:#f3ecdc}}' +
-        '.npw-gq-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:560px){.npw-gq-g{grid-template-columns:repeat(2,1fr)}}' +
-        '.npw-gq-g a{display:block;border:1px solid #eee;border-radius:10px;padding:8px;color:#222;text-decoration:none;font-size:13px;line-height:1.3}' +
-        '.npw-gq-g img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;margin-bottom:6px}.npw-gq-g a b{display:block;font-size:15px;margin-top:4px;color:#00050D}' +
+        '.npw-gq-g{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:auto!important;height:auto!important;max-height:none!important;align-items:stretch;gap:10px}@media(max-width:560px){.npw-gq-g{grid-template-columns:repeat(2,1fr)}}' +
+        '.npw-gq-g a{display:flex!important;flex-direction:column;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;box-sizing:border-box;border:1px solid #eee;border-radius:0;padding:8px;color:#222;text-decoration:none;font-size:13px;line-height:1.3}' +
+        '.npw-gq-g img{flex:none!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1;object-fit:contain;background:#fff;margin-bottom:6px}.npw-gq-g a b{display:block;font-size:15px;margin-top:4px;color:#00050D}' +
         '.npw-gq-g small{display:block;color:#9C8C5C;margin-top:2px}.npw-gq-g a.npw-gq-cert{background:#00050D;color:#E9EBE8;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:16px}' +
         '.npw-gq-g a.npw-gq-cert b{color:#C5B584;font-size:17px}' +
         '.npw-gq-f{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.npw-gq-f button{flex:1;min-width:160px;padding:12px;border:1px solid #00050D;border-radius:8px;background:#fff;font:inherit;cursor:pointer}' +
