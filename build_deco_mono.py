@@ -7,6 +7,7 @@
 - ціни = фід Google сайту (гривні, акційна ціна), залишки = фід Rozetka сайту; продаємо лише наявне.
 Запуск: python3 build_deco_mono.py mono_feed.xml deco_rozetka.xml google_feed.xml mono_offers.json out_catalog.xml out_offers.json
 """
+import os
 import json
 import sys
 import xml.etree.ElementTree as ET
@@ -91,7 +92,16 @@ def fill_dims(offers_el):
                 ET.SubElement(tags, "param", name=p.get("name")).text = p.text
 
 
+def excluded():
+    """Коди з deco_mono_exclude.txt (напр. фото < 800 px — Monomarket їх не приймає)."""
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "deco_mono_exclude.txt")
+    if not os.path.exists(p):
+        return set()
+    return {l.split("#")[0].strip() for l in open(p, encoding="utf-8") if l.split("#")[0].strip()}
+
+
 def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers):
+    skip = excluded()
     prices = google_prices(google_path)
     roz = ET.parse(roz_path).getroot().find("shop")
     cats = {c.get("id"): c.text for c in roz.find("categories")}
@@ -105,6 +115,9 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
     for o in offers_el.findall("offer"):
         code = o.findtext("code")
         src = stock.get(code, (0, None))[1]
+        if code in skip:
+            offers_el.remove(o)
+            continue
         if src is not None and is_bulb(src):  # лампи й комплектуючі — тільки на сайті (Igor, 25.12)
             offers_el.remove(o)
             continue
@@ -121,7 +134,7 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
         add_tags(o, code)
     added = 0
     for code, (q, o) in stock.items():
-        if q > 0 and code not in codes:
+        if q > 0 and code not in codes and code not in skip:
             x = new_offer(o, cats)
             if x.find("image_link") is None or not list(x.find("image_link")):
                 continue
