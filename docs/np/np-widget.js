@@ -978,11 +978,17 @@
     document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.js_variaty_good_input')) { setTimeout(upd, 100); setTimeout(upd, 700); } });
     }
   }
+  /* ID товару в кошику (для ShopEx360): data-атрибут рядка або посилання на товар */
+  function goodId(g) {
+    var a = g.getAttribute('data-good_id') || g.getAttribute('data-good-id') || g.getAttribute('data-id') || '';
+    if (!a) { var e = g.querySelector('[data-good_id],[data-good-id],[data-id]'); if (e) a = e.getAttribute('data-good_id') || e.getAttribute('data-good-id') || e.getAttribute('data-id') || ''; }
+    return String(a).replace(/\D/g, '');
+  }
   function collectSon() {
     var form = document.querySelector('form.js_form[data-form="order"]');
     if (!form) return null;
     var items = [].map.call(document.querySelectorAll('.order__info .modal__goods-values'), function (g) {
-      return { name: txt(g.querySelector('.modal__goods-title')), count: txt(g.querySelector('.modal__goods-num')).replace(/\D/g, '') || '1',
+      return { id: goodId(g), name: txt(g.querySelector('.modal__goods-title')), count: txt(g.querySelector('.modal__goods-num')).replace(/\D/g, '') || '1',
         sum: txt(g.querySelector('.modal__goods-prices')) };
     });
     return { site: 'son', name: val(form, 'input[name="name"]'), phone: val(form, 'input[name="phone"]'), email: val(form, 'input[name="email"]'),
@@ -992,7 +998,7 @@
     var form = document.getElementById('order_form');
     if (!form) return null;
     var items = [].map.call(document.querySelectorAll('.cart-edit-item'), function (g) {
-      return { name: txt(g.querySelector('.cart_tile__name')), count: txt(g.querySelector('.count-goods')) || '1', sum: txt(g.querySelector('.cart-edit-price')) };
+      return { id: goodId(g), name: txt(g.querySelector('.cart_tile__name')), count: txt(g.querySelector('.count-goods')) || '1', sum: txt(g.querySelector('.cart-edit-price')) };
     });
     var lines = [];
     var d = radioText(form, 'delivery'); if (d) lines.push('Доставка: ' + d + (val(form, 'input[name="city"]') ? ' — ' + val(form, 'input[name="city"]') : ''));

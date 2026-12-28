@@ -447,6 +447,33 @@ function parseSaleText(text) {
   return { site, items: [{ name: t, count }] };
 }
 
+/* ---------- ShopEx360: кожне замовлення з сайту -> CRM ---------- */
+// Адреси підключень не секретні; секрети (SHOPEX_SON_SECRET, SHOPEX_DECO_SECRET) Ігор вставляє в Cloudflare сам.
+const SHOPEX_HOOK = 'https://shopex360.com/api/v1/stores/998ea6cb-e295-45ac-8bea-523fc26a3bee/external-sales/hooks/';
+const SHOPEX_CONN = { son: 'b47748fb-b9ca-49ee-aa05-a4af2b4f95c8', deco: 'e22eb0a8-1914-459b-ad4b-a406dc7724e1' };
+const num = (v) => { const n = parseFloat(String(v == null ? '' : v).replace(/[^\d.,]/g, '').replace(',', '.')); return isFinite(n) ? n : 0; };
+
+async function shopex(env, siteKey, b) {
+  const secret = siteKey === 'deco' ? env.SHOPEX_DECO_SECRET : env.SHOPEX_SON_SECRET;
+  if (!secret) return 'no_secret';
+  const items = (Array.isArray(b.items) ? b.items : []).slice(0, 30).map((i) => {
+    const q = parseInt(i.count, 10) || 1;
+    const id = clean(i.id, 20).replace(/\D/g, '');
+    return { product_id: id, sku: id, name: clean(i.name, 200), quantity: q, price: Math.round(num(i.sum) / q) };
+  }).filter((i) => i.name);
+  if (!items.length) return 'no_items';
+  const d = new Date();
+  const payload = {
+    id: (siteKey === 'deco' ? 'DECO-' : 'SON-') + d.getTime().toString(36).toUpperCase() + '-' + String(b.phone || '').replace(/\D/g, '').slice(-4),
+    status: 'нове', name: clean(b.name, 120), phone: clean(b.phone, 30), email: clean(b.email, 120),
+    comment: clean(b.details, 1000), total: Math.round(num(b.total)) || items.reduce((a, i) => a + i.price * i.quantity, 0), items,
+  };
+  const body = JSON.stringify(payload);
+  const r = await fetch(SHOPEX_HOOK + SHOPEX_CONN[siteKey], { method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-WC-Webhook-Signature': await sign(body, secret) }, body });
+  return r.status;
+}
+
 /* Кожне замовлення з сайтів -> Telegram */
 async function order(req, env, origin) {
   let b;
@@ -466,6 +493,10 @@ async function order(req, env, origin) {
   if (!b.abandoned && !b.lead) {
     const sold = (Array.isArray(b.items) ? b.items : []).slice(0, 30).map((i) => ({ name: i.name, count: i.count })).filter((i) => clean(i.name, 150));
     try { await recordSales(env, /doctordeco/.test(site) ? 'deco' : 'son', sold, 'site'); } catch (e) { console.log('sales', e); }
+    try {
+      const st = await shopex(env, /doctordeco/.test(site) ? 'deco' : 'son', b);
+      if (st !== 'no_secret' && st !== 200 && st !== 201 && st !== 202) await tg(env, '⚠️ ShopEx не прийняв замовлення з ' + esc(site) + ' (' + esc(String(st)) + '). Внесіть його в CRM вручну.');
+    } catch (e) { console.log('shopex', e); }
   }
   return json({ ok: true }, 200, origin);
 }
