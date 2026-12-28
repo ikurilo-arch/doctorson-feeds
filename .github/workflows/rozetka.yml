@@ -76,6 +76,7 @@ jobs:
           python3 make_quiz.py src/prom_uk.xml docs/np/stock.json docs/np/quiz_base.json docs/np/quiz_catalog.json || echo "quiz: пропущено"
           # «Популярні товари» на doctorson = що купують за 30 днів (продажі рахує mono-worker /popular)
           python3 make_popular.py src/prom_uk.xml docs/np/popular.json || echo "popular: пропущено"
+          python3 make_gifts.py docs/son/prom_uk.xml docs/deco/rozetka_uk.xml docs/np/gifts.json || echo "gifts: пропущено"
           # Лічильник відгуків на головній doctorson (~45 сторінок відгуків)
           python3 make_reviews.py docs/np/reviews.json || echo "reviews: пропущено"
           python3 make_llms.py son docs/rozetka_uk.xml docs/llms/son || echo "llms son: пропущено"
@@ -97,6 +98,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/son/prom_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/gift_fdm.json docs/np/popular.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/epicentr_stock.xml epicentr/deco_seen.json epicentr/img_colors.json docs/prom_son_uk.xml docs/np/deco_index.json docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json docs/google_son.xml docs/google_deco.xml docs/llms
+          git add docs/rozetka_uk.xml docs/son/prom_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/np/stock.json docs/np/recs.json docs/np/gift_fdm.json docs/np/popular.json docs/np/gifts.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/epicentr_stock.xml epicentr/deco_seen.json epicentr/img_colors.json docs/prom_son_uk.xml docs/np/deco_index.json docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json docs/google_son.xml docs/google_deco.xml docs/llms
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git push

@@ -2575,10 +2575,10 @@
         t: ua ? 'Світло EGLO зі складу в Києві' : 'Свет EGLO со склада в Киеве',
         d: ua ? 'Люстри, бра, стельові та вуличні світильники австрійського бренду EGLO — сотні моделей у наявності, відправимо одразу.' : 'Люстры, бра, потолочные и уличные светильники австрийского бренда EGLO — сотни моделей в наличии, отправим сразу.',
         b: ua ? 'Обрати світильник' : 'Выбрать светильник' },
-      'DIAMOND EMERALD SIDEBOARD': { img: 'celesti', href: L + '/selesti',
-        t: ua ? 'Розкладні столи Celesti — у наявності' : 'Раскладные столы Celesti — в наличии',
-        d: ua ? 'Сучасні обідні столи з керамічною стільницею, що розкладаються для гостей. Усі моделі є на складі — не треба чекати місяцями.' : 'Современные обеденные столы с керамической столешницей, раскладываются для гостей. Все модели есть на складе — не нужно ждать месяцами.',
-        b: ua ? 'Обрати стіл' : 'Выбрать стол' },
+      'DIAMOND EMERALD SIDEBOARD': { img: 'gift', href: '#podarunok',   // слайд №2 — підбір подарунка (Ігор, 28.12.2026)
+        t: ua ? 'Не знаєте, що подарувати?' : 'Не знаете, что подарить?',
+        d: ua ? 'Оберіть, кому подарунок і на яку суму, — покажемо світильники, годинники й декор, які є в наявності. Або подаруйте сертифікат: отримувач обере сам.' : 'Выберите, кому подарок и на какую сумму, — покажем светильники, часы и декор, которые есть в наличии. Или подарите сертификат: получатель выберет сам.',
+        b: ua ? 'Підібрати подарунок' : 'Подобрать подарок' },
       'Fortuny': { img: 'calc', href: '#calc',
         t: ua ? 'Безкоштовний розрахунок освітлення' : 'Бесплатный расчёт освещения',
         d: ua ? 'Надішліть план або фото кімнати — підберемо світильники й порахуємо, скільки світла потрібно. У Києві та Харкові безкоштовно приїдемо на об’єкт.' : 'Пришлите план или фото комнаты — подберём светильники и рассчитаем, сколько нужно света. В Киеве и Харькове бесплатно приедем на объект.',
@@ -2594,6 +2594,7 @@
         [].forEach.call(it.querySelectorAll('a.slider-btn, a.slider-img-link'), function (a) {
           a.href = c.href; a.target = '_self'; if (a.classList.contains('slider-btn')) a.textContent = c.b;
           a.setAttribute('aria-label', c.t);
+          if (c.href === '#podarunok') a.onclick = function (e) { e.preventDefault(); npwGiftQuiz(); };
           if (c.href === '#calc') a.onclick = function (e) { e.preventDefault(); if (window.npwLightQuiz) window.npwLightQuiz(); else if (window.npwChatOpen) window.npwChatOpen(ua ? 'Хочу безкоштовний розрахунок освітлення' : 'Хочу бесплатный расчёт освещения'); };
         });
         var src = it.querySelector('picture source'), img = it.querySelector('picture img');
@@ -3458,6 +3459,126 @@
     }
     s1();
   }
+  /* ---------- «Підбір подарунка» на обох сайтах: кому + бюджет → товари в наявності (docs/np/gifts.json, make_gifts.py) ----------
+   * Відкривається з банера №2 слайдера, за посиланням #podarunok або window.npwGiftQuiz() */
+  var NPW_CERT = { s: '', d: '' };   // сторінки категорії «Подарункові сертифікати» (заповнюються після імпорту)
+  function npwGiftQuiz() {
+    if (document.querySelector('.npw-gq')) return;
+    var deco = /doctordeco/.test(location.hostname), site = deco ? 'd' : 's';
+    var ua = !/^\/ru(\/|$)/.test(location.pathname), L = ua ? '/uk' : '/ru';
+    var T = function (u, r) { return ua ? u : r; };
+    if (!document.getElementById('npw-gq-css')) {
+      var st = el('style'); st.id = 'npw-gq-css';
+      st.textContent = '.npw-gq{position:fixed;inset:0;z-index:2147482990;background:rgba(0,5,13,.6);display:flex;align-items:center;justify-content:center;padding:10px}' +
+        '.npw-gq-b{position:relative;width:100%;max-width:760px;max-height:94vh;overflow:auto;background:#fff;color:#222;border-radius:14px;padding:26px 22px;font:15px/1.45 Onest,Arial,sans-serif;box-sizing:border-box}' +
+        '.npw-gq-x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#888}' +
+        '.npw-gq-k{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:#9C8C5C;margin:0 0 6px}' +
+        '.npw-gq h3{margin:0 0 4px;font-size:22px;color:#00050D}.npw-gq p.s{margin:0 0 16px;color:#777;font-size:14px}' +
+        '.npw-gq-o{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}' +
+        '.npw-gq-o button{padding:15px 10px;border:1px solid #e3dccd;border-radius:10px;background:#faf7f1;font:inherit;font-size:15px;cursor:pointer;color:#00050D}' +
+        '.npw-gq-o button span{display:block;font-size:26px;line-height:1;margin-bottom:6px}' +
+        '@media (hover:hover){.npw-gq-o button:hover{border-color:#C5B584;background:#f3ecdc}}' +
+        '.npw-gq-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:560px){.npw-gq-g{grid-template-columns:repeat(2,1fr)}}' +
+        '.npw-gq-g a{display:block;border:1px solid #eee;border-radius:10px;padding:8px;color:#222;text-decoration:none;font-size:13px;line-height:1.3}' +
+        '.npw-gq-g img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;margin-bottom:6px}.npw-gq-g a b{display:block;font-size:15px;margin-top:4px;color:#00050D}' +
+        '.npw-gq-g small{display:block;color:#9C8C5C;margin-top:2px}.npw-gq-g a.npw-gq-cert{background:#00050D;color:#E9EBE8;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:16px}' +
+        '.npw-gq-g a.npw-gq-cert b{color:#C5B584;font-size:17px}' +
+        '.npw-gq-f{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.npw-gq-f button{flex:1;min-width:160px;padding:12px;border:1px solid #00050D;border-radius:8px;background:#fff;font:inherit;cursor:pointer}' +
+        '.npw-gq-f button.p{background:#00050D;color:#fff}.npw-gq-back{border:0;background:none;color:#777;font:inherit;cursor:pointer;padding:0;margin-top:12px;text-decoration:underline}';
+      document.head.appendChild(st);
+    }
+    var WHO = [['🌷', T('Мамі / жінці', 'Маме / женщине'), 'm'], ['🎩', T('Татові / чоловікові', 'Папе / мужчине'), 'd'], ['❤️', T('Коханій людині', 'Любимому человеку'), 'l'],
+      ['💼', T('Колезі / керівнику', 'Коллеге / руководителю'), 'c'], ['🏡', T('На новосілля', 'На новоселье'), 'h'], ['✨', T('Собі', 'Себе'), 's']];
+    var BUD = [[T('до 1 500 ₴', 'до 1 500 ₴'), 1500], [T('до 3 000 ₴', 'до 3 000 ₴'), 3000], [T('до 5 000 ₴', 'до 5 000 ₴'), 5000], [T('до 10 000 ₴', 'до 10 000 ₴'), 10000], [T('Без обмежень', 'Без ограничений'), 1e9]];
+    var A = { who: null, b: 0 }, data = null, shown = 0, list = [];
+    var m = el('div', 'npw-gq');
+    m.innerHTML = '<div class="npw-gq-b"><button type="button" class="npw-gq-x" aria-label="Закрити">×</button><div class="npw-gq-c"></div></div>';
+    var C = m.querySelector('.npw-gq-c');
+    function close() { m.remove(); if (location.hash === '#podarunok') history.replaceState(null, '', location.pathname + location.search); }
+    m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-gq-x')) close(); });
+    document.body.appendChild(m);
+    fetch(NPW_BASE + 'gifts.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); })
+      .then(function (j) { data = ((j && j.items) || []).filter(function (x) { return x[0] === site; }); if (A.b) result(); }).catch(function () { data = []; if (A.b) result(); });
+    var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); };
+    function link(u) { try { var x = new URL(u); return L + x.pathname.replace(/^\/(uk|ru)(?=\/)/, ''); } catch (e) { return u; } }
+    function opts(title, sub, items, cb) {
+      C.innerHTML = '<p class="npw-gq-k">' + T('Підбір подарунка', 'Подбор подарка') + '</p><h3></h3><p class="s"></p><div class="npw-gq-o"></div>';
+      C.querySelector('h3').textContent = title; C.querySelector('.s').textContent = sub;
+      items.forEach(function (o) {
+        var b = el('button'); b.type = 'button'; b.innerHTML = (o[0] ? '<span>' + o[0] + '</span>' : '') + o[1];
+        b.onclick = function () { cb(o[2]); }; C.querySelector('.npw-gq-o').appendChild(b);
+      });
+    }
+    function s1() { A.who = null; A.b = 0; opts(T('Кому шукаємо подарунок?', 'Кому ищем подарок?'), T('Покажемо лише те, що є в наявності — відправимо швидко', 'Покажем только то, что есть в наличии — отправим быстро'), WHO, function (w) { A.who = w; s2(); }); }
+    function s2() { opts(T('На яку суму?', 'На какую сумму?'), '', BUD.map(function (b) { return ['', b[0], b[1]]; }), function (b) { A.b = b; result(); }); }
+    function pick() {
+      var top = A.b, lo = top >= 1e9 ? 0 : top * 0.35;
+      var c = data.filter(function (x) { return x[5].indexOf(A.who) >= 0 && x[2] <= top; });
+      var good = c.filter(function (x) { return x[2] >= lo; }); if (good.length < 9) good = c;
+      good.sort(function () { return Math.random() - 0.5; });
+      var by = {}, order = [];   // по черзі з різних категорій — щоб не було 9 однакових ламп
+      good.forEach(function (x) { if (!by[x[6]]) { by[x[6]] = []; order.push(x[6]); } by[x[6]].push(x); });
+      var out = [];
+      while (out.length < good.length) order.forEach(function (k) { var v = by[k].shift(); if (v) out.push(v); });
+      return out;
+    }
+    function result() {
+      if (!data) { C.innerHTML = '<p class="s">' + T('Підбираємо…', 'Подбираем…') + '</p>'; return; }
+      list = pick(); shown = 0;
+      var w = WHO.filter(function (x) { return x[2] === A.who; })[0], b = BUD.filter(function (x) { return x[1] === A.b; })[0];
+      C.innerHTML = '<p class="npw-gq-k">' + T('Підбір подарунка', 'Подбор подарка') + '</p><h3>' + T('Ось що можна подарувати', 'Вот что можно подарить') + '</h3>' +
+        '<p class="s">' + w[1] + ' · ' + b[0] + ' · ' + T('усе в наявності', 'всё в наличии') + '</p><div class="npw-gq-g"></div>' +
+        '<div class="npw-gq-f"><button type="button" class="m">' + T('Показати ще', 'Показать ещё') + '</button><button type="button" class="p">' + T('Допоможіть обрати', 'Помогите выбрать') + '</button></div>' +
+        '<button type="button" class="npw-gq-back">' + T('← Змінити відповіді', '← Изменить ответы') + '</button>';
+      var cert = NPW_CERT[site];
+      if (cert) {
+        var a = el('a', 'npw-gq-cert'); a.href = link(cert);
+        a.innerHTML = '<span>' + T('Не впевнені?', 'Не уверены?') + '</span><b>' + T('Подарунковий сертифікат', 'Подарочный сертификат') + '</b><span>' + T('отримувач обере сам · приходить одразу', 'получатель выберет сам · приходит сразу') + '</span>';
+        C.querySelector('.npw-gq-g').appendChild(a);
+      }
+      more();
+      C.querySelector('.npw-gq-f .m').onclick = more;
+      C.querySelector('.npw-gq-f .p').onclick = function () {
+        close(); var q = T('Допоможіть підібрати подарунок: ', 'Помогите подобрать подарок: ') + w[1].toLowerCase() + ', ' + b[0];
+        if (window.npwChatOpen) window.npwChatOpen(q);
+      };
+      C.querySelector('.npw-gq-back').onclick = s1;
+      if (!list.length) C.querySelector('.npw-gq-g').insertAdjacentHTML('beforeend', '<p class="s" style="grid-column:1/-1">' + T('Під ці умови зараз нічого немає в наявності — спробуйте інший бюджет або напишіть нам, підберемо.', 'Под эти условия сейчас ничего нет в наличии — попробуйте другой бюджет или напишите нам, подберём.') + '</p>');
+    }
+    function more() {
+      var g = C.querySelector('.npw-gq-g');
+      list.slice(shown, shown + 9).forEach(function (x) {
+        var a = el('a'); a.href = link(x[3]);
+        var im = el('img'); im.loading = 'lazy'; im.alt = x[1]; im.src = x[4];
+        a.appendChild(im); a.appendChild(document.createTextNode(x[1]));
+        var bb = el('b'); bb.textContent = fmt(x[2]) + ' ₴'; a.appendChild(bb);
+        var sm = el('small'); sm.textContent = x[6]; a.appendChild(sm);
+        g.appendChild(a);
+      });
+      shown += 9;
+      var mb = C.querySelector('.npw-gq-f .m'); if (mb) mb.style.display = shown >= list.length ? 'none' : '';
+    }
+    s1();
+  }
+  function initGiftQuiz() {
+    if (window.__npwGq || !/doctor(deco|son)\.com\.ua$/.test(location.hostname)) return;
+    window.__npwGq = true;
+    window.npwGiftQuiz = npwGiftQuiz;
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest && (e.target.closest('a[href*="#podarunok"], [data-npw-gq]') ||
+        // doctorson: слайд, завантажений у «Слайдер» з файлом, у назві якого є «podarun»
+        e.target.closest('.js_slider .swiper-slide'));
+      if (!t) return;
+      if (t.classList.contains('swiper-slide') && !/podarun/i.test((t.querySelector('img') || {}).src || '') &&
+          !/podarun/i.test(((t.querySelector('source') || {}).srcset) || '')) return;
+      e.preventDefault(); npwGiftQuiz();
+    }, true);
+    if (location.hash === '#podarunok') setTimeout(npwGiftQuiz, 600);
+    window.addEventListener('hashchange', function () { if (location.hash === '#podarunok') npwGiftQuiz(); });
+    if (/podarun/i.test(document.querySelector('.js_slider') ? document.querySelector('.js_slider').innerHTML : '')) {
+      var css = el('style'); css.textContent = '.js_slider .swiper-slide img[src*="podarun"]{cursor:pointer}'; document.head.appendChild(css);
+    }
+  }
   function initDecoLightQuiz() {
     if (!/doctordeco/.test(location.hostname) || window.__npwLq) return;
     window.__npwLq = true;
@@ -3712,7 +3833,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
