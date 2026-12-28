@@ -3560,6 +3560,29 @@
     }
     s1();
   }
+  /* doctorson: слайд №2 головного слайдера — «Подарунок здорового сну» (відкриває підбір подарунка) */
+  function initSonGiftSlide() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname)) return;
+    var ua = !/^\/ru(\/|$)/.test(location.pathname), tries = 0;
+    (function go() {
+      var e = document.querySelector('.js_slider'), sw = e && e.swiper;
+      if (!e) return;
+      if (!sw || !sw.loopDestroy) { if (++tries < 40) setTimeout(go, 250); return; }
+      var w = e.querySelector(':scope > .swiper-wrapper');
+      if (!w || w.querySelector('[data-npw-gift]')) return;
+      try { if (sw.params.loop) sw.loopDestroy(); } catch (x) {}
+      var orig = [].slice.call(w.querySelectorAll(':scope > .swiper-slide:not(.swiper-slide-duplicate)'));
+      if (!orig.length) return;
+      var IMG = NPW_BASE + 'banners/podarunok-', lg = ua ? 'uk' : 'ru';
+      var n = el('div', 'swiper-slide'); n.setAttribute('data-npw-gift', '');
+      n.innerHTML = '<div class="slider__image"><picture><source media="(min-width: 576px)" srcset="' + IMG + 'd-' + lg + '.webp" type="image/webp">' +
+        '<source media="(max-width: 575px)" srcset="' + IMG + 'm-' + lg + '.webp" type="image/webp">' +
+        '<img class="img_resp" src="' + IMG + 'd-' + lg + '.webp" width="1920" height="810" loading="lazy" style="cursor:pointer" alt="' +
+        (ua ? 'Підбір подарунка Doctor Son' : 'Подбор подарка Doctor Son') + '"></picture></div><div class="slider__text"></div>';
+      w.insertBefore(n, orig[1] || null);
+      try { if (sw.params.loop) sw.loopCreate(); sw.update(); if (sw.slideToLoop) sw.slideToLoop(sw.realIndex || 0, 0, false); } catch (x) {}
+    })();
+  }
   function initGiftQuiz() {
     if (window.__npwGq || !/doctor(deco|son)\.com\.ua$/.test(location.hostname)) return;
     window.__npwGq = true;
@@ -3833,7 +3856,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
