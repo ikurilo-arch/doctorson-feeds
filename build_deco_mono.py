@@ -13,7 +13,7 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-from build_deco import eglo_pic, is_bulb, google_prices, in_stock, uah
+from build_deco import eglo_pic, is_bulb, google_prices, in_stock, too_cheap, uah
 
 WAREHOUSE = "7322706"
 
@@ -108,6 +108,9 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
     stock = {}
     for o in roz.find("offers"):
         stock[o.get("id")] = (int(float(o.findtext("stock_quantity") or 0)) if in_stock(o) else 0, o)
+        b, s_ = prices.get(o.get("id"), (None, None))
+        if too_cheap(o, s_ or b or uah(o.findtext("price_old"))):
+            skip.add(o.get("id"))
 
     cat_root = ET.parse(mono_path).getroot()
     offers_el = cat_root.find("offers")

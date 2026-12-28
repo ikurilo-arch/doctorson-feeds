@@ -99,6 +99,15 @@ def fmt(x):
     return str(int(round(x)))
 
 
+CHEAP_ONLY_SITE = {"kanlux": 200}   # бренд → мін. ціна для маркетплейсів; дешевше — лише на сайті (Ігор, 28.12.2026)
+
+
+def too_cheap(o, price):
+    """Дешеві товари цих брендів не йдуть на маркетплейси: після комісії й доставки нічого не лишається."""
+    lim = CHEAP_ONLY_SITE.get((o.findtext("vendor") or "").strip().lower())
+    return bool(lim and price and price < lim)
+
+
 def offer_data(o, prices):
     """Спільні поля одного товару або None, якщо продавати не можна."""
     if not in_stock(o):
@@ -110,6 +119,8 @@ def offer_data(o, prices):
         # запасний варіант: price_old у фіді Rozetka — це основна ціна в гривнях
         base, sale = uah(o.findtext("price_old")), None
     if not base:
+        return None
+    if too_cheap(o, sale or base):
         return None
     pics = [p.text.replace("/storage/market/small/", "/storage/market/big/")
             for p in o.findall("picture") if p.text] or eglo_pic(o)
