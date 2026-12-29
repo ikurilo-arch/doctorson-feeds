@@ -110,6 +110,39 @@ def too_cheap(o, price):
     return bool(price and price < MIN_MARKET_PRICE)
 
 
+DIM_PARAMS = ("Діаметр", "Висота", "Довжина", "Ширина", "Глибина")
+DIM_RE = re.compile(r"\s*(?:Ø\s*\d+(?:[.,]\d+)?(?:\s*мм)?|висота\s+\d+(?:[.,]\d+)?\s*мм|\d+(?:[.,]\d+)?\s*[×x]\s*\d+(?:[.,]\d+)?\s*мм)", re.I)
+
+
+def clean_dims(name, params):
+    """Rozetka відхиляє товар, якщо розмір у назві не збігається з характеристиками
+    (назва в мм з каталогу постачальника, параметри сайту в см). Тоді прибираємо розмір з назви."""
+    found = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:[.,]\d+)?)", " ".join(m.group(0) for m in DIM_RE.finditer(name)))]
+    if not found:
+        return name
+    dims = []
+    for n, v in params:
+        if n in DIM_PARAMS:
+            try:
+                dims.append(float(str(v).replace(",", ".")) * 10)
+            except ValueError:
+                pass
+    if dims and all(any(abs(f - d) <= 0.5 for d in dims) for f in found):
+        return name
+    P = {n: str(v).replace(".", ",") for n, v in params if n in DIM_PARAMS}
+    if "Діаметр" in P:
+        tail = "Ø" + P["Діаметр"] + (" висота " + P["Висота"] if "Висота" in P else "") + " см"
+    elif "Довжина" in P and "Висота" in P:
+        tail = P["Довжина"] + "×" + P["Висота"] + " см"
+    elif "Висота" in P:
+        tail = "висота " + P["Висота"] + " см"
+    else:
+        tail = ""
+    m = DIM_RE.search(name)
+    out = name[:m.start()] + (" " + tail if tail else "") + DIM_RE.sub("", name[m.start():])
+    return re.sub(r"\s{2,}", " ", out).strip()
+
+
 def offer_data(o, prices):
     """Спільні поля одного товару або None, якщо продавати не можна."""
     if not in_stock(o):
@@ -126,6 +159,10 @@ def offer_data(o, prices):
         return None
     pics = [p.text.replace("/storage/market/small/", "/storage/market/big/")
             for p in o.findall("picture") if p.text] or eglo_pic(o)
+    params = [(p.get("name"), p.text) for p in o.findall("param") if p.text]
+    name0 = (o.findtext("name") or "").strip()
+    name = name0.replace("Крісло-банкет ", "Крісло-банкетка ")
+    desc = (o.findtext("description") or "").replace(name0, name)
     return {
         "id": oid,
         "url": fix_url(o.findtext("url")),
@@ -134,11 +171,11 @@ def offer_data(o, prices):
         "stock": int(float(o.findtext("stock_quantity"))),
         "cat": o.findtext("categoryId"),
         "pics": pics,
-        "name": (o.findtext("name") or "").strip(),
+        "name": name,
         "vendor": (o.findtext("vendor") or "").strip().replace("Сelesti", "Celesti"),
         "code": (o.findtext("vendor_code") or "").strip(),
-        "desc": o.findtext("description") or "",
-        "params": [(p.get("name"), p.text) for p in o.findall("param") if p.text],
+        "desc": desc,
+        "params": params,
     }
 
 

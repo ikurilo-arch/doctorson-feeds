@@ -12,6 +12,7 @@
     матраци/ковдри doctorson без характеристик — тип, розмір, висота, жорсткість з назви та опису.
 Запуск: python3 rozetka_clean.py in.xml out.xml [docs/deco/enrich.json]
 """
+from build_deco import clean_dims
 import collections
 import html
 import json
@@ -645,6 +646,19 @@ def build(src, dst, enrich_path=None):
                     art = o.get("id")
                 o.find("name").text = f"{o.findtext('name')} {art}"
                 stats["dup_fixed"] += 1
+    # модерація 29.12: «розмір у назві та характеристиках різний» → розмір у назві з характеристик (см)
+    for o in offers:
+        nm = o.find("name")
+        if nm is None or not nm.text or not o.get("id", "").startswith("D"):
+            continue
+        fixed = clean_dims(nm.text, [(p.get("name"), p.text) for p in o.findall("param") if p.text])
+        if fixed != nm.text:
+            for tag in ("description", "description_ua"):
+                d = o.find(tag)
+                if d is not None and d.text:
+                    d.text = d.text.replace(nm.text, fixed)
+            nm.text = fixed
+            stats["dims_fixed"] += 1
     # Rozetka чекає українські назву й опис у <name_ua>/<description_ua> (без них у кабінеті «Опис (укр): немає даних»)
     for o in offers:
         if not (o.findtext("description") or "").strip():   # опису немає (переважно DoctorDeco) — складаємо з характеристик
