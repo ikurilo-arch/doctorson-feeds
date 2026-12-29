@@ -100,6 +100,66 @@ def excluded():
     return {l.split("#")[0].strip() for l in open(p, encoding="utf-8") if l.split("#")[0].strip()}
 
 
+# Monomarket 29.12: «Не вказано: форма / матеріал ніжок / матеріал стільниці / матеріал сидіння» —
+# беремо з категорії й опису картки (лише те, що прямо написано в описі)
+SHAPES = {"круглі": "Круглий", "овальні": "Овальний", "прямокутні": "Прямокутний", "квадратні": "Квадратний"}
+MATERIALS = [("кераміч", "Кераміка"), ("керамік", "Кераміка"), ("скл", "Скло"), ("мармур", "Мармур"),
+             ("шпон", "Шпон"), ("мдф", "МДФ"), ("дсп", "ДСП"), ("масив", "Дерево"), ("дерев", "Дерево"),
+             ("сталь", "Метал"), ("сталі", "Метал"), ("метал", "Метал"), ("хром", "Метал"),
+             ("екошкір", "Екошкіра"), ("шкір", "Шкіра"), ("велюр", "Велюр"), ("оксамит", "Велюр"),
+             ("букле", "Букле"), ("тканин", "Тканина"), ("пластик", "Пластик")]
+
+TOP = {"Скло", "Кераміка", "Мармур", "Шпон", "МДФ", "ДСП", "Дерево", "Метал"}
+LEGS = {"Метал", "Дерево", "МДФ", "Пластик", "Мармур"}
+SEAT = {"Тканина", "Екошкіра", "Шкіра", "Велюр", "Букле", "Пластик", "Дерево"}
+
+
+def furniture_tags(o):
+    import re as _re, html as _html
+    title = (o.findtext("title") or "").lower()
+    cat = (o.findtext("category") or "").strip().lower()
+    desc = _re.sub(r"<[^>]+>", " ", _html.unescape(o.findtext("description") or ""))
+    sents = _re.split(r"(?<=[.!?])\s+", desc)
+    tags = o.find("tags")
+    if tags is None:
+        tags = ET.SubElement(o, "tags")
+    have = {p.get("name") for p in tags.findall("param")}
+
+    def put(name, value):
+        if value and name not in have:
+            ET.SubElement(tags, "param", name=name).text = value
+            have.add(name)
+
+    def about(allowed, *keys):
+        """Матеріал, згаданий найближче до слова-ключа: після нього (до 80 знаків) або прямо перед ним
+        («металеві ніжки», «сталі ніжка»). Лише значення, можливі для цієї характеристики."""
+        best = None
+        for x in sents:
+            t = x.lower()
+            for k in keys:
+                i = t.find(k)
+                while i >= 0:
+                    for mk, mv in MATERIALS:
+                        if mv not in allowed:
+                            continue
+                        for j in (t.find(mk, i), t.rfind(mk, max(0, i - 25), i)):
+                            if j < 0:
+                                continue
+                            d = j - i if j >= i else (i - j) + 5
+                            if d <= 80 and (best is None or d < best[0]):
+                                best = (d, mv)
+                    i = t.find(k, i + 1)
+        return best[1] if best else None
+
+    if _re.search(r"\bстіл\b|\bстолик", title):
+        put("Форма", SHAPES.get(cat))
+        put("Матеріал стільниці", about(TOP, "стільниц"))
+        put("Матеріал ніжок", about(LEGS, "ніжк", "опор", "платформ", "основ", "каркас"))
+    if _re.search(r"крісл|стілець|стільц|табурет|пуф|банкетк", title):
+        put("Матеріал сидіння", about(SEAT, "оббив", "сидін", "обтягн"))
+        put("Матеріал ніжок", about(LEGS, "ніжк", "каркас", "опор"))
+
+
 def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers):
     skip = excluded()
     prices = google_prices(google_path)
@@ -135,6 +195,7 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
             continue
         codes.append(code)
         add_tags(o, code)
+        furniture_tags(o)
     added = 0
     for code, (q, o) in stock.items():
         if q > 0 and code not in codes and code not in skip:
@@ -142,6 +203,7 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
             if x.find("image_link") is None or not list(x.find("image_link")):
                 continue
             add_tags(x, code)
+            furniture_tags(x)
             offers_el.append(x)
             codes.append(code)
             added += 1
