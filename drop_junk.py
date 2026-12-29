@@ -18,6 +18,10 @@ for f in sys.argv[1:]:
         if oid and oid.group(1) in NO_PHOTO:
             n += 1
             return ""
+        # EMM: на маркетплейси лише скручені (Ігор 29.12.2026); нові картки EMM-… без «скруч» — тільки сайт
+        if nm is not None and " emm " in f" {nm} " and oid and oid.group(1).isdigit() and int(oid.group(1)) > 3084 and "скруч" not in nm:
+            n += 1
+            return ""
         if nm is not None and (nm in ("new", "") or "сертифікат" in nm or "сертификат" in nm):
             n += 1
             return ""
