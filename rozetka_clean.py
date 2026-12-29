@@ -653,9 +653,9 @@ def build(src, dst, enrich_path=None):
                 if "silence-imperium" in (pic.text or ""):
                     pic.text = "https://ikurilo-arch.github.io/doctorson-feeds/img/silence-imperium-3080.jpg"
         if o.get("id") == "2918":   # топер BRN Gel Memory: висота 7 см (на сайті помилково 5)
-            for p in o.findall("param"):
-                if (p.get("name") or "").startswith("Висота"):
-                    p.text = "7"
+            for p in [p for p in o.findall("param") if (p.get("name") or "").startswith("Висота")]:
+                o.remove(p)
+            add_param(o, "Висота матраца", "7")
     # модерація 29.12: «розмір у назві та характеристиках різний» → розмір у назві з характеристик (см)
     for o in offers:
         nm = o.find("name")
