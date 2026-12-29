@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-29 15:19">
+<?xml version='1.0' encoding='utf-8'?>
+<Market date="2026-12-29 16:08">
   <offers>
     <offer>
       <id>48</id>
@@ -77,7 +77,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/0000087683.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/00000876831.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/00000876832.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/00000876833.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/00000876834.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/00000876835.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/00000876836.jpg</picture>
@@ -202,7 +201,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/rodon-mini-l-black-doctordeco-com-ua-cover.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/rodon-mini-l-black-doctordeco-com-ua-1.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/rodon-mini-l-black-doctordeco-com-ua-2.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/rodon-mini-l-black-doctordeco-com-ua-3.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/rodon-mini-l-black-doctordeco-com-ua-4.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/rodon-mini-l-black-doctordeco-com-ua-5.jpg</picture>
       </image_link>
@@ -229,7 +227,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/oj-white-doctordeco-com-ua-2.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/oj-white-doctordeco-com-ua-3.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/oj-white-doctordeco-com-ua-4.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/oj-white-doctordeco-com-ua-5.jpg</picture>
       </image_link>
       <tags>
         <param name="Діаметр">80 cm</param>
@@ -375,7 +372,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/orio-p3-doctordeco-com-ua-1.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/orio-p3-doctordeco-com-ua-4.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/orio-p3-doctordeco-com-ua-2.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/orio-p3-doctordeco-com-ua-3.jpg</picture>
       </image_link>
       <tags>
         <param name="Глибина">4 cm</param>
@@ -405,7 +401,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/bulldog-hat-xj-doctordeco-com-ua-2.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/bulldog-hat-xj-doctordeco-com-ua-3.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/bulldog-hat-xj-doctordeco-com-ua-4.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/bulldog-hat-xj-doctordeco-com-ua-5.jpg</picture>
       </image_link>
       <tags>
         <param name="Глибина">20 cm</param>
@@ -514,7 +509,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/pidvisniy-svitilynik-schuller-garden-doctordeco-com-ua-cover.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pidvisniy-svitilynik-schuller-garden-doctordeco-com-ua-1.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pidvisniy-svitilynik-schuller-garden-doctordeco-com-ua-2.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pidvisniy-svitilynik-schuller-garden-doctordeco-com-ua-3.jpg</picture>
       </image_link>
       <tags>
         <param name="Діаметр">50 cm</param>
@@ -540,7 +534,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/dzerkalo-schuller-surcos-doctordeco-com-ua-cover.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/dzerkalo-schuller-surcos-doctordeco-com-ua-1.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/dzerkalo-schuller-surcos-doctordeco-com-ua-2.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/dzerkalo-schuller-surcos-doctordeco-com-ua-3.jpg</picture>
       </image_link>
       <tags>
         <param name="Глибина">4 cm</param>
@@ -595,6 +588,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -618,6 +613,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -639,6 +636,8 @@
       </image_link>
       <tags>
         <param name="Глибина">64 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -664,6 +663,8 @@
       </image_link>
       <tags>
         <param name="Глибина">67.7 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -687,6 +688,8 @@
       </image_link>
       <tags>
         <param name="Глибина">67.7 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -708,6 +711,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -731,6 +736,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -746,7 +753,6 @@
       <width>155.0</width>
       <description>Банкетка TOLEDO від бренду NICOLAS є стильним функціональним рішенням. При цьому ваше приміщення стане затишним та привабливим. Лаконічна зручна спинка із широким сидінням забезпечують комфортну посадку. Оббивним матеріалом є дуже міцна зносостійка тканина – рогожка. Як наповнювач служить щільний і гіпоалергенний пінополіуретан, який добре зберігає форму і чудово вентилюється.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000256.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0002561.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0002562.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0002563.jpeg</picture>
@@ -754,6 +760,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -777,6 +784,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -803,6 +812,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -827,6 +838,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -851,6 +864,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -872,6 +887,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -899,6 +916,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -922,6 +941,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -944,6 +965,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -966,6 +989,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -989,6 +1014,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1014,6 +1041,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1041,6 +1070,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1068,6 +1099,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1091,6 +1124,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1114,6 +1149,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1137,6 +1174,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1159,6 +1198,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1183,6 +1224,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1205,6 +1248,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1226,6 +1271,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1251,6 +1298,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1278,6 +1327,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1301,6 +1352,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1328,6 +1381,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1352,6 +1407,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1376,6 +1433,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1400,6 +1459,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1424,6 +1485,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1448,6 +1511,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1472,6 +1537,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1495,6 +1562,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1520,6 +1589,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1547,6 +1618,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1570,6 +1643,7 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1594,6 +1668,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1617,6 +1693,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1641,6 +1719,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1665,6 +1745,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1687,6 +1769,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1711,6 +1795,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1735,6 +1821,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1759,6 +1847,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1782,6 +1872,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1805,6 +1896,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1828,6 +1920,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1849,6 +1942,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1869,6 +1964,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1894,6 +1991,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1921,6 +2020,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1944,6 +2045,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1970,6 +2073,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -1993,6 +2098,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2017,6 +2124,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2041,6 +2150,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2065,6 +2176,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2092,6 +2205,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2116,6 +2231,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2138,6 +2255,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2161,6 +2280,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2188,6 +2309,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2211,6 +2334,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2234,6 +2359,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2259,6 +2386,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2281,6 +2410,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -2304,6 +2434,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -2327,6 +2458,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -2348,6 +2480,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2369,6 +2503,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2392,6 +2528,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2413,6 +2551,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2437,6 +2577,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2460,6 +2601,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2483,6 +2625,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2506,6 +2650,7 @@
       </image_link>
       <tags>
         <param name="Глибина">69 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2532,6 +2677,7 @@
       </image_link>
       <tags>
         <param name="Глибина">69 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2557,6 +2703,7 @@
       </image_link>
       <tags>
         <param name="Глибина">69 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2585,6 +2732,7 @@
       </image_link>
       <tags>
         <param name="Глибина">69 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2607,6 +2755,7 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
       </tags>
     </offer>
     <offer>
@@ -2632,6 +2781,7 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
       </tags>
     </offer>
     <offer>
@@ -2806,6 +2956,8 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2828,6 +2980,8 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2852,6 +3006,8 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2874,6 +3030,8 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2897,6 +3055,8 @@
       </image_link>
       <tags>
         <param name="Глибина">71 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2971,6 +3131,7 @@
       </image_link>
       <tags>
         <param name="Глибина">77.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -2996,6 +3157,7 @@
       </image_link>
       <tags>
         <param name="Глибина">77.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3015,11 +3177,10 @@
         <picture>https://doctordeco.com.ua/storage/market/big/md0000181.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000182.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000183.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/md0000184.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/md0000185.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">70 cm</param>
+        <param name="Форма">Прямокутний</param>
       </tags>
     </offer>
     <offer>
@@ -3041,6 +3202,7 @@
       </image_link>
       <tags>
         <param name="Глибина">70 cm</param>
+        <param name="Форма">Прямокутний</param>
       </tags>
     </offer>
     <offer>
@@ -3056,12 +3218,12 @@
       <width>140.0</width>
       <description>Журнальний стіл – це предмет меблів, необхідний у кожній вітальні. Ми ставимо на нього чашки з гарячою кавою, кладемо книги та журнали. Однак, крім практичного застосування, у нього є ще й естетична функція: вітальня з гарним диваном і зручними кріслами виглядає незавершеною без красивого журнального столика.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000017.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000171.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000172.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">70 cm</param>
+        <param name="Форма">Прямокутний</param>
       </tags>
     </offer>
     <offer>
@@ -3083,6 +3245,9 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3105,6 +3270,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3127,6 +3295,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3149,6 +3320,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3169,6 +3343,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3191,6 +3368,9 @@
       </image_link>
       <tags>
         <param name="Глибина">50 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3209,10 +3389,12 @@
         <picture>https://doctordeco.com.ua/storage/market/big/md000030.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000301.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000302.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/md0000303.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">50 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3234,6 +3416,9 @@
       </image_link>
       <tags>
         <param name="Глибина">50 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3252,10 +3437,12 @@
         <picture>https://doctordeco.com.ua/storage/market/big/md000031.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000311.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000312.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/md0000313.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">50 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3285,6 +3472,7 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Прямокутний</param>
       </tags>
     </offer>
     <offer>
@@ -3314,6 +3502,7 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Прямокутний</param>
       </tags>
     </offer>
     <offer>
@@ -3340,6 +3529,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3369,6 +3561,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3394,6 +3589,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3421,6 +3619,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3448,6 +3649,8 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -3475,6 +3678,8 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -3503,6 +3708,8 @@
       </image_link>
       <tags>
         <param name="Глибина">100 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -3527,6 +3734,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3553,6 +3763,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Прямокутний</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3578,6 +3791,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -3606,6 +3821,8 @@
       </image_link>
       <tags>
         <param name="Глибина">81.6 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -3634,6 +3851,8 @@
       </image_link>
       <tags>
         <param name="Глибина">81 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3656,6 +3875,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3683,6 +3905,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3698,7 +3923,6 @@
       <width>160.0</width>
       <description>Обідній стіл ATLANTA від бренду NICOLAS відмінно підійде практично під будь-який інтер'єр кухні чи вітальні. Стільниця виконана з комбінації сатинового скла та МДФ, що є гарантом довгої служби та практичності. Стіл ATLANTA простий у використанні. Щоб його розкласти, необхідно просто розсунути скляну стільницю і дістати додаткові панелі. Стіл ATLANTA – це поєднання якості, міцності та функціональності.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000304.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003041.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003042.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003043.jpeg</picture>
@@ -3711,6 +3935,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -3737,6 +3963,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -3765,6 +3993,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3793,6 +4024,9 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -3808,7 +4042,6 @@
       <width>145.0</width>
       <description>Обідній стіл AUSTIN від бренду NICOLAS прикрасить будь-яку вітальню, кухонну або столову зону. Кругла стільниця надає практичну можливість вибору між економією простору та кількістю посадкових місць. Виготовлена ​​стільниця з матового загартованого скла на основі МДФ. Скло проходить процедуру шовкографії, внаслідок чого поверхня має бархатисту структуру. Ніжки з нержавіючої сталі вкриті високоякісною фарбою. Вставка, що збільшує стільницю, виконана із МДФ.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000354.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003541.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003542.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003543.jpeg</picture>
@@ -3822,6 +4055,9 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -3850,6 +4086,9 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -3876,6 +4115,9 @@
       </image_link>
       <tags>
         <param name="Глибина">120 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -3900,7 +4142,11 @@
         <picture>https://doctordeco.com.ua/storage/market/big/md0003718.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003719.jpeg</picture>
       </image_link>
-      <tags />
+      <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
+      </tags>
     </offer>
     <offer>
       <id>18192</id>
@@ -3927,6 +4173,8 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -3951,6 +4199,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -3980,6 +4230,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4009,6 +4261,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4024,7 +4278,6 @@
       <width>200.0</width>
       <description>Стильний прямокутний обідній стіл BRISTOL B від бренду NICOLAS має лаконічний дизайн, строгі та стримані лінії. Стільниця виконана із загартованого матового скла та подовжується за допомогою вставок із МДФ. Вона елегантно поєднується з алюмінієвими ніжками, покритими однотонним матовим барвником. При виборі обіднього столу прямокутна форма є класичним варіантом. З нею легко допускаються різні за дизайном та кольором стільці, що може послужити цікавою ідеєю для інтер'єру.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000007.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000071.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000072.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000073.jpeg</picture>
@@ -4038,6 +4291,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4067,6 +4322,8 @@
       </image_link>
       <tags>
         <param name="Глибина">74 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4096,6 +4353,8 @@
       </image_link>
       <tags>
         <param name="Глибина">74 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4121,6 +4380,9 @@
       </image_link>
       <tags>
         <param name="Глибина">100 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4136,7 +4398,6 @@
       <width>230.0</width>
       <description>Модель CALGARY від NICOLAS – ідеальне доповнення для сучасного інтер'єру обідньої зони. Мармурова керамічна стільниця має безліч переваг, включаючи міцність, високу температурну стійкість і стійкість до подряпин. Однак потрібний дбайливий догляд та використання відповідних засобів для чищення. Додаткові вставки дають змогу збільшити розмір столу. Оригінальні ніжки із забарвленого металу надають столу стильного вигляду.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000531.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0005311.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0005312.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0005313.jpeg</picture>
@@ -4148,6 +4409,9 @@
       </image_link>
       <tags>
         <param name="Глибина">100 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4177,6 +4441,9 @@
       </image_link>
       <tags>
         <param name="Глибина">100 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4204,6 +4471,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4231,6 +4500,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4246,7 +4517,6 @@
       <width>200.0</width>
       <description>﻿Обідній стіл COVENTRY від бренду NICOLAS - стильне та функціональне рішення для обідньої зони. Керамічна стільниця імітує натуральний камінь і має високу стійкість до подряпин, стирання та хімічної дії. Вона гігієнічна та легко чиститься. Стіл оснащений надійним механізмом трансформації, що дозволяє збільшити його розмір зі 130 до 200 см. Металева база на чотирьох ніжках пофарбована у бежевий колір. COVENTRY - практичний та сучасний предмет меблів.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000609.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006091.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006092.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006093.jpeg</picture>
@@ -4259,6 +4529,8 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -4274,7 +4546,6 @@
       <width>200.0</width>
       <description>Обідній стіл COVENTRY від бренду NICOLAS - стильне та функціональне рішення для обідньої зони. Керамічна стільниця імітує натуральний камінь і має високу стійкість до подряпин, стирання та хімічної дії. Вона гігієнічна та легко чиститься. Стіл оснащений надійним механізмом трансформації, що дозволяє збільшити його розмір зі 130 до 200 см. Металева база на чотирьох ніжках пофарбована у чорний колір та має акуратну форму. COVENTRY - практичний та сучасний предмет меблів.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000610.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006101.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006102.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006103.jpeg</picture>
@@ -4285,6 +4556,8 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -4312,6 +4585,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -4340,6 +4616,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -4355,7 +4634,6 @@
       <width>240.0</width>
       <description>Стіл DELTA від NICOLAS стане ідеальним завершенням обідньої зони, надаючи інтер'єру естетичність та функціональність. Керамічна стільниця має підвищену стійкість до подряпин і вологи. Розкладний механізм простий у використанні. Додаткові панелі дозволяють створити просторий стіл для великої родини чи компанії. Металеві ніжки виглядають стильно та акуратно, покриті порошковою фарбою. DELTA - міцний та надійний стіл, що забезпечує комфорт та зручність протягом багатьох років.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000630.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006301.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006302.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006303.jpeg</picture>
@@ -4368,6 +4646,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4396,6 +4677,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4424,6 +4708,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4439,7 +4726,6 @@
       <width>180.0</width>
       <description>DENVER від бренду NICOLAS - оригінальний розкладний обідній стіл, що надає інтер'єру особливого вигляду. Кругла стільниця із загартованого матового скла та вставками МДФ, що збільшують розмір на 40 см, забезпечує надійність та легкий догляд. Металевий розсувний механізм . Тумба - ніжка столу виготовлена ​​із МДФ та розташована на платформі з нержавіючої сталі. DENVER приваблює своїм незвичайним дизайном, стає центральним елементом обідньої зони.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000186.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001861.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001862.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001863.jpeg</picture>
@@ -4450,6 +4736,9 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4478,6 +4767,8 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4506,6 +4797,8 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4533,6 +4826,8 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4558,6 +4853,8 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -4586,6 +4883,8 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -4614,6 +4913,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -4642,6 +4944,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -4670,6 +4975,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -4698,6 +5006,9 @@
       </image_link>
       <tags>
         <param name="Глибина">105 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4726,6 +5037,9 @@
       </image_link>
       <tags>
         <param name="Глибина">105 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4754,6 +5068,9 @@
       </image_link>
       <tags>
         <param name="Глибина">130 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4769,7 +5086,6 @@
       <width>240.0</width>
       <description>Стіл LINCOLN від бренду NICOLAS – кохання з першого погляду. Цей стіл-трансформер зачаровує своїм незвичним дизайном. Класична прямокутна з рівними та чіткими лініями стільниця з високоякісної кераміки. Незвичайна форма основи з нержавіючої сталі. Розсувний механізм розрахований на тривалий термін експлуатації. Все це складові цього шедевра. LINCOLN - це не просто обідній стіл, не просто кухонні меблі. Це витвір мистецтва, який не залишить байдужим поціновувачів стилю та комфорту.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000234.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0002341.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0002342.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0002343.jpeg</picture>
@@ -4779,6 +5095,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4794,7 +5113,6 @@
       <width>240.0</width>
       <description>Стіл LINCOLN від бренду NICOLAS - кохання з першого погляду. Цей стіл-трансформер зачаровує своїм незвичним дизайном. Класична прямокутна з рівними та чіткими лініями стільниця з високоякісної кераміки. Незвичайна форма основи з нержавіючої сталі. Розсувний механізм розрахований на тривалий термін експлуатації. Все це складові цього шедевра. LINCOLN - це не просто обідній стіл, не просто кухонні меблі, це витвір мистецтва, який не залишить байдужим цінителів стилю та комфорту.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000337.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003371.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003372.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003373.jpeg</picture>
@@ -4803,6 +5121,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4818,7 +5139,6 @@
       <width>240.0</width>
       <description>Стіл LINCOLN від бренду NICOLAS – кохання з першого погляду. Цей стіл-трансформер зачаровує своїм незвичним дизайном. Класична прямокутна з рівними та чіткими лініями стільниця із затемненого скла. Незвичайна форма основи з нержавіючої сталі. Розсувний механізм розрахований на тривалий термін експлуатації. LINCOLN – це оригінальна модель, яка не залишить байдужим поціновувачів стилю та комфорту.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000373.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003731.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003732.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003733.jpeg</picture>
@@ -4828,6 +5148,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4852,6 +5175,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -4878,6 +5204,8 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -4906,6 +5234,8 @@
       </image_link>
       <tags>
         <param name="Глибина">81.6 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4934,6 +5264,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4962,6 +5294,8 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
       </tags>
     </offer>
     <offer>
@@ -4977,7 +5311,6 @@
       <width>160.0</width>
       <description>Обідній стіл MARYLAND від бренду NICOLAS – чудовий вибір для любителів сучасного стилю. Стільниця з кераміки має високу міцність, стійкість до механічних пошкоджень і перепадів температур. Доглядати її легко і просто, досить просто помити її теплою водою з додаванням миючого засобу і протерти сухою серветкою. Ніжка-опора із МДФ виглядає стильно та акуратно. Завдяки розсувному механізму розмір стільниці можна збільшити до 160 см.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000476.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0004761.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0004762.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0004763.jpeg</picture>
@@ -4988,6 +5321,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5016,6 +5352,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5044,6 +5383,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5072,6 +5414,9 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5099,6 +5444,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5128,6 +5476,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5154,6 +5505,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5169,7 +5523,6 @@
       <width>240.0</width>
       <description>Обідній стіл NOTTINGHAM від бренду NICOLAS створить розкішну атмосферу в інтер'єрі вашої обідньої зони. Керамічна стільниця має високу міцність. За нею легко доглядати досить просто промити теплою водою з мильним розчином і протерти сухою серветкою. Металева основа пофарбована порошковою фарбою в тон стільниці. Стіл розкладається у два етапи за допомогою вкладок по 40 см. У складеному вигляді розрахований на 6 персон, у розкладеному на 8-12 персон.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000603.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006031.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006032.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006033.jpeg</picture>
@@ -5181,6 +5534,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5196,7 +5552,6 @@
       <width>240.0</width>
       <description>Обідній стіл NOTTINGHAM від бренду NICOLAS створить розкішну атмосферу в інтер'єрі вашої обідньої зони. Керамічна стільниця має високу міцність, стійкість до механічних пошкоджень. За нею легко доглядати досить просто промити теплою водою з мильним розчином і протерти сухою серветкою. Оригінальна металева основа пофарбована порошковою фарбою в тон стільниці. Стіл розкладається у два етапи за допомогою вкладок по 40 см. У складеному вигляді розрахований на 6 персон, у розкладеному на 8-12 персон.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000602.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006021.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006022.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006023.jpeg</picture>
@@ -5209,6 +5564,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5237,6 +5595,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5252,7 +5613,6 @@
       <width>240.0</width>
       <description>Обідній стіл NOTTINGHAM від бренду NICOLAS створить розкішну атмосферу в інтер'єрі. Керамічна стільниця має високу міцність, стійкість до механічних пошкоджень. За нею легко доглядати досить просто промити теплою водою з мильним розчином і протерти сухою серветкою. Оригінальна металева основа пофарбована порошковою фарбою в тон стільниці. Стіл розкладається у два етапи за допомогою вкладок по 40 см. У складеному вигляді розрахований на 6 персон, у розкладеному на 8-12 персон.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000604.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006041.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006042.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006043.jpeg</picture>
@@ -5266,6 +5626,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5294,6 +5657,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5322,6 +5688,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5350,6 +5719,8 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5376,6 +5747,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5404,6 +5778,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5430,6 +5807,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5457,6 +5837,9 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5485,6 +5868,9 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -5513,6 +5899,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5541,6 +5930,9 @@
       </image_link>
       <tags>
         <param name="Глибина">89.5 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5569,6 +5961,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5597,6 +5992,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5625,6 +6023,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5654,6 +6055,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5682,6 +6086,9 @@
       </image_link>
       <tags>
         <param name="Глибина">100 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5702,6 +6109,8 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -5723,6 +6132,8 @@
       </image_link>
       <tags>
         <param name="Глибина">95 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -5743,6 +6154,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5763,6 +6176,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5783,6 +6198,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5805,6 +6222,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5826,6 +6245,8 @@
       </image_link>
       <tags>
         <param name="Глибина">51 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5850,6 +6271,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5873,6 +6295,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5896,6 +6319,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5918,6 +6342,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5941,6 +6367,8 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5964,6 +6392,8 @@
       </image_link>
       <tags>
         <param name="Глибина">45 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -5987,6 +6417,8 @@
       </image_link>
       <tags>
         <param name="Глибина">45 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6013,6 +6445,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6035,6 +6469,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6057,6 +6492,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6077,6 +6513,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61.5 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6097,6 +6535,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6117,6 +6557,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6140,6 +6582,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6163,6 +6607,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6187,6 +6633,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6209,6 +6657,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6237,6 +6687,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6259,6 +6711,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6283,6 +6737,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6306,6 +6762,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6330,6 +6788,8 @@
       </image_link>
       <tags>
         <param name="Глибина">46 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6350,6 +6810,8 @@
       </image_link>
       <tags>
         <param name="Глибина">46 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6370,6 +6832,8 @@
       </image_link>
       <tags>
         <param name="Глибина">46 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6392,6 +6856,8 @@
       </image_link>
       <tags>
         <param name="Глибина">46 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6417,6 +6883,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6440,6 +6907,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6464,6 +6932,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6484,6 +6953,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6505,6 +6976,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6531,6 +7004,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6552,6 +7027,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6572,6 +7049,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6592,6 +7071,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6616,6 +7097,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6636,6 +7119,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6659,6 +7144,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6682,6 +7169,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6702,6 +7191,7 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
       </tags>
     </offer>
     <offer>
@@ -6722,6 +7212,7 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
       </tags>
     </offer>
     <offer>
@@ -6745,6 +7236,7 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
       </tags>
     </offer>
     <offer>
@@ -6766,6 +7258,7 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
       </tags>
     </offer>
     <offer>
@@ -6790,6 +7283,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6814,6 +7309,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6838,6 +7334,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6863,6 +7360,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6886,6 +7384,7 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6910,6 +7409,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6937,6 +7438,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6960,6 +7463,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -6987,6 +7492,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7012,6 +7518,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7035,6 +7542,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7060,6 +7568,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7083,6 +7592,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7106,6 +7616,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7128,6 +7639,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7148,6 +7661,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7173,6 +7688,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7196,6 +7713,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7216,6 +7735,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7236,6 +7757,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7258,6 +7781,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7280,6 +7805,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7303,6 +7830,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7327,6 +7856,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7349,6 +7880,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7369,6 +7902,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7393,6 +7928,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7417,6 +7954,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7440,6 +7979,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7464,6 +8005,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7487,6 +8030,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7509,6 +8054,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7538,6 +8085,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7561,6 +8110,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7583,6 +8134,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7604,6 +8157,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7627,6 +8182,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7648,6 +8205,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7672,6 +8231,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7694,6 +8255,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7717,6 +8280,7 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7740,6 +8304,8 @@
       </image_link>
       <tags>
         <param name="Глибина">60 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7763,6 +8329,7 @@
       </image_link>
       <tags>
         <param name="Глибина">53 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7787,6 +8354,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7809,6 +8378,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7831,6 +8402,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7856,6 +8429,8 @@
       </image_link>
       <tags>
         <param name="Глибина">54 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7880,6 +8455,8 @@
       </image_link>
       <tags>
         <param name="Глибина">57.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7903,6 +8480,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7927,6 +8506,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7950,6 +8531,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7973,6 +8556,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -7997,6 +8582,8 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8020,6 +8607,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8048,6 +8637,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8072,6 +8663,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8096,6 +8689,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8121,6 +8716,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8144,6 +8741,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8166,6 +8765,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8189,6 +8790,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8212,6 +8815,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8235,6 +8840,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8258,6 +8865,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8282,6 +8891,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8304,6 +8915,7 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -8329,6 +8941,7 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -8351,6 +8964,7 @@
       </image_link>
       <tags>
         <param name="Глибина">65 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -8374,6 +8988,8 @@
       </image_link>
       <tags>
         <param name="Глибина">73 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8397,6 +9013,8 @@
       </image_link>
       <tags>
         <param name="Глибина">73 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8419,6 +9037,8 @@
       </image_link>
       <tags>
         <param name="Глибина">73 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8440,6 +9060,8 @@
       </image_link>
       <tags>
         <param name="Глибина">73 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8464,6 +9086,8 @@
       </image_link>
       <tags>
         <param name="Глибина">77 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8487,6 +9111,8 @@
       </image_link>
       <tags>
         <param name="Глибина">77 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8512,6 +9138,8 @@
       </image_link>
       <tags>
         <param name="Глибина">76 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8536,6 +9164,8 @@
       </image_link>
       <tags>
         <param name="Глибина">76 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8562,6 +9192,8 @@
       </image_link>
       <tags>
         <param name="Глибина">76 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8586,6 +9218,8 @@
       </image_link>
       <tags>
         <param name="Глибина">76 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8612,6 +9246,9 @@
       </image_link>
       <tags>
         <param name="Глибина">120 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8639,6 +9276,9 @@
       </image_link>
       <tags>
         <param name="Глибина">120 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8667,6 +9307,9 @@
       </image_link>
       <tags>
         <param name="Глибина">120 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8694,6 +9337,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -8722,6 +9368,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -8750,6 +9399,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -8778,6 +9430,8 @@
       </image_link>
       <tags>
         <param name="Глибина">100 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -8793,7 +9447,6 @@
       <width>160.0</width>
       <description>CONNECTICUT від OHRA - сучасний розкладний обідній стіл з максимальною зручністю та надійною експлуатацією. Він має округлені кути стільниці, платформу з нержавіючої сталі та трапецеподібну опору. Стільниця із загартованого скла має високу стійкість до подряпин, температурних перепадів та впливу вологи. CONNECTICUT стане чудовим доповненням обідньої зони, не перевантажуючи інтер'єр приміщення.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/oh000007.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0000071.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0000072.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0000073.jpeg</picture>
@@ -8805,6 +9458,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8833,6 +9489,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8861,6 +9520,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8888,6 +9550,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8915,6 +9580,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8943,6 +9611,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -8971,6 +9642,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -8999,6 +9673,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9026,6 +9703,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9054,6 +9734,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9082,6 +9765,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9111,6 +9797,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9139,6 +9828,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -9167,6 +9858,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -9195,6 +9888,8 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
       </tags>
     </offer>
     <offer>
@@ -9224,6 +9919,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9252,6 +9950,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9280,6 +9981,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9308,6 +10012,9 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9333,6 +10040,9 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9359,6 +10069,9 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9387,6 +10100,9 @@
       </image_link>
       <tags>
         <param name="Глибина">110 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
       </tags>
     </offer>
     <offer>
@@ -9411,6 +10127,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9434,6 +10153,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9462,6 +10184,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9490,6 +10215,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9518,6 +10246,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9547,6 +10278,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9573,6 +10307,9 @@
       </image_link>
       <tags>
         <param name="Глибина">85 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9598,6 +10335,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9626,6 +10366,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9654,6 +10397,9 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9680,6 +10426,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9703,6 +10451,8 @@
       </image_link>
       <tags>
         <param name="Глибина">61 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9727,6 +10477,8 @@
       </image_link>
       <tags>
         <param name="Глибина">69 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9781,6 +10533,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9807,6 +10560,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9830,6 +10584,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
       </tags>
     </offer>
     <offer>
@@ -9855,6 +10610,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
       </tags>
     </offer>
     <offer>
@@ -9877,6 +10633,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
       </tags>
     </offer>
     <offer>
@@ -9899,6 +10656,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
       </tags>
     </offer>
     <offer>
@@ -9927,6 +10685,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9952,6 +10712,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -9978,6 +10740,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10006,6 +10770,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10029,6 +10795,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Велюр</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10057,6 +10825,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10080,6 +10849,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10104,6 +10874,7 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10128,6 +10899,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10147,6 +10920,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62.5 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10172,6 +10947,7 @@
       </image_link>
       <tags>
         <param name="Глибина">63 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10195,6 +10971,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10215,6 +10993,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10235,6 +11015,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10255,6 +11037,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10275,6 +11059,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10299,6 +11085,8 @@
       </image_link>
       <tags>
         <param name="Глибина">62 cm</param>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10324,6 +11112,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -10348,6 +11137,8 @@
       </image_link>
       <tags>
         <param name="Глибина">66 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10371,6 +11162,8 @@
       </image_link>
       <tags>
         <param name="Глибина">66 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10397,6 +11190,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10425,6 +11220,8 @@
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10448,6 +11245,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10470,6 +11269,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10492,6 +11293,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10514,6 +11317,8 @@
       </image_link>
       <tags>
         <param name="Глибина">58 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -10537,6 +11342,7 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -10560,6 +11366,7 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -10579,6 +11386,7 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -10600,6 +11408,7 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -10622,25 +11431,7 @@
       </image_link>
       <tags>
         <param name="Глибина">80 cm</param>
-      </tags>
-    </offer>
-    <offer>
-      <id>18493</id>
-      <code>18493</code>
-      <vendor_code>Nicolas Стіл EDELWEISS white</vendor_code>
-      <title>Nicolas Стіл EDELWEISS white Doctordeco</title>
-      <category>Круглі</category>
-      <category_id>53</category_id>
-      <brand>Nicolas</brand>
-      <availability>Є в наявності</availability>
-      <height>75.0</height>
-      <width>80.0</width>
-      <description>Круглий стіл EDELWEISS від бренду NICOLAS чудовий вибір для невеликого приміщення. Незвичайна форма основи надає виробу стійкості та неординарності зовнішнього вигляду. Така конструкція дуже зручна, оскільки не заважає ногам, що сидять за столом. Матеріалом є міцний пластик. У догляді дуже простий: миється м'якою тканиною і миючим засобом абразивних речовин, що не містять. Ідеально підходить для використання на вулиці, терасах, садах, а також у приміщеннях кафе, барів.</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl0000037.jpeg</picture>
-      </image_link>
-      <tags>
-        <param name="Глибина">80 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -11237,8 +12028,6 @@
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/pl0000088.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000881.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000882.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000883.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
@@ -11260,12 +12049,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/pl0000090.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000901.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000902.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000903.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000904.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000905.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000906.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000907.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000908.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
@@ -11288,7 +12071,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000871.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000872.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000873.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000874.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
@@ -11436,6 +12218,7 @@
       </image_link>
       <tags>
         <param name="Глибина">57 cm</param>
+        <param name="Матеріал ніжок">Пластик</param>
       </tags>
     </offer>
     <offer>
@@ -11459,6 +12242,7 @@
       </image_link>
       <tags>
         <param name="Глибина">57 cm</param>
+        <param name="Матеріал ніжок">Пластик</param>
       </tags>
     </offer>
     <offer>
@@ -11480,6 +12264,7 @@
       </image_link>
       <tags>
         <param name="Глибина">57 cm</param>
+        <param name="Матеріал ніжок">Пластик</param>
       </tags>
     </offer>
     <offer>
@@ -11505,6 +12290,7 @@
       </image_link>
       <tags>
         <param name="Глибина">57 cm</param>
+        <param name="Матеріал ніжок">Пластик</param>
       </tags>
     </offer>
     <offer>
@@ -11670,11 +12456,11 @@
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000221.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000222.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000223.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000224.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000225.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -11698,6 +12484,7 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -11724,6 +12511,7 @@
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -11834,26 +12622,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000941.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000942.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000943.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000944.jpeg</picture>
-      </image_link>
-      <tags>
-        <param name="Глибина">56.5 cm</param>
-      </tags>
-    </offer>
-    <offer>
-      <id>18547</id>
-      <code>18547</code>
-      <vendor_code>Nicolas Стілець PETUNIA бірюза</vendor_code>
-      <title>Nicolas Стілець PETUNIA бірюза Doctordeco</title>
-      <category>Без підлокітників</category>
-      <category_id>11</category_id>
-      <brand>Nicolas</brand>
-      <availability>Є в наявності</availability>
-      <height>74.5</height>
-      <width>52.0</width>
-      <description>Стілець PETUNIA від бренду NICOLAS – універсальне, багатофункціональне та доступне рішення. Він відмінно підійде як для організації конференції у приміщенні, так і для дозвілля на природі чи лоджії. Дана модель має плавні лінії та форми, має лаконічність і відмінно впишеться в сучасний інтер'єр.</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/pepl0000092.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">56.5 cm</param>
@@ -12087,6 +12855,7 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -12116,6 +12885,7 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -12145,6 +12915,7 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -12172,6 +12943,7 @@
       </image_link>
       <tags>
         <param name="Глибина">90 cm</param>
+        <param name="Форма">Круглий</param>
       </tags>
     </offer>
     <offer>
@@ -12205,6 +12977,8 @@
       </image_link>
       <tags>
         <param name="Глибина">56.7 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12238,6 +13012,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -12302,6 +13077,7 @@
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -12333,6 +13109,7 @@
       </image_link>
       <tags>
         <param name="Глибина">56.5 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -12366,6 +13143,7 @@
       </image_link>
       <tags>
         <param name="Глибина">64 cm</param>
+        <param name="Матеріал сидіння">Тканина</param>
       </tags>
     </offer>
     <offer>
@@ -12392,6 +13170,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Білий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12419,6 +13199,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Білий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12445,6 +13227,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Білий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12470,6 +13254,8 @@
         <param name="Розміри товару в упаковці">180 x 90 x 76 cm</param>
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12497,6 +13283,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Чорний</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12525,6 +13313,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Чорний</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12554,6 +13344,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Чорний</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12581,6 +13373,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12608,6 +13402,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12635,6 +13431,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12661,6 +13459,8 @@
         <param name="Розміри товару в упаковці">180 x 90 x 76 cm</param>
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12688,6 +13488,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Білий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12714,6 +13516,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12743,6 +13547,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Білий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12769,6 +13575,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Скло</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12795,6 +13603,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12822,6 +13632,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Білий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12849,6 +13661,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Сірий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12876,6 +13690,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Коричневий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12899,6 +13715,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12925,6 +13743,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Бежевий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12951,6 +13771,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Чорний</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -12977,6 +13799,8 @@
         <param name="Матеріал конструкції">metal</param>
         <param name="Матеріал столешниці">Кераміка</param>
         <param name="Група кольорів">Чорний</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
       </tags>
     </offer>
     <offer>
@@ -33275,36 +34099,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20251</id>
-      <code>20251</code>
-      <vendor_code>Elstead Lighting Настінний світильник BATH-CM1 IP44</vendor_code>
-      <title>Elstead Lighting Настінний світильник BATH-CM1 IP44 Doctordeco</title>
-      <category>Бра для ванної</category>
-      <category_id>35</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting BATH-CM1 IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 36 см, ширина 12 см, глибина 11,2 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/bath-cm1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20252</id>
-      <code>20252</code>
-      <vendor_code>Elstead Lighting Настінний світильник BATH-WS1 IP44</vendor_code>
-      <title>Elstead Lighting Настінний світильник BATH-WS1 IP44 Doctordeco</title>
-      <category>Бра для ванної</category>
-      <category_id>35</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting BATH-WS1 IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 36 см, ширина 12 см, глибина 11,3 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/bath-ws1.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20254</id>
       <code>20254</code>
       <vendor_code>Elstead Lighting Вуличний підвісний світильник BL48M-BLACK</vendor_code>
@@ -33965,51 +34759,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20317</id>
-      <code>20317</code>
-      <vendor_code>Elstead Lighting Вуличний світильник GZH-FF12 IP44</vendor_code>
-      <title>Elstead Lighting Вуличний світильник GZH-FF12 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Elstead Lighting GZH-FF12 IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 16 см, ширина 26 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/gzh-ff12.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20318</id>
-      <code>20318</code>
-      <vendor_code>Elstead Lighting Вуличний світильник GZH-BF2 IP44</vendor_code>
-      <title>Elstead Lighting Вуличний світильник GZH-BF2 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Elstead Lighting GZH-BF2 IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 25,3 см, ширина 16,8 см, глибина 19,9 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/gzh-bf2.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20319</id>
-      <code>20319</code>
-      <vendor_code>Elstead Lighting Вуличний світильник GZH-MALV IP44</vendor_code>
-      <title>Elstead Lighting Вуличний світильник GZH-MALV IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Elstead Lighting GZH-MALV IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 23 см, ширина 9,2 см, глибина 12,9 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/gzh-malv.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20321</id>
       <code>20321</code>
       <vendor_code>Elstead Lighting Люстра HK-BOLLA3</vendor_code>
@@ -34205,21 +34954,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20363</id>
-      <code>20363</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-CORA1-BATH IP44</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-CORA1-BATH IP44 Doctordeco</title>
-      <category>Бра для ванної</category>
-      <category_id>35</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-CORA1-BATH IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 24,1 см, ширина 12,7 см, глибина 17,2 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-cora1-bath.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20366</id>
       <code>20366</code>
       <vendor_code>Elstead Lighting Люстра KL-LACEY-SFM-AP</vendor_code>
@@ -34246,21 +34980,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-LACEY1-AP. Бренд Elstead Lighting (Велика Британія). Розміри: висота 27,3 см, ширина 12,7 см, глибина 17,9 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/kl-lacey1-ap.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20370</id>
-      <code>20370</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-MONA-S-CLP IP44</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-MONA-S-CLP IP44 Doctordeco</title>
-      <category>Бра для ванної</category>
-      <category_id>35</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-MONA-S-CLP IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 55,9 см, ширина 16,5 см, глибина 9,8 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-mona-s-clp.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34310,21 +35029,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20383</id>
-      <code>20383</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-MONA-L-NBR IP44</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-MONA-L-NBR IP44 Doctordeco</title>
-      <category>Бра для ванної</category>
-      <category_id>35</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-MONA-L-NBR IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 76,2 см, ширина 20,4 см, глибина 11,7 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-mona-l-nbr.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20386</id>
       <code>20386</code>
       <vendor_code>Elstead Lighting Настільна лампа LENA-TL-S-BLUE</vendor_code>
@@ -34366,21 +35070,6 @@
       <description>&lt;p&gt;Настінний світильник Elstead Lighting OV1-BLK-GOLD. Бренд Elstead Lighting (Велика Британія). Розміри: висота 27 см, ширина 8,5 см, глибина 17,5 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/ov1-blk-gold.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20394</id>
-      <code>20394</code>
-      <vendor_code>Elstead Lighting Вуличний настінний світильник PH1-S-OB IP44</vendor_code>
-      <title>Elstead Lighting Вуличний настінний світильник PH1-S-OB IP44 Doctordeco</title>
-      <category>Настінні</category>
-      <category_id>134</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний настінний світильник Elstead Lighting PH1-S-OB IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 43 см, ширина 17 см, глибина 24 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/ph1-s-ob.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -34745,21 +35434,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20436</id>
-      <code>20436</code>
-      <vendor_code>Elstead Lighting Вуличний настінний світильник QZ-BEDFORD2-S IP44</vendor_code>
-      <title>Elstead Lighting Вуличний настінний світильник QZ-BEDFORD2-S IP44 Doctordeco</title>
-      <category>Настінні</category>
-      <category_id>134</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний настінний світильник Elstead Lighting QZ-BEDFORD2-S IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 32,2 см, ширина 17,8 см, глибина 20,3 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/qz-bedford2-s.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20442</id>
       <code>20442</code>
       <vendor_code>Elstead Lighting Настінний світильник QZ-TAYLOR3-BATH IP44</vendor_code>
@@ -34801,21 +35475,6 @@
       <description>&lt;p&gt;Настільна лампа Elstead Lighting TF-ALDERLEY-TL-L. Бренд Elstead Lighting (Велика Британія). Розміри: висота 50,4 см, діаметр 30,4 см, глибина 30,4 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/tf-alderley-tl-l.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20446</id>
-      <code>20446</code>
-      <vendor_code>Elstead Lighting Вуличний стовпчик WX4 IP44</vendor_code>
-      <title>Elstead Lighting Вуличний стовпчик WX4 IP44 Doctordeco</title>
-      <category>Стовпчики до 70см</category>
-      <category_id>96</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний стовпчик Elstead Lighting WX4 IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 123,5 см, ширина 15,9 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/wx4.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -38315,21 +38974,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20684</id>
-      <code>20684</code>
-      <vendor_code>Trio Вуличний стовпчик Hudson 520060142 IP44</vendor_code>
-      <title>Trio Вуличний стовпчик Hudson 520060142 IP44 Doctordeco</title>
-      <category>Стовпчики до 70см</category>
-      <category_id>96</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний стовпчик Trio Hudson 520060142 IP44. Бренд Trio (Німеччина). Розміри: висота 30 см, ширина 8,5 см, глибина 8,5 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/520060142.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20685</id>
       <code>20685</code>
       <vendor_code>Trio Вуличний світильник Hoosic 522260124 IP44</vendor_code>
@@ -40700,51 +41344,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20866</id>
-      <code>20866</code>
-      <vendor_code>Trio Вуличний світильник Reality Cordoba R28222632 IP44</vendor_code>
-      <title>Trio Вуличний світильник Reality Cordoba R28222632 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Trio Reality Cordoba R28222632 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 2×2 Вт, 200 лм, 3000 K. Розміри: висота 9 см, ширина 10 см, глибина 10,5 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r28222632.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20867</id>
-      <code>20867</code>
-      <vendor_code>Trio Вуличний світильник Reality Rosario R28232631 IP44</vendor_code>
-      <title>Trio Вуличний світильник Reality Rosario R28232631 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Trio Reality Rosario R28232631 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 2×2 Вт, 200 лм, 3000 K. Розміри: висота 9 см, ширина 15 см, глибина 10,5 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r28232631.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20868</id>
-      <code>20868</code>
-      <vendor_code>Trio Вуличний настінний світильник Reality Rosario R28232632 IP44</vendor_code>
-      <title>Trio Вуличний настінний світильник Reality Rosario R28232632 IP44 Doctordeco</title>
-      <category>Настінні</category>
-      <category_id>134</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний настінний світильник Trio Reality Rosario R28232632 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 2×2 Вт, 200 лм, 3000 K. Розміри: висота 9 см, ширина 15 см, глибина 10,5 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r28232632.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20877</id>
       <code>20877</code>
       <vendor_code>Trio Підвісний світильник Reality Cameron R30654001</vendor_code>
@@ -41750,21 +42349,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20971</id>
-      <code>20971</code>
-      <vendor_code>Trio Вуличний світильник Reality Bolo R57042001 IP44</vendor_code>
-      <title>Trio Вуличний світильник Reality Bolo R57042001 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Trio Reality Bolo R57042001 IP44. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 51,5 см, діаметр 20 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r57042001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20972</id>
       <code>20972</code>
       <vendor_code>Trio Вуличний світильник Reality Bolo R57043001 IP44</vendor_code>
@@ -41776,21 +42360,6 @@
       <description>&lt;p&gt;Вуличний світильник Trio Reality Bolo R57043001 IP44. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 60,3 см, діаметр 30 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r57043001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20973</id>
-      <code>20973</code>
-      <vendor_code>Trio Вуличний світильник Reality Bolo R57044001 IP44</vendor_code>
-      <title>Trio Вуличний світильник Reality Bolo R57044001 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Trio Reality Bolo R57044001 IP44. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 71,3 см, діаметр 40 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r57044001.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -41881,36 +42450,6 @@
       <description>&lt;p&gt;Стельовий світильник Trio Reality Leavy R60463001. Бренд Trio (Німеччина). Джерело світла: цоколь E14 × 3 (лампи не входять до комплекту). Розміри: висота 73 см, діаметр 70 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/r60463001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20985</id>
-      <code>20985</code>
-      <vendor_code>Trio Вуличний стельовий світильник Reality Camaro R60501031 IP54</vendor_code>
-      <title>Trio Вуличний стельовий світильник Reality Camaro R60501031 IP54 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>104</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний стельовий світильник Trio Reality Camaro R60501031 IP54. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 8,5 см, діаметр 26 см. Ступінь захисту IP54. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60501031.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20986</id>
-      <code>20986</code>
-      <vendor_code>Trio Вуличний стельовий світильник Reality Camaro R60501042 IP54</vendor_code>
-      <title>Trio Вуличний стельовий світильник Reality Camaro R60501042 IP54 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>104</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний стельовий світильник Trio Reality Camaro R60501042 IP54. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 8,5 см, діаметр 26 см. Ступінь захисту IP54. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r60501042.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -42065,21 +42604,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20997</id>
-      <code>20997</code>
-      <vendor_code>Trio Стельовий світильник Reality Achat R62732800 IP44</vendor_code>
-      <title>Trio Стельовий світильник Reality Achat R62732800 IP44 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Achat R62732800 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×12 Вт, 1160 лм, 4000 K. Розміри: висота 9 см, діаметр 27,5 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62732800.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20998</id>
       <code>20998</code>
       <vendor_code>Trio Стельовий світильник Reality Moonika R62764000 IP44</vendor_code>
@@ -42230,21 +42754,6 @@
       <tags />
     </offer>
     <offer>
-      <id>21008</id>
-      <code>21008</code>
-      <vendor_code>Trio Стельовий світильник Reality Camillus R62921001 IP44</vendor_code>
-      <title>Trio Стельовий світильник Reality Camillus R62921001 IP44 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Camillus R62921001 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×9 Вт, 1000 лм, 3000 K. Розміри: висота 3 см, діаметр 17 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62921001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>21009</id>
       <code>21009</code>
       <vendor_code>Trio Стельовий світильник Reality Camillus R62921032 IP44</vendor_code>
@@ -42256,21 +42765,6 @@
       <description>&lt;p&gt;Стельовий світильник Trio Reality Camillus R62921032 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×9 Вт, 1000 лм, 3000 K. Розміри: висота 3 см, діаметр 17 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/uwr62921032.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21010</id>
-      <code>21010</code>
-      <vendor_code>Trio Стельовий світильник Reality Camillus R62921501 IP44</vendor_code>
-      <title>Trio Стельовий світильник Reality Camillus R62921501 IP44 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Camillus R62921501 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×13 Вт, 1500 лм, 3000 K. Розміри: висота 3 см, діаметр 26 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62921501.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -42301,21 +42795,6 @@
       <description>&lt;p&gt;Стельовий світильник Trio Reality Camillus R62922432 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×22 Вт, 2700 лм, 3000 K. Розміри: висота 3 см, діаметр 40 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/o0r62922432.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>21013</id>
-      <code>21013</code>
-      <vendor_code>Trio Стельовий світильник Reality Camillus R62931801 IP44</vendor_code>
-      <title>Trio Стельовий світильник Reality Camillus R62931801 IP44 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Camillus R62931801 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×16 Вт, 1900 лм, 3000 K. Розміри: висота 3 см, ширина 30 см, глибина 30 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62931801.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -93851,7 +94330,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/alma-doctordeco-com-ua-2.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/alma-doctordeco-com-ua-3.jpg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/alma-doctordeco-com-ua-4.jpg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/alma-doctordeco-com-ua-5.jpg</picture>
       </image_link>
       <tags />
     </offer>
@@ -98380,6 +98858,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006396.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">60 cm</param>
       </tags>
     </offer>
@@ -98404,6 +98884,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006455.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">60 cm</param>
       </tags>
     </offer>
@@ -98428,6 +98910,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006435.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">60 cm</param>
       </tags>
     </offer>
@@ -98450,6 +98934,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006363.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">60 cm</param>
       </tags>
     </offer>
@@ -98477,6 +98963,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006488.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">63 cm</param>
       </tags>
     </offer>
@@ -98504,6 +98992,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006468.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">63 cm</param>
       </tags>
     </offer>
@@ -98527,6 +99017,7 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0005834.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">63 cm</param>
       </tags>
     </offer>
@@ -98550,6 +99041,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006924.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">56 cm</param>
       </tags>
     </offer>
@@ -98575,6 +99068,7 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0007266.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">69 cm</param>
       </tags>
     </offer>
@@ -98601,6 +99095,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0005377.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98628,6 +99125,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006818.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98656,6 +99156,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000739.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">81.6 cm</param>
       </tags>
     </offer>
@@ -98678,6 +99180,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0004203.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98703,6 +99208,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001906.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98728,6 +99236,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0004286.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
         <param name="Глибина">85 cm</param>
       </tags>
     </offer>
@@ -98756,6 +99266,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000049.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
         <param name="Глибина">85 cm</param>
       </tags>
     </offer>
@@ -98783,6 +99295,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000998.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98810,6 +99324,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000538.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98826,7 +99342,6 @@ KENINGAU Doctordeco</title>
       <height>75.0</height>
       <description>FLEETWOOD від бренду NICOLAS - стильний та практичний розкладний обідній стіл з оригінальною геометричною формою основи. Стільниця виконана з міцної кераміки, стійкої до механічних пошкоджень, вологи та перепадів температур. Стіл оснащений розсувним механізмом з додатковими панелями з двох сторін, що дозволяють збільшити стіл на 80 см або 40 см. FLEETWOOD – вдале рішення для обідньої зони у сучасному стилі.</description>
       <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/md000330.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003301.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003302.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003303.jpeg</picture>
@@ -98838,6 +99353,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003309.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
         <param name="Глибина">90 cm</param>
       </tags>
     </offer>
@@ -98866,6 +99383,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0007129.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
         <param name="Глибина">85 cm</param>
       </tags>
     </offer>
@@ -98894,6 +99414,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003389.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">МДФ</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">90 cm</param>
       </tags>
     </offer>
@@ -98921,6 +99444,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0007088.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">МДФ</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -98949,6 +99475,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0006919.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Скло</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">89.5 cm</param>
       </tags>
     </offer>
@@ -98977,6 +99506,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0007319.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">89.5 cm</param>
       </tags>
     </offer>
@@ -98997,7 +99529,10 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001633.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001634.jpeg</picture>
       </image_link>
-      <tags />
+      <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
+      </tags>
     </offer>
     <offer>
       <id>18296</id>
@@ -99020,6 +99555,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0005575.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Шкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">61 cm</param>
       </tags>
     </offer>
@@ -99046,6 +99583,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000817.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">60.5 cm</param>
       </tags>
     </offer>
@@ -99071,6 +99610,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0004526.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">60.5 cm</param>
       </tags>
     </offer>
@@ -99093,6 +99634,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0003483.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">56 cm</param>
       </tags>
     </offer>
@@ -99116,6 +99659,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0001544.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">56 cm</param>
       </tags>
     </offer>
@@ -99141,6 +99686,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000896.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">58.5 cm</param>
       </tags>
     </offer>
@@ -99169,6 +99716,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0001309.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">80 cm</param>
       </tags>
     </offer>
@@ -99193,6 +99743,9 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0001575.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Форма">Круглий</param>
+        <param name="Матеріал стільниці">Кераміка</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">90 cm</param>
       </tags>
     </offer>
@@ -99220,6 +99773,8 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0000418.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Екошкіра</param>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">63 cm</param>
       </tags>
     </offer>
@@ -99243,6 +99798,7 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/oh0000444.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">63 cm</param>
       </tags>
     </offer>
@@ -99281,8 +99837,6 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/pl0000076.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000761.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000762.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000763.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000764.jpeg</picture>
       </image_link>
       <tags />
     </offer>
@@ -99494,6 +100048,7 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/out0000113.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал сидіння">Тканина</param>
         <param name="Глибина">56.5 cm</param>
       </tags>
     </offer>
