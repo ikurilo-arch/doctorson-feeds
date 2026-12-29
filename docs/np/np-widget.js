@@ -3386,15 +3386,15 @@
       ['off', NPW_ICO('off', 34), 'Кабінет', 300, ['stel', 'lyustra'], ['nastil', 'torsher']],
       ['out', NPW_ICO('out', 34), 'Вулиця / тераса', 0, ['vul'], []]
     ];
-    var A = { room: null, area: 16, h: 1, budget: 0 }, data = null, step = 0;
+    var A = { room: null, area: 16, h: 1, budget: 0, col: '' }, data = null, step = 0;
     var m = el('div', 'npw-lq');
     m.innerHTML = '<div class="npw-lq-b"><button type="button" class="npw-lq-x" aria-label="Закрити">×</button><div class="npw-lq-pg"><i></i></div><div class="npw-lq-c"></div></div>';
     var C = m.querySelector('.npw-lq-c');
     m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.npw-lq-x')) m.remove(); });
     document.body.appendChild(m);
     fetch(NPW_BASE + 'deco_lights.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); })
-      .then(function (j) { data = (j && j.d) || []; if (step === 4) result(); }).catch(function () { data = []; });
-    function pg(n) { m.querySelector('.npw-lq-pg i').style.width = (n * 25) + '%'; }
+      .then(function (j) { data = (j && j.d) || []; if (step === 5) result(); }).catch(function () { data = []; });
+    function pg(n) { m.querySelector('.npw-lq-pg i').style.width = (n * 20) + '%'; }
     function opts(title, sub, list, cb) {
       C.innerHTML = '<h3></h3><p class="s"></p><div class="npw-lq-o"></div>';
       C.querySelector('h3').textContent = title; C.querySelector('.s').textContent = sub;
@@ -3423,7 +3423,13 @@
     function s4() {
       step = 3; pg(3);
       opts('Бюджет на основний світильник?', 'Покажемо варіанти в цих межах', [['', 'до 3 000 ₴', 3000], ['', '3 000 – 8 000 ₴', 8000], ['', '8 000 – 20 000 ₴', 20000], ['', 'понад 20 000 ₴', 1e9], ['', 'Не важливо', 0]],
-        function (v) { A.budget = v; step = 4; pg(4); data ? result() : (C.innerHTML = '<p class="s">Підбираємо…</p>'); });
+        function (v) { A.budget = v; s5(); });
+    }
+    function s5() {
+      step = 4; pg(4);
+      var sw = function (c) { return '<i style="display:inline-block;width:26px;height:26px;border-radius:50%;border:1px solid #ccc;background:' + c + '"></i>'; };
+      opts('Який колір під ваш інтер\'єр?', 'Покажемо спершу світильники цього кольору', [[sw('#1d1d1b'), 'Чорний', 'black'], [sw('#fff'), 'Білий', 'white'], [sw('linear-gradient(135deg,#C5B584,#9C8C5C)'), 'Золото / латунь', 'gold'], [sw('linear-gradient(135deg,#b08a5a,#7a5a36)'), 'Дерево', 'wood'], [sw('linear-gradient(135deg,#ddd,#999)'), 'Хром / сірий', 'chrome'], ['', 'Не важливо', '']],
+        function (v) { A.col = v; step = 5; pg(5); data ? result() : (C.innerHTML = '<p class="s">Підбираємо…</p>'); });
     }
     function est(x) { return x.lm || { lyustra: 2400, stel: 1600, tochk: 400, bra: 450, torsher: 800, nastil: 450, vul: 600 }[x.t] || 500; }
     function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
@@ -3436,17 +3442,19 @@
       var main = pool(R[4], lo, hi);
       if (main.length < 3) main = pool(R[4], 0, hi);
       if (main.length < 3) main = pool(R[4], 0, 1e9);
+      function cm(x) { return !A.col ? 0 : (x.c === A.col || (A.col === 'chrome' && x.c === 'grey')) ? 0 : 1; }
       main.sort(function (a, b) {
+        if (cm(a) !== cm(b)) return cm(a) - cm(b);
         if (!need) return b.q - a.q;
         var fa = Math.abs(1 - Math.min(est(a) / need, 1.4)), fb = Math.abs(1 - Math.min(est(b) / need, 1.4));
         return (fa - fb) || (b.q - a.q);
       });
       // різноманітність: не більше одного світильника з однієї серії
       var seen = {}, pick = [];
-      main.forEach(function (x) { var k = x.n.split(' ').slice(0, 3).join(' ').toLowerCase(); if (pick.length < 3 && !seen[k]) { seen[k] = 1; pick.push(x); } });
+      main.forEach(function (x) { var k = x.n.split(' ').slice(0, 3).join(' ').toLowerCase(); if (pick.length < 6 && !seen[k]) { seen[k] = 1; pick.push(x); } });
       var acc = [];
       if (R[5].length) {
-        var ap = pool(R[5], 0, Math.max(hi * 0.6, 3000)); ap.sort(function (a, b) { return b.q - a.q; });
+        var ap = pool(R[5], 0, Math.max(hi * 0.6, 3000)); ap.sort(function (a, b) { return (cm(a) - cm(b)) || (b.q - a.q); });
         var per = {}; ap.forEach(function (x) { if (acc.length < 3 && (per[x.t] || 0) < 2) { per[x.t] = (per[x.t] || 0) + 1; acc.push(x); } });
       }
       var spots = 0;
@@ -3460,16 +3468,18 @@
           (cov ? '<small>≈ ' + cov + '% потрібного світла</small>' : '<small>В наявності</small>') + '</a>';
       }
       C.innerHTML = '<h3>Ваш підбір світла</h3><div class="npw-lq-sum">' + sum + '</div>' +
-        (pick.length ? '<div class="npw-lq-h">Основне світло</div><div class="npw-lq-g">' + pick.map(function (x) { return card(x, 1); }).join('') + '</div>' : '') +
+        (pick.length ? '<div class="npw-lq-h">Основне світло</div><div class="npw-lq-g">' + pick.map(function (x, i) { return card(x, 1).replace('<a ', i > 2 ? '<a style="display:none" data-more="1" ' : '<a '); }).join('') + '</div>' +
+          (pick.length > 3 ? '<button type="button" class="npw-lq-back npw-lq-more" style="display:block;margin:8px auto 0">Показати ще ' + (pick.length - 3) + '</button>' : '') : '') +
         (acc.length ? '<div class="npw-lq-h">Додаткове світло</div><div class="npw-lq-g">' + acc.map(function (x) { return card(x, 0); }).join('') + '</div>' : '') +
         '<button type="button" class="npw-lq-go">Точний розрахунок від дизайнера — безкоштовно</button>' +
         '<button type="button" class="npw-lq-back">Пройти ще раз</button>';
       C.querySelector('.npw-lq-go').onclick = function () {
         m.remove();
         npwLead('pidbir', 'Підбір світла: ' + R[2] + (out ? '' : ', ' + A.area + ' м², стеля ' + (A.h === 1 ? 'до 2,7' : A.h === 1.15 ? '2,7–3' : 'понад 3') + ' м, потрібно ~' + fmt(need) + ' лм') +
-          (A.budget ? ', бюджет до ' + (A.budget === 1e9 ? 'понад 20 000' : fmt(A.budget)) + ' ₴' : ''));
+          (A.budget ? ', бюджет до ' + (A.budget === 1e9 ? 'понад 20 000' : fmt(A.budget)) + ' ₴' : '') + (A.col ? ', колір: ' + A.col : ''));
       };
-      C.querySelector('.npw-lq-back').onclick = s1;
+      var mb = C.querySelector('.npw-lq-more'); if (mb) mb.onclick = function () { C.querySelectorAll('[data-more]').forEach(function (a) { a.style.display = 'block'; }); mb.remove(); };
+      C.querySelectorAll('.npw-lq-back:not(.npw-lq-more)')[0].onclick = s1;
     }
     s1();
   }
