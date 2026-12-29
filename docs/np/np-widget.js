@@ -2124,10 +2124,13 @@
     }
     var brandEl = document.querySelector('.good-brand__title');
     var brand = brandEl ? brandEl.textContent.trim() : '';
-    function yrs(k) { return k === 1 ? '1 рік' : (k < 5 ? k + ' роки' : k + ' років'); }
+    function yrs(k) { if (k && k.m) return k.m + ' місяців'; return k === 1 ? '1 рік' : (k < 5 ? k + ' роки' : k + ' років'); }
     npwSpecs().then(function (sp) {
       var w = null, b = brand.toLowerCase();
       Object.keys(sp.warranty || {}).forEach(function (k) { if (b.indexOf(k) !== -1) w = sp.warranty[k]; });
+      // гарантія конкретної моделі з опису (EMM дає 18/36/60 міс. залежно від моделі — дані emm.ua)
+      var dm = (document.body.textContent || '').match(/Гаранті[яї](?: виробника)?:?\s*(\d{1,3})\s*місяц/i);
+      if (dm) { var mo = +dm[1]; w = mo % 12 === 0 ? mo / 12 : { m: mo }; }
       return fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/reviews.json?d=' + Math.floor(Date.now() / 86400000))
         .then(function (r) { return r.json(); }).catch(function () { return {}; })
         .then(function (rv) {
