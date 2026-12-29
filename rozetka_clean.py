@@ -646,6 +646,16 @@ def build(src, dst, enrich_path=None):
                     art = o.get("id")
                 o.find("name").text = f"{o.findtext('name')} {art}"
                 stats["dup_fixed"] += 1
+    # модерація Rozetka 29.12 (заявка 4955239), дані від Ігоря
+    for o in offers:
+        if o.get("id") == "3080":   # Silence Imperium: на фото значок «18 міс.», гарантія 24 міс. — фото без значків
+            for pic in o.findall("picture"):
+                if "silence-imperium" in (pic.text or ""):
+                    pic.text = "https://ikurilo-arch.github.io/doctorson-feeds/img/silence-imperium-3080.jpg"
+        if o.get("id") == "2918":   # топер BRN Gel Memory: висота 7 см (на сайті помилково 5)
+            for p in o.findall("param"):
+                if (p.get("name") or "").startswith("Висота"):
+                    p.text = "7"
     # модерація 29.12: «розмір у назві та характеристиках різний» → розмір у назві з характеристик (см)
     for o in offers:
         nm = o.find("name")
