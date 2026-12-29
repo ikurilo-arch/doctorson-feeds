@@ -1,0 +1,35 @@
+name = "site-edge"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Працює лише на сторінках (не на картинках/стилях), щоб не витрачати ліміт запитів
+routes = [
+  { pattern = "doctorson.com.ua/", zone_name = "doctorson.com.ua" },
+  { pattern = "doctorson.com.ua/uk*", zone_name = "doctorson.com.ua" },
+  { pattern = "doctorson.com.ua/ru*", zone_name = "doctorson.com.ua" },
+  { pattern = "doctorson.com.ua/llms*", zone_name = "doctorson.com.ua" },
+  { pattern = "doctorson.com.ua/robots.txt", zone_name = "doctorson.com.ua" },
+  { pattern = "doctorson.com.ua/sitemap*", zone_name = "doctorson.com.ua" },
+  { pattern = "doctorson.com.ua/_bots*", zone_name = "doctorson.com.ua" },
+  { pattern = "doctordeco.com.ua/", zone_name = "doctordeco.com.ua" },
+  { pattern = "doctordeco.com.ua/uk*", zone_name = "doctordeco.com.ua" },
+  { pattern = "doctordeco.com.ua/ru*", zone_name = "doctordeco.com.ua" },
+  { pattern = "doctordeco.com.ua/llms*", zone_name = "doctordeco.com.ua" },
+  { pattern = "doctordeco.com.ua/robots.txt", zone_name = "doctordeco.com.ua" },
+  { pattern = "doctordeco.com.ua/sitemap*", zone_name = "doctordeco.com.ua" },
+  { pattern = "doctordeco.com.ua/_bots*", zone_name = "doctordeco.com.ua" },
+]
+
+[triggers]
+crons = ["30 2 * * *"]   # щодня: видалити записи старші 90 днів
+
+[[rules]]
+type = "Text"
+globs = ["**/*.txt"]
+fallthrough = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "site-bots"
+database_id = "D1_ID"

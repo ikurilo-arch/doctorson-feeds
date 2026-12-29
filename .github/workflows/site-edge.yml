@@ -1,0 +1,25 @@
+name: Розгортання site-edge (llms.txt, robots.txt, журнал ботів) — Cloudflare Worker
+on:
+  workflow_dispatch:   # запускаємо вручну, коли домени вже в Cloudflare
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: База D1 для журналу ботів
+        working-directory: site-edge
+        run: |
+          id=$(npx --yes wrangler@4 d1 list --json | python3 -c "import json,sys;print(next((d['uuid'] for d in json.load(sys.stdin) if d['name']=='site-bots'),''))")
+          if [ -z "$id" ]; then npx --yes wrangler@4 d1 create site-bots; id=$(npx --yes wrangler@4 d1 list --json | python3 -c "import json,sys;print(next(d['uuid'] for d in json.load(sys.stdin) if d['name']=='site-bots'))"); fi
+          sed -i "s/D1_ID/$id/" wrangler.toml
+          npx --yes wrangler@4 d1 execute site-bots --remote --file schema.sql
+      - name: Розгортання
+        working-directory: site-edge
+        run: npx --yes wrangler@4 deploy

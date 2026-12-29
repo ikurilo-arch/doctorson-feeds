@@ -1,0 +1,45 @@
+User-agent: *
+Disallow: /*search*
+Disallow: /*gclid*
+Disallow: /*utm_source=
+Disallow: /*_openstat=
+Disallow: *cart
+Disallow: *stranica-blagodarnosti
+Disallow: *?filters*
+Disallow: *&filters*
+Disallow: *?sorting*
+Disallow: *&sorting*
+Disallow: *page*
+
+# AI-пошук і AI-асистенти: доступ дозволено (ChatGPT, Claude, Perplexity, Gemini, Apple, Meta, Copilot)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bingbot
+Disallow: /*search*
+Disallow: /*gclid*
+Disallow: /*utm_source=
+Disallow: *cart
+Disallow: *stranica-blagodarnosti
+Disallow: *?filters*
+Disallow: *&filters*
+Disallow: *?sorting*
+Disallow: *&sorting*
+
+User-agent: dotbot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Короткий опис магазину для ШІ-асистентів: https://doctorson.com.ua/llms.txt
+# Повний каталог для ШІ-асистентів: https://doctorson.com.ua/llms-full.txt
+Sitemap: https://doctorson.com.ua/sitemap.xml
