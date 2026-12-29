@@ -2934,6 +2934,42 @@
     else window.addEventListener('load', function () { setTimeout(function () { go(8); }, 300); });
   }
 
+  /* ---------- doctorson, телефон: закріплена смуга «ціна + Купити» внизу картки товару (ціна й кнопка були лише після 2 екранів) ---------- */
+  function initSonStickyBuy() {
+    if (!/doctorson\.com\.ua$/.test(location.hostname) || document.querySelector('.npw-sb')) return;
+    var priceEl = document.querySelector('.good-page__price'), buy = document.querySelector('.good-page__buttons .js_buy-good');
+    if (!priceEl || !buy) return;
+    var st = el('style');
+    st.textContent = '.npw-sb{display:none}@media(max-width:767px){.npw-sb{position:fixed;left:0;right:0;bottom:0;z-index:9990;display:flex;align-items:center;gap:12px;' +
+      'padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#0b0b0b;border-top:1px solid #C5B584;transform:translateY(110%);transition:transform .25s}' +
+      '.npw-sb.on{transform:none}.npw-sb-p{flex:1;min-width:0;color:#fff;font-size:20px;font-weight:600;line-height:1.1;white-space:nowrap}' +
+      '.npw-sb-p s{display:block;color:#888;font-size:13px;font-weight:400}' +
+      '.npw-sb-b{flex:0 0 auto;padding:13px 26px;border:0;border-radius:10px;background:#C5B584;color:#111;font:inherit;font-weight:700;font-size:16px;letter-spacing:.04em;text-transform:uppercase}' +
+      'body.npw-sb-up #ds-telegram-button{bottom:84px!important}body.npw-sb-up .npwc-b{bottom:146px!important}body.npw-sb-up .npwc-p{bottom:204px!important}}';
+    document.head.appendChild(st);
+    var bar = el('div', 'npw-sb'), pr = el('div', 'npw-sb-p'), bt = el('button', 'npw-sb-b', 'Купити');
+    bt.type = 'button'; bar.appendChild(pr); bar.appendChild(bt); document.body.appendChild(bar);
+    function fmt() {
+      var a = priceEl.querySelector('.action'), o = priceEl.querySelector('.old');
+      var now = (a ? a.textContent : priceEl.textContent).replace(/[^\d]/g, ''), old = o ? o.textContent.replace(/[^\d]/g, '') : '';
+      if (!now) { pr.textContent = ''; return; }
+      var f = function (x) { return (+x).toLocaleString('uk-UA') + ' ₴'; };
+      pr.innerHTML = (old && old !== now ? '<s>' + f(old) + '</s>' : '') + f(now);
+    }
+    fmt();
+    new MutationObserver(fmt).observe(priceEl, { childList: true, subtree: true, characterData: true });
+    bt.addEventListener('click', function () { buy.click(); });
+    var seen = false;
+    function upd() {
+      var r = buy.getBoundingClientRect(), on = !seen && !(r.top < innerHeight && r.bottom > 0) && !!pr.textContent;
+      bar.classList.toggle('on', on); document.body.classList.toggle('npw-sb-up', on && innerWidth <= 767);
+    }
+    /* смугу ховаємо, коли видно справжню кнопку */
+    if ('IntersectionObserver' in window) new IntersectionObserver(function () { upd(); }).observe(buy);
+    addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd);
+    upd();
+  }
+
   /* ---------- обидва сайти: «Порадник» — нюанси, про які клієнт не знає, перш ніж купити ---------- */
   function initAdvisor() {
     if (window.__npwAdv) return;
@@ -4031,7 +4067,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initBlackout(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initBlackout(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
