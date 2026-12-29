@@ -809,7 +809,10 @@
     var st = el('style'); st.id = 'npw-tgc';
     st.textContent = '@media(max-width:575px){#ds-telegram-button{padding:6px!important;gap:0!important;min-height:0!important}' +
       '#ds-telegram-button>:not(.ds-tg-icon){display:none!important}#ds-telegram-button .ds-tg-icon{width:44px!important;height:44px!important;flex-basis:44px!important}' +
-      '.npwc-b{bottom:74px!important;right:12px!important}.npwc-p{bottom:132px!important}}';
+      '#dd-telegram-button{padding:6px!important;gap:0!important;min-height:0!important}#dd-telegram-button>:not(.dd-tg-icon){display:none!important}#dd-telegram-button .dd-tg-icon{width:44px!important;height:44px!important;flex-basis:44px!important}' +
+      '.npwc-b{bottom:74px!important;right:12px!important}.npwc-p{bottom:132px!important}' +
+      /* DoctorDeco: на картці товару внизу закріплена смуга «ціна + Купити» — кнопки чату не повинні її закривати */
+      'body:has(.mobile-price-fixed.active) #dd-telegram-button{bottom:136px!important}body:has(.mobile-price-fixed.active) .npwc-b{bottom:198px!important}body:has(.mobile-price-fixed.active) .npwc-p{bottom:256px!important}}';
     // DoctorDeco «Про нас»: у теми не задано шрифт для тексту — браузер брав стандартний (Times/Arial)
     st.textContent += '.about-us-text,.about-us-text *,.choice-of-beds-text,.choice-of-beds-text *,.main-slider-text,.main-slider-text *{font-family:robotoregular,Roboto,sans-serif!important}.choice-of-beds-text{line-height:1.6}.choice-of-beds-text p{margin:0 0 12px}' +
       '.about-us-text{line-height:1.65}.about-us-text p{margin:0 0 14px}.about-us-text b,.about-us-text strong{font-family:roboto_mediumregular,Roboto,sans-serif!important}';
@@ -2878,7 +2881,7 @@
   function initBlackout() {
     var son = /doctorson\.com\.ua$/.test(location.hostname), deco = /doctordeco/.test(location.hostname);
     if ((!son && !deco) || document.querySelector('.npw-bo')) return;
-    var cart = son ? /\/catalog\/cart\/?$/.test(location.pathname) : /\/cart\/?$/.test(location.pathname);
+    var cart = son ? /\/catalog\/(cart|order)\/?$/.test(location.pathname) : /\/(cart|order|checkout)\/?$/.test(location.pathname);
     var host = null, before = null;
     if (cart) {
       before = [].filter.call(document.querySelectorAll('a, button'), function (x) { return /оформити замовлення|оформить заказ/i.test(x.textContent); })[0];
