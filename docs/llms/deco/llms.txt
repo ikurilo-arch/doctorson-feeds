@@ -9,7 +9,7 @@
 - Безкоштовний розрахунок освітлення для квартири чи будинку; монтаж — платно.
 - Оплата карткою, частинами monobank.
 
-Оновлено: 2026-12-28. Ціни в гривнях, актуальні на дату оновлення; точну ціну та наявність показує сторінка товару.
+Оновлено: 2026-12-29. Ціни в гривнях, актуальні на дату оновлення; точну ціну та наявність показує сторінка товару.
 
 ## Основні сторінки
 
@@ -176,6 +176,7 @@
 
 ## Бра
 
+- [Бра EGLO Calmeilles 1 хром кришталь 3×E14](https://doctordeco.com.ua/uk/wl3-e14-chromkristall-calmeilles-1-hrom): EGLO; 6 734 грн; в наявності
 - [Бра EGLO Calmeilles кришталь 3×E14](https://doctordeco.com.ua/uk/wl3-e14-mskristall-calmeilles): EGLO; 7 950 грн; в наявності
 - [Бра EGLO Copillos чорний LED](https://doctordeco.com.ua/uk/led-wl1-mtouch-swsw-transp-copillos): EGLO; 5 602 грн; в наявності
 - [Бра EGLO Jabaloyas чорний золотий 1×E27](https://doctordeco.com.ua/uk/wl1-e27-schwarzgold-jabaloyas): EGLO; 4 661 грн; в наявності
@@ -229,13 +230,12 @@
 - [Бра Ideal Lux Bean round ap Білий](https://doctordeco.com.ua/uk/bean-round-ap-white): Ideal Lux; 2 744 грн; в наявності
 - [Бра Ideal Lux Bean square ap](https://doctordeco.com.ua/uk/bean-square-ap): Ideal Lux; 2 744 грн; в наявності
 - [Бра Ideal Lux Bean square ap Білий](https://doctordeco.com.ua/uk/bean-square-ap-white): Ideal Lux; 2 744 грн; в наявності
+- [Бра Ideal Lux Bean square ap Нікель](https://doctordeco.com.ua/uk/bean-square-ap-nikely): Ideal Lux; 2 744 грн; в наявності
 - [Бра Ideal Lux Bob mini ap2](https://doctordeco.com.ua/uk/bob-mini-ap2): Ideal Lux; 4 410 грн; в наявності
 - [Бра Ideal Lux Bonjour ap d60 Хром](https://doctordeco.com.ua/uk/bonjour-ap-d60-hrom): Ideal Lux; 8 575 грн; в наявності
 - [Бра Ideal Lux Bow ap d26 Антикварна латунь](https://doctordeco.com.ua/uk/bow-ap-d26-antique-brass): Ideal Lux; 6 174 грн; в наявності
 - [Бра Ideal Lux Bow ap d46 Нікель](https://doctordeco.com.ua/uk/bow-ap-d46-nikely): Ideal Lux; 6 125 грн; в наявності
 - [Бра Ideal Lux Carlton ap3 Хром](https://doctordeco.com.ua/uk/carlton-ap3-hrom): Ideal Lux; 8 771 грн; в наявності
-- [Бра Ideal Lux Click ap d20](https://doctordeco.com.ua/uk/click-ap-d20): Ideal Lux; 4 263 грн; в наявності
-- [Бра Ideal Lux Essence ap 11w Чорний](https://doctordeco.com.ua/uk/essence-ap-11w-black): Ideal Lux; 7 350 грн; в наявності
 
 ## Світильник стельовий
 
@@ -368,11 +368,11 @@
 - [Врізний світильник EGLO FUEVA 1 94062](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-1-94062): EGLO; 530 грн; в наявності
 - [Врізний світильник EGLO FUEVA 1 94518](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-1-94518): EGLO; 427 грн; в наявності
 - [Врізний світильник EGLO FUEVA 1 94519](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-1-94519): EGLO; 321 грн; в наявності
-- [Врізний світильник EGLO FUEVA 5 99132](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-5-99132): EGLO; 655 грн; в наявності
 - [Врізний світильник EGLO FUEVA 5 99133](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-5-99133): EGLO; 898 грн; в наявності
 - [Врізний світильник EGLO FUEVA 5 99147](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-5-99147): EGLO; 480 грн; в наявності
 - [Врізний світильник EGLO FUEVA 5 99156](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-5-99156): EGLO; 471 грн; в наявності
 - [Врізний світильник EGLO FUEVA 5 99157](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-5-99157): EGLO; 655 грн; в наявності
+- [Врізний світильник EGLO FUEVA 5 99162](https://doctordeco.com.ua/uk/vrizniy-svitilynik-eglo-fueva-5-99162): EGLO; 691 грн; в наявності
 
 ## Меблі для спальні
 
@@ -397,6 +397,22 @@
 - [Вуличний вбудований світильник Ideal Lux Wire 1.5w Білий](https://doctordeco.com.ua/uk/wire-15w-white): Ideal Lux; 1 862 грн; в наявності
 - [Вуличний вбудований світильник Italux Rovato ONFL-0224-3K IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-italux-rovato-onfl-0224-3k-ip65): Italux; 1 815 грн; в наявності
 - [Вуличний вбудований світильник Italux Rovato ONFL-0224-4K IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-italux-rovato-onfl-0224-4k-ip65): Italux; 1 815 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski ABBY LED 11528 IP54](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-abby-led-11528-ip54): Nowodvorski; 1 870 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski AVA LED 11530 IP54](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-ava-led-11530-ip54): Nowodvorski; 1 870 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski BASALT 3412 IP44](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-basalt-3412-ip44): Nowodvorski; 1 957 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski BAY 8164 IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-bay-8164-ip65): Nowodvorski; 1 870 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski BAY 8165 IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-bay-8165-ip65): Nowodvorski; 2 015 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski CIRCLET LED 8163 IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-circlet-led-8163-ip65): Nowodvorski; 1 929 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski INA 4907 IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-ina-4907-ip65): Nowodvorski; 1 261 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski OIA LED 9102](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-oia-led-9102): Nowodvorski; 2 015 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski OIA LED 9103](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-oia-led-9103): Nowodvorski; 2 015 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski PAOLI 9554 IP67](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-paoli-9554-ip67): Nowodvorski; 2 683 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski PAT LED 8162 IP65](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-pat-led-8162-ip65): Nowodvorski; 1 725 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski PICCO LED 9104 IP67](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-picco-led-9104-ip67): Nowodvorski; 2 885 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski PICCO LED 9105 IP67](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-picco-led-9105-ip67): Nowodvorski; 2 306 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski PICCO LED 9106 IP67](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-picco-led-9106-ip67): Nowodvorski; 2 015 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski STEP LED 6907 IP44](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-step-led-6907-ip44): Nowodvorski; 2 160 грн; в наявності
+- [Вуличний вбудований світильник Nowodvorski STEP LED 6908 IP44](https://doctordeco.com.ua/uk/vulichniy-vbudovaniy-svitilynik-nowodvorski-step-led-6908-ip44): Nowodvorski; 2 160 грн; в наявності
 - [Вуличний настінний світильник Azzardo Jason 2 Ip65 темно-сірий AZ5220](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-azzardo-jason-2-ip65-temno-siriy-az5220): Azzardo; 2 056 грн; в наявності
 - [Вуличний настінний світильник Azzardo Jason 2 Ip65 чорний AZ5219](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-azzardo-jason-2-ip65-chorniy-az5219): Azzardo; 2 056 грн; в наявності
 - [Вуличний настінний світильник Azzardo Jason 2 Sq Ip65 темно-сірий AZ5224](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-azzardo-jason-2-sq-ip65-temno-siriy-az5224): Azzardo; 2 194 грн; в наявності
@@ -424,22 +440,6 @@
 - [Вуличний настінний світильник EGLO CITY 99568](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-city-99568): EGLO; 2 940 грн; в наявності
 - [Вуличний настінний світильник EGLO CROPANI 902441](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-cropani-902441): EGLO; 1 255 грн; в наявності
 - [Вуличний настінний світильник EGLO CROPANI 902442](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-cropani-902442): EGLO; 1 567 грн; в наявності
-- [Вуличний настінний світильник EGLO IZZALINI 900995](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-izzalini-900995): EGLO; 1 496 грн; в наявності
-- [Вуличний настінний світильник EGLO JABAGA 900275](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-jabaga-900275): EGLO; 1 408 грн; в наявності
-- [Вуличний настінний світильник EGLO LATERNA 4 22468](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-laterna-4-22468): EGLO; 1 348 грн; в наявності
-- [Вуличний настінний світильник EGLO RIFORANO 98725](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-riforano-98725): EGLO; 4 790 грн; в наявності
-- [Вуличний настінний світильник EGLO SALLE 901033](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-salle-901033): EGLO; 1 742 грн; в наявності
-- [Вуличний настінний світильник EGLO TOMELLOSO 902038](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-tomelloso-902038): EGLO; 1 651 грн; в наявності
-- [Вуличний настінний світильник EGLO TOMELLOSO 902041](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-tomelloso-902041): EGLO; 2 032 грн; в наявності
-- [Вуличний настінний світильник EGLO TREVIOLO 98746](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-treviolo-98746): EGLO; 3 517 грн; в наявності
-- [Вуличний настінний світильник EGLO VALDEO 96239](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-valdeo-96239): EGLO; 3 691 грн; в наявності
-- [Вуличний настінний світильник EGLO VALDEO 96241](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-valdeo-96241): EGLO; 3 691 грн; в наявності
-- [Вуличний настінний світильник EGLO VILLAGRAZIA 98154](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-eglo-villagrazia-98154): EGLO; 7 026 грн; в наявності
-- [Вуличний настінний світильник Elstead Lighting BL21-BLACK-E27](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-elstead-lighting-bl21-black-e27): Elstead Lighting; 5 768 грн; в наявності
-- [Вуличний настінний світильник Elstead Lighting FE-CHELSEAHBR2 IP44](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-elstead-lighting-fe-chelseahbr2-ip44): Elstead Lighting; 8 785 грн; в наявності
-- [Вуличний настінний світильник Elstead Lighting HK-WABASH2-M IP44](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-elstead-lighting-hk-wabash2-m-ip44): Elstead Lighting; 8 652 грн; в наявності
-- [Вуличний настінний світильник Elstead Lighting HYDE-PARK-BR IP44](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-elstead-lighting-hyde-park-br-ip44): Elstead Lighting; 24 402 грн; в наявності
-- [Вуличний настінний світильник Elstead Lighting PH1-S-OB IP44](https://doctordeco.com.ua/uk/vulichniy-nastinniy-svitilynik-elstead-lighting-ph1-s-ob-ip44): Elstead Lighting; 11 003 грн; в наявності
 
 ## Дзеркала
 
@@ -453,7 +453,7 @@
 
 - [Картина EGLO Alaminos 900×1200 мм 423052](https://doctordeco.com.ua/uk/bild-900x1200-alaminos-tz): EGLO; 12 245 грн; в наявності; розміри: 900×120
 - [Картина EGLO Alaminos 900×1200 мм 423122](https://doctordeco.com.ua/uk/bild-900x1200-alaminos-2w): EGLO; 12 290 грн; в наявності; розміри: 900×120
-- [Картина EGLO Renabie білий 315×415 мм](https://doctordeco.com.ua/uk/bilderrahmen-315x415-weiss-renabie): EGLO; 714 грн; в наявності; розміри: 315×415
+- [Картина EGLO Renabie білий 31,5×41,6 см](https://doctordeco.com.ua/uk/bilderrahmen-315x415-weiss-renabie): EGLO; 714 грн; в наявності
 - [Картина EGLO Roberval 322×422 мм](https://doctordeco.com.ua/uk/bild-322x422-roberval): EGLO; 1 104 грн; в наявності; розміри: 322×422
 - [Картина EGLO Roberval 325×425 мм](https://doctordeco.com.ua/uk/bild-325x425-roberval-nj): EGLO; 1 383 грн; в наявності; розміри: 325×425
 - [Картина EGLO Roberval 330×430 мм 423091](https://doctordeco.com.ua/uk/bild-330x430-roberval-8i): EGLO; 1 121 грн; в наявності; розміри: 330×430
@@ -468,57 +468,72 @@
 ## Вази
 
 - [Ваза EGLO Abucay нікель висота 175 мм](https://doctordeco.com.ua/uk/vase-h-175-nickel-abucay): EGLO; 1 674 грн; в наявності
+- [Ваза EGLO Abucay нікель висота 250 мм](https://doctordeco.com.ua/uk/vase-h-250-nickel-abucay): EGLO; 2 511 грн; в наявності
 - [Ваза EGLO Anjabe Ø125 висота 165 мм](https://doctordeco.com.ua/uk/vase-h-165-o125-anjabe): EGLO; 1 169 грн; в наявності
-- [Ваза EGLO Anjabe Ø70 висота 175 мм](https://doctordeco.com.ua/uk/vase-h-175-o70-anjabe): EGLO; 724 грн; в наявності
 - [Ваза EGLO Anjabe висота 180 мм](https://doctordeco.com.ua/uk/vase-h-180-anjabe): EGLO; 1 688 грн; в наявності
 - [Ваза EGLO Ankarefo нікель 255×50×300 мм](https://doctordeco.com.ua/uk/vase-255x50x300-nickel-ankarefo): EGLO; 2 511 грн; в наявності; розміри: 255×50
+- [Ваза EGLO Ankarefo нікель висота 575 мм](https://doctordeco.com.ua/uk/vase-l-430-h-575-nickel-ankarefo): EGLO; 7 210 грн; в наявності
+- [Ваза EGLO Ankarefo нікель висота 785 мм](https://doctordeco.com.ua/uk/vase-l-385-h-785-nickel-ankarefo): EGLO; 8 657 грн; в наявності
+- [Ваза EGLO Cantilan Ø7 висота 35 см](https://doctordeco.com.ua/uk/vase-h-355-ivory-cantilan): EGLO; 1 539 грн; в наявності
 - [Ваза EGLO Cantilan висота 215 мм](https://doctordeco.com.ua/uk/vase-h-215-cantilan-14): EGLO; 2 299 грн; в наявності
-- [Ваза EGLO Cantilan висота 355 мм](https://doctordeco.com.ua/uk/vase-h-355-ivory-cantilan): EGLO; 1 539 грн; в наявності
 - [Ваза EGLO Delnite Ø100 висота 250 мм](https://doctordeco.com.ua/uk/vase-h-250-o100-delnite): EGLO; 741 грн; в наявності
-- [Ваза EGLO Delnite Ø85 висота 200 мм](https://doctordeco.com.ua/uk/vase-h-200-o85-delnite): EGLO; 741 грн; в наявності
+- [Ваза EGLO Delnite Ø15 висота 20 см](https://doctordeco.com.ua/uk/vase-h-200-o85-delnite): EGLO; 741 грн; в наявності
 - [Ваза EGLO Delnite Ø90 висота 260 мм 421076](https://doctordeco.com.ua/uk/vase-h-260-o90-delnite): EGLO; 863 грн; в наявності
 - [Ваза EGLO Delnite Ø90 висота 260 мм 421077](https://doctordeco.com.ua/uk/vase-h-260-o90-delnite-bc): EGLO; 1 070 грн; в наявності
 - [Ваза EGLO Delnite Ø90 висота 260 мм 421078](https://doctordeco.com.ua/uk/vase-h-260-o90-delnite-wh): EGLO; 1 070 грн; в наявності
 - [Ваза EGLO Fihety висота 225 мм](https://doctordeco.com.ua/uk/vase-h-225-fihety): EGLO; 1 171 грн; в наявності
+- [Ваза EGLO Miouski чорний Ø20 висота 39 см](https://doctordeco.com.ua/uk/vase-h-400-schwarz-miouski): EGLO; 3 043 грн; в наявності
 - [Ваза EGLO Miouski чорний висота 300 мм](https://doctordeco.com.ua/uk/vase-h-300-schwarz-miouski): EGLO; 2 789 грн; в наявності
-- [Ваза EGLO Miouski чорний висота 400 мм](https://doctordeco.com.ua/uk/vase-h-400-schwarz-miouski): EGLO; 3 043 грн; в наявності
+- [Ваза EGLO Nilgaut нікель висота 405 мм](https://doctordeco.com.ua/uk/vase-h-405-nickel-nilgaut): EGLO; 3 325 грн; в наявності
 - [Ваза EGLO Padada висота 205 мм](https://doctordeco.com.ua/uk/vase-h-205-padada): EGLO; 1 539 грн; в наявності
-- [Ваза EGLO Siranana Ø130 висота 120 мм 421213](https://doctordeco.com.ua/uk/vase-h-120-o130-siranana-zv): EGLO; 1 113 грн; в наявності
-- [Ваза EGLO Siranana Ø130 висота 120 мм 421214](https://doctordeco.com.ua/uk/vase-h-120-o130-siranana-3e): EGLO; 1 121 грн; в наявності
+- [Ваза EGLO Prush 175×110×450 мм](https://doctordeco.com.ua/uk/vase-175x110x450-prush): EGLO; 3 482 грн; в наявності; розміри: 175×110
+- [Ваза EGLO Prush 185×105×380 мм](https://doctordeco.com.ua/uk/vase-185x105x380-prush): EGLO; 2 948 грн; в наявності; розміри: 185×105
+- [Ваза EGLO Siranana Ø13 висота 11,8 см 421213](https://doctordeco.com.ua/uk/vase-h-120-o130-siranana-zv): EGLO; 1 113 грн; в наявності
+- [Ваза EGLO Siranana Ø13 висота 11,8 см 421214](https://doctordeco.com.ua/uk/vase-h-120-o130-siranana-3e): EGLO; 1 121 грн; в наявності
 - [Ваза EGLO Siranana Ø140 висота 200 мм](https://doctordeco.com.ua/uk/vase-h-200-o140-siranana): EGLO; 1 688 грн; в наявності
 - [Ваза EGLO Sominot висота 215 мм 421127](https://doctordeco.com.ua/uk/vase-h-215-l-230-sominot-db): EGLO; 2 299 грн; в наявності
 - [Ваза EGLO Sominot висота 215 мм 421129](https://doctordeco.com.ua/uk/vase-h-215-l-230-sominot): EGLO; 2 299 грн; в наявності
 - [Ваза EGLO Tadoussac нікель висота 250 мм](https://doctordeco.com.ua/uk/vase-h-250-nickel-tadoussac): EGLO; 2 231 грн; в наявності
+- [Ваза EGLO Talacogon 12,5×35 см](https://doctordeco.com.ua/uk/vase-h-355-talacogon): EGLO; 3 325 грн; в наявності
 - [Ваза EGLO Talacogon висота 250 мм](https://doctordeco.com.ua/uk/vase-h-250-talacogon): EGLO; 2 511 грн; в наявності
 - [Ваза EGLO Tanambo 100×100×200 мм](https://doctordeco.com.ua/uk/vase-100x100x200-tanambo): EGLO; 1 231 грн; в наявності; розміри: 100×100
 - [Ваза EGLO Tanambo 115×115×240 мм](https://doctordeco.com.ua/uk/vase-115x115x240-tanambo): EGLO; 1 274 грн; в наявності; розміри: 115×115
-- [Декоративний глечик EGLO Forleyet висота 60 мм](https://doctordeco.com.ua/uk/deko-krug-h-60-forleyet): EGLO; 2 565 грн; в наявності
+- [Декоративний глечик EGLO Forleyet 43,5×5,5 см](https://doctordeco.com.ua/uk/deko-krug-h-60-forleyet): EGLO; 2 565 грн; в наявності
 
 ## Статуетки та фігурки
 
+- [Статуетка EGLO Auliye коричневий 150×65×155 мм](https://doctordeco.com.ua/uk/elefant-150x65x155-braun-auliye): EGLO; 1 339 грн; в наявності; розміри: 150×65
 - [Статуетка EGLO Baligian 230×65×390 мм](https://doctordeco.com.ua/uk/hirsch-230x65x390-baligian): EGLO; 1 785 грн; в наявності; розміри: 230×65
 - [Статуетка EGLO Baligian 420×75×690 мм](https://doctordeco.com.ua/uk/hirsch-420x75x690-baligian): EGLO; 4 807 грн; в наявності; розміри: 420×75
-- [Статуетка EGLO Baliguian висота 260 мм](https://doctordeco.com.ua/uk/deko-rentier-h-260-baliguian): EGLO; 763 грн; в наявності
+- [Статуетка EGLO Baliguian 18,5×25,5 см](https://doctordeco.com.ua/uk/deko-rentier-h-260-baliguian): EGLO; 763 грн; в наявності
 - [Статуетка EGLO Baliguian висота 370 мм](https://doctordeco.com.ua/uk/deko-rentier-h-370-baliguian): EGLO; 1 867 грн; в наявності
 - [Статуетка EGLO Baliguian нікель 130×50×200 мм](https://doctordeco.com.ua/uk/hirsch-130x50x200-nickel-baliguian): EGLO; 470 грн; в наявності; розміри: 130×50
 - [Статуетка EGLO Clonony 215×150×235 мм](https://doctordeco.com.ua/uk/glasvase-215x150x235-clonony): EGLO; 1 759 грн; в наявності; розміри: 215×150
+- [Статуетка EGLO Fanambana сірий висота 530 мм](https://doctordeco.com.ua/uk/alu-vase-h-530-grau-fanambana): EGLO; 3 702 грн; в наявності
 - [Статуетка EGLO Felicien білий](https://doctordeco.com.ua/uk/keramikvase-weiss-felicien-k2): EGLO; 2 477 грн; в наявності
 - [Статуетка EGLO Gifu висота 460 мм](https://doctordeco.com.ua/uk/deko-objekt-h-460-gifu): EGLO; 2 557 грн; в наявності
 - [Статуетка EGLO Gifu нікель](https://doctordeco.com.ua/uk/deko-baum-nickel-gifu): EGLO; 1 427 грн; в наявності
-- [Статуетка EGLO Hokuta чорний дерево висота 235 мм](https://doctordeco.com.ua/uk/deko-objekt-h-235-schwarzholz-hokuta): EGLO; 1 942 грн; в наявності
+- [Статуетка EGLO Hokuta чорний дерево 25×33,5 см](https://doctordeco.com.ua/uk/deko-objekt-h-235-schwarzholz-hokuta): EGLO; 1 942 грн; в наявності; розміри: 25×33
 - [Статуетка EGLO Ishikari висота 150 мм](https://doctordeco.com.ua/uk/deko-elefant-h-150-ishikari): EGLO; 1 648 грн; в наявності
+- [Статуетка EGLO Ishikari висота 205 мм](https://doctordeco.com.ua/uk/deko-elefant-h-205-ishikari): EGLO; 2 206 грн; в наявності
 - [Статуетка EGLO Ishikari висота 210 мм](https://doctordeco.com.ua/uk/deko-pferd-h-210-ishikari): EGLO; 1 648 грн; в наявності
 - [Статуетка EGLO Ishikari висота 250 мм](https://doctordeco.com.ua/uk/deko-giraffe-h-250-ishikari): EGLO; 1 648 грн; в наявності
-- [Статуетка EGLO Jabonga висота 145 мм](https://doctordeco.com.ua/uk/deko-elefant-h-145-jabonga): EGLO; 1 839 грн; в наявності
+- [Статуетка EGLO Jabonga 21,5×15 см](https://doctordeco.com.ua/uk/deko-elefant-h-145-jabonga): EGLO; 1 839 грн; в наявності
 - [Статуетка EGLO Jagna 180×85×135 мм](https://doctordeco.com.ua/uk/deko-stier-180x85x135-jagna): EGLO; 1 121 грн; в наявності; розміри: 180×85
+- [Статуетка EGLO Jagna 260×100×190 мм](https://doctordeco.com.ua/uk/deko-stier-260x100x190-jagna): EGLO; 1 785 грн; в наявності; розміри: 260×100
 - [Статуетка EGLO Kemaman золотий висота 220 мм](https://doctordeco.com.ua/uk/baum-h-220-gold-kemaman): EGLO; 852 грн; в наявності
 - [Статуетка EGLO Kemaman нікель висота 220 мм](https://doctordeco.com.ua/uk/baum-h-220-nickel-kemaman): EGLO; 834 грн; в наявності
+- [Статуетка EGLO Kemaman чорний висота 320 мм](https://doctordeco.com.ua/uk/baum-h-320-schwarz-kemaman): EGLO; 1 306 грн; в наявності
+- [Статуетка EGLO Kenyasi 180×180×325 мм 421363](https://doctordeco.com.ua/uk/glasvase-180x180x325-kenyasi-qp): EGLO; 1 895 грн; в наявності; розміри: 180×180
+- [Статуетка EGLO Kenyasi 180×180×325 мм 421364](https://doctordeco.com.ua/uk/glasvase-180x180x325-kenyasi-co): EGLO; 1 944 грн; в наявності; розміри: 180×180
 - [Статуетка EGLO Kurolino золотий 110×97×255 мм](https://doctordeco.com.ua/uk/rentier-110x97x255-gold): EGLO; 973 грн; в наявності; розміри: 110×97
 - [Статуетка EGLO Kurolino золотий 220×90×260 мм](https://doctordeco.com.ua/uk/rentier-220x90x260-gold): EGLO; 973 грн; в наявності; розміри: 220×90
 - [Статуетка EGLO Marovato білий висота 125 мм](https://doctordeco.com.ua/uk/vogel-l-240-h-125-weiss-marovato): EGLO; 1 499 грн; в наявності
 - [Статуетка EGLO Marovato чорний висота 125 мм](https://doctordeco.com.ua/uk/vogel-l-240-h-125-schwarz-marovato): EGLO; 1 499 грн; в наявності
 - [Статуетка EGLO Melobody коричневий висота 145 мм](https://doctordeco.com.ua/uk/deko-holzvase-braun-h-145-melobody): EGLO; 1 281 грн; в наявності
+- [Статуетка EGLO Melobody коричневий висота 220 мм](https://doctordeco.com.ua/uk/deko-holzvase-braun-h-220-melobody): EGLO; 2 043 грн; в наявності
 - [Статуетка EGLO Melobody коричневий висота 248 мм](https://doctordeco.com.ua/uk/deko-holzvase-braun-h-248-melobody): EGLO; 1 785 грн; в наявності
+- [Статуетка EGLO Melobody коричневий висота 370 мм](https://doctordeco.com.ua/uk/deko-holzvase-braun-h-370-melobody): EGLO; 1 944 грн; в наявності
 - [Статуетка EGLO Melobody чорний висота 165 мм](https://doctordeco.com.ua/uk/deko-holzvase-sw-h-165-melobody): EGLO; 1 427 грн; в наявності
 - [Статуетка EGLO Nolalu золотий](https://doctordeco.com.ua/uk/deko-hase-gold-nolalu): EGLO; 1 785 грн; в наявності
 - [Статуетка EGLO Sahatavy](https://doctordeco.com.ua/uk/unendlich-zeichen-mherzen-sahatavy): EGLO; 1 231 грн; в наявності
@@ -534,16 +549,26 @@
 - [Статуетка EGLO Suzu чорний висота 170 мм](https://doctordeco.com.ua/uk/deko-giraffe-h-170-schwarz-suzu): EGLO; 470 грн; в наявності
 - [Статуетка EGLO Tanabe](https://doctordeco.com.ua/uk/keramikvase-d-grun-tanabe): EGLO; 2 306 грн; в наявності
 - [Статуетка EGLO Tomamae нікель 225×50×195 мм](https://doctordeco.com.ua/uk/deko-herz-225x50x195-nickel-tomamae): EGLO; 613 грн; в наявності; розміри: 225×50
+- [Статуетка EGLO Tomamae сріблястий 215×70×220 мм](https://doctordeco.com.ua/uk/herzen-215x70x220mm-silber-tomamae): EGLO; 663 грн; в наявності; розміри: 215×70
+- [Статуетка EGLO Tomamae сріблястий натуральний 195×70×205 мм](https://doctordeco.com.ua/uk/herz-195x70x205-silbernatur-tomamae): EGLO; 663 грн; в наявності; розміри: 195×70
 
 ## Декоративні чаші
 
+- [Декоративна чаша EGLO Fanambana сірий 260×185×65 мм](https://doctordeco.com.ua/uk/schale-260x185x65-grau-fanambana): EGLO; 1 378 грн; в наявності; розміри: 260×185
 - [Декоративна чаша EGLO Forleyet](https://doctordeco.com.ua/uk/schale-motiv-blatt-forleyet): EGLO; 777 грн; в наявності
 - [Декоративна чаша EGLO Forleyet Ø345 мм](https://doctordeco.com.ua/uk/schale-o345-nickel-antik-forleyet): EGLO; 1 785 грн; в наявності
 - [Декоративна чаша EGLO Forleyet бежевий](https://doctordeco.com.ua/uk/schale-l-440-beige-forleyet): EGLO; 2 043 грн; в наявності
 - [Декоративна чаша EGLO Forleyet бежевий Ø175 мм](https://doctordeco.com.ua/uk/schale-o175-beige-forleyet): EGLO; 1 070 грн; в наявності
 - [Декоративна чаша EGLO Forleyet дерево](https://doctordeco.com.ua/uk/schale-l-170-holz-forleyet): EGLO; 763 грн; в наявності
-- [Декоративна чаша EGLO Forleyet дерево натуральний](https://doctordeco.com.ua/uk/schale-l-320-holz-natur-forleyet): EGLO; 1 121 грн; в наявності
+- [Декоративна чаша EGLO Forleyet дерево натуральний 427057](https://doctordeco.com.ua/uk/schale-l-400-holz-natur-forleyet): EGLO; 1 425 грн; в наявності
+- [Декоративна чаша EGLO Forleyet дерево натуральний 427058](https://doctordeco.com.ua/uk/schale-l-320-holz-natur-forleyet): EGLO; 1 121 грн; в наявності
+- [Декоративна чаша EGLO Forleyet дерево натуральний Ø185 мм](https://doctordeco.com.ua/uk/schale-o185-holz-natur-forleyet): EGLO; 1 020 грн; в наявності
+- [Декоративна чаша EGLO Forleyet дерево натуральний Ø200 мм](https://doctordeco.com.ua/uk/schale-o200-holz-natur-forleyet): EGLO; 813 грн; в наявності
+- [Декоративна чаша EGLO Forleyet нікель 427012](https://doctordeco.com.ua/uk/schale-l-260-nickel-forleyet): EGLO; 1 539 грн; в наявності
+- [Декоративна чаша EGLO Forleyet нікель 427042](https://doctordeco.com.ua/uk/schale-l-345-nickel-forleyet): EGLO; 1 991 грн; в наявності
+- [Декоративна чаша EGLO Sapang Ø21 висота 6,5 см](https://doctordeco.com.ua/uk/schale-o205-sapang): EGLO; 671 грн; в наявності
 - [Декоративна чаша EGLO Ueda Ø300 висота 250 мм](https://doctordeco.com.ua/uk/schale-o300-h-250-ueda): EGLO; 3 382 грн; в наявності
+- [Декоративна чаша EGLO Uzak чорний Ø250 мм](https://doctordeco.com.ua/uk/schale-o250-schwarz-uzak): EGLO; 2 299 грн; в наявності
 
 ## Свічники
 
@@ -551,15 +576,20 @@
 - [Декоративний ліхтар EGLO Bunawan натуральний Ø220 висота 200 мм](https://doctordeco.com.ua/uk/laterne-h-200-o220-natur-bunawan): EGLO; 1 425 грн; в наявності
 - [Декоративний ліхтар EGLO Bunawan чорний Ø165 висота 105 мм](https://doctordeco.com.ua/uk/laterne-h-105-o165-schwarz-bunawan): EGLO; 863 грн; в наявності
 - [Декоративний ліхтар EGLO Bunawan чорний Ø300 висота 455 мм](https://doctordeco.com.ua/uk/laterne-h-455-o300-schwarz-bunawan): EGLO; 3 937 грн; в наявності
-- [Набір свічників EGLO Bezamby Ø155 висота 155 мм 3 шт 422298](https://doctordeco.com.ua/uk/3x-windlicht-h-155-o155-bezamby-6w): EGLO; 1 558 грн; в наявності
-- [Набір свічників EGLO Bezamby Ø155 висота 155 мм 3 шт 422299](https://doctordeco.com.ua/uk/3x-windlicht-h-155-o155-bezamby-0s): EGLO; 1 558 грн; в наявності
+- [Набір свічників EGLO Bezamby Ø14,3 висота 14,3 см 3 шт 422298](https://doctordeco.com.ua/uk/3x-windlicht-h-155-o155-bezamby-6w): EGLO; 1 558 грн; в наявності
+- [Набір свічників EGLO Bezamby Ø14,3 висота 14,3 см 3 шт 422299](https://doctordeco.com.ua/uk/3x-windlicht-h-155-o155-bezamby-0s): EGLO; 1 558 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Bezamby Ø110 висота 100 мм](https://doctordeco.com.ua/uk/teelichthalter-o110-h-100-bezamby): EGLO; 556 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Bezamby золотий Ø110 висота 100 мм](https://doctordeco.com.ua/uk/teelichthalter-gold-o110-h-100-bezamby): EGLO; 556 грн; в наявності
+- [Підсвічник для чайних свічок EGLO Bezamby золотий Ø145 висота 140 мм](https://doctordeco.com.ua/uk/teelichthalter-gold-o145-h-140-bezamby): EGLO; 741 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Bezamby рожевий висота 80 мм](https://doctordeco.com.ua/uk/teelichthalter-rosa-o7-h-80-bezamby): EGLO; 200 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Bezamby сірий Ø110 висота 100 мм](https://doctordeco.com.ua/uk/teelichthalter-grau-o110-h-100-bezamby): EGLO; 556 грн; в наявності
+- [Підсвічник для чайних свічок EGLO Bezamby сірий Ø145 висота 140 мм](https://doctordeco.com.ua/uk/teelichthalter-grau-o145-h-140-bezamby): EGLO; 741 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Bezamby червоний Ø70 висота 80 мм](https://doctordeco.com.ua/uk/teelichthalter-rot-o70-h-80-bezamby): EGLO; 200 грн; в наявності
+- [Підсвічник для чайних свічок EGLO Kimitsu золотий Ø145 мм](https://doctordeco.com.ua/uk/deko-mt-lichthalter-o145-gold-kimitsu): EGLO; 1 171 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Kimitsu золотий Ø95 мм](https://doctordeco.com.ua/uk/deko-mt-lichthalter-o95-gold-kimitsu): EGLO; 556 грн; в наявності
+- [Підсвічник для чайних свічок EGLO Lukut зелений Ø100 висота 125 мм](https://doctordeco.com.ua/uk/teelichthalter-grun-o100-h-125-lukut): EGLO; 393 грн; в наявності
 - [Підсвічник для чайних свічок EGLO Lukut зелений Ø70 висота 80 мм](https://doctordeco.com.ua/uk/teelichthalter-grun-o70-h-80-lukut): EGLO; 200 грн; в наявності
+- [Підсвічник для чайних свічок EGLO Lukut зелений Ø88 висота 100 мм](https://doctordeco.com.ua/uk/teelichthalter-grun-o88-h-100-lukut): EGLO; 285 грн; в наявності
 - [Свічник EGLO Ambacon висота 150 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-150-ambacon): EGLO; 852 грн; в наявності
 - [Свічник EGLO Ambacon висота 250 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-250-ambacon): EGLO; 1 425 грн; в наявності
 - [Свічник EGLO Betsiaka Ø130 висота 45 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-45-o130-betsiaka): EGLO; 813 грн; в наявності
@@ -568,31 +598,44 @@
 - [Свічник EGLO Dupkur натуральний висота 125 мм](https://doctordeco.com.ua/uk/kerzenstander-h-125-natur-dupkur): EGLO; 1 765 грн; в наявності
 - [Свічник EGLO Dupkur натуральний висота 205 мм](https://doctordeco.com.ua/uk/kerzenstander-h-205-natur-dupkur): EGLO; 1 765 грн; в наявності
 - [Свічник EGLO Jellicoe 200×140 мм](https://doctordeco.com.ua/uk/kerzenhalter-200x140-jellicoe): EGLO; 763 грн; в наявності; розміри: 200×140
+- [Свічник EGLO Jellicoe Ø12 висота 41 см](https://doctordeco.com.ua/uk/kerzenhalter-h-400-jellicoe): EGLO; 1 339 грн; в наявності
+- [Свічник EGLO Jellicoe Ø7 висота 24 см](https://doctordeco.com.ua/uk/kerzenhalter-h-250-jellicoe): EGLO; 816 грн; в наявності
+- [Свічник EGLO Jellicoe Ø7 висота 27,5 см](https://doctordeco.com.ua/uk/kerzenhalter-h-285-jellicoe): EGLO; 1 003 грн; в наявності
 - [Свічник EGLO Jellicoe Ø80 висота 210 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-210-o80-jellicoe): EGLO; 834 грн; в наявності
-- [Свічник EGLO Jellicoe висота 250 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-250-jellicoe): EGLO; 816 грн; в наявності
-- [Свічник EGLO Jellicoe висота 285 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-285-jellicoe): EGLO; 1 003 грн; в наявності
 - [Свічник EGLO Jellicoe висота 305 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-305-jellicoe): EGLO; 852 грн; в наявності
+- [Свічник EGLO Jellicoe висота 500 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-500-jellicoe): EGLO; 1 785 грн; в наявності
+- [Свічник EGLO Jellicoe золотий 85×255 мм](https://doctordeco.com.ua/uk/kerzenstander-o85x255-gold-jellicoe): EGLO; 813 грн; в наявності; розміри: 85×255
 - [Свічник EGLO Jellicoe золотий 95×305 мм](https://doctordeco.com.ua/uk/kerzenstander-o95x305-gold-jellicoe): EGLO; 1 113 грн; в наявності; розміри: 95×305
 - [Свічник EGLO Jellicoe золотий Ø95 висота 50 мм](https://doctordeco.com.ua/uk/kerzenstander-o95-h-50-gold-jellicoe): EGLO; 751 грн; в наявності
+- [Свічник EGLO Jellicoe золотий Ø95 висота 85 мм](https://doctordeco.com.ua/uk/kerzenstander-o95-h-85-gold-jellicoe): EGLO; 928 грн; в наявності
 - [Свічник EGLO Jellicoe золотий висота 145 мм](https://doctordeco.com.ua/uk/kerzenstander-h-145-gold-jellicoe): EGLO; 611 грн; в наявності
+- [Свічник EGLO Jellicoe нікель 85×255 мм](https://doctordeco.com.ua/uk/kerzenstander-o85x255-nickel-jellicoe): EGLO; 813 грн; в наявності; розміри: 85×255
 - [Свічник EGLO Jellicoe нікель 95×305 мм](https://doctordeco.com.ua/uk/kerzenstander-o95x305-nickel-jellicoe): EGLO; 1 113 грн; в наявності; розміри: 95×305
 - [Свічник EGLO Jellicoe чорний висота 140 мм](https://doctordeco.com.ua/uk/kerzenstander-h-140-schwarz-jellicoe): EGLO; 580 грн; в наявності
 - [Свічник EGLO Jellicoe чорний висота 23 мм](https://doctordeco.com.ua/uk/kerzenstander-h-23-schwarz-jellicoe): EGLO; 229 грн; в наявності
 - [Свічник EGLO Maromandia 70×100 мм](https://doctordeco.com.ua/uk/kerzenhalter-o70x100-maromandia-ke): EGLO; 1 169 грн; в наявності; розміри: 70×100
 - [Свічник EGLO Molume Ø75 висота 110 мм](https://doctordeco.com.ua/uk/kerzenstander-h-110-o75-molume-5w): EGLO; 310 грн; в наявності
+- [Свічник EGLO Molume Ø85 висота 165 мм](https://doctordeco.com.ua/uk/kerzenstander-h-165-o85-molume-hs): EGLO; 556 грн; в наявності
 - [Свічник EGLO Selising золотий висота 100 мм](https://doctordeco.com.ua/uk/kerzenhalter-h-100-gold-selising): EGLO; 1 785 грн; в наявності
 - [Свічник EGLO Subic Ø150 висота 250 мм](https://doctordeco.com.ua/uk/windlicht-o150-h-250-subic): EGLO; 1 281 грн; в наявності
+- [Свічник EGLO Subic чорний золотий висота 100 мм](https://doctordeco.com.ua/uk/windlicht-h-100-swgold-subic): EGLO; 358 грн; в наявності
 - [Свічник EGLO Valakish](https://doctordeco.com.ua/uk/kerzenhalter-valakish-z4): EGLO; 746 грн; в наявності
 
 ## Свічки
 
-- [Світлодіодна свічка EGLO Andrafia білий Ø21 висота 150 мм 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-150-o21-weiss-2stk-andrafia): EGLO; 499 грн; в наявності
-- [Світлодіодна свічка EGLO Andrafia коричневий Ø21 висота 150 мм 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-150-o21-braun-2stk-andrafia): EGLO; 499 грн; в наявності
-- [Світлодіодна свічка EGLO Andrafiab сірий Ø21 висота 150 мм 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-150-o21-grau-2stk-andrafiab): EGLO; 499 грн; в наявності
+- [Світлодіодна свічка EGLO Andrafia білий Ø2,3 висота 15 см 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-150-o21-weiss-2stk-andrafia): EGLO; 499 грн; в наявності
+- [Світлодіодна свічка EGLO Andrafia білий Ø22 висота 250 мм 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-250-o22-weiss-2stk-andrafia): EGLO; 556 грн; в наявності
+- [Світлодіодна свічка EGLO Andrafia коричневий Ø2,3 висота 15 см 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-150-o21-braun-2stk-andrafia): EGLO; 499 грн; в наявності
+- [Світлодіодна свічка EGLO Andrafia коричневий Ø22 висота 250 мм 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-250-o22-braun-2stk-andrafia): EGLO; 556 грн; в наявності
+- [Світлодіодна свічка EGLO Andrafiab сірий Ø2,3 висота 15 см 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-150-o21-grau-2stk-andrafiab): EGLO; 499 грн; в наявності
+- [Світлодіодна свічка EGLO Andrafiab сірий Ø22 висота 250 мм 2 шт](https://doctordeco.com.ua/uk/led-kerze-h-250-o22-grau-2stk-andrafiab): EGLO; 556 грн; в наявності
 - [Свічка EGLO Glenbar античне золото Ø23 висота 250 мм 4 шт](https://doctordeco.com.ua/uk/kerze-h-250-o23-antikgold-4-stk-glenbar): EGLO; 514 грн; в наявності
 - [Свічка EGLO Glenbarr Ø23 висота 250 мм 4 шт](https://doctordeco.com.ua/uk/kerze-h-250-o23-sand-4-stk-glenbarr): EGLO; 307 грн; в наявності
 - [Свічка EGLO Glenbarr Ø28 висота 250 мм 4 шт 422565](https://doctordeco.com.ua/uk/kerze-h-250-o28-silbergrau-4-stk-glenbar): EGLO; 1 016 грн; в наявності
 - [Свічка EGLO Glenbarr Ø28 висота 250 мм 4 шт 422566](https://doctordeco.com.ua/uk/kerze-h-250-o28-smaragd-4-stk-glenbarr): EGLO; 1 016 грн; в наявності
+- [Свічка EGLO Glenbarr Ø70 висота 130 мм 4 шт 422543](https://doctordeco.com.ua/uk/kerze-h-130-o70-smaragd-4-stk-glenbarr): EGLO; 2 110 грн; в наявності
+- [Свічка EGLO Glenbarr Ø70 висота 130 мм 4 шт 422544](https://doctordeco.com.ua/uk/kerze-h-130-o70-flieder-4-stk-glenbarr): EGLO; 2 110 грн; в наявності
+- [Свічка EGLO Glenbarr Ø70 висота 130 мм 4 шт 422545](https://doctordeco.com.ua/uk/kerze-h-130-o70-sand-4-stk-glenbarr): EGLO; 2 110 грн; в наявності
 - [Свічка EGLO Glenbarr Ø70 висота 90 мм 4 шт](https://doctordeco.com.ua/uk/kerze-h-90-o70-flieder-4-stk-glenbarr): EGLO; 1 472 грн; в наявності
 - [Свічка EGLO Glenbarr титан Ø23 висота 250 мм 4 шт](https://doctordeco.com.ua/uk/kerze-h-250-o23-titan-4-stk-glenbarr): EGLO; 514 грн; в наявності
 - [Свічка EGLO Glenbarr чорний Ø23 висота 250 мм 4 шт](https://doctordeco.com.ua/uk/kerze-h-250-o23-schwarz-4-stk-glenbarr): EGLO; 307 грн; в наявності
@@ -600,21 +643,27 @@
 ## Фоторамки
 
 - [Фоторамка EGLO Albuera чорний 115×75×125 мм](https://doctordeco.com.ua/uk/bilderrahmen-115x75x125-sw-albuera): EGLO; 611 грн; в наявності; розміри: 115×75
+- [Фоторамка EGLO Albuera чорний 145×80×145 мм](https://doctordeco.com.ua/uk/bilderrahmen-145x80x145-sw-albuera): EGLO; 893 грн; в наявності; розміри: 145×80
+- [Фоторамка EGLO Albuera чорний 160×95×200 мм](https://doctordeco.com.ua/uk/bilderrahmen-160x95x200-sw-albuera): EGLO; 1 231 грн; в наявності; розміри: 160×95
 - [Фоторамка EGLO Chenor 138×188 мм](https://doctordeco.com.ua/uk/bilderrahmen-138x188-chenor-yi): EGLO; 414 грн; в наявності; розміри: 138×188
-- [Фоторамка EGLO Esashi 205×155 мм](https://doctordeco.com.ua/uk/bilderrahmen-205x155-esashi): EGLO; 1 113 грн; в наявності; розміри: 205×155
-- [Фоторамка EGLO Esashi 240×190 мм](https://doctordeco.com.ua/uk/bilderrahmen-240x190-esashi): EGLO; 1 121 грн; в наявності; розміри: 240×190
+- [Фоторамка EGLO Chenor 175×225 мм](https://doctordeco.com.ua/uk/bilderrahmen-175x225-chenor): EGLO; 613 грн; в наявності; розміри: 175×225
+- [Фоторамка EGLO Chenor 245×295 мм](https://doctordeco.com.ua/uk/bilderrahmen-245x295-chenor): EGLO; 823 грн; в наявності; розміри: 245×295
+- [Фоторамка EGLO Esashi 16,8×21,5 см](https://doctordeco.com.ua/uk/bilderrahmen-240x190-esashi): EGLO; 1 121 грн; в наявності
 - [Фоторамка EGLO Esashi 245×200 мм](https://doctordeco.com.ua/uk/bilderrahmen-245x200-esashi): EGLO; 1 113 грн; в наявності; розміри: 245×200
 - [Фоторамка EGLO Kemayan 170×220 мм](https://doctordeco.com.ua/uk/bilderrahmen-170x220-kemayan-za): EGLO; 556 грн; в наявності; розміри: 170×220
-- [Фоторамка EGLO Renabie 155×205 мм 423004](https://doctordeco.com.ua/uk/bilderrahmen-155x205-ms-renabie): EGLO; 1 170 грн; в наявності; розміри: 155×205
-- [Фоторамка EGLO Renabie 155×205 мм 423065](https://doctordeco.com.ua/uk/bilderrahmen-155x205-ms-renabie-xp): EGLO; 1 170 грн; в наявності; розміри: 155×205
-- [Фоторамка EGLO Renabie білий 215×265 мм](https://doctordeco.com.ua/uk/bilderrahmen-215x265-weiss-renabie): EGLO; 406 грн; в наявності; розміри: 215×265
-- [Фоторамка EGLO Renabie дерево 220×270 мм](https://doctordeco.com.ua/uk/bilderrahmen-220x270-holz-renabie): EGLO; 663 грн; в наявності; розміри: 220×270
-- [Фоторамка EGLO Renabie дерево 225×275 мм](https://doctordeco.com.ua/uk/bilderrahmen-225x275-holz-renabie): EGLO; 503 грн; в наявності; розміри: 225×275
-- [Фоторамка EGLO Renabie сріблястий 180×230 мм](https://doctordeco.com.ua/uk/bilderrahmen-180x230-silber-renabie): EGLO; 404 грн; в наявності; розміри: 180×230
-- [Фоторамка EGLO Renabie чорний 145×195 мм](https://doctordeco.com.ua/uk/bilderrahmen-145x195-schwarz-renabie): EGLO; 234 грн; в наявності; розміри: 145×195
-- [Фоторамка EGLO Renabie чорний 155×205 мм 423005](https://doctordeco.com.ua/uk/bilderrahmen-155x205-sw-renabie): EGLO; 995 грн; в наявності; розміри: 155×205
-- [Фоторамка EGLO Renabie чорний 155×205 мм 423064](https://doctordeco.com.ua/uk/bilderrahmen-155x205-sw-renabie-3q): EGLO; 995 грн; в наявності; розміри: 155×205
+- [Фоторамка EGLO Kemayan 200×250 мм 423075](https://doctordeco.com.ua/uk/bilderrahmen-200x250-kemayan-yy): EGLO; 666 грн; в наявності; розміри: 200×250
+- [Фоторамка EGLO Kemayan 200×250 мм 423078](https://doctordeco.com.ua/uk/bilderrahmen-200x250-kemayan): EGLO; 666 грн; в наявності; розміри: 200×250
+- [Фоторамка EGLO Kemayan 270×320 мм](https://doctordeco.com.ua/uk/bilderrahmen-270x320-kemayan): EGLO; 834 грн; в наявності; розміри: 270×320
+- [Фоторамка EGLO Renabie 15,3×20,5 см 423004](https://doctordeco.com.ua/uk/bilderrahmen-155x205-ms-renabie): EGLO; 1 170 грн; в наявності
+- [Фоторамка EGLO Renabie 20,5×15,3 см 423065](https://doctordeco.com.ua/uk/bilderrahmen-155x205-ms-renabie-xp): EGLO; 1 170 грн; в наявності
+- [Фоторамка EGLO Renabie білий 21,4×26,4 см](https://doctordeco.com.ua/uk/bilderrahmen-215x265-weiss-renabie): EGLO; 406 грн; в наявності
+- [Фоторамка EGLO Renabie дерево 21,9×26,9 см](https://doctordeco.com.ua/uk/bilderrahmen-220x270-holz-renabie): EGLO; 663 грн; в наявності
+- [Фоторамка EGLO Renabie дерево 22,6×27,6 см](https://doctordeco.com.ua/uk/bilderrahmen-225x275-holz-renabie): EGLO; 503 грн; в наявності
+- [Фоторамка EGLO Renabie сріблястий 18,2×23,2 см](https://doctordeco.com.ua/uk/bilderrahmen-180x230-silber-renabie): EGLO; 404 грн; в наявності
+- [Фоторамка EGLO Renabie чорний 14,4×19,4 см](https://doctordeco.com.ua/uk/bilderrahmen-145x195-schwarz-renabie): EGLO; 234 грн; в наявності
+- [Фоторамка EGLO Renabie чорний 15,3×20,5 см 423064](https://doctordeco.com.ua/uk/bilderrahmen-155x205-sw-renabie-3q): EGLO; 995 грн; в наявності
 - [Фоторамка EGLO Renabie чорний 160×210 мм](https://doctordeco.com.ua/uk/bilderrahmen-160x210-wssw-renabie): EGLO; 258 грн; в наявності; розміри: 160×210
+- [Фоторамка EGLO Renabie чорний 20,5×15,3 см 423005](https://doctordeco.com.ua/uk/bilderrahmen-155x205-sw-renabie): EGLO; 995 грн; в наявності
 - [Фоторамка EGLO Renabie чорний 230×280 мм](https://doctordeco.com.ua/uk/bilderrahmen-230x280-wssw-renabie): EGLO; 406 грн; в наявності; розміри: 230×280
 - [Фоторамка EGLO Temerloh 160×210 мм](https://doctordeco.com.ua/uk/bilderrahmen-160x210-temerloh-bw): EGLO; 523 грн; в наявності; розміри: 160×210
 
@@ -655,7 +704,6 @@
 - [Крісло банкетка Ohra ABILENE темно-сірий](https://doctordeco.com.ua/uk/krislo-banketka-abilene-temno-siriy): Ohra; 24 960 грн; в наявності
 - [Крісло банкетка Ohra CARY мокко](https://doctordeco.com.ua/uk/krislo-banketka-cary-mokko): Ohra; 17 486 грн; в наявності
 - [Крісло банкетка Ohra CARY пудра](https://doctordeco.com.ua/uk/krislo-banketka-cary-pudra): Ohra; 17 486 грн; в наявності
-- [Крісло-банкет Ohra ABILENE сірий](https://doctordeco.com.ua/uk/krislo-banket-abilene-siriy): Ohra; 24 960 грн; в наявності
 - [Крісло-банкетка Nicolas BENAVENTE бордовий](https://doctordeco.com.ua/uk/krislo-banketka-benavente-bordoviy): Nicolas; 12 593 грн; в наявності
 - [Крісло-банкетка Nicolas BENAVENTE синій](https://doctordeco.com.ua/uk/krislo-banketka-benavente-siniy): Nicolas; 12 593 грн; в наявності
 - [Крісло-банкетка Nicolas OLIVA мокко](https://doctordeco.com.ua/uk/krislo-banketka-oliva-mokko): Nicolas; 12 593 грн; в наявності
@@ -663,6 +711,7 @@
 - [Крісло-банкетка Nicolas TENERIFE бежевий](https://doctordeco.com.ua/uk/krislo-banketka-tenerife-begheviy): Nicolas; 18 437 грн; в наявності
 - [Крісло-банкетка Nicolas TOLEDO баклажан](https://doctordeco.com.ua/uk/krislo-banketka-toledo-baklaghan): Nicolas; 9 332 грн; в наявності
 - [Крісло-банкетка Nicolas TOLEDO блакитний](https://doctordeco.com.ua/uk/krislo-banketka-toledo-blakitniy): Nicolas; 9 332 грн; в наявності
+- [Крісло-банкетка Ohra ABILENE сірий](https://doctordeco.com.ua/uk/krislo-banket-abilene-siriy): Ohra; 24 960 грн; в наявності
 - [Крісло-банкетка Ohra CARY бірюза](https://doctordeco.com.ua/uk/krislo-banketka-cary-biryuza): Ohra; 17 486 грн; в наявності
 - [Крісло-банкетка Ohra CARY сірий](https://doctordeco.com.ua/uk/krislo-banketka-cary-siriy): Ohra; 17 486 грн; в наявності
 - [Лаунж-банкетка Nicolas GRANADA МОККО](https://doctordeco.com.ua/uk/laungh-banketka-granada-mokko): Nicolas; 20 747 грн; в наявності
@@ -677,7 +726,7 @@
 
 ## Стелажі та полиці
 
-- [Стелаж EGLO Keningau 680×180 мм](https://doctordeco.com.ua/uk/wandregal-680x180x900mm-keningau): EGLO; 6 101 грн; в наявності; розміри: 680×180
+- [Стелаж EGLO Keningau](https://doctordeco.com.ua/uk/wandregal-680x180x900mm-keningau): EGLO; 6 101 грн; в наявності; розміри: 68×90
 
 ## Кошики для зберігання
 
@@ -757,13 +806,11 @@
 - [Настільна лампа EGLO CABADO 1 97078](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-cabado-1-97078): EGLO; 3 537 грн; в наявності
 - [Настільна лампа EGLO CARLO 901828](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-carlo-901828): EGLO; 1 677 грн; в наявності
 - [Настільна лампа EGLO CARLO 901831](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-carlo-901831): EGLO; 1 677 грн; в наявності
-- [Настільна лампа EGLO COLDFIELD 49909](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-coldfield-49909): EGLO; 345 грн; в наявності
 - [Настільна лампа EGLO Camaloza чорний дерево 1×E27](https://doctordeco.com.ua/uk/tl1-e27-schwarzholz-camaloza): EGLO; 4 426 грн; в наявності
 - [Настільна лампа EGLO MACERE 901061](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-macere-901061): EGLO; 2 339 грн; в наявності
 - [Настільна лампа EGLO MANNERA 900457](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-mannera-900457): EGLO; 3 691 грн; в наявності
 - [Настільна лампа EGLO MEGGIANO 900978](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-meggiano-900978): EGLO; 3 382 грн; в наявності
 - [Настільна лампа EGLO MURNIA 900314](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-murnia-900314): EGLO; 1 747 грн; в наявності
-- [Настільна лампа EGLO PARAGUAIO 390035](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-paraguaio-390035): EGLO; 1 521 грн; в наявності
 - [Настільна лампа EGLO PASTERI 95725](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-pasteri-95725): EGLO; 1 759 грн; в наявності
 - [Настільна лампа EGLO REDCLIFFE 43536](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-redcliffe-43536): EGLO; 2 000 грн; в наявності
 - [Настільна лампа EGLO REHAMNA 75723](https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-rehamna-75723): EGLO; 1 244 грн; в наявності
@@ -808,6 +855,8 @@
 - [Настільна лампа Goldlux Optimum 324979](https://doctordeco.com.ua/uk/nastilyna-lampa-goldlux-optimum-324979): Goldlux; 1 677 грн; в наявності
 - [Настільна лампа Goldlux Optimum 324993](https://doctordeco.com.ua/uk/nastilyna-lampa-goldlux-optimum-324993): Goldlux; 2 410 грн; в наявності
 - [Настільна лампа Goldlux Petra 334077](https://doctordeco.com.ua/uk/nastilyna-lampa-goldlux-petra-334077): Goldlux; 3 844 грн; в наявності
+- [Настільна лампа Goldlux Ribbon 335999](https://doctordeco.com.ua/uk/nastilyna-lampa-goldlux-ribbon-335999): Goldlux; 2 838 грн; в наявності
+- [Настільна лампа Goldlux Serra 316646](https://doctordeco.com.ua/uk/nastilyna-lampa-goldlux-serra-316646): Goldlux; 1 789 грн; в наявності
 
 ## Крісла
 

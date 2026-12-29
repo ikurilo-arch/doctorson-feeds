@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2026-12-29 00:25">
+<Market date="2026-12-29 16:55">
  <offers>
   <offer>
    <id>38</id>
@@ -4453,7 +4453,7 @@
    <tags>
     <param name="Тип товару">Матрац</param>
     <param name="Розмір">160 х 190</param>
-    <param name="Висота матраца">5</param>
+    <param name="Висота матраца">7</param>
    </tags>
   <width>160.0</width><length>190.0</length></offer>
   <offer>
@@ -5868,8 +5868,8 @@
   <offer>
    <id>3083</id>
    <code>3083</code>
-   <vendor_code>Silence Безпружинний Vellure 160 x 200 см</vendor_code>
-   <title>Silence Безпружинний матрац Vellure 160 x 200 см Doctorson</title>
+   <vendor_code>Silence Безпружинний Vellure см</vendor_code>
+   <title>Silence Безпружинний матрац Vellure см Doctorson</title>
    <category>Безпружинні матраци</category>
    <category_id>4</category_id>
    <brand>Silence</brand>
@@ -5879,12 +5879,12 @@
     <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-vellure-160200-sm-doctorson-com-ua-cover.jpg</picture>
    </image_link>
    <tags />
-  <width>160.0</width><length>200.0</length></offer>
+  </offer>
   <offer>
    <id>3084</id>
    <code>3084</code>
-   <vendor_code>Silence Безпружинний Vellure 180 x 200 см</vendor_code>
-   <title>Silence Безпружинний матрац Vellure 180 x 200 см Doctorson</title>
+   <vendor_code>Silence Безпружинний Vellure см</vendor_code>
+   <title>Silence Безпружинний матрац Vellure см Doctorson</title>
    <category>Безпружинні матраци</category>
    <category_id>4</category_id>
    <brand>Silence</brand>
@@ -5894,7 +5894,7 @@
     <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-vellure-180200-sm-doctorson-com-ua-cover.jpg</picture>
    </image_link>
    <tags />
-  <width>180.0</width><length>200.0</length></offer>
+  </offer>
   <offer>
    <id>3085</id>
    <code>3085</code>
@@ -5928,13 +5928,13 @@
   <offer>
    <id>4153</id>
    <code>4153</code>
-   <vendor_code>FDM Безпружинний Alfa см</vendor_code>
-   <title>FDM Безпружинний матрац Alfa см Doctorson</title>
+   <vendor_code>FDM Безпружинний Alfa 90 x 190 см</vendor_code>
+   <title>FDM Безпружинний матрац Alfa 90 x 190 см Doctorson</title>
    <category>Безпружинні матраци</category>
    <category_id>4</category_id>
    <brand>FDM</brand>
    <availability>Є в наявності</availability>
-   <length>90.0</length>
+   <length>190.0</length>
    <description>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt; Висота 16 см; жорсткість середня.&lt;/p&gt;&lt;h2&gt;Чому варто обрати Alfa?&lt;/h2&gt;&lt;p&gt;Цю модель варто розглядати, якщо ви хочете зрозумілу підтримку без пружин і цінуєте передбачуване відчуття поверхні. Знімний чохол спрощує регулярний догляд за спальним місцем. Тут варто платити саме за поєднання матеріалів і потрібне вам відчуття сну.&lt;/p&gt;&lt;h3&gt;Кому підійде&lt;/h3&gt;&lt;p&gt;Тим, хто шукає безпружинний матрац для щоденного сну та хоче обирати не за рекламними словами, а за реальною конструкцією й відчуттям поверхні.&lt;/p&gt;&lt;h3&gt;Чому саме цей&lt;/h3&gt;&lt;p&gt;Знімний чохол спрощує регулярний догляд за спальним місцем. .&lt;/p&gt;&lt;h3&gt;За що тут варто платити більше&lt;/h3&gt;&lt;p&gt;За матеріали та конструктивні рішення, якими ви користуєтесь щоночі. Якщо ці властивості відповідають вашим звичкам сну, різниця має практичний сенс.&lt;/p&gt;&lt;h3&gt;Конструкція та характеристики&lt;/h3&gt;&lt;p&gt;Alfa - це компактний безпружинний матрац для тих, хто хоче базовий комфорт, легкість і практичну підтримку без зайвих шарів. Висота 16 см, навантаження до 110 кг, High Density Foam і трикотажна тканина створюють рівну та зручну основу для щоденного сну.&lt;/p&gt; &lt;p&gt;Ви отримаєте легкий матрац із помірною жорсткістю, незнімним трикотажним чохлом, щільною піною та зручною поверхнею для відпочинку.&lt;/p&gt; &lt;p&gt;Щоб швидко й без переплат облаштувати комфортне спальне місце. Це практичне рішення для дитячого ліжка, гостьової кімнати, орендованого житла або базового оновлення матраца.&lt;/p&gt;</description>
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/zsmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
@@ -5945,7 +5945,7 @@
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </tags>
-  </offer>
+  <width>90.0</width></offer>
   <offer>
    <id>4154</id>
    <code>4154</code>

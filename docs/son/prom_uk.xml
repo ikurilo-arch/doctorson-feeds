@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 13:00">
+<yml_catalog date="2026-12-29 13:00">
  <shop>
   <name>doctorson.com.ua</name>
   <company>doctorson.com.ua</company>
@@ -697,7 +697,7 @@
    <offer id="1308" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-iceberg-cooler-180-x-200</url>
     <price>48919</price>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/m0matrac-iceberg-cooler-doctorson-com-ua-cover.jpg</picture>
@@ -768,6 +768,82 @@
     <param name="Тип товару">Матрац</param>
     <param name="Розмір матраца" unit="см">180 x 200</param>
     <param name="Висота матраца" unit="см">25</param>
+    <param name="Жорсткість матраца">середня</param>
+   </offer>
+   <offer id="1320" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-cashmere-v4-120-x-200</url>
+    <price>28408</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/vymatrac-cashmere-v4-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere V4 120×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>GK000064</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Тип товару">Матрац</param>
+    <param name="Розмір матраца" unit="см">120 x 200</param>
+    <param name="Висота матраца" unit="см">26</param>
+    <param name="Жорсткість матраца">середня</param>
+   </offer>
+   <offer id="1321" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-cashmere-v4-140-x-200</url>
+    <price>30793</price>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/sumatrac-cashmere-v4-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere V4 140×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>GK000099</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Тип товару">Матрац</param>
+    <param name="Розмір матраца" unit="см">140 x 200</param>
+    <param name="Висота матраца" unit="см">26</param>
+    <param name="Жорсткість матраца">середня</param>
+   </offer>
+   <offer id="1323" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-cashmere-v4-160-x-200</url>
+    <price>34185</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/scmatrac-cashmere-v4-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere V4 160×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>DS-1323</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Тип товару">Матрац</param>
+    <param name="Розмір матраца" unit="см">160 x 200</param>
+    <param name="Висота матраца" unit="см">26</param>
+    <param name="Жорсткість матраца">середня</param>
+   </offer>
+   <offer id="1325" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-cashmere-v4-180-x-200</url>
+    <price>38690</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/pumatrac-cashmere-v4-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere V4 180×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>GK000005</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Тип товару">Матрац</param>
+    <param name="Розмір матраца" unit="см">180 x 200</param>
+    <param name="Висота матраца" unit="см">26</param>
     <param name="Жорсткість матраца">середня</param>
    </offer>
    <offer id="1336" available="true">
@@ -980,7 +1056,7 @@
    <offer id="1409" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-dual-pillow</url>
     <price>7632</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-dual-pillow-doctorson-com-ua-cover.png</picture>
@@ -999,7 +1075,7 @@
    <offer id="1410" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-cooler</url>
     <price>4346</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-cooler-doctorson-com-ua-cover.png</picture>
@@ -1020,7 +1096,7 @@
    <offer id="1411" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-gel-fresh</url>
     <price>5247</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-gel-fresh-doctorson-com-ua-cover.png</picture>
@@ -1040,7 +1116,7 @@
    <offer id="1412" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-carbono-opcion-01</url>
     <price>3074</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>4</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-carbono-opcion-01-doctorson-com-ua-cover.png</picture>
@@ -1056,7 +1132,7 @@
    <offer id="1414" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-noe-opcion-02</url>
     <price>3233</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-noe-opcion-02-doctorson-com-ua-cover.png</picture>
@@ -1223,6 +1299,42 @@
     <param name="Висота матраца" unit="см">24,5</param>
     <param name="Розмір матраца" unit="см">180 x 200</param>
     <param name="Жорсткість матраца">середня</param>
+   </offer>
+   <offer id="1906" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/cashmere-new-grey-160-x-200</url>
+    <price>33337</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/fxcashmere-new-grey-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere New Grey 160×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>GK000119</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Висота матраца" unit="см">25</param>
+    <param name="Розмір матраца" unit="см">160 x 200</param>
+    <param name="Жорсткість матраца">жорсткий</param>
+   </offer>
+   <offer id="1907" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/cashmere-new-grey-180-x-200</url>
+    <price>36623</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/jscashmere-new-grey-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere New Grey 180×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>GK000120</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Висота матраца" unit="см">25</param>
+    <param name="Розмір матраца" unit="см">180 x 200</param>
+    <param name="Жорсткість матраца">жорсткий</param>
    </offer>
    <offer id="1933" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-prughinniy-matrac-majestic-200-x-200</url>
@@ -1498,7 +1610,7 @@
    <offer id="2582" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-prestige-180-x-200</url>
     <price>32584</price>
-    <stock_quantity>17</stock_quantity>
+    <stock_quantity>16</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/cimatrac-prestige-doctorson-com-ua-cover.jpg</picture>
@@ -1529,6 +1641,25 @@
     <description />
     <param name="Тип матраца">Пружинний</param>
     <param name="Розмір матраца" unit="см">160 x 200</param>
+    <param name="Висота матраца" unit="см">35</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
+   <offer id="2589" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/silence-velvet-ultra-soft-180-x-200</url>
+    <price>33491</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/pzsilence-velvet-ultra-soft-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Пружинний матрац Silence Velvet Ultra Soft 180×200 см</name>
+    <vendor>Silence</vendor>
+    <vendor_code>DS-2589</vendor_code>
+    <description />
+    <param name="Тип матраца">Пружинний</param>
+    <param name="Розмір матраца" unit="см">180 x 200</param>
     <param name="Висота матраца" unit="см">35</param>
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
@@ -1572,7 +1703,7 @@
    <offer id="2596" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-silence-imperium-ultra-premium-180-x-200</url>
     <price>31125</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/tnmatrac-silence-imperium-ultra-premium-doctorson-com-ua-cover.jpg</picture>
@@ -1591,7 +1722,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-140-x-200</url>
     <price>22680</price>
     <price_old>25200</price_old>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/rsmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
@@ -1611,7 +1742,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-160-x-200</url>
     <price>25920</price>
     <price_old>28800</price_old>
-    <stock_quantity>11</stock_quantity>
+    <stock_quantity>24</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/vdmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
@@ -1631,7 +1762,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-serenity-ultra-lightness-180-x-200</url>
     <price>30035</price>
     <price_old>33372</price_old>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>43</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/szmatrac-silence-serenity-ultra-lightness-doctorson-com-ua-cover.jpg</picture>
@@ -1671,7 +1802,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-160-x-200</url>
     <price>20865</price>
     <price_old>23183</price_old>
-    <stock_quantity>28</stock_quantity>
+    <stock_quantity>63</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/8hmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
@@ -1683,6 +1814,26 @@
     <description />
     <param name="Тип матраца">Безпружинний</param>
     <param name="Розмір матраца" unit="см">160 x 200</param>
+    <param name="Висота матраца" unit="см">24</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
+   <offer id="2610" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-lavina-natural-comfort-180-x-200</url>
+    <price>23473</price>
+    <price_old>26081</price_old>
+    <stock_quantity>35</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/rfmatrac-silence-lavina-natural-comfort-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Silence Lavina Natural Comfort 180×200 см</name>
+    <vendor>Silence</vendor>
+    <vendor_code>DS-2610</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Розмір матраца" unit="см">180 x 200</param>
     <param name="Висота матраца" unit="см">24</param>
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
@@ -1711,7 +1862,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-90-x-200</url>
     <price>11650</price>
     <price_old>13391</price_old>
-    <stock_quantity>9</stock_quantity>
+    <stock_quantity>8</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-90-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -1731,7 +1882,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-120-x-200</url>
     <price>15243</price>
     <price_old>17521</price_old>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-120-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -1791,7 +1942,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-silence-elara-ultra-calm-180-x-200</url>
     <price>21736</price>
     <price_old>24983</price_old>
-    <stock_quantity>16</stock_quantity>
+    <stock_quantity>13</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/matrac-silence-elara-ultra-calm-180-x-200-doctorson-com-ua-cover.jpg</picture>
@@ -1870,7 +2021,7 @@
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-160-x-200</url>
     <price>23997</price>
     <price_old>25803</price_old>
-    <stock_quantity>29</stock_quantity>
+    <stock_quantity>27</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/6cmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
@@ -1890,7 +2041,7 @@
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-absoli-naturess-180-x-200</url>
     <price>27047</price>
     <price_old>29083</price_old>
-    <stock_quantity>9</stock_quantity>
+    <stock_quantity>7</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/wsmatrac-absoli-naturess-doctorson-com-ua-cover.jpg</picture>
@@ -1970,7 +2121,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-140-x-200</url>
     <price>19161</price>
     <price_old>21290</price_old>
-    <stock_quantity>19</stock_quantity>
+    <stock_quantity>21</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/2vmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
@@ -1990,7 +2141,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-160-x-200</url>
     <price>21897</price>
     <price_old>24330</price_old>
-    <stock_quantity>10</stock_quantity>
+    <stock_quantity>84</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bmmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
@@ -2010,7 +2161,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-180-x-200</url>
     <price>24645</price>
     <price_old>27383</price_old>
-    <stock_quantity>50</stock_quantity>
+    <stock_quantity>76</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/klmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
@@ -2030,7 +2181,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-star-160-x-200</url>
     <price>19428</price>
     <price_old>22858</price_old>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/fmmatrac-star-doctorson-com-ua-cover.jpg</picture>
@@ -2070,7 +2221,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-160-x-200-lf</url>
     <price>19799</price>
     <price_old>21999</price_old>
-    <stock_quantity>46</stock_quantity>
+    <stock_quantity>44</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/a6matrac-brize-doctorson-com-ua-cover.jpg</picture>
@@ -2090,7 +2241,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-brize-180-x-200-an</url>
     <price>22332</price>
     <price_old>24813</price_old>
-    <stock_quantity>11</stock_quantity>
+    <stock_quantity>9</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/3pmatrac-brize-doctorson-com-ua-cover.jpg</picture>
@@ -2150,7 +2301,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-140-x-200</url>
     <price>14893</price>
     <price_old>17118</price_old>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/homatrac-sirius-doctorson-com-ua-cover.jpg</picture>
@@ -2170,7 +2321,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-160-x-200</url>
     <price>16941</price>
     <price_old>19472</price_old>
-    <stock_quantity>40</stock_quantity>
+    <stock_quantity>30</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/mzmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
@@ -2190,7 +2341,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-sirius-180-x-200</url>
     <price>19152</price>
     <price_old>22014</price_old>
-    <stock_quantity>26</stock_quantity>
+    <stock_quantity>25</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bhmatrac-sirius-doctorson-com-ua-cover.jpg</picture>
@@ -2230,7 +2381,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-desire-160-x-200</url>
     <price>11911</price>
     <price_old>13234</price_old>
-    <stock_quantity>23</stock_quantity>
+    <stock_quantity>20</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/gnmatrac-desire-doctorson-com-ua-cover.jpg</picture>
@@ -2270,7 +2421,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-80-h-190</url>
     <price>5882</price>
     <price_old>6920</price_old>
-    <stock_quantity>2</stock_quantity>
+    <stock_quantity>12</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/dymatrac-alfa-doctorson-com-ua-cover.jpg</picture>
@@ -2290,7 +2441,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-90-x-200</url>
     <price>6620</price>
     <price_old>7789</price_old>
-    <stock_quantity>6</stock_quantity>
+    <stock_quantity>56</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/o5matrac-alfa-doctorson-com-ua-cover.jpg</picture>
@@ -2310,7 +2461,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-120-x-200</url>
     <price>8659</price>
     <price_old>10187</price_old>
-    <stock_quantity>14</stock_quantity>
+    <stock_quantity>19</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/zbmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
@@ -2350,7 +2501,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-160-x-200</url>
     <price>10996</price>
     <price_old>12936</price_old>
-    <stock_quantity>19</stock_quantity>
+    <stock_quantity>17</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/h0matrac-alfa-doctorson-com-ua-cover.jpg</picture>
@@ -2390,7 +2541,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-infiniti-160-x-200</url>
     <price>17043</price>
     <price_old>24348</price_old>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/acmatrac-infiniti-doctorson-com-ua-cover.jpg</picture>
@@ -2458,7 +2609,7 @@
     <url>https://doctorson.com.ua/catalog/topperi/fdm-visco-top-140-h-200</url>
     <price>5443</price>
     <price_old>6804</price_old>
-    <stock_quantity>71</stock_quantity>
+    <stock_quantity>70</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>27</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/7cfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
@@ -2474,7 +2625,7 @@
     <url>https://doctorson.com.ua/catalog/topperi/fdm-visco-top-160-h-200</url>
     <price>5974</price>
     <price_old>7468</price_old>
-    <stock_quantity>171</stock_quantity>
+    <stock_quantity>170</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>27</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/dmfdm-visco-top-doctorson-com-ua-cover.jpg</picture>
@@ -2521,7 +2672,7 @@
    <offer id="2724" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-fdm-orthomed</url>
     <price>1875</price>
-    <stock_quantity>67</stock_quantity>
+    <stock_quantity>65</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-fdm-orthomed-doctorson-com-ua-cover.jpg</picture>
@@ -2537,7 +2688,7 @@
    <offer id="2725" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-fdm-sandwich</url>
     <price>1875</price>
-    <stock_quantity>80</stock_quantity>
+    <stock_quantity>75</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-fdm-sandwich-doctorson-com-ua-cover.jpg</picture>
@@ -2553,7 +2704,7 @@
    <offer id="2727" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-90-h-200</url>
     <price>1001</price>
-    <stock_quantity>51</stock_quantity>
+    <stock_quantity>49</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/nhfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -2583,7 +2734,7 @@
    <offer id="2729" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-140-h-200</url>
     <price>1361</price>
-    <stock_quantity>15</stock_quantity>
+    <stock_quantity>12</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/wtfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -2598,7 +2749,7 @@
    <offer id="2730" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-160-h-200</url>
     <price>1483</price>
-    <stock_quantity>38</stock_quantity>
+    <stock_quantity>36</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/p6fdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -2613,7 +2764,7 @@
    <offer id="2731" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-3d-premium-ultra-soft-180-h-200</url>
     <price>1774</price>
-    <stock_quantity>33</stock_quantity>
+    <stock_quantity>30</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/9qfdm-protector-3d-premium-ultra-soft-doctorson-com-ua-cover.jpg</picture>
@@ -2628,7 +2779,7 @@
    <offer id="2735" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/fdm-protector-desert-touch-200-x-200</url>
     <price>2746</price>
-    <stock_quantity>58</stock_quantity>
+    <stock_quantity>57</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/wqfdm-protector-desert-touch-doctorson-com-ua-cover.jpg</picture>
@@ -2925,7 +3076,7 @@
    <offer id="2777" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matarc-solid-firm-180-x-200</url>
     <price>65402</price>
-    <stock_quantity>2</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/eematarc-solid-firm-doctorson-com-ua-cover.jpg</picture>
@@ -3001,7 +3152,7 @@
    <offer id="2786" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-sienna</url>
     <price>57664</price>
-    <stock_quantity>4</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/matrac-sienna-doctorson-com-ua-cover.jpg</picture>
@@ -3090,25 +3241,6 @@
     <param name="Тип матраца">Безпружинний</param>
     <param name="Висота матраца" unit="см">30</param>
     <param name="Розмір матраца" unit="см">160 x 200</param>
-    <param name="Жорсткість матраца">середня</param>
-    <param name="Ценовая категория">Недорогие</param>
-   </offer>
-   <offer id="2797" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-hedonist-180-x-200</url>
-    <price>59095</price>
-    <stock_quantity>2</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/izmatrac-hedonist-doctorson-com-ua-cover.jpg</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Безпружинний матрац Karibian Descanso HEDONIST 180×200 см</name>
-    <vendor>Karibian Descanso</vendor>
-    <vendor_code>GK000339</vendor_code>
-    <description />
-    <param name="Тип матраца">Безпружинний</param>
-    <param name="Висота матраца" unit="см">30</param>
-    <param name="Розмір матраца" unit="см">180 x 200</param>
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
@@ -3286,7 +3418,7 @@
    <offer id="2835" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-aqua-v3-120-x-200</url>
     <price>23055</price>
-    <stock_quantity>3</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/emmatrac-aqua-v3-doctorson-com-ua-cover.jpg</picture>
@@ -3400,7 +3532,7 @@
    <offer id="2848" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-black-grafito-medium-memory</url>
     <price>3286</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-black-grafito-medium-memory-doctorson-com-ua-cover.jpg</picture>
@@ -3413,26 +3545,10 @@
     <param name="Розмір подушки">32 х 70</param>
     <param name="Тип товару">Подушки</param>
    <vendor_code>DS-2848</vendor_code></offer>
-   <offer id="2849" available="true">
-    <url>https://doctorson.com.ua/catalog/podushki/podushka-blue-comfort-soft-memory</url>
-    <price>3286</price>
-    <stock_quantity>3</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>9</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/podushka-blue-comfort-soft-memory-doctorson-com-ua-cover.jpg</picture>
-    <picture>https://doctorson.com.ua/storage/market/small/podushka-blue-comfort-soft-memory-doctorson-com-ua-1.jpg</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Подушка Karibian Descanso BLUE COMFORT SOFT MEMORY</name>
-    <vendor>Karibian Descanso</vendor>
-    <description />
-    <param name="Розмір подушки">32 х 70</param>
-    <param name="Тип товару">Подушки</param>
-   <vendor_code>DS-2849</vendor_code></offer>
    <offer id="2850" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-cervical-memory</url>
     <price>3286</price>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-cervical-memory-doctorson-com-ua-cover.jpg</picture>
@@ -3450,7 +3566,7 @@
    <offer id="2851" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-travel-mini-memory</url>
     <price>1590</price>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/podushka-travel-mini-memory-doctorson-com-ua-cover.jpg</picture>
@@ -3465,23 +3581,85 @@
     <param name="Розмір подушки">23 x 41</param>
     <param name="Тип товару">Подушки</param>
    </offer>
-   <offer id="2863" available="true">
-    <url>https://doctorson.com.ua/catalog/podushki/podushka-air-comfort</url>
-    <price>1948</price>
-    <stock_quantity>16</stock_quantity>
+   <offer id="2852" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/zahisni-namatracniki-90-h-200</url>
+    <price>3816</price>
+    <stock_quantity>4</stock_quantity>
     <currencyId>UAH</currencyId>
-    <categoryId>9</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/podushka-air-comfort-doctorson-com-ua-cover.jpg</picture>
-    <picture>https://doctorson.com.ua/storage/market/small/podushka-air-comfort-doctorson-com-ua-1.jpg</picture>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/sqmg8838.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
-    <name>Подушка FDM AIR COMFORT</name>
-    <vendor>FDM</vendor>
+    <name>Захисні наматрацники 90 х 200</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>DS-2852</vendor_code>
     <description />
-    <param name="Товщина" unit="см">15</param>
-    <param name="Розмір подушки">40 х 60</param>
-    <param name="Тип товару">Подушки</param>
-   <vendor_code>DS-2863</vendor_code></offer>
+    <param name="Розмір">90 х 200</param>
+   </offer>
+   <offer id="2855" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/zahisni-namatracniki-140-h-200</url>
+    <price>5618</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/jzmg8838.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Захисні наматрацники 140 х 200</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>DS-2855</vendor_code>
+    <description />
+    <param name="Розмір">140 х 200</param>
+   </offer>
+   <offer id="2856" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/zahisni-namatracniki-160-h-200</url>
+    <price>5830</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/skmg8838.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Захисні наматрацники 160 х 200</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>DS-2856</vendor_code>
+    <description />
+    <param name="Розмір">160 х 200</param>
+   </offer>
+   <offer id="2858" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/zahisni-namatracniki-200-x-200-n0</url>
+    <price>6943</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/wgmg8838.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Захисні наматрацники 200 x 200</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>DS-2858</vendor_code>
+    <description />
+    <param name="Розмір">200 x 200</param>
+   </offer>
+   <offer id="2862" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-cashmere-v4-200-x-200</url>
+    <price>42718</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/b0matrac-cashmere-v4-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац Karibian Descanso Cashmere V4 200×200 см</name>
+    <vendor>Karibian Descanso</vendor>
+    <vendor_code>DS-2862</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Тип товару">Матрац</param>
+    <param name="Висота матраца" unit="см">26</param>
+    <param name="Розмір матраца" unit="см">200 x 200</param>
+    <param name="Жорсткість матраца">середня</param>
+   </offer>
    <offer id="2864" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-visco-gel</url>
     <price>2446</price>
@@ -3691,7 +3869,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-diora-160-x-200</url>
     <price>19985</price>
     <price_old>24982</price_old>
-    <stock_quantity>27</stock_quantity>
+    <stock_quantity>25</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/i3matrac-diora-doctorson-com-ua-cover.jpg</picture>
@@ -3711,7 +3889,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-diora-180-x-200</url>
     <price>22484</price>
     <price_old>28105</price_old>
-    <stock_quantity>15</stock_quantity>
+    <stock_quantity>14</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/htmatrac-diora-doctorson-com-ua-cover.jpg</picture>
@@ -3770,7 +3948,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-laguna-140-x-200</url>
     <price>17488</price>
     <price_old>21860</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/rymatrac-laguna-doctorson-com-ua-cover.png</picture>
@@ -3790,7 +3968,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-laguna-160-x-200</url>
     <price>19986</price>
     <price_old>24983</price_old>
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/anmatrac-laguna-doctorson-com-ua-cover.png</picture>
@@ -3810,7 +3988,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-laguna-180-x-200</url>
     <price>22485</price>
     <price_old>28106</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/kfmatrac-laguna-doctorson-com-ua-cover.png</picture>
@@ -4703,7 +4881,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-riviera-prime-160200-sm</url>
     <price>19985</price>
     <price_old>24982</price_old>
-    <stock_quantity>30</stock_quantity>
+    <stock_quantity>49</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-160200-sm-doctorson-com-ua-cover.jpg</picture>
@@ -4718,7 +4896,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-riviera-prime-180200-sm</url>
     <price>22484</price>
     <price_old>28105</price_old>
-    <stock_quantity>8</stock_quantity>
+    <stock_quantity>11</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-riviera-prime-180200-sm-doctorson-com-ua-cover.jpg</picture>
@@ -4904,7 +5082,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-fortuna-160x190</url>
     <price>21897</price>
     <price_old>24330</price_old>
-    <stock_quantity>2</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/9cmatrac-fortuna-doctorson-com-ua-cover.jpg</picture>
@@ -5012,32 +5190,8 @@
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
-   <offer id="3083" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-vellure-160200-sm</url>
-    <price>34375</price>
-    <stock_quantity>14</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-vellure-160200-sm-doctorson-com-ua-cover.jpg</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Безпружинний матрац Silence Vellure 160×200 см</name>
-    <vendor>Silence</vendor>
-    <description />
-   <vendor_code>DS-3083</vendor_code></offer>
-   <offer id="3084" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-silence-vellure-180200-sm</url>
-    <price>38709</price>
-    <stock_quantity>15</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-silence-vellure-180200-sm-doctorson-com-ua-cover.jpg</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Безпружинний матрац Silence Vellure 180×200 см</name>
-    <vendor>Silence</vendor>
-    <description />
-   <vendor_code>DS-3084</vendor_code></offer>
+   
+   
    <offer id="3085" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-fdm-aveline-140200-sm</url>
     <price>17469</price>
@@ -5066,6 +5220,66 @@
     <vendor>FDM</vendor>
     <description />
    <vendor_code>DS-3086</vendor_code></offer>
+   <offer id="4153" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-alfa-90190</url>
+    <price>7789</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/zsmatrac-alfa-doctorson-com-ua-cover.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Безпружинний матрац FDM Alfa 90×190 см</name>
+    <vendor>FDM</vendor>
+    <vendor_code>DS-4153</vendor_code>
+    <description />
+    <param name="Тип матраца">Безпружинний</param>
+    <param name="Висота матраца" unit="см">16</param>
+    <param name="Жорсткість матраца">середня</param>
+    <param name="Ценовая категория">Недорогие</param>
+   </offer>
+   <offer id="4154" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-fdm-protector-eco-mod-vodonepronikniy-120-h-200</url>
+    <price>1400</price>
+    <stock_quantity>6</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/fdm-ecomod-120x200.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник FDM Protector Eco Mod водонепроникний 120 х 200</name>
+    <vendor>FDM</vendor>
+    <vendor_code>FDM-ECOMOD-120x200</vendor_code>
+    <description />
+   </offer>
+   <offer id="4155" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-fdm-protector-eco-mod-vodonepronikniy-160-h-200</url>
+    <price>1700</price>
+    <stock_quantity>24</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/fdm-ecomod-160x200.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник FDM Protector Eco Mod водонепроникний 160 х 200</name>
+    <vendor>FDM</vendor>
+    <vendor_code>FDM-ECOMOD-160x200</vendor_code>
+    <description />
+   </offer>
+   <offer id="4156" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-fdm-protector-eco-mod-vodonepronikniy-200-h-200</url>
+    <price>2000</price>
+    <stock_quantity>6</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/fdm-ecomod-200x200.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник FDM Protector Eco Mod водонепроникний 200 х 200</name>
+    <vendor>FDM</vendor>
+    <vendor_code>FDM-ECOMOD-200x200</vendor_code>
+    <description />
+   </offer>
   </offers>
  </shop>
 </yml_catalog>
