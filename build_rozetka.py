@@ -69,6 +69,8 @@ def build(roz_path, prom_path, out_path):
         c = o.find("currencyId")
         if c is not None:
             c.text = "UAH"
+        if float(p.text or 0) < 200:   # дешевше 200 ₴ — лише на сайті (Ігор, 29.12.2026)
+            offers.remove(o)
     from fix_codes import fix_vendor_codes
     fix_vendor_codes(root)
     ET.indent(tree)

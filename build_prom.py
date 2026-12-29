@@ -30,7 +30,7 @@ def build(src, out):
         for o in list(offers):
             if o.tag != "offer":
                 continue
-            if in_stock(o):
+            if in_stock(o) and float(o.findtext("price") or 0) >= 200:   # дешевше 200 ₴ — лише на сайті
                 kept += 1
             else:
                 offers.remove(o)

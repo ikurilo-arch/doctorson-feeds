@@ -99,7 +99,7 @@ def fmt(x):
     return str(int(round(x)))
 
 
-CHEAP_ONLY_SITE = {"kanlux": 200}   # бренд → мін. ціна для маркетплейсів; дешевше — лише на сайті (Ігор, 28.12.2026)
+MIN_MARKET_PRICE = 200   # дешевше 200 ₴ — лише на сайті, для всіх брендів (Ігор, 29.12.2026: «поширити на всі продукти»)
 
 
 def too_cheap(o, price):
@@ -107,8 +107,7 @@ def too_cheap(o, price):
     # Подарункові сертифікати продаються лише на сайті (Ігор, 28.12.2026)
     if "сертифікат" in (o.findtext("name") or "").lower() or "сертификат" in (o.findtext("name") or "").lower():
         return True
-    lim = CHEAP_ONLY_SITE.get((o.findtext("vendor") or "").strip().lower())
-    return bool(lim and price and price < lim)
+    return bool(price and price < MIN_MARKET_PRICE)
 
 
 def offer_data(o, prices):
