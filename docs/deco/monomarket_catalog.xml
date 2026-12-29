@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Market date="2026-12-29 16:08">
+<Market date="2026-12-29 17:17">
   <offers>
     <offer>
       <id>48</id>
@@ -3176,7 +3176,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/md000018.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000181.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000182.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/md0000183.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">70 cm</param>
@@ -12092,8 +12091,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/pl0000089.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000891.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000892.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000893.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000894.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">59.5 cm</param>
@@ -12455,8 +12452,6 @@
         <picture>https://doctordeco.com.ua/storage/market/big/xhpl0000022.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000221.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000222.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000223.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000225.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">56 cm</param>
@@ -12620,8 +12615,6 @@
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/t9pl0000094.jpeg</picture>
         <picture>https://doctordeco.com.ua/storage/market/big/pl00000941.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000942.jpeg</picture>
-        <picture>https://doctordeco.com.ua/storage/market/big/pl00000943.jpeg</picture>
       </image_link>
       <tags>
         <param name="Глибина">56.5 cm</param>
@@ -34999,21 +34992,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20381</id>
-      <code>20381</code>
-      <vendor_code>Elstead Lighting Настінний світильник KL-HENDRIK3-BATH IP44</vendor_code>
-      <title>Elstead Lighting Настінний світильник KL-HENDRIK3-BATH IP44 Doctordeco</title>
-      <category>Бра для ванної</category>
-      <category_id>35</category_id>
-      <brand>Elstead Lighting</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Настінний світильник Elstead Lighting KL-HENDRIK3-BATH IP44. Бренд Elstead Lighting (Велика Британія). Розміри: висота 19,7 см, ширина 61 см, глибина 16,3 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/kl-hendrik3-bath.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20382</id>
       <code>20382</code>
       <vendor_code>Elstead Lighting Вуличний світильник KL-LYNDON2-M-AZ IP44</vendor_code>
@@ -42349,21 +42327,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20972</id>
-      <code>20972</code>
-      <vendor_code>Trio Вуличний світильник Reality Bolo R57043001 IP44</vendor_code>
-      <title>Trio Вуличний світильник Reality Bolo R57043001 IP44 Doctordeco</title>
-      <category>Вуличні світильники</category>
-      <category_id>95</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний світильник Trio Reality Bolo R57043001 IP44. Бренд Trio (Німеччина). Джерело світла: цоколь E27 × 1 (лампи не входять до комплекту). Розміри: висота 60,3 см, діаметр 30 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r57043001.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20974</id>
       <code>20974</code>
       <vendor_code>Trio Настільна лампа Reality Toro R57641101</vendor_code>
@@ -42499,21 +42462,6 @@
       <tags />
     </offer>
     <offer>
-      <id>20990</id>
-      <code>20990</code>
-      <vendor_code>Trio Вуличний стельовий світильник Reality Kendal R62151142 IP54</vendor_code>
-      <title>Trio Вуличний стельовий світильник Reality Kendal R62151142 IP54 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>104</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Вуличний стельовий світильник Trio Reality Kendal R62151142 IP54. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×11 Вт, 1180 лм, 3000 K. Розміри: висота 9 см, діаметр 30 см. Ступінь захисту IP54. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62151142.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
       <id>20991</id>
       <code>20991</code>
       <vendor_code>Trio Стельовий світильник Reality Alpha R62323032</vendor_code>
@@ -42555,36 +42503,6 @@
       <description>&lt;p&gt;Стельовий світильник Trio Reality Stralsund R62522132. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×26,8 Вт, 2600 лм. Розміри: висота 16,8 см, діаметр 50 см. Офіційна .&lt;/p&gt;</description>
       <image_link>
         <picture>https://doctordeco.com.ua/storage/market/big/56r62522132.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20994</id>
-      <code>20994</code>
-      <vendor_code>Trio Стельовий світильник Reality Putz Ii R62601201 IP44</vendor_code>
-      <title>Trio Стельовий світильник Reality Putz Ii R62601201 IP44 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Putz Ii R62601201 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×12 Вт, 1160 лм, 3000 K. Розміри: висота 8,5 см, діаметр 27 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62601201.jpg</picture>
-      </image_link>
-      <tags />
-    </offer>
-    <offer>
-      <id>20995</id>
-      <code>20995</code>
-      <vendor_code>Trio Стельовий світильник Reality Putz R62681201 IP44</vendor_code>
-      <title>Trio Стельовий світильник Reality Putz R62681201 IP44 Doctordeco</title>
-      <category>Стельові</category>
-      <category_id>85</category_id>
-      <brand>Trio</brand>
-      <availability>Є в наявності</availability>
-      <description>&lt;p&gt;Стельовий світильник Trio Reality Putz R62681201 IP44. Бренд Trio (Німеччина). Джерело світла: вбудований LED 1×12 Вт, 1160 лм, 4000 K. Розміри: висота 8,5 см, діаметр 27 см. Ступінь захисту IP44. Офіційна .&lt;/p&gt;</description>
-      <image_link>
-        <picture>https://doctordeco.com.ua/storage/market/big/r62681201.jpg</picture>
       </image_link>
       <tags />
     </offer>
