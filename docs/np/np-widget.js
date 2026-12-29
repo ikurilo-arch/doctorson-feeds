@@ -2719,6 +2719,15 @@
           }
           host.after(d);
         });
+        /* «Під замовлення» — у кінець сторінки списку (товари в наявності першими) */
+        var boxes = [];
+        [].forEach.call(document.querySelectorAll('.js__goods_list .js__good_tile'), function (c) { if (boxes.indexOf(c.parentNode) < 0) boxes.push(c.parentNode); });
+        boxes.forEach(function (L) {
+          var ch = [].filter.call(L.children, function (c) { return c.classList.contains('js__good_tile'); }), key = function (c) { var t = c.querySelector('.js__good_tile_item[data-id]'); return t && map[t.getAttribute('data-id')] ? 0 : 1; };
+          var ks = ch.map(key), sorted = true;
+          for (var i = 1; i < ks.length; i++) if (ks[i] < ks[i - 1]) { sorted = false; break; }
+          if (!sorted) ch.filter(function (c, i) { return ks[i]; }).forEach(function (c) { L.appendChild(c); });
+        });
       }
       run(); setInterval(run, 2000);
     }).catch(function () {});
@@ -3916,9 +3925,20 @@
     draw();
   }
 
+  /* Сторінки категорій DoctorDeco: за замовчуванням «Спочатку новинки» (якщо покупець не обрав сортування сам) */
+  function initDecoNewFirst() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || /[?&]sorting=/.test(location.search)) return;
+    var sel = document.querySelector('select.sorting_select');
+    if (!sel || !window.jQuery || sel.value !== 'default' || !sel.querySelector('option[value="new_desc"]')) return;
+    var $s = window.jQuery(sel);
+    $s.val('new_desc').trigger('change');
+    if ($s.niceSelect) try { $s.niceSelect('update'); } catch (e) {}
+    if ($s.selectric) try { $s.selectric('refresh'); } catch (e) {}
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); setTimeout(initDecoNewFirst, 300); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
