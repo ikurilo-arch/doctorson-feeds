@@ -773,6 +773,36 @@
   }
 
 
+  /* ---------- DoctorDeco: розмітка schema.org Product (тема її не віддає; наявність — з docs/np/stock.json) ---------- */
+  function initDecoSchema() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || document.getElementById('npw-ld')) return;
+    var h1 = document.querySelector('h1.good-page-title'), pr = document.querySelector('.good-page-price');
+    var idEl = document.querySelector('input[name="good_id"]');
+    if (!h1 || !pr || !idEl) return;
+    var nums = (pr.textContent.match(/\d[\d\s]*\s*₴/g) || []).map(function (t) { return +t.replace(/[^\d]/g, ''); }).filter(Boolean);
+    if (!nums.length) return;
+    var price = Math.min.apply(null, nums), oldV = Math.max.apply(null, nums);
+    var meta = function (sel) { var m = document.querySelector(sel); return m ? m.getAttribute('content') : ''; };
+    var img = (meta('meta[property="og:image"]') || '').replace('/storage/market/small/', '/storage/market/big/');
+    var brand = ((document.querySelector('.brand-block .brand-name') || {}).textContent || '').trim();
+    var url = location.origin + location.pathname, id = String(idEl.value);
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/stock.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).catch(function () { return {}; }).then(function (j) {
+      if (document.getElementById('npw-ld')) return;
+      var avail = (j.d || {})[id] ? 'InStock' : 'BackOrder';
+      var offer = { '@type': 'Offer', priceCurrency: 'UAH', price: price, availability: 'https://schema.org/' + avail, url: url,
+        priceValidUntil: new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10), itemCondition: 'https://schema.org/NewCondition',
+        seller: { '@type': 'Organization', name: 'DoctorDeco' },
+        shippingDetails: { '@type': 'OfferShippingDetails', shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'UAH' }, shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'UA' } } };
+      if (oldV > price) offer.priceSpecification = { '@type': 'UnitPriceSpecification', priceType: 'https://schema.org/StrikethroughPrice', price: oldV, priceCurrency: 'UAH' };
+      var ld = { '@context': 'https://schema.org', '@type': 'Product', name: h1.textContent.replace(/\s+/g, ' ').trim(), url: url, sku: id, offers: offer };
+      if (img) ld.image = [img];
+      if (brand) ld.brand = { '@type': 'Brand', name: brand };
+      var d = meta('meta[name="description"]'); if (d && d.trim()) ld.description = d.trim().slice(0, 500);
+      var sc = document.createElement('script'); sc.type = 'application/ld+json'; sc.id = 'npw-ld';
+      sc.textContent = JSON.stringify(ld); document.head.appendChild(sc);
+    });
+  }
+
   /* На телефоні велика кнопка «Написати в Telegram» закриває товар — лишаємо тільки круглу іконку */
   function initTgCompact() {
     if (document.getElementById('npw-tgc')) return;
@@ -3941,7 +3971,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
