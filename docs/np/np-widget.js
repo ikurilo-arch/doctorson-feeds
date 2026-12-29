@@ -2874,6 +2874,33 @@
     h.parentNode.insertBefore(n, h.nextSibling);
   }
 
+  /* ---------- обидва сайти: «Працюємо під час відключень і тривог» (факти підтвердив Ігор 29.12) ---------- */
+  function initBlackout() {
+    var son = /doctorson\.com\.ua$/.test(location.hostname), deco = /doctordeco/.test(location.hostname);
+    if ((!son && !deco) || document.querySelector('.npw-bo')) return;
+    var cart = son ? /\/catalog\/cart\/?$/.test(location.pathname) : /\/cart\/?$/.test(location.pathname);
+    var host = null, before = null;
+    if (cart) {
+      before = [].filter.call(document.querySelectorAll('a, button'), function (x) { return /оформити замовлення|оформить заказ/i.test(x.textContent); })[0];
+      if (before && before.closest('a')) before = before.closest('a');
+      host = before && before.parentNode;
+    } else if (son) {
+      var b = document.querySelector('.good-page__buttons');
+      if (b && document.querySelector('.good-page__price')) { host = b.parentNode; before = b.nextSibling; }
+    } else {
+      var w = [].filter.call(document.querySelectorAll('.good-page-btn-wrap'), function (x) { return !x.closest('.mobile-price-fixed'); })[0];
+      if (w && document.querySelector('h1.good-page-title')) { host = w.parentNode; before = w.nextSibling; }
+    }
+    if (!host) return;
+    var n = el('div', 'npw-bo');
+    n.setAttribute('style', 'margin:10px 0;padding:10px 12px;border-radius:10px;font-size:13.5px;line-height:1.45;clear:both;' +
+      (son ? 'border:1px solid #333;background:#111;color:#ddd' : 'border:1px solid #e3dccd;background:#faf7f1;color:#333'));
+    n.innerHTML = '⚡ <b>Працюємо і під час відключень світла та тривог</b><br>' +
+      'Замовлення приймаємо цілодобово, телефон і месенджери на зв\'язку, відправляємо Новою поштою щодня. ' +
+      'Якщо доставка затримається — попередимо заздалегідь.';
+    host.insertBefore(n, before || null);
+  }
+
   /* ---------- обидва сайти: «Порадник» — нюанси, про які клієнт не знає, перш ніж купити ---------- */
   function initAdvisor() {
     if (window.__npwAdv) return;
@@ -3971,7 +3998,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initBlackout(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
