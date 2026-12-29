@@ -5587,12 +5587,12 @@
         <description_ua>&lt;p&gt;Матрац-топер BRN Gel Memory — м'якість та комфорт щодня&lt;/p&gt;&lt;p&gt;BRN Gel Memory — м'який матрац-топер висотою 7 см із піни Gel Memory. Допомагає зробити спальну поверхню комфортнішою, адаптується до контурів тіла та зменшує тиск на окремі ділянки.&lt;/p&gt;&lt;p&gt;Переваги топера&lt;/p&gt;&lt;p&gt;- Gel Memory — піна з ефектом пам'яті для комфортного сну.&lt;/p&gt;&lt;p&gt;- М'яка жорсткість — додає спальному місцю м'якості.&lt;/p&gt;&lt;p&gt;- Висота 7 см — додатковий комфорт без заміни основного матраца.&lt;/p&gt;&lt;p&gt;- Навантаження до 110 кг — відповідно до характеристик виробника.&lt;/p&gt;&lt;p&gt;Характеристики&lt;/p&gt;&lt;p&gt;- Виробник: BRN (БРН)&lt;/p&gt;&lt;p&gt;- Тип: матрац-топер&lt;/p&gt;&lt;p&gt;- Висота: 7 см&lt;/p&gt;&lt;p&gt;- Жорсткість: м'який&lt;/p&gt;&lt;p&gt;- Наповнення: піна Gel Memory&lt;/p&gt;&lt;p&gt;- Максимальне навантаження: 110 кг&lt;/p&gt;&lt;p&gt;Кому підійде?&lt;/p&gt;&lt;p&gt;Топер BRN Gel Memory рекомендований тим, хто хоче пом'якшити спальну поверхню, підвищити комфорт наявного матраца та насолоджуватися властивостями піни з ефектом пам'яті.&lt;/p&gt;</description_ua>
         <param name="Тип товару">Матрац</param>
         <param name="Розмір">160 х 190</param>
-        <param name="Висота матраца" unit="см">7</param>
         <param name="Жорсткість">М'який</param>
         <param name="Наповнювач">Піна Gel Memory</param>
         <param name="Максимальне навантаження на спальне місце" unit="кг">110</param>
         <param name="Ширина" unit="см">160</param>
         <param name="Довжина" unit="см">190</param>
+        <param name="Висота матраца">7</param>
       </offer>
       <offer id="2921" available="true">
         <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrats-brn-royal-vogue-200-x-200</url>
