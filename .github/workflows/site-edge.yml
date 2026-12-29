@@ -7,6 +7,7 @@ jobs:
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      BOTS_KEY: ${{ secrets.BOTS_KEY }}
       WRANGLER_SEND_METRICS: "false"
     steps:
       - uses: actions/checkout@v4
@@ -23,3 +24,7 @@ jobs:
       - name: Розгортання
         working-directory: site-edge
         run: npx --yes wrangler@4 deploy
+      - name: Пароль сторінки /_bots
+        if: env.BOTS_KEY != ''
+        working-directory: site-edge
+        run: printf '%s' "$BOTS_KEY" | npx --yes wrangler@4 secret put BOTS_KEY
