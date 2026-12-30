@@ -3131,7 +3131,8 @@
     if (dim) rows.push([OK, '<b>Працює з діммером</b> — яскравість можна регулювати.']);
     if (/читання/i.test(ch['Призначення'] || '')) rows.push([OK, 'Є <b>окрема лампа для читання</b> — зручно біля ліжка: читаєте, не вмикаючи загальне світло.']);
     if (/USB/i.test(ch['Особливості'] || '')) rows.push([OK, 'Є <b>USB-роз’єм</b> — можна заряджати телефон просто від світильника.']);
-    if (/Вимикач/i.test(ch['Особливості'] || '')) rows.push([OK, '<b>Вимикач на корпусі</b> — не потрібен окремий вимикач на стіні.']);
+    var sw = (ch['Особливості'] || '').match(/Вимикач[^,;|]*/i);
+    if (sw) rows.push([OK, '<b>' + sw[0] + '</b> — окремий вимикач на стіні не потрібен' + (/дроті/i.test(sw[0]) && ch['Довжина дроту'] ? ', дріт ' + Math.round(parseFloat(ch['Довжина дроту'])) + ' см' : '') + '.']);
     if (rows.length < 2) return;
     var b = el('div', 'npw-fit');
     b.setAttribute('style', 'margin:16px 0;padding:16px 18px;border:1px solid #e4ded1;border-left:2px solid #C5B584;background:#fff;font-size:14px;line-height:1.55;color:#333');
