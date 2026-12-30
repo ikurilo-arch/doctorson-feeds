@@ -7,6 +7,7 @@ import json
 import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from holidays import dispatch_days
 
 WAREHOUSE = "7322706"
 # гарантія виробника, місяців (Ігор 23.12.2026); Monomarket: поле warranty_period, місяці (підтримка 27.12.2026)
@@ -68,7 +69,7 @@ def build(catalog_path, prom_path, base_json, out_path):
             "warranty_type": "no",
             "warranty_period": warranty(vendor),
             "max_pay_in_parts": 8,
-            "days_to_dispatch": 3,
+            "days_to_dispatch": dispatch_days(vendor, 3),  # святкові вихідні складу FDM/Silence/EGLO (holidays.py)
             "delivery_methods": DELIVERY,
         })
     doc = {"total": len(data),

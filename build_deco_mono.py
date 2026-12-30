@@ -9,6 +9,7 @@
 """
 import os
 import json
+from holidays import dispatch_days
 import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -231,7 +232,7 @@ def build(mono_path, roz_path, google_path, offers_json, out_catalog, out_offers
             "warranty_type": tmpl.get("warranty_type", "no"),
             "warranty_period": 12 if o is not None and (o.findtext("vendor") or "").strip().lower() in ("eglo", "ideal lux") else 0,
             "max_pay_in_parts": tmpl.get("max_pay_in_parts", 3),
-            "days_to_dispatch": tmpl.get("days_to_dispatch", 3),
+            "days_to_dispatch": dispatch_days(o.findtext("vendor") if o is not None else "", tmpl.get("days_to_dispatch", 3)),  # holidays.py
             "delivery_methods": tmpl.get("delivery_methods", []),
         })
     doc = {"total": len(data), "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
