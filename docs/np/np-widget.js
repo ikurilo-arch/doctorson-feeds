@@ -2996,6 +2996,50 @@
     else document.body.insertBefore(bar, document.body.firstChild);
   }
 
+  /* ---------- обидва сайти, «Про компанію»: місія і 5 цінностей (затвердив Ігор 30.12.2026) ---------- */
+  function initValues() {
+    var son = /doctorson\.com\.ua$/.test(location.hostname), deco = /doctordeco\.com\.ua$/.test(location.hostname);
+    if (!(son && /\/o-kompanii\/?$/.test(location.pathname)) && !(deco && /\/about_us\/?$/.test(location.pathname))) return;
+    if (document.querySelector('.npw-val')) return;
+    var ua = !/^\/ru(\/|$)/.test(location.pathname);
+    var h1 = document.querySelector('h1'); if (!h1) return;
+    var anchor = (deco && document.querySelector('.about-us-text')) || h1.parentElement;
+    var M = son
+      ? (ua ? ['Що ми робимо', 'Підбираємо матрац під тіло людини, яка хоче висипатися, але не хоче розбиратися в пінах, пружинах і жорсткості. Мета — кожен ранок без болю в спині, без помилки з вибором і без переплати.']
+            : ['Что мы делаем', 'Подбираем матрас под тело человека, который хочет высыпаться, но не хочет разбираться в пенах, пружинах и жёсткости. Цель — каждое утро без боли в спине, без ошибки с выбором и без переплаты.'])
+      : (ua ? ['Що ми робимо', 'Беремо на себе вибір світла, меблів і декору для тих, у кого немає часу гортати тисячі однакових моделей. Мета — дім чи заклад виглядає так, як задумано, а ви заощаджуєте час і гроші.']
+            : ['Что мы делаем', 'Берём на себя выбор света, мебели и декора для тех, у кого нет времени листать тысячи одинаковых моделей. Цель — дом или заведение выглядит так, как задумано, а вы экономите время и деньги.']);
+    var V = ua ? [
+      ['Чесність', 'Пишемо «в наявності» лише про те, що є на складі, а відгуки показуємо тільки справжні. Чого немає — чесно пишемо «під замовлення» і називаємо строк.'],
+      ['Робимо роботу за вас', son ? 'Безкоштовно підберемо матрац під вашу вагу, звички сну й бюджет — вам не треба розбиратися самому.' : 'Безкоштовно підберемо світло, меблі й декор і розрахуємо освітлення за планом або фото кімнати.'],
+      ['Слово = дата', 'Називаємо конкретну дату доставки. Не встигли вчасно — даруємо 5% на наступну покупку.'],
+      ['Тільки офіційно', son ? 'Ми офіційний дилер: гарантія виробника від 1 до 10 років залежно від бренду. Жодних підробок і «сірих» товарів.' : 'Ми офіційний дилер брендів на сайті: оригінальні товари з гарантією виробника. Жодних підробок і «сірих» товарів.'],
+      ['Завжди на зв’язку', 'Працюємо онлайн: замовлення приймаємо цілодобово, навіть під час відключень світла і тривог.']
+    ] : [
+      ['Честность', 'Пишем «в наличии» только о том, что есть на складе, а отзывы показываем только настоящие. Чего нет — честно пишем «под заказ» и называем срок.'],
+      ['Делаем работу за вас', son ? 'Бесплатно подберём матрас под ваш вес, привычки сна и бюджет — вам не нужно разбираться самому.' : 'Бесплатно подберём свет, мебель и декор и рассчитаем освещение по плану или фото комнаты.'],
+      ['Слово = дата', 'Называем конкретную дату доставки. Не успели вовремя — дарим 5% на следующую покупку.'],
+      ['Только официально', son ? 'Мы официальный дилер: гарантия производителя от 1 до 10 лет в зависимости от бренда. Никаких подделок и «серых» товаров.' : 'Мы официальный дилер брендов на сайте: оригинальные товары с гарантией производителя. Никаких подделок и «серых» товаров.'],
+      ['Всегда на связи', 'Работаем онлайн: заказы принимаем круглосуточно, даже во время отключений света и тревог.']
+    ];
+    if (!document.getElementById('npw-val-css')) {
+      var st = document.createElement('style'); st.id = 'npw-val-css';
+      st.textContent = '.npw-val{margin:24px 0 32px;padding:22px 24px;border-radius:14px;font-size:16px;line-height:1.5;' + (son ? 'background:#111;color:#ddd;border:1px solid #333' : 'background:#faf7f1;color:#333;border:1px solid #e3dccd') + '}' +
+        '.npw-val-k{color:#C5B584;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}' +
+        '.npw-val-m{margin:0 0 20px;font-size:17px}' +
+        '.npw-val ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}' +
+        '.npw-val li{display:flex;gap:12px;align-items:flex-start;margin:0}' +
+        '.npw-val li i{flex:0 0 28px;height:28px;border-radius:50%;background:#C5B584;color:#111;font-style:normal;font-weight:700;display:flex;align-items:center;justify-content:center}' +
+        '.npw-val b{display:block;font-weight:600;' + (son ? 'color:#fff' : 'color:#1d1d1b') + '}.npw-val li span small{display:block;font-size:14px;margin-top:2px;' + (son ? 'color:#aaa' : 'color:#666') + '}';
+      document.head.appendChild(st);
+    }
+    var box = document.createElement('div'); box.className = 'npw-val';
+    box.innerHTML = '<div class="npw-val-k">' + M[0] + '</div><p class="npw-val-m">' + M[1] + '</p>' +
+      '<div class="npw-val-k">' + (ua ? 'Наші 5 цінностей' : 'Наши 5 ценностей') + '</div><ol>' +
+      V.map(function (v, i) { return '<li><i>' + (i + 1) + '</i><span><b>' + v[0] + '</b><small>' + v[1] + '</small></span></li>'; }).join('') + '</ol>';
+    anchor.after(box);
+  }
+
   /* ---------- обидва сайти: «Порадник» — нюанси, про які клієнт не знає, перш ніж купити ---------- */
   function initAdvisor() {
     if (window.__npwAdv) return;
@@ -4093,7 +4137,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
