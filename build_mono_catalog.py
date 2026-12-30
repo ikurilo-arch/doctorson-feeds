@@ -8,6 +8,7 @@
 Запуск: python3 build_mono_catalog.py monomarket_feed_uk.xml prom_uk.xml out.xml
 """
 import re
+from mattress_load import load_for, PARAM
 import sys
 import xml.etree.ElementTree as ET
 
@@ -92,6 +93,16 @@ def build(live_path, prom_path, out_path):
         for p in o.iter("param"):
             if p.get("name") == "Розміри товару в упаковці" and w and l:
                 p.text = f"{l} x {w} x {int(h) if h else 0} cm"
+        # Monomarket вимагає спальний розмір і навантаження для матраців
+        tags = o.find("tags")
+        names = {p.get("name") for p in o.iter("param")}
+        is_matt = "матрац" in (o.findtext("category") or "").lower()
+        if tags is not None and is_matt:
+            if "Розмір матраца" not in names and w and l:
+                ET.SubElement(tags, "param", name="Розмір матраца").text = f"{w} x {l}"
+            kg = load_for(o.findtext("title"))
+            if kg and PARAM not in names:
+                ET.SubElement(tags, "param", name=PARAM).text = str(kg)
         fixed += before != ET.tostring(o)
     write_xml(tree, out_path)
     return sum(1 for _ in tree.getroot().iter("offer")), fixed
