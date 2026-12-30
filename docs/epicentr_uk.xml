@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 19:04">
+<yml_catalog date="2026-12-30 21:21">
 <offers>
 <offer id="38" available="true">
 <price>3908</price>
@@ -15346,8 +15346,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution ADVANCE 180×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution ADVANCE 180×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №3: Комфортна піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Balance</p><p>Піна Memory Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15387,8 +15388,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15407,8 +15408,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution ADVANCE 80×190 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution ADVANCE 80×190 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 80×190 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №3: Комфортна піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Balance</p><p>Піна Memory Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="556dbb19b12b704a151100298d8e68f4">80 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -15448,8 +15450,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15468,8 +15470,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution AMBITION 90×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution AMBITION 90×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 90×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №3: Комфортна піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p><p>Піна Relax Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="6bc19cf9653a55e9ce43096e7f763095">90 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15508,8 +15511,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15528,8 +15531,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution AMBITION PRO 160×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution AMBITION PRO 160×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 19 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Комфортна піна</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p><p>Піна Relax Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15568,8 +15572,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15588,8 +15592,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution AMBITION PRO 180×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution AMBITION PRO 180×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 19 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Комфортна піна</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p><p>Піна Relax Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15628,8 +15633,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15648,8 +15653,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go Balance Roll 140×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go Balance Roll 140×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Smart Foam®</p><p>Наповнювач №3: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина стрейч</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Комфортна піна високої щільності</p><p>Піна Smart Foam®</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Натуральна вовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15689,8 +15695,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15709,8 +15715,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go Balance Roll 200×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go Balance Roll 200×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 200×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Smart Foam®</p><p>Наповнювач №3: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина стрейч</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Комфортна піна високої щільності</p><p>Піна Smart Foam®</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Натуральна вовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="144ba6f005f407f84787e1457aaefd60">200 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15750,8 +15757,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15770,8 +15777,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go BIG ROLL 140×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go BIG ROLL 140×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Безпружинний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина - стрейч;</p><p>Синтепон;</p><p>Натуральна бавовна;</p><p>Комфортна піна високої щільності;</p><p>Ортопедична піна Ergoflex високої щільності;</p><p>Натуральна вовна;</p><p>Тканина стрейч</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15810,8 +15818,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15830,8 +15838,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist FURINI 160×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist FURINI 160×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 15 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air layer</p><p>Наповнювач №3: Smart foam® care</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Smart foam® care</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Семизональна ортопедична піна Smart foam® care</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15871,8 +15880,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15891,8 +15900,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist FURINI 180×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist FURINI 180×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 15 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air layer</p><p>Наповнювач №3: Smart foam® care</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Smart foam® care</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Семизональна ортопедична піна Smart foam® care</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15932,8 +15942,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -15952,8 +15962,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist FURINI 90×190 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist FURINI 90×190 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 90×190 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 15 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air layer</p><p>Наповнювач №3: Smart foam® care</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Smart foam® care</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Семизональна ортопедична піна Smart foam® care</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="6bc19cf9653a55e9ce43096e7f763095">90 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -15993,8 +16004,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16013,8 +16024,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 180×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 180×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16054,8 +16066,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16074,8 +16086,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 80×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 80×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 80×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="556dbb19b12b704a151100298d8e68f4">80 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16115,8 +16128,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16135,8 +16148,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist HILMA 80×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist HILMA 80×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 80×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air layer</p><p>Наповнювач №3: Smart foam® maxima</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Унікальні властивості: Smart foam® maxima</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Високощільна семизональна ортопедична піна Smart foam® maxima</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="556dbb19b12b704a151100298d8e68f4">80 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16176,8 +16190,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16196,8 +16210,9 @@
 <name lang="ua">Матрац EMM Ukraine EMM Melange 2 в 1 150×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Матрац EMM Melange 2 в 1 150×200 см, скручений — матрац від українського виробника EMM.</p><p>Розмір: 150×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Латексована кокосова койра</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Комфортність: 3/4</p><p>Унікальні властивості: ефект 2в1</p><p>Склад</p><p>Чохол – прошита тканина стрейч</p><p>Ортопедична піна</p><p>Латексована кокосова койра</p><p>Захисний шар Protect Fabric</p><p>Пружинна система «Pocket Spring»</p><p>Євроборт із щільної піни по периметру</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="77f193dd769dcaa1feb5d3abfb473e03">150 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16237,8 +16252,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16257,8 +16272,9 @@
 <name lang="ua">Матрац EMM Ukraine EMM Melange Balance 80×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Матрац EMM Melange Balance 80×200 см, скручений — матрац від українського виробника EMM.</p><p>Розмір: 80×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 130 кг</p><p>Висота, см: 19 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Піна Flexy Foam</p><p>Наповнювач №2: Ортопедична піна</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Комфортність: 4/3</p><p>Унікальні властивості: ефект 2в1</p><p>Склад</p><p>Чохол – прошита тканина стрейч</p><p>Піна Flexy Foam</p><p>Ортопедична піна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="556dbb19b12b704a151100298d8e68f4">80 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16298,8 +16314,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16318,8 +16334,9 @@
 <name lang="ua">Матрац EMM Ukraine EMM Melange Pocket Hard 160×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Матрац EMM Melange Pocket Hard 160×200 см, скручений — матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 20 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Комфортність: 4/4</p><p>Склад</p><p>Чохол – прошита тканина стрейч</p><p>Ортопедична піна</p><p>Захисний шар Protect Fabric</p><p>Пружинна система «Pocket Hard»</p><p>Євроборт із щільної піни по периметру</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16358,8 +16375,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16378,8 +16395,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist Paolo 80×190 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist Paolo 80×190 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 80×190 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Піна Memory Foam</p><p>Наповнювач №2: піна Ergoflex</p><p>Наповнювач №3: ортопедична піна Smart foam®</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: ефект 2в1</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Піна Memory Foam</p><p>Піна Ergoflex</p><p>Ортопедична піна Smart foam®</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="556dbb19b12b704a151100298d8e68f4">80 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -16419,8 +16437,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16439,8 +16457,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist PIKASSO 180×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist PIKASSO 180×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air layer</p><p>Наповнювач №3: Smart foam®</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Smart foam. Pocket system «7 PS». Euroboard</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Ортопедична піна Smart foam®</p><p>Захисний матеріал Protect fabric</p><p>Пружинна система Pocket system «7 PS»</p><p>Euroboard</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16480,8 +16499,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16500,8 +16519,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go RELAX ROLL 160×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go RELAX ROLL 160×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 19 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ортопедична піна Ergoflex</p><p>Наповнювач №3: Комфортна піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина - стрейч;</p><p>Синтепон;</p><p>Натуральна бавовна;</p><p>Піна Memory Foam;</p><p>Ортопедична піна Ergoflex;</p><p>Комфортна піна;</p><p>Натуральна вовна;</p><p>Тканина стрейч</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16541,8 +16561,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16561,8 +16581,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go SLIM ROLL 120×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go SLIM ROLL 120×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 120×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 110 кг</p><p>Висота, см: 15 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина - стрейч;</p><p>Синтепон;</p><p>Натуральна бавовна;</p><p>Ортопедична піна Ergoflex;</p><p>Натуральна вовна ;</p><p>Тканина - стрейч</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="3e641b14ff7f422dbcd11c37fcc416b5">120 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16602,8 +16623,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16622,8 +16643,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go SLIM ROLL 140×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go SLIM ROLL 140×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 110 кг</p><p>Висота, см: 15 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина - стрейч;</p><p>Синтепон;</p><p>Натуральна бавовна;</p><p>Ортопедична піна Ergoflex;</p><p>Натуральна вовна ;</p><p>Тканина - стрейч</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16663,8 +16685,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16683,8 +16705,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go SLIM ROLL 80×190 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go SLIM ROLL 80×190 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 80×190 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 110 кг</p><p>Висота, см: 15 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина - стрейч;</p><p>Синтепон;</p><p>Натуральна бавовна;</p><p>Ортопедична піна Ergoflex;</p><p>Натуральна вовна ;</p><p>Тканина - стрейч</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="556dbb19b12b704a151100298d8e68f4">80 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -16724,8 +16747,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16744,8 +16767,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Tiara 90×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Tiara 90×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 90×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 19</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Coconut coir</p><p>Наповнювач №3: Support foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Ортопедична піна високої щільності Support foam</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="6bc19cf9653a55e9ce43096e7f763095">90 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16785,8 +16809,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -167458,6 +167482,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="3e13c6323a2d2b8dfe6a407635345e84">помаранчевий</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -167655,6 +167681,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -168146,6 +168173,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -168419,6 +168447,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -168502,6 +168531,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -169439,6 +169470,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -169601,6 +169633,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -169628,6 +169662,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -169927,6 +169963,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -170060,6 +170097,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -170116,6 +170154,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -170482,9 +170522,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -170536,6 +170578,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -170670,6 +170713,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -170696,6 +170740,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -170781,9 +170826,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -170808,9 +170855,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -170835,9 +170884,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -170862,9 +170913,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -170889,9 +170942,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -171288,6 +171343,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -171315,6 +171372,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -171342,6 +171401,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -171420,6 +171481,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -171690,6 +171752,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -171716,6 +171779,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -171742,6 +171806,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -171768,6 +171833,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -171794,6 +171860,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -172074,6 +172141,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -172101,6 +172170,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -172360,6 +172431,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -172441,9 +172514,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="179a3b3875616834f11eefe3da186a69">лампа розжарювання</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -172660,6 +172735,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -172716,9 +172792,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -172772,9 +172850,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -172799,6 +172879,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -172824,6 +172906,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -172850,6 +172933,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -172878,6 +172962,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -172963,6 +173049,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -173019,6 +173107,7 @@
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
 <param paramcode="5895" name="Вид вимикача" valuecode="3bdee68906e962efbf70a1d248257bf0">на дроті</param>
 <param paramcode="106" name="Матеріал корпусу" valuecode="d5070090a514bebd06f6b6f7e0e4853c">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -173046,6 +173135,7 @@
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
 <param paramcode="5895" name="Вид вимикача" valuecode="3bdee68906e962efbf70a1d248257bf0">на дроті</param>
 <param paramcode="106" name="Матеріал корпусу" valuecode="d5070090a514bebd06f6b6f7e0e4853c">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -173099,6 +173189,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -173126,9 +173217,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -173153,9 +173246,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -173180,9 +173275,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -173207,9 +173304,11 @@
 <param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -173232,12 +173331,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -173399,6 +173501,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -173725,6 +173828,7 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
@@ -174041,6 +174145,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -174068,6 +174174,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -174095,6 +174203,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -174122,6 +174232,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -174178,6 +174290,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -174206,6 +174320,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -174436,6 +174552,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -174752,6 +174870,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
+<param paramcode="3361" name="Колір виробу" valuecode="a368045be8238d862f64d508204be3da">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -175602,12 +175722,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -175631,12 +175754,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="f7712b902bf6b760fae0868d7a594fe7">коричневий</param>
+<param paramcode="12775" name="Колір основи" valuecode="9379dc7b222e940a32394182ddc03efe">коричневий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -176036,12 +176162,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -176185,12 +176314,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="0dc4bded1cab4c259214417f4af090eb">пластик</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -176336,6 +176468,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -176448,12 +176582,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -176541,12 +176678,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -176570,12 +176710,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="a090917a1e984b51fc169e6a17cf64bb">помаранчевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="dd066a3ec14ad664396c05db877a47de">помаранчевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -176599,12 +176742,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="f7712b902bf6b760fae0868d7a594fe7">коричневий</param>
+<param paramcode="12775" name="Колір основи" valuecode="9379dc7b222e940a32394182ddc03efe">коричневий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
