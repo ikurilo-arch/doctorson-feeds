@@ -64,7 +64,10 @@ def features_for(o, by_id, by_name):
     for m, no in FEAT_NO.items():
         if m in t:
             f -= no
-    return [lab for k, lab in FEAT_UA if k in f]
+    out = [lab for k, lab in FEAT_UA if k in f]
+    if not out and ("wool" in f or re.search(r"вовна|вовн\w+ шар|шар\w* вовн", d)):
+        out = ["З вовною"]  # Monomarket вимагає «Особливості»; вовна підтверджена характеристиками сайту (Sirius, Elara)
+    return out
 
 
 
@@ -154,6 +157,8 @@ def build(live_path, prom_path, out_path):
         if tags is not None and is_matt:
             if "Розмір матраца" not in names and w and l:
                 ET.SubElement(tags, "param", name="Розмір матраца").text = f"{w} x {l}"
+            if "Спальний розмір" not in names and w and l:  # саме цю назву вимагає Monomarket (скрин Ігоря 30.12)
+                ET.SubElement(tags, "param", name="Спальний розмір").text = f"{w} x {l}"
             kg = load_for(o.findtext("title"))
             if kg and PARAM not in names:
                 ET.SubElement(tags, "param", name=PARAM).text = str(kg)
