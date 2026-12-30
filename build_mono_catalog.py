@@ -14,6 +14,50 @@ import xml.etree.ElementTree as ET
 
 SIZE_RE = re.compile(r"(\d{2,3})\s*[×xх]\s*(\d{2,3})")
 
+# «Особливості» для Monomarket — лише підтверджене: ознаки з бази квізу (характеристики сайту) + явні слова в описі
+FEAT = "Особливості"
+FEAT_UA = [("removable", "Знімний чохол"), ("two_sided", "Двосторонній"), ("zones", "Зональний"), ("memory", "З ефектом пам'яті")]
+FEAT_RX = {"removable": r"знімн\w* чох|чохол\W+(?:легко )?зніма|чохол на блискавці",
+           "two_sided": r"двосторон|зима[- /]літо|зимов\w* (?:і|та) літн",
+           "zones": r"\d\s*зон|зональн",
+           "memory": r"пам'ят|memory|меморі"}
+
+
+def _norm(s):
+    s = (s or "").lower().replace("’", "'")
+    s = re.sub(r"\d{2,3}\s*[x×х]\s*\d{2,3}.*$", "", s)
+    s = re.sub(r"(дитячий|пружинний|безпружинний|ортопедичний|матрац|наматрацник|топер|doctorson|silence|lordflex's|\bсм\b)", " ", s)
+    return " ".join(s.split())
+
+
+def quiz_features(path):
+    import json, os
+    by_id, by_name = {}, {}
+    if os.path.exists(path):
+        for p in json.load(open(path, encoding="utf-8"))["products"]:
+            f = set(p.get("features") or [])
+            by_id[p["id"]] = f
+            k = _norm(p["name"])
+            if k and f:
+                by_name.setdefault(k, set()).update(f)
+    return by_id, by_name
+
+
+def features_for(o, by_id, by_name):
+    import html as _h
+    f = set(by_id.get(o.findtext("id") or "") or [])
+    if not f:
+        nn = _norm((o.findtext("title") or "").replace(o.findtext("brand") or "", ""))
+        for k, v in by_name.items():
+            if nn and (k == nn or re.search(r"\b" + re.escape(k) + r"\b", nn)):
+                f = set(v)
+                break
+    d = re.sub(r"<[^>]+>", " ", _h.unescape(o.findtext("description") or "")).lower().replace("’", "'")
+    for k, rx in FEAT_RX.items():
+        if re.search(rx, d):
+            f.add(k)
+    return [lab for k, lab in FEAT_UA if k in f]
+
 
 
 def write_xml(tree, path):
@@ -71,6 +115,8 @@ def fix_title(text, w, l):
 
 def build(live_path, prom_path, out_path):
     sizes = prom_sizes(prom_path)
+    import os
+    q_id, q_name = quiz_features(os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "np", "quiz_base.json"))
     tree = ET.parse(live_path)
     fixed = 0
     for o in tree.getroot().iter("offer"):
@@ -103,6 +149,9 @@ def build(live_path, prom_path, out_path):
             kg = load_for(o.findtext("title"))
             if kg and PARAM not in names:
                 ET.SubElement(tags, "param", name=PARAM).text = str(kg)
+            if FEAT not in names:
+                for lab in features_for(o, q_id, q_name):  # кілька значень — окремими param
+                    ET.SubElement(tags, "param", name=FEAT).text = lab
         fixed += before != ET.tostring(o)
     write_xml(tree, out_path)
     return sum(1 for _ in tree.getroot().iter("offer")), fixed
