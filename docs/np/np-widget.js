@@ -2970,6 +2970,32 @@
     upd();
   }
 
+  /* ---------- DoctorDeco: смуга вгорі «Не обирайте з 6 000 самі — підберемо за вас» (Ігор, 30.12) → форма підбору (Telegram) ---------- */
+  function initDecoTopBar() {
+    if (!/doctordeco/.test(location.hostname) || document.querySelector('.npw-tb') || /\/(cart|order|checkout)\/?$/.test(location.pathname)) return;
+    try { if (sessionStorage.getItem('npw_tb_x')) return; } catch (e) {}
+    var st = el('style');
+    st.textContent = '.npw-tb{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 40px 9px 14px;background:#C5B584;color:#111;font-size:14px;line-height:1.35;position:relative;text-align:center}' +
+      '.npw-tb b{font-weight:700}.npw-tb-go{flex:0 0 auto;padding:7px 16px;border:0;border-radius:20px;background:#1d1d1b;color:#fff;font:inherit;font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap}' +
+      '.npw-tb-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:22px;line-height:1;color:#111;cursor:pointer;padding:4px 8px}' +
+      '.npw-tb-s{display:none}@media(max-width:767px){.npw-tb{font-size:13px;gap:10px;padding:8px 34px 8px 10px;text-align:left}.npw-tb-l{display:none}.npw-tb-s{display:inline}}';
+    document.head.appendChild(st);
+    var bar = el('div', 'npw-tb');
+    bar.innerHTML = '<span><span class="npw-tb-l"><b>Не обирайте з 6 000 світильників самі.</b> Розкажіть про кімнату й бюджет — підберемо світло за вас безкоштовно, з наявності та під замовлення.</span>' +
+      '<span class="npw-tb-s"><b>Підберемо світло за вас</b> — безкоштовно</span></span>' +
+      '<button type="button" class="npw-tb-go">Залишити заявку</button><button type="button" class="npw-tb-x" aria-label="Закрити">×</button>';
+    bar.querySelector('.npw-tb-go').addEventListener('click', function () {
+      npwLead('pidbir');
+      if (typeof gtag === 'function') try { gtag('event', 'npw_topbar_click'); } catch (e) {}
+    });
+    bar.querySelector('.npw-tb-x').addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('npw_tb_x', '1'); } catch (e) {} });
+    var hd = document.querySelector('header.header');
+    /* комп’ютер — над шапкою (всередині неї); телефон — одразу під шапкою: там іконки шапки позиціоновані від її верху */
+    if (hd && innerWidth > 767) hd.insertBefore(bar, hd.firstChild);
+    else if (document.querySelector('.main-wrap')) { var mw = document.querySelector('.main-wrap'); mw.insertBefore(bar, mw.firstChild); }
+    else document.body.insertBefore(bar, document.body.firstChild);
+  }
+
   /* ---------- обидва сайти: «Порадник» — нюанси, про які клієнт не знає, перш ніж купити ---------- */
   function initAdvisor() {
     if (window.__npwAdv) return;
@@ -4067,7 +4093,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initBlackout(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
