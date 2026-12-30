@@ -23,6 +23,10 @@ FEAT_RX = {"removable": r"знімн\w* чох|чохол\W+(?:легко )?зн
            "memory": r"пам'ят|memory|меморі"}
 
 
+# Підтвердив Ігор 30.12.2026: у цих моделей чохол НЕ знімний і вони НЕ двосторонні
+FEAT_NO = {"sirius": {"removable", "two_sided"}, "elara": {"removable", "two_sided"}}
+
+
 def _norm(s):
     s = (s or "").lower().replace("’", "'")
     s = re.sub(r"\d{2,3}\s*[x×х]\s*\d{2,3}.*$", "", s)
@@ -56,6 +60,10 @@ def features_for(o, by_id, by_name):
     for k, rx in FEAT_RX.items():
         if re.search(rx, d):
             f.add(k)
+    t = (o.findtext("title") or "").lower()
+    for m, no in FEAT_NO.items():
+        if m in t:
+            f -= no
     return [lab for k, lab in FEAT_UA if k in f]
 
 
