@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 21:21">
+<yml_catalog date="2026-12-30 21:30">
 <offers>
 <offer id="38" available="true">
 <price>3908</price>
@@ -176866,12 +176866,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="9b7cab31f59460857272763a0d88d4b6">бежевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="64f3a31dae30f005faebfcb42e6f9a95">бежевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -177243,12 +177246,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -177368,12 +177374,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -177397,12 +177406,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -177490,12 +177502,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -177583,12 +177598,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="m3wc1fyu">золотий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="8b6feb0d4a9c51a988b2c98f62af5b1e">золотий</param>
+<param paramcode="12775" name="Колір основи" valuecode="54615a6e97ba87ddb45840d63eca22da">золотий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -177982,6 +178000,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="0dc4bded1cab4c259214417f4af090eb">пластик</param>
+<param paramcode="3361" name="Колір виробу" valuecode="222e88807fa15a7df0c3bb56d20250a3">бежевий</param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -178158,12 +178178,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -178251,12 +178274,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -178792,12 +178818,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="8adf11de50603dfbec3af5caa6469c19">текстиль</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -178821,12 +178850,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="4e979ba7a2815e46a3ef505fd11414fb">акрил</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -178850,12 +178882,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="4e979ba7a2815e46a3ef505fd11414fb">акрил</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -178911,12 +178946,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="9b7cab31f59460857272763a0d88d4b6">бежевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="64f3a31dae30f005faebfcb42e6f9a95">бежевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -179173,12 +179211,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -179204,6 +179245,8 @@
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
@@ -179528,12 +179571,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -179868,12 +179914,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="8adf11de50603dfbec3af5caa6469c19">текстиль</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -179897,12 +179946,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="8adf11de50603dfbec3af5caa6469c19">текстиль</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180103,12 +180155,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="9b7cab31f59460857272763a0d88d4b6">бежевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="64f3a31dae30f005faebfcb42e6f9a95">бежевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180380,12 +180435,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="4e979ba7a2815e46a3ef505fd11414fb">акрил</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180505,12 +180563,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180566,12 +180627,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180595,12 +180659,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180624,12 +180691,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180653,12 +180723,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180714,12 +180787,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="f7712b902bf6b760fae0868d7a594fe7">коричневий</param>
+<param paramcode="12775" name="Колір основи" valuecode="9379dc7b222e940a32394182ddc03efe">коричневий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180807,12 +180883,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="f7712b902bf6b760fae0868d7a594fe7">коричневий</param>
+<param paramcode="12775" name="Колір основи" valuecode="9379dc7b222e940a32394182ddc03efe">коричневий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -180900,12 +180979,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -181313,12 +181395,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="9b7cab31f59460857272763a0d88d4b6">бежевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="64f3a31dae30f005faebfcb42e6f9a95">бежевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -181544,12 +181629,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="4e979ba7a2815e46a3ef505fd11414fb">акрил</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -181573,12 +181661,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="4e979ba7a2815e46a3ef505fd11414fb">акрил</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -181602,12 +181693,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -181631,12 +181725,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="9b7cab31f59460857272763a0d88d4b6">бежевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="64f3a31dae30f005faebfcb42e6f9a95">бежевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -183119,12 +183216,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -183390,12 +183490,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -183419,12 +183522,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -183448,12 +183554,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="43e37d02c9b82ace0c9e12637d2db51a">білий</param>
+<param paramcode="12775" name="Колір основи" valuecode="c54fc0c617a1f1c4100f2bde50753648">білий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -183477,12 +183586,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="31bd2b70acf4f0be17e89362f50fc173">чорний</param>
+<param paramcode="12775" name="Колір основи" valuecode="0e23f209704009ed6e65df00a519f43e">чорний</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -183565,12 +183677,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="9b7cab31f59460857272763a0d88d4b6">бежевий</param>
+<param paramcode="12775" name="Колір основи" valuecode="64f3a31dae30f005faebfcb42e6f9a95">бежевий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -184153,12 +184268,15 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
 <param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
 <param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
 <param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
 <param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
 <param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
+<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="79136bb4bd6da379301a6664a2c34dfd">сірий</param>
+<param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="7c640bb15d1bfb297882c6bce2c24ac6">скло</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
