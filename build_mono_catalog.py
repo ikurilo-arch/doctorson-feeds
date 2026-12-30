@@ -34,6 +34,18 @@ def _norm(s):
     return " ".join(s.split())
 
 
+def emm_sizes(path):
+    """Код картки EMM (EMM-2506491202001[-R]) → (ширина, довжина) см з таблиці відповідностей tools/emm_map.json («allur 1200x2000»)."""
+    import json, os
+    out = {}
+    if os.path.exists(path):
+        for name, code in json.load(open(path, encoding="utf-8"))["map"].items():
+            m = re.search(r"(\d{3,4})\s*[xх×]\s*(\d{4})", name or "")
+            if isinstance(code, str) and m:
+                out[code.lower().replace("-r", "")] = (int(m.group(1)) // 10, int(m.group(2)) // 10)
+    return out
+
+
 def quiz_features(path):
     import json, os
     by_id, by_name = {}, {}
@@ -127,6 +139,7 @@ def fix_title(text, w, l):
 def build(live_path, prom_path, out_path):
     sizes = prom_sizes(prom_path)
     import os
+    emm = emm_sizes(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "emm_map.json"))
     q_id, q_name = quiz_features(os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "np", "quiz_base.json"))
     tree = ET.parse(live_path)
     fixed = 0
@@ -134,6 +147,11 @@ def build(live_path, prom_path, out_path):
         code = o.findtext("code")
         w, l = sizes.get(code, (None, None))
         h = cm(o.findtext("height"))
+        if w is None:  # картки EMM: розміру немає в назві, беремо з коду у назві фото (emm-2506491202001.jpg)
+            pic = " ".join(x.text or "" for x in o.iter("picture"))
+            m = re.search(r"/(emm-\d{10,})", pic.lower())
+            if m and m.group(1) in emm:
+                w, l = emm[m.group(1)]
         if w is None:
             w, l = cm(o.findtext("width")), cm(o.findtext("length"))
             w = int(w) if w else None
