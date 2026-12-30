@@ -1568,7 +1568,7 @@
         var old = h.querySelector('.npw-left'); if (old) old.remove();
         if (son) {
           var isOO = !!oo[getId()] && !map[getId()];
-          [].forEach.call(h.childNodes, function (c) { if (c.nodeType === 3 && c.nodeValue.trim()) c.nodeValue = isOO ? 'Під замовлення · доставка до 1 місяця' : origText; });
+          [].forEach.call(h.childNodes, function (c) { if (c.nodeType === 3 && c.nodeValue.trim()) c.nodeValue = isOO ? 'Під замовлення · доставка ' + (oo[getId()] === 'samoa' ? 'близько 2 місяців' : 'до 1 місяця') : origText; });
           h.style.color = isOO ? '#E0A44A' : '';
           if (isOO) return;
         }
@@ -2200,7 +2200,7 @@
               var d = box.querySelector('.npw-why-del'); if (!d) return;
               var id = curId();
               d.innerHTML = oo[id] && !stk[id]
-                ? '<i>✓</i><span><b>Під замовлення — безкоштовна доставка до 1 місяця</b><small>Привеземо напряму від виробника</small></span>'
+                ? '<i>✓</i><span><b>Під замовлення — безкоштовна доставка ' + (oo[id] === 'samoa' ? 'близько 2 місяців' : 'до 1 місяця') + '</b><small>Привеземо напряму від виробника</small></span>'
                 : '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Не встигли вчасно — даруємо 5% на наступну покупку</small></span>';
             }
             function drawNight() {   // «скільки коштує ніч сну»: навіть якщо за рік переїдете зі зйомної квартири
