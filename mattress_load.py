@@ -8,7 +8,15 @@ LOAD = {
     "riviera": 140, "diora": 140,  # каталог Silence 2025 (PDF від Ігоря, 30.12.2026)
 }
 # Karibian Descanso: навантаження лише для підтверджених моделей (Ігор 30.12: «не можуть усі бути до 95»)
-KARIBIAN = {"botanic": 95, "continental": 95, "eterna": 95, "innova": 95, "maison": 95, "tribal": 95}
+NO_LIMIT = "Без обмежень"
+# Порядок важливий: специфічніші назви раніше (cashmere new grey перед cashmere v4)
+KARIBIAN = {"botanic": 95, "continental": 95, "eterna": 95, "maison": 95, "tribal": 95,
+            # Ігор 30.12.2026 (17 моделей)
+            "address cooler": 110, "aqua": 95, "biosilk": NO_LIMIT, "boutique": NO_LIMIT,
+            "brilliance": NO_LIMIT, "cashmere new grey": 95, "cashmere": 95,
+            "evolution": NO_LIMIT, "evolition": NO_LIMIT, "hedonist": 110, "innova": NO_LIMIT,
+            "kenzzo": 110, "kenzo": 110, "linen": 95, "maximum 10": 110, "modal": 95,
+            "premium 2.0 cooler": NO_LIMIT, "spinal": 95, "solid firm": NO_LIMIT}
 PARAM = "Максимальне навантаження на одне спальне місце, кг"
 
 

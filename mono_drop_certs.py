@@ -20,7 +20,8 @@ for cat, off in zip(args[0::2], args[1::2]):
         t = " ".join(re.findall(r"<(?:title|category|vendor_code)>(.*?)</", b, re.S))
         title = (re.search(r"<title>(.*?)</title>", b, re.S) or [None, ""])[1]
         # Karibian без даних про навантаження Monomarket не приймає — не відправляємо (Ігор, 30.12.2026)
-        no_load = "karibian" in title.lower() and "матрац" in t.lower() and load_for(title) is None
+        tl = re.sub(r"наматрац\w*", "", t.lower())  # наматрацникам навантаження не потрібне
+        no_load = "karibian" in title.lower() and "матрац" in tl and load_for(title) is None
         if is_cert(t) or no_load:
             c = re.search(r"<code>(.*?)</code>", b)
             if c: codes.add(c.group(1).strip())
