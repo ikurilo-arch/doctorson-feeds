@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 21:53">
+<yml_catalog date="2026-12-31 01:40">
 <offers>
 <offer id="38" available="true">
 <price>3908</price>
@@ -15470,8 +15470,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution ADVANCE 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution ADVANCE 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №3: Комфортна піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Balance</p><p>Піна Memory Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -15511,8 +15512,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16018,8 +16019,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Lotos ASANA 160×190 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Lotos ASANA 160×190 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×190 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 23 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air fabric</p><p>Наповнювач №3: Protect felt</p><p>Євроборт з піни по периметру: Наявний</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Комфортність: 4</p><p>Склад</p><p>Тканина стрейч високої щільності, оброблена шовком – Lotos silk fabric</p><p>Комфортний шар Trio-comfort: нетканий матеріал comfort sense, подвійна піна double sky foam</p><p>Повітропроникний матеріал Air fabric</p><p>Захисний матеріал Protect felt</p><p>Пружинна система Premium PS 5-zone</p><p>Посилений євроборт Support base</p><p>Комфортний шар AntiSlip layer: тканина з антиковзаючим ефектом, нетканий матеріал та піна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -16059,8 +16061,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16079,8 +16081,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Lotos ASANA 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Lotos ASANA 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 23 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air fabric</p><p>Наповнювач №3: Protect felt</p><p>Євроборт з піни по периметру: Наявний</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Комфортність: 4</p><p>Склад</p><p>Тканина стрейч високої щільності, оброблена шовком – Lotos silk fabric</p><p>Комфортний шар Trio-comfort: нетканий матеріал comfort sense, подвійна піна double sky foam</p><p>Повітропроникний матеріал Air fabric</p><p>Захисний матеріал Protect felt</p><p>Пружинна система Premium PS 5-zone</p><p>Посилений євроборт Support base</p><p>Комфортний шар AntiSlip layer: тканина з антиковзаючим ефектом, нетканий матеріал та піна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16120,8 +16123,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16326,8 +16329,9 @@
 <name lang="ua">Матрац EMM Ukraine EMM Palmera Aventura 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Матрац EMM Palmera Aventura 160×200 см — матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket spring зональний посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Комфортність: 3/3</p><p>Склад</p><p>Чохол Palmera Espuma</p><p>Піна Espuma Confort</p><p>Coconut coir</p><p>Fibra</p><p>Пружинна система Pocket Fuerte 5</p><p>Посилений євроборт Support board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16366,8 +16370,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16510,8 +16514,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist Belini 180×190 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist Belini 180×190 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×190 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Латексована кокосова койра</p><p>Наповнювач №2: ортопедична піна Smart foam®</p><p>Наповнювач №3: піна Ergoflex</p><p>Наповнювач №4: піна Sky Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Унікальні властивості: ефект 2в1</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Піна Ergoflex</p><p>Латексована кокосова койра</p><p>Ортопедична піна Smart foam®</p><p>Піна Sky Foam</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -16551,8 +16556,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16571,8 +16576,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Denim BERMUDA 180×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Denim BERMUDA 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 130 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Піна</p><p>Наповнювач №3: Extra felt з подвійним рівнем захисту</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Посилений євроборт. ефект «зима-літо». ефект 2в1.</p><p>Склад</p><p>Тканина стрейч з об’ємною прошивкою</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Спанбонд</p><p>Піна</p><p>Латексована кокосова койра</p><p>Extra felt з подвійним рівнем захисту</p><p>Пружинна система «Pocket Spring»</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна вовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16612,8 +16618,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16693,8 +16699,9 @@
 <name lang="ua">Матрац EMM Ukraine EMM Palmera Brisa 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Матрац EMM Palmera Brisa 160×200 см — матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 22 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket spring зональний посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Комфортність: 5/5</p><p>Унікальні властивості: Ефект 2 в 1</p><p>Склад</p><p>Чохол Palmera Espuma</p><p>Піна Espuma Confort</p><p>Coconut coir</p><p>Fibra</p><p>Пружинна система Pocket Fuerte 5</p><p>Посилений євроборт Support board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16733,8 +16740,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16753,8 +16760,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF COMBY NEW 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF COMBY NEW 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Піна Orthoflex</p><p>Наповнювач №3: Синтепон</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна Memory Foam</p><p>Піна Orthoflex</p><p>Натуральна бавовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16794,8 +16802,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16814,8 +16822,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF COMBY NEW 180×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF COMBY NEW 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Піна Orthoflex</p><p>Наповнювач №3: Синтепон</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна Memory Foam</p><p>Піна Orthoflex</p><p>Натуральна бавовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16855,8 +16864,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16875,8 +16884,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF DAILY 2в1 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF DAILY 2в1 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Наповнювач №3: Латексована кокосова койра</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Посилений євроборт -10 см. ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна з масажним ефектом</p><p>Термоповсть</p><p>Пружинний блок 7-zone ultra</p><p>Латексована кокосова койра</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна бавовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16916,8 +16926,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -16936,8 +16946,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF DAILY 2в1 180×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF DAILY 2в1 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Наповнювач №3: Латексована кокосова койра</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Посилений євроборт -10 см. ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна з масажним ефектом</p><p>Термоповсть</p><p>Пружинний блок 7-zone ultra</p><p>Латексована кокосова койра</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна бавовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -16977,8 +16988,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17059,8 +17070,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly Organic EPSILON 140×190 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly Organic EPSILON 140×190 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×190 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 24 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Eco felt</p><p>Наповнювач №3: Bio fiber</p><p>Євроборт з піни по периметру: Strong board board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Пружинний блок IQ Spring</p><p>Склад</p><p>Чохол незнімний із тканини стрейч преміумкласу з бавовною – Organic cotton</p><p>Нетканий матеріал з високим вмістом натуральних волокон льону – Bio fiber</p><p>Ортопедична піна Carbon Foam</p><p>Захисний матеріал Eco felt</p><p>Пружинний блок IQ Spring</p><p>Євроборт Strong board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
@@ -17100,8 +17112,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17120,8 +17132,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly Organic EPSILON 140×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly Organic EPSILON 140×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 24 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Eco felt</p><p>Наповнювач №3: Bio fiber</p><p>Євроборт з піни по периметру: Strong board board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Пружинний блок IQ Spring</p><p>Склад</p><p>Чохол незнімний із тканини стрейч преміумкласу з бавовною – Organic cotton</p><p>Нетканий матеріал з високим вмістом натуральних волокон льону – Bio fiber</p><p>Ортопедична піна Carbon Foam</p><p>Захисний матеріал Eco felt</p><p>Пружинний блок IQ Spring</p><p>Євроборт Strong board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -17161,8 +17174,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17181,8 +17194,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Lotos ETERNO 180×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Lotos ETERNO 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 180 кг</p><p>Висота, см: 25 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air fabric</p><p>Наповнювач №3: Smart foam®</p><p>Наповнювач №4: Smart foam® strong</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Комфортність: 5/5</p><p>Склад</p><p>Тканина стрейч високої щільності, оброблена шовком – Lotos silk fabric</p><p>Комфортний шар Trio-comfort: нетканий матеріал comfort sense, подвійна піна double sky foam</p><p>Повітропроникний матеріал Air fabric</p><p>Ортопедична піна Smart foam®</p><p>Ортопедична піна високої щільності Smart foam® strong</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -17222,8 +17236,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17552,9 +17566,8 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 180×200 см скручений</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 180×200 см, скручений — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Постачається скрученим у вакуумній упаковці: легко занести в під'їзд і квартиру, після розпакування матрац розправляється до своєї форми.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
-<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -17594,8 +17607,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17676,8 +17689,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -17717,8 +17731,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17737,8 +17751,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 180×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -17778,8 +17793,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17921,8 +17936,9 @@
 <name lang="ua">Матрац EMM Ukraine EMM Palmera Marina 180×200 см</name>
 <description lang="ua"><![CDATA[<p>Матрац EMM Palmera Marina 180×200 см — матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket spring зональний посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Термоповсть</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Комфортність: 4/4</p><p>Склад</p><p>Чохол Palmera Espuma</p><p>Піна Espuma Confort</p><p>Fibra</p><p>Пружинна система Pocket Fuerte 5</p><p>Посилений євроборт Support board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -17961,8 +17977,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -17981,8 +17997,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go Maxi Roll 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go Maxi Roll 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Латексована кокосова койра,Ортопедична піна</p><p>Наповнювач №2: Smart Foam®,Піна Sky Foam</p><p>Наповнювач №3: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина стрейч</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Піна Sky Foam</p><p>Латексована кокосова койра</p><p>Піна Smart Foam®</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Комфортна піна високої щільності</p><p>Натуральна вовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -18022,8 +18039,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -18227,8 +18244,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly Organic OMEGA 120×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly Organic OMEGA 120×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 120×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 23 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Bio cocos</p><p>Наповнювач №3: Bio fiber</p><p>Євроборт з піни по периметру: Strong board board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Унікальні властивості: Пружинний блок IQ Spring</p><p>Склад</p><p>Чохол незнімний із тканини стрейч преміумкласу з бавовною – Organic cotton</p><p>Нетканий матеріал з високим вмістом натуральних волокон льону – Bio fiber</p><p>Ортопедична піна Carbon Foam</p><p>Латексована кокосова койра Bio cocos</p><p>Захисний матеріал Eco felt</p><p>Пружинний блок IQ Spring</p><p>Євроборт Strong board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="3e641b14ff7f422dbcd11c37fcc416b5">120 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -18268,8 +18286,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -18474,8 +18492,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF OPTIMA 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF OPTIMA 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Термоповсть посилена</p><p>Наповнювач №3: Натуральна бавовна</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Посилений євроборт -10 см. посилена термоповсть. пружинний блок 7-zone ultra. ефект "зима/літо"</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна з масажним ефектом</p><p>Термоповсть посилена</p><p>Пружинний блок 7-zone ultra</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна бавовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -18515,8 +18534,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -18535,8 +18554,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Organza 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Organza 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Ортопедична піна,Кокосова койра</p><p>Наповнювач №3: Ultra protect layer</p><p>Євроборт з піни по периметру: Support board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Ultra protect layer. ефект 2в1.</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Захисний матеріал підвищеної щільності Ultra protect layer</p><p>Семизональна пружинна система «Seven-zone pocket»</p><p>Посилений євроборт Support board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -18576,8 +18596,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -19154,8 +19174,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Sonora 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Sonora 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 130 кг</p><p>Висота, см: 21</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Protect layer</p><p>Євроборт з піни по периметру: Support board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Protect layer.</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Захисний матеріал Protect layer</p><p>Семизональна пружинна система «Seven-zone pocket»</p><p>Посилений євроборт Support board</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -19195,8 +19216,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -19339,8 +19360,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Tiara 150×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Tiara 150×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 150×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 19</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Coconut coir</p><p>Наповнювач №3: Support foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Ортопедична піна високої щільності Support foam</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="77f193dd769dcaa1feb5d3abfb473e03">150 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -19380,8 +19402,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -19400,8 +19422,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Tiara 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Tiara 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 19</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Coconut coir</p><p>Наповнювач №3: Support foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Ортопедична піна високої щільності Support foam</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -19441,8 +19464,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -19461,8 +19484,9 @@
 <name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go Ultra Roll 160×200 см</name>
 <description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go Ultra Roll 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Smart Foam®</p><p>Наповнювач №3: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина стрейч</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Піна Memory Foam</p><p>Піна Smart Foam®</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Комфортна піна високої щільності</p><p>Натуральна вовна</p>]]></description>
 <attribute_set code="1725">Матраци</attribute_set>
-<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
-<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="5bd9f6df14bb0134539e8daa53975d29">пружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="14c8bf6b140140f298eaaaf4a166cc2a">Pocket Spring</param>
+<param paramcode="4209" name="Технологія пружинного блоку" valuecode="6843e6180bb7a3a2dc263d9be93874b5">Pocket</param>
 <param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
 <param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
 <param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
@@ -19502,8 +19526,8 @@
 <param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
 <param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
 <param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
-<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
