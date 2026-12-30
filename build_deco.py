@@ -107,7 +107,18 @@ def too_cheap(o, price):
     # Подарункові сертифікати продаються лише на сайті (Ігор, 28.12.2026)
     if "сертифікат" in (o.findtext("name") or "").lower() or "сертификат" in (o.findtext("name") or "").lower():
         return True
+    # Бренди лише для сайту, не на маркетплейси (Samoa — Ігор, 30.12.2026)
+    if site_only(o):
+        return True
     return bool(price and price < MIN_MARKET_PRICE)
+
+
+SITE_ONLY = ("samoa",)
+
+
+def site_only(o):
+    t = " ".join([o.findtext("vendor") or "", o.findtext("name") or "", o.findtext("vendor_code") or "", o.findtext("vendorCode") or ""]).lower()
+    return any(b in t for b in SITE_ONLY)
 
 
 DIM_PARAMS = ("Діаметр", "Висота", "Довжина", "Ширина", "Глибина")

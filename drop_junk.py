@@ -23,6 +23,10 @@ for f in sys.argv[1:]:
                 and "скруч" not in nm and "наматра" not in nm and "подуш" not in nm):
             n += 1
             return ""
+        # Samoa — лише на сайті, не на маркетплейси (Ігор, 30.12.2026)
+        if re.search(r"(?i)samoa", m.group(0)):
+            n += 1
+            return ""
         if nm is not None and (nm in ("new", "") or "сертифікат" in nm or "сертификат" in nm):
             n += 1
             return ""
