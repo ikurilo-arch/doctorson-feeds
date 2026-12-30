@@ -51,6 +51,8 @@ jobs:
               timeout 900 python3 mono_pic_filter.py docs/deco/monomarket_catalog.xml docs/deco/pic_sizes.json || echo "pic filter: пропущено"
             fi
           fi
+          # Monomarket: подарункові сертифікати — лише на сайтах
+          python3 mono_drop_certs.py docs/monomarket_catalog.xml docs/monomarket_offers.json docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json
           # характеристики зі сторінок DoctorDeco + перевірка фото (білий фон) — доповнюємо кеш, не більше 120 сторінок за раз
           if [ -s docs/deco/rozetka_uk.xml ]; then
             python3 -m pip install --quiet pillow || true
