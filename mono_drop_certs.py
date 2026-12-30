@@ -1,7 +1,8 @@
-"""Monomarket: прибирає подарункові сертифікати з каталогу й offers.json (сертифікати — лише на сайтах, Ігор 28.12.2026).
+"""Monomarket: прибирає подарункові сертифікати й матраци Karibian без навантаження на місце з каталогу й offers.json (сертифікати — лише на сайтах, Ігор 28.12.2026).
 У каталозі Monomarket назва в <title>/<category>, тому drop_junk.py їх не бачив.
 Запуск: python3 mono_drop_certs.py catalog.xml offers.json [catalog.xml offers.json ...]"""
 import json, re, sys
+from mattress_load import load_for
 
 def is_cert(t):
     t = t.lower()
@@ -17,7 +18,10 @@ for cat, off in zip(args[0::2], args[1::2]):
     def cut(m):
         b = m.group(0)
         t = " ".join(re.findall(r"<(?:title|category|vendor_code)>(.*?)</", b, re.S))
-        if is_cert(t):
+        title = (re.search(r"<title>(.*?)</title>", b, re.S) or [None, ""])[1]
+        # Karibian без даних про навантаження Monomarket не приймає — не відправляємо (Ігор, 30.12.2026)
+        no_load = "karibian" in title.lower() and "матрац" in t.lower() and load_for(title) is None
+        if is_cert(t) or no_load:
             c = re.search(r"<code>(.*?)</code>", b)
             if c: codes.add(c.group(1).strip())
             return ""
@@ -30,6 +34,6 @@ for cat, off in zip(args[0::2], args[1::2]):
         d["data"] = [x for x in d["data"] if str(x.get("code")) not in codes]
         d["total"] = len(d["data"])
         json.dump(d, open(off, "w", encoding="utf-8"), ensure_ascii=False)
-        print(cat, "сертифікатів прибрано:", len(codes), "| offers:", before, "→", len(d["data"]))
+        print(cat, "прибрано (сертифікати, Karibian без навантаження):", len(codes), "| offers:", before, "→", len(d["data"]))
     except (OSError, ValueError, KeyError):
-        print(cat, "сертифікатів прибрано:", len(codes))
+        print(cat, "прибрано (сертифікати, Karibian без навантаження):", len(codes))
