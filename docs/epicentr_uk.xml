@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 21:50">
+<yml_catalog date="2026-12-30 21:53">
 <offers>
 <offer id="38" available="true">
 <price>3908</price>
@@ -15461,6 +15461,67 @@
 <param paramcode="weight" name="Вага"><![CDATA[16700]]></param>
 <param paramcode="762" name="Вага"><![CDATA[15.7]]></param>
 </offer>
+<offer id="4163" available="true">
+<price>18570</price>
+<price_old>37139</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2045411602007.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Evolution ADVANCE 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Evolution ADVANCE 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №3: Комфортна піна</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Balance</p><p>Піна Memory Foam</p><p>Комфортна піна</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Знімний чохол з антибактеріальним просоченням і системою Thermo Ваlаnсе</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
 <offer id="4169" available="true">
 <price>13455</price>
 <price_old>22427</price_old>
@@ -15948,6 +16009,128 @@
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
 </offer>
+<offer id="4178" available="true">
+<price>18016</price>
+<price_old>24021</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2504481601902.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Lotos ASANA 160×190 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Lotos ASANA 160×190 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×190 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 23 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air fabric</p><p>Наповнювач №3: Protect felt</p><p>Євроборт з піни по периметру: Наявний</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Комфортність: 4</p><p>Склад</p><p>Тканина стрейч високої щільності, оброблена шовком – Lotos silk fabric</p><p>Комфортний шар Trio-comfort: нетканий матеріал comfort sense, подвійна піна double sky foam</p><p>Повітропроникний матеріал Air fabric</p><p>Захисний матеріал Protect felt</p><p>Пружинна система Premium PS 5-zone</p><p>Посилений євроборт Support base</p><p>Комфортний шар AntiSlip layer: тканина з антиковзаючим ефектом, нетканий матеріал та піна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
+<param paramcode="3997" name="Розмір" valuecode="a342fb0f01bd1f87ea185ebdb7788b08">160x190</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="a206fc701fb56650c8cd16f7fea9a6da">подвійний жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
+<param paramcode="762" name="Вага"><![CDATA[32.4]]></param>
+</offer>
+<offer id="4179" available="true">
+<price>18227</price>
+<price_old>24302</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2504481602008.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Lotos ASANA 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Lotos ASANA 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 23 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air fabric</p><p>Наповнювач №3: Protect felt</p><p>Євроборт з піни по периметру: Наявний</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4</p><p>Комфортність: 4</p><p>Склад</p><p>Тканина стрейч високої щільності, оброблена шовком – Lotos silk fabric</p><p>Комфортний шар Trio-comfort: нетканий матеріал comfort sense, подвійна піна double sky foam</p><p>Повітропроникний матеріал Air fabric</p><p>Захисний матеріал Protect felt</p><p>Пружинна система Premium PS 5-zone</p><p>Посилений євроборт Support base</p><p>Комфортний шар AntiSlip layer: тканина з антиковзаючим ефектом, нетканий матеріал та піна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="a206fc701fb56650c8cd16f7fea9a6da">подвійний жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
 <offer id="4180" available="true">
 <price>20720</price>
 <price_old>27627</price_old>
@@ -16134,6 +16317,66 @@
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
 </offer>
+<offer id="4185" available="true">
+<price>17146</price>
+<price_old>24495</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2506701602003.jpg</picture>
+<name lang="ua">Матрац EMM Ukraine EMM Palmera Aventura 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Матрац EMM Palmera Aventura 160×200 см — матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket spring зональний посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Комфортність: 3/3</p><p>Склад</p><p>Чохол Palmera Espuma</p><p>Піна Espuma Confort</p><p>Coconut coir</p><p>Fibra</p><p>Пружинна система Pocket Fuerte 5</p><p>Посилений євроборт Support board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="yes">так</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
 <offer id="4186" available="true">
 <price>13916</price>
 <price_old>21409</price_old>
@@ -16258,6 +16501,128 @@
 <param paramcode="weight" name="Вага"><![CDATA[44000]]></param>
 <param paramcode="762" name="Вага"><![CDATA[43.0]]></param>
 </offer>
+<offer id="4189" available="true">
+<price>15264</price>
+<price_old>23484</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2507361801904.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Artist Belini 180×190 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Artist Belini 180×190 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×190 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Латексована кокосова койра</p><p>Наповнювач №2: ортопедична піна Smart foam®</p><p>Наповнювач №3: піна Ergoflex</p><p>Наповнювач №4: піна Sky Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Унікальні властивості: ефект 2в1</p><p>Склад</p><p>Тканина стрейч Art Deluxe</p><p>Нетканий матеріал Comfort sense</p><p>Повітропроникний матеріал Air layer</p><p>Піна Ergoflex</p><p>Латексована кокосова койра</p><p>Ортопедична піна Smart foam®</p><p>Піна Sky Foam</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
+<param paramcode="3997" name="Розмір" valuecode="38cba319559aac4075c39fcdd41b106b">180x190</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="yes">так</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="no">ні</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[37600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[36.6]]></param>
+</offer>
+<offer id="4195" available="true">
+<price>15484</price>
+<price_old>18883</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2045611802009.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Denim BERMUDA 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Denim BERMUDA 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 130 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Піна</p><p>Наповнювач №3: Extra felt з подвійним рівнем захисту</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Посилений євроборт. ефект «зима-літо». ефект 2в1.</p><p>Склад</p><p>Тканина стрейч з об’ємною прошивкою</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Спанбонд</p><p>Піна</p><p>Латексована кокосова койра</p><p>Extra felt з подвійним рівнем захисту</p><p>Пружинна система «Pocket Spring»</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна вовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="9ed8404333706891ea4b07a57398e242">до 130 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="a206fc701fb56650c8cd16f7fea9a6da">подвійний жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
+</offer>
 <offer id="4197" available="true">
 <price>14913</price>
 <price_old>22943</price_old>
@@ -16318,6 +16683,310 @@
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
 <param paramcode="762" name="Вага"><![CDATA[29.8]]></param>
+</offer>
+<offer id="4202" available="true">
+<price>17017</price>
+<price_old>24311</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2506731602004.jpg</picture>
+<name lang="ua">Матрац EMM Ukraine EMM Palmera Brisa 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Матрац EMM Palmera Brisa 160×200 см — матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 22 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket spring зональний посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Комфортність: 5/5</p><p>Унікальні властивості: Ефект 2 в 1</p><p>Склад</p><p>Чохол Palmera Espuma</p><p>Піна Espuma Confort</p><p>Coconut coir</p><p>Fibra</p><p>Пружинна система Pocket Fuerte 5</p><p>Посилений євроборт Support board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="yes">так</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="4206" available="true">
+<price>17424</price>
+<price_old>20499</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2502461602000.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF COMBY NEW 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF COMBY NEW 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Піна Orthoflex</p><p>Наповнювач №3: Синтепон</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна Memory Foam</p><p>Піна Orthoflex</p><p>Натуральна бавовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="03c991330fc7c06bf1403ff833979355">жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="4207" available="true">
+<price>19808</price>
+<price_old>23303</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2502461802004.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF COMBY NEW 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF COMBY NEW 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Піна Orthoflex</p><p>Наповнювач №3: Синтепон</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна Memory Foam</p><p>Піна Orthoflex</p><p>Натуральна бавовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="03c991330fc7c06bf1403ff833979355">жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
+</offer>
+<offer id="4222" available="true">
+<price>15405</price>
+<price_old>22007</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2502441602006.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF DAILY 2в1 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF DAILY 2в1 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Наповнювач №3: Латексована кокосова койра</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Посилений євроборт -10 см. ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна з масажним ефектом</p><p>Термоповсть</p><p>Пружинний блок 7-zone ultra</p><p>Латексована кокосова койра</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна бавовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="03c991330fc7c06bf1403ff833979355">жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="yes">так</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="4223" available="true">
+<price>17510</price>
+<price_old>25014</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2502441802000.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF DAILY 2в1 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF DAILY 2в1 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Термоповсть</p><p>Наповнювач №3: Латексована кокосова койра</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Посилений євроборт -10 см. ефект "зима/літо". ефект 2в1</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна з масажним ефектом</p><p>Термоповсть</p><p>Пружинний блок 7-zone ultra</p><p>Латексована кокосова койра</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна бавовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="03c991330fc7c06bf1403ff833979355">жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="yes">так</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
 </offer>
 <offer id="4232" available="true">
 <price>24578</price>
@@ -16380,6 +17049,189 @@
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[33400]]></param>
 <param paramcode="762" name="Вага"><![CDATA[32.4]]></param>
+</offer>
+<offer id="4241" available="true">
+<price>16085</price>
+<price_old>18923</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2012051401901.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly Organic EPSILON 140×190 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly Organic EPSILON 140×190 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×190 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 24 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Eco felt</p><p>Наповнювач №3: Bio fiber</p><p>Євроборт з піни по периметру: Strong board board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Пружинний блок IQ Spring</p><p>Склад</p><p>Чохол незнімний із тканини стрейч преміумкласу з бавовною – Organic cotton</p><p>Нетканий матеріал з високим вмістом натуральних волокон льону – Bio fiber</p><p>Ортопедична піна Carbon Foam</p><p>Захисний матеріал Eco felt</p><p>Пружинний блок IQ Spring</p><p>Євроборт Strong board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
+<param paramcode="16945" name="Довжина" valuecode="86200fae1e11bc98bed4c01b37697550">190 см</param>
+<param paramcode="3997" name="Розмір" valuecode="a5db9341964c27c606673644642c5905">140x190</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[1900]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[29300]]></param>
+<param paramcode="762" name="Вага"><![CDATA[28.3]]></param>
+</offer>
+<offer id="4242" available="true">
+<price>16299</price>
+<price_old>19176</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2012051402007.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly Organic EPSILON 140×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly Organic EPSILON 140×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 140×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 24 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Eco felt</p><p>Наповнювач №3: Bio fiber</p><p>Євроборт з піни по периметру: Strong board board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Пружинний блок IQ Spring</p><p>Склад</p><p>Чохол незнімний із тканини стрейч преміумкласу з бавовною – Organic cotton</p><p>Нетканий матеріал з високим вмістом натуральних волокон льону – Bio fiber</p><p>Ортопедична піна Carbon Foam</p><p>Захисний матеріал Eco felt</p><p>Пружинний блок IQ Spring</p><p>Євроборт Strong board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="92919afdd2e49ec68964433e8e7865d9">140 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="76c0cb76968c83b1798220bc69fed2f3">140x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1400]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[30800]]></param>
+<param paramcode="762" name="Вага"><![CDATA[29.8]]></param>
+</offer>
+<offer id="4245" available="true">
+<price>19566</price>
+<price_old>39131</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2504541802003.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Lotos ETERNO 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Lotos ETERNO 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 180 кг</p><p>Висота, см: 25 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Air fabric</p><p>Наповнювач №3: Smart foam®</p><p>Наповнювач №4: Smart foam® strong</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Комфортність: 5/5</p><p>Склад</p><p>Тканина стрейч високої щільності, оброблена шовком – Lotos silk fabric</p><p>Комфортний шар Trio-comfort: нетканий матеріал comfort sense, подвійна піна double sky foam</p><p>Повітропроникний матеріал Air fabric</p><p>Ортопедична піна Smart foam®</p><p>Ортопедична піна високої щільності Smart foam® strong</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="4ee25d650006f379f701396daf0ef477">до 180 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="a206fc701fb56650c8cd16f7fea9a6da">подвійний жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
 </offer>
 <offer id="4246" available="true">
 <price>25487</price>
@@ -16815,6 +17667,128 @@
 <param paramcode="weight" name="Вага"><![CDATA[17600]]></param>
 <param paramcode="762" name="Вага"><![CDATA[16.6]]></param>
 </offer>
+<offer id="4317" available="true">
+<price>16113</price>
+<price_old>21483</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2504331602004.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="4318" available="true">
+<price>18318</price>
+<price_old>24425</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2504331802008.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Geometry 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Geometry 180×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: знімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Ortho Foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Склад</p><p>Чохол знімний - об'ємна тканина стрейч</p><p>Memory Foam</p><p>Ortho Foam</p><p>Чохол знімний – меблева тканина та спанбонд</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
+</offer>
 <offer id="4324" available="true">
 <price>24814</price>
 <price_old>33086</price_old>
@@ -16937,6 +17911,127 @@
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[17600]]></param>
 <param paramcode="762" name="Вага"><![CDATA[16.6]]></param>
+</offer>
+<offer id="4334" available="true">
+<price>16147</price>
+<price_old>23068</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2506671802007.jpg</picture>
+<name lang="ua">Матрац EMM Ukraine EMM Palmera Marina 180×200 см</name>
+<description lang="ua"><![CDATA[<p>Матрац EMM Palmera Marina 180×200 см — матрац від українського виробника EMM.</p><p>Розмір: 180×200 см.</p><p>Характеристики</p><p>Навантаження: Необмежене</p><p>Висота, см: 21 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket spring зональний посилений (ШЗ)</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Термоповсть</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Комфортність: 4/4</p><p>Склад</p><p>Чохол Palmera Espuma</p><p>Піна Espuma Confort</p><p>Fibra</p><p>Пружинна система Pocket Fuerte 5</p><p>Посилений євроборт Support board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="e2f1948bb2ca6f0d36fe433f3abb791a">180 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="89bc14b78a26007815a27ffdff62b322">180x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="yes">так</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1800]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
+<param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
+</offer>
+<offer id="4336" available="true">
+<price>16901</price>
+<price_old>26001</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2507601602001.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go Maxi Roll 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go Maxi Roll 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Латексована кокосова койра,Ортопедична піна</p><p>Наповнювач №2: Smart Foam®,Піна Sky Foam</p><p>Наповнювач №3: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина стрейч</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Піна Sky Foam</p><p>Латексована кокосова койра</p><p>Піна Smart Foam®</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Комфортна піна високої щільності</p><p>Натуральна вовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="yes">так</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="yes">так</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="e0e186a49a0a7614e95bb7ef2ed26c3e">вакуумне пакування</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
 </offer>
 <offer id="4337" available="true">
 <price>12083</price>
@@ -17123,6 +18218,67 @@
 <param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
 <param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
 </offer>
+<offer id="4364" available="true">
+<price>16354</price>
+<price_old>19240</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2012041202006.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly Organic OMEGA 120×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly Organic OMEGA 120×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 120×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 23 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Bio cocos</p><p>Наповнювач №3: Bio fiber</p><p>Євроборт з піни по периметру: Strong board board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/5</p><p>Унікальні властивості: Пружинний блок IQ Spring</p><p>Склад</p><p>Чохол незнімний із тканини стрейч преміумкласу з бавовною – Organic cotton</p><p>Нетканий матеріал з високим вмістом натуральних волокон льону – Bio fiber</p><p>Ортопедична піна Carbon Foam</p><p>Латексована кокосова койра Bio cocos</p><p>Захисний матеріал Eco felt</p><p>Пружинний блок IQ Spring</p><p>Євроборт Strong board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="3e641b14ff7f422dbcd11c37fcc416b5">120 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="7344a1b98cc87949c26f469a43bb99c2">120x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="7dc576f5948f070214ba88eb297064cc">полуторний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[26400]]></param>
+<param paramcode="762" name="Вага"><![CDATA[25.4]]></param>
+</offer>
 <offer id="4365" available="true">
 <price>20310</price>
 <price_old>23894</price_old>
@@ -17308,6 +18464,128 @@
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[39600]]></param>
 <param paramcode="762" name="Вага"><![CDATA[38.6]]></param>
+</offer>
+<offer id="4370" available="true">
+<price>15440</price>
+<price_old>18164</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2502451602003.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Sleep&amp;Fly SF OPTIMA 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Sleep&amp;Fly SF OPTIMA 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 140 кг</p><p>Висота, см: 20 см</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Жакард</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Термоповсть посилена</p><p>Наповнювач №3: Натуральна бавовна</p><p>Євроборт з піни по периметру: В наявності</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Посилений євроборт -10 см. посилена термоповсть. пружинний блок 7-zone ultra. ефект "зима/літо"</p><p>Склад</p><p>Тканина жакард із мікрофіброю підвищеної міцності</p><p>Синтепон</p><p>Натуральна вовна</p><p>Спанбонд</p><p>Піна з масажним ефектом</p><p>Термоповсть посилена</p><p>Пружинний блок 7-zone ultra</p><p>Посилений євроборт із піни по периметру</p><p>Натуральна бавовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="c32e47f677350ed4adbed5f486abb4bf">до 140 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="03c991330fc7c06bf1403ff833979355">жакард</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="yes">так</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="4373" available="true">
+<price>16532</price>
+<price_old>19917</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2501411602008.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Organza 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Organza 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Ортопедична піна,Кокосова койра</p><p>Наповнювач №3: Ultra protect layer</p><p>Євроборт з піни по периметру: Support board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Ultra protect layer. ефект 2в1.</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Захисний матеріал підвищеної щільності Ultra protect layer</p><p>Семизональна пружинна система «Seven-zone pocket»</p><p>Посилений євроборт Support board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
 </offer>
 <offer id="4378" available="true">
 <price>7769</price>
@@ -17867,6 +19145,67 @@
 <param paramcode="weight" name="Вага"><![CDATA[16700]]></param>
 <param paramcode="762" name="Вага"><![CDATA[15.7]]></param>
 </offer>
+<offer id="4392" available="true">
+<price>15045</price>
+<price_old>17700</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2501381602008.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Sonora 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Sonora 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 130 кг</p><p>Висота, см: 21</p><p>Тип матрацу: Пружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Тип пружинного блока: Pocket Spring зональний</p><p>Наповнювач: Ортопедична піна</p><p>Наповнювач №2: Protect layer</p><p>Євроборт з піни по периметру: Support board</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/4</p><p>Унікальні властивості: Protect layer.</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Захисний матеріал Protect layer</p><p>Семизональна пружинна система «Seven-zone pocket»</p><p>Посилений євроборт Support board</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="9ed8404333706891ea4b07a57398e242">до 130 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
 <offer id="4396" available="true">
 <price>34675</price>
 <price_old>49535</price_old>
@@ -17990,6 +19329,189 @@
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[19800]]></param>
 <param paramcode="762" name="Вага"><![CDATA[18.8]]></param>
+</offer>
+<offer id="4398" available="true">
+<price>17634</price>
+<price_old>20745</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2501431502005.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Tiara 150×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Tiara 150×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 150×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 19</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Coconut coir</p><p>Наповнювач №3: Support foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Ортопедична піна високої щільності Support foam</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="77f193dd769dcaa1feb5d3abfb473e03">150 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="4ff0d8175cd11e26a9aa43bacdc93c68">150x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1500]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33000]]></param>
+<param paramcode="762" name="Вага"><![CDATA[32.0]]></param>
+</offer>
+<offer id="4399" available="true">
+<price>18443</price>
+<price_old>21698</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2501431602002.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Arabeska Tiara 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Arabeska Tiara 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 150 кг</p><p>Висота, см: 19</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Кокосова койра</p><p>Наповнювач №2: Coconut coir</p><p>Наповнювач №3: Support foam</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 4/5</p><p>Унікальні властивості: Можливе замовлення в скрученому та розгорнутому вигляді</p><p>Склад</p><p>Незнімний чохол із тканини стрейч – Floral deluxe</p><p>Ортопедична семизональна піна Seven-zone foam</p><p>Латексована кокосова койра Coconut coir</p><p>Ортопедична піна високої щільності Support foam</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="cacc9af4945b119dea022307a7205070">до 150 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="yes">так</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="no">ні</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="no">ні</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="no">ні</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="no">ні</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="36acf83dd9e9d57670fd510dd5cc8bea">політеленовий пакет</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
+</offer>
+<offer id="4401" available="true">
+<price>16174</price>
+<price_old>24884</price_old>
+<availability>in_stock</availability>
+<category code="1725">Матраци</category>
+<picture>https://doctorson.com.ua/storage/market/big/emm-2507591602005.jpg</picture>
+<name lang="ua">Ортопедичний матрац EMM Ukraine EMM Take&amp;Go Ultra Roll 160×200 см</name>
+<description lang="ua"><![CDATA[<p>Ортопедичний матрац EMM Take&amp;Go Ultra Roll 160×200 см — ортопедичний матрац від українського виробника EMM.</p><p>Розмір: 160×200 см.</p><p>Характеристики</p><p>Навантаження: 160 кг</p><p>Висота, см: 22 см</p><p>Тип матрацу: Безпружинний</p><p>Тип чохла: Незнімний</p><p>Тканина чохла: Стрейч</p><p>Наповнювач: Ортопедична піна,Піна Memory Foam</p><p>Наповнювач №2: Smart Foam®</p><p>Наповнювач №3: Комфортна піна високої щільності</p><p>Євроборт з піни по периметру: Відсутній</p><p>Рекомендований термін експлуатації: 10 років</p><p>Жорсткість: 5/4</p><p>Унікальні властивості: Скручений матрац у вакуумному пакованні (можливе замовлення в розгорнутому вигляді). ефект «зима/літо»</p><p>Склад</p><p>Тканина стрейч</p><p>Синтепон</p><p>Натуральна бавовна</p><p>Піна Memory Foam</p><p>Піна Smart Foam®</p><p>Ортопедична піна Ergoflex високої щільності</p><p>Комфортна піна високої щільності</p><p>Натуральна вовна</p>]]></description>
+<attribute_set code="1725">Матраци</attribute_set>
+<param paramcode="16948" name="Тип конструкуції матраса" valuecode="ab823431b5795faaeb7303d98877907b">безпружинний</param>
+<param paramcode="16949" name="Тип пружин" valuecode="7043a0016ab8555a5418a792cf31f76d">немає</param>
+<param paramcode="16942" name="Формат матраца" valuecode="038a6d1c74f7480224a04ae98c0342b2">класичний</param>
+<param paramcode="16944" name="Ширина" valuecode="4979721f12feb90040a280c667bce585">160 см</param>
+<param paramcode="16945" name="Довжина" valuecode="834321bec9afa41ff6556e1965486552">200 см</param>
+<param paramcode="3997" name="Розмір" valuecode="0df524bbb452c9a5b14531801edd272a">160x200</param>
+<param paramcode="10375" name="Спальне місце" valuecode="c55dca0bbbfa8811960fd3f69c88f333">двоспальний</param>
+<param paramcode="16947" name="Максимальне навантаження" valuecode="bc5ae4d2128aa06f030951950bc246b1">до 160 кг</param>
+<param paramcode="16957" name="Жорсткість сторони 1" valuecode="d877f233d29c7f7d2ef31fecbc081f43">жорсткий</param>
+<param paramcode="16950" name="Двосторонній" valuecode="no">ні</param>
+<param paramcode="16956" name="Вид жорсткості" valuecode="0ae297302714b006ea5fb00a2c5316e1">одностороння</param>
+<param paramcode="16958" name="Жорсткість сторони 2" valuecode="831a6e754e1bbd399964e6e306c7cbe1">жорсткий</param>
+<param paramcode="16973" name="Знімний чохол" valuecode="no">ні</param>
+<param paramcode="16959" name="Кількість зон жорсткості" valuecode="e5ad81e44e6b82e99355871dd095142f">1</param>
+<param paramcode="16961" name="Латекс" valuecode="no">ні</param>
+<param paramcode="16960" name="Кокосова койра" valuecode="no">ні</param>
+<param paramcode="16963" name="Піна з ефектом пам&#x27;яті Memory Foam" valuecode="yes">так</param>
+<param paramcode="16964" name="Високоеластична HR-піна" valuecode="no">ні</param>
+<param paramcode="16962" name="Поролон" valuecode="yes">так</param>
+<param paramcode="16966" name="Вовна" valuecode="no">ні</param>
+<param paramcode="16968" name="Холлофайбер" valuecode="no">ні</param>
+<param paramcode="16967" name="Бавовна" valuecode="no">ні</param>
+<param paramcode="16954" name="Транспортується скрученим" valuecode="yes">так</param>
+<param paramcode="4944" name="Матеріал чохла" valuecode="21ea9b9308aae7c8d10befd457db798d">стретч</param>
+<param paramcode="16965" name="Повсть (термовойлок)" valuecode="no">ні</param>
+<param paramcode="16970" name="Синтепон" valuecode="yes">так</param>
+<param paramcode="16971" name="Ефект &quot;зима-літо&quot;" valuecode="yes">так</param>
+<param paramcode="16969" name="Сизаль" valuecode="no">ні</param>
+<param paramcode="16951" name="Констуркція Twin Pocket" valuecode="no">ні</param>
+<param paramcode="16952" name="Єврокаркас" valuecode="no">ні</param>
+<param paramcode="16953" name="Каркас матрацу" valuecode="no">ні</param>
+<param paramcode="16955" name="Для сну на підлозі" valuecode="no">ні</param>
+<param paramcode="16972" name="Вологостійкість" valuecode="no">ні</param>
+<param paramcode="16974" name="Пакунок" valuecode="e0e186a49a0a7614e95bb7ef2ed26c3e">вакуумне пакування</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16278" name="HoReCa" valuecode="no">ні</param>
+<param paramcode="16943" name="Вікова група" valuecode="27735b85dcaca53e8b6b3a68035bcb5d">для дорослих</param>
+<param paramcode="4739" name="Вид" valuecode="fdf0b3d97413acae7cca16fb392c12a3">ортопедичний</param>
+<param paramcode="1120" name="Призначення" valuecode="ae04771e922d22047543ab513114deac">для ліжка</param>
+<param paramcode="brand" name="Бренд" valuecode="l2eebjihx6akfg0i">ЕММ</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[1600]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[2000]]></param>
+<param paramcode="height" name="Висота"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[35200]]></param>
+<param paramcode="762" name="Вага"><![CDATA[34.2]]></param>
 </offer>
 <offer id="4402" available="true">
 <price>21069</price>

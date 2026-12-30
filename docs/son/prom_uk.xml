@@ -5235,7 +5235,21 @@
     <vendor_code>EMM-2045410801906-R</vendor_code>
     <description />
    </offer>
-   
+   <offer id="4163" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-evolution-advance-160200-sm</url>
+    <price>18570</price>
+    <price_old>37139</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2045411602007.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Evolution ADVANCE 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2045411602007</vendor_code>
+    <description />
+   </offer>
    
    
    
@@ -5362,8 +5376,36 @@
     <description />
    </offer>
    
-   
-   
+   <offer id="4178" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-lotos-asana-160190-sm</url>
+    <price>18016</price>
+    <price_old>24021</price_old>
+    <stock_quantity>12</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504481601902.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Lotos ASANA 160×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504481601902</vendor_code>
+    <description />
+   </offer>
+   <offer id="4179" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-lotos-asana-160200-sm</url>
+    <price>18227</price>
+    <price_old>24302</price_old>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504481602008.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Lotos ASANA 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504481602008</vendor_code>
+    <description />
+   </offer>
    <offer id="4180" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-lotos-asana-180200-sm</url>
     <price>20720</price>
@@ -5411,7 +5453,21 @@
    </offer>
    
    
-   
+   <offer id="4185" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-emm-palmera-aventura-160200-sm</url>
+    <price>17146</price>
+    <price_old>24495</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2506701602003.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Матрац EMM Palmera Aventura 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2506701602003</vendor_code>
+    <description />
+   </offer>
    <offer id="4186" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-balance-roll-140200-sm-skrucheniy</url>
     <price>13916</price>
@@ -5443,13 +5499,41 @@
     <description />
    </offer>
    
+   <offer id="4189" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-artist-belini-180190-sm</url>
+    <price>15264</price>
+    <price_old>23484</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507361801904.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist Belini 180×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507361801904</vendor_code>
+    <description />
+   </offer>
    
    
    
    
    
-   
-   
+   <offer id="4195" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-denim-bermuda-180200-sm</url>
+    <price>15484</price>
+    <price_old>18883</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2045611802009.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Denim BERMUDA 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2045611802009</vendor_code>
+    <description />
+   </offer>
    
    <offer id="4197" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-big-roll-140200-sm-skrucheniy</url>
@@ -5470,6 +5554,54 @@
    
    
    
+   <offer id="4202" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-emm-palmera-brisa-160200-sm</url>
+    <price>17017</price>
+    <price_old>24311</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2506731602004.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Матрац EMM Palmera Brisa 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2506731602004</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   <offer id="4206" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-sleepfly-sf-comby-new-160200-sm</url>
+    <price>17424</price>
+    <price_old>20499</price_old>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2502461602000.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly SF COMBY NEW 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2502461602000</vendor_code>
+    <description />
+   </offer>
+   <offer id="4207" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-sleepfly-sf-comby-new-180200-sm</url>
+    <price>19808</price>
+    <price_old>23303</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2502461802004.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly SF COMBY NEW 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2502461802004</vendor_code>
+    <description />
+   </offer>
    
    
    
@@ -5484,14 +5616,36 @@
    
    
    
-   
-   
-   
-   
-   
-   
-   
-   
+   <offer id="4222" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-sf-daily-2v1-160200-sm</url>
+    <price>15405</price>
+    <price_old>22007</price_old>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2502441602006.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly SF DAILY 2в1 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2502441602006</vendor_code>
+    <description />
+   </offer>
+   <offer id="4223" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-sf-daily-2v1-180200-sm</url>
+    <price>17510</price>
+    <price_old>25014</price_old>
+    <stock_quantity>9</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2502441802000.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly SF DAILY 2в1 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2502441802000</vendor_code>
+    <description />
+   </offer>
    
    
    
@@ -5523,11 +5677,53 @@
    
    
    
+   <offer id="4241" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-organic-epsilon-140190-sm</url>
+    <price>16085</price>
+    <price_old>18923</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2012051401901.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly Organic EPSILON 140×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2012051401901</vendor_code>
+    <description />
+   </offer>
+   <offer id="4242" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-organic-epsilon-140200-sm</url>
+    <price>16299</price>
+    <price_old>19176</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2012051402007.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly Organic EPSILON 140×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2012051402007</vendor_code>
+    <description />
+   </offer>
    
    
-   
-   
-   
+   <offer id="4245" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-lotos-eterno-180200-sm</url>
+    <price>19566</price>
+    <price_old>39131</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504541802003.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Lotos ETERNO 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504541802003</vendor_code>
+    <description />
+   </offer>
    <offer id="4246" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-evolution-fantasy-duo-160200-sm</url>
     <price>25487</price>
@@ -5697,8 +5893,36 @@
     <vendor_code>EMM-2504330802009-R</vendor_code>
     <description />
    </offer>
-   
-   
+   <offer id="4317" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-geometry-160200-sm</url>
+    <price>16113</price>
+    <price_old>21483</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504331602004.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Geometry 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504331602004</vendor_code>
+    <description />
+   </offer>
+   <offer id="4318" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-geometry-180200-sm</url>
+    <price>18318</price>
+    <price_old>24425</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504331802008.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Geometry 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504331802008</vendor_code>
+    <description />
+   </offer>
    
    
    
@@ -5742,9 +5966,37 @@
    
    
    
+   <offer id="4334" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-emm-palmera-marina-180200-sm</url>
+    <price>16147</price>
+    <price_old>23068</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2506671802007.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Матрац EMM Palmera Marina 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2506671802007</vendor_code>
+    <description />
+   </offer>
    
-   
-   
+   <offer id="4336" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-maxi-roll-160200-sm</url>
+    <price>16901</price>
+    <price_old>26001</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507601602001.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go Maxi Roll 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507601602001</vendor_code>
+    <description />
+   </offer>
    <offer id="4337" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-emm-melange-2-v-1-150200-sm-skrucheniy</url>
     <price>12083</price>
@@ -5814,7 +6066,21 @@
    
    
    
-   
+   <offer id="4364" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-organic-omega-120200-sm</url>
+    <price>16354</price>
+    <price_old>19240</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2012041202006.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly Organic OMEGA 120×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2012041202006</vendor_code>
+    <description />
+   </offer>
    <offer id="4365" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-organic-omega-160190-sm</url>
     <price>20310</price>
@@ -5862,10 +6128,38 @@
    </offer>
    
    
+   <offer id="4370" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-sleepfly-sf-optima-160200-sm</url>
+    <price>15440</price>
+    <price_old>18164</price_old>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2502451602003.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Sleep&amp;Fly SF OPTIMA 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2502451602003</vendor_code>
+    <description />
+   </offer>
    
    
-   
-   
+   <offer id="4373" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-arabeska-organza-160200-sm</url>
+    <price>16532</price>
+    <price_old>19917</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2501411602008.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Arabeska Organza 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2501411602008</vendor_code>
+    <description />
+   </offer>
    
    
    
@@ -6010,7 +6304,21 @@
     <vendor_code>EMM-2008070801907-R</vendor_code>
     <description />
    </offer>
-   
+   <offer id="4392" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-arabeska-sonora-160200-sm</url>
+    <price>15045</price>
+    <price_old>17700</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2501381602008.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Arabeska Sonora 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2501381602008</vendor_code>
+    <description />
+   </offer>
    
    
    
@@ -6044,10 +6352,52 @@
     <vendor_code>EMM-2501430902004-R</vendor_code>
     <description />
    </offer>
+   <offer id="4398" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-arabeska-tiara-150200-sm</url>
+    <price>17634</price>
+    <price_old>20745</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2501431502005.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Arabeska Tiara 150×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2501431502005</vendor_code>
+    <description />
+   </offer>
+   <offer id="4399" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-arabeska-tiara-160200-sm</url>
+    <price>18443</price>
+    <price_old>21698</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2501431602002.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Arabeska Tiara 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2501431602002</vendor_code>
+    <description />
+   </offer>
    
-   
-   
-   
+   <offer id="4401" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-ultra-roll-160200-sm</url>
+    <price>16174</price>
+    <price_old>24884</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507591602005.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go Ultra Roll 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507591602005</vendor_code>
+    <description />
+   </offer>
    <offer id="4402" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-lotos-veda-140190-sm</url>
     <price>21069</price>
