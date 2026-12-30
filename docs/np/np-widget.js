@@ -2577,6 +2577,15 @@
   /* DoctorDeco: блок «Годинники» на головній — новий текст */
 
   /* Виправлення текстів сайту (російські слова, неправдиві умови) — поки не виправлено в адмінці */
+  /* обидва сайти: заголовки всередині опису товару (h2/h3 з адмінки) — звичайного розміру, а не як банер */
+  function initDescHeadings() {
+    if (document.querySelector('style.npw-desch')) return;
+    var st = document.createElement('style'); st.className = 'npw-desch';
+    st.textContent = '.good-page__desc .admin-text h1,.good-page__desc .admin-text h2,.good-page-desc .admin-text h2,.admin-text.js_faq__answer h2{font-size:22px!important;line-height:1.3!important;margin:18px 0 8px!important;text-transform:none!important;letter-spacing:0!important;font-weight:700!important}' +
+      '.good-page__desc .admin-text h3,.good-page__desc .admin-text h4,.good-page-desc .admin-text h3,.admin-text.js_faq__answer h3{font-size:18px!important;line-height:1.35!important;margin:14px 0 6px!important;text-transform:none!important;letter-spacing:0!important;font-weight:700!important}';
+    document.head.appendChild(st);
+  }
+
   function initTextFixes() {
     var deco = /doctordeco/.test(location.hostname), ua = /^\/uk(\/|$)/.test(location.pathname);
     if (!ua) return;
@@ -4250,7 +4259,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); setTimeout(initDecoFit, 1500); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initDescHeadings(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); setTimeout(initDecoFit, 1500); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
