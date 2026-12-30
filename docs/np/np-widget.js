@@ -2848,8 +2848,14 @@
     function drawDel() {
       var d = box.querySelector('.npw-dwhy-del'); if (!d) return;
       var st = document.querySelector('.good-page .good_status, .good_status');
-      var inStock = !st || /status_available/.test(st.className);
       var b = brand.toLowerCase();
+      // бренди лише під замовлення (Samoa — фабрика в Італії): сайт може писати «Є в наявності», показуємо правду
+      var orderOnly = /samoa|laskasas|domkapa/.test(b);
+      var inStock = !orderOnly && (!st || /status_available/.test(st.className));
+      if (orderOnly) [].forEach.call(document.querySelectorAll('.good-page-info .good_status.status_available'), function (x) {
+        [].forEach.call(x.childNodes, function (c) { if (c.nodeType === 3 && c.nodeValue.trim()) c.nodeValue = 'Під замовлення'; });
+        x.style.color = '#E0A44A';
+      });
       var term = /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /samoa/.test(b) ? 'близько 2 місяців' : /schuller/.test(b) ? 'до 1,5 місяця'
         : /eglo|nomon|ideal/.test(b) ? 'до 1 місяця' : 'строк назве менеджер';
       d.innerHTML = inStock
