@@ -25,8 +25,7 @@ KARIBIAN = {"botanic": 95, "continental": 95, "eterna": 95, "maison": 95, "triba
             "solid": NO_LIMIT, "the unique": NO_LIMIT, "premium": NO_LIMIT,
             "iceberg": 110, "merino": 110,
             "comfort": 95, "damac": 95, "eleva": 95, "excellence": 95, "glow": 95, "heritage": 95,
-            "lagoon": 95, "mythos": 95, "vital": 95}
-# Grand Palace у прайсі в SILVER, але менеджер 30.12 виключив його з «до 95» — не відправляємо, доки не уточнено.
+            "lagoon": 95, "mythos": 95, "vital": 95, "grand palace": 95}  # Grand Palace 95 — Ігор 30.12.2026
 # JUVENIL (Happy, New York, Be Creative) — серію Ігор не назвав, цифр немає.
 PARAM = "Максимальне навантаження на одне спальне місце, кг"
 
