@@ -15,10 +15,13 @@ PARAM = "Максимальне навантаження на одне спал�
 def load_for(title):
     t = " ".join((title or "").lower().split())
     if "karibian" in t:
+        # «усі моделі, крім Grand Palace, — до 95 кг»: правило на весь бренд, не лише на перелічені моделі
+        if "grand palace" in t:
+            return None
         for k, v in KARIBIAN.items():
             if k in t:
                 return v
-        return None
+        return 95
     for k, v in LOAD.items():
         if k in t:
             return v
