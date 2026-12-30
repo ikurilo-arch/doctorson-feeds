@@ -2711,7 +2711,8 @@
       document.head.appendChild(css);
       var box = el('div', 'npw-bulbs');
       box.appendChild(el('h3', '', 'Лампи до цього світильника'));
-      box.appendChild(el('p', '', 'Цоколь ' + sock + (cnt > 1 ? ' · потрібно ' + cnt + ' лампи' : '') + '. Лампи в комплект не входять — ці є в наявності, додайте до замовлення.'));
+      var inK = /Лампи у комплекті\s*:?\s*Так/i.test(chars), outK = /Купуються окремо|не входять/i.test(chars + ' ' + ((document.querySelector('.good-page') || {}).textContent || ''));
+      box.appendChild(el('p', '', 'Цоколь ' + sock + (cnt > 1 ? ' · потрібно ' + cnt + ' лампи' : '') + '. ' + (inK ? 'Лампи є в комплекті. Запасні чи з іншим відтінком світла — ці є в наявності.' : outK ? 'Лампи в комплект не входять — ці є в наявності, додайте до замовлення.' : 'Потрібні лампи? Ці є в наявності, додайте до замовлення.')));
       list.forEach(function (r) {
         var a = el('a', 'npw-bl'); a.href = r[5]; a.target = '_blank'; a.rel = 'noopener';
         var im = el('img'); im.src = r[6]; im.alt = ''; im.loading = 'lazy'; im.onerror = function () { im.style.visibility = 'hidden'; };
@@ -3054,6 +3055,80 @@
       '<div class="npw-val-k">' + (ua ? 'Наші 5 цінностей' : 'Наши 5 ценностей') + '</div><ol>' +
       V.map(function (v, i) { return '<li><i>' + (i + 1) + '</i><span><b>' + v[0] + '</b><small>' + v[1] + '</small></span></li>'; }).join('') + '</ol>';
     anchor.after(box);
+  }
+
+  /* ---------- DoctorDeco, світильник: «Чи підійде вам» — відповіді саме про цю модель з її характеристик (Ігор, 30.12.2026).
+     Лише факти зі сторінки: площа — з люменів (або орієнтовно з цоколя), лампи, вологість (IP), діммер. Немає даних — рядка немає. ---------- */
+  function initDecoFit() {
+    if (!/doctordeco\.com\.ua$/.test(location.hostname) || document.querySelector('.npw-fit') || !document.querySelector('.good-page')) return;
+    var crumbs = ((document.querySelector('.breadcrumbs, [class*="bread"]') || {}).textContent || '').replace(/\s+/g, ' ');
+    if (!/Світло/.test(crumbs)) return;
+    var h1 = ((document.querySelector('h1') || {}).textContent || '').replace(/\s+/g, ' ');
+    if (/лампа|лампочк/i.test(h1) && !/настільн|підлогов/i.test(h1)) return;
+    var ch = {};
+    [].forEach.call(document.querySelectorAll('.goods-characteristics-item'), function (x) {
+      var t = x.querySelector('.goods-characteristics-title'), v = x.querySelector('.goods-characteristics-name');
+      if (t && v) ch[t.textContent.replace(/[:\s]+$/, '').trim()] = v.textContent.replace(/\s+/g, ' ').trim();
+    });
+    var desc = [].map.call(document.querySelectorAll('.good-page-desc'), function (x) { return x.textContent; }).join(' ').replace(/\s+/g, ' ');  // лише опис товару, не сусідні картки
+    var all = (h1 + ' | ' + Object.keys(ch).map(function (k) { return k + ': ' + ch[k]; }).join(' | ') + ' | ' + desc).replace(/Е(?=\d)/g, 'E');
+    var src = (ch['Джерело світла'] || (all.match(/(?:Цоколь \/ джерело світла|цоколь)\s*:?\s*([^.|]{1,40})/i) || [])[1] || '');
+    var bm = (src + ' ' + h1).replace(/Е(?=\d)/g, 'E').match(/\b(E27|E14|GU10|GU5[.,]3|G9|G4|GX53|R7S)\b/i);
+    var base = bm ? bm[1].toUpperCase().replace(',', '.') : '';
+    var led = !base && /LED|світлодіод/i.test(src + ' ' + h1);
+    var srcN = src.replace(/\b(?:E27|E14|GU10|GU5[.,]3|G9|G4|GX53|R7S)\b/gi, ' ');
+    var n = +((all.match(/Кількість ламп\s*:?\s*(\d{1,2})/i) || srcN.match(/(\d{1,2})\s*[xх×]\s*\d/i) || srcN.match(/[xх×]\s*(\d{1,2})\b/i) || [])[1]) || 1;
+    var lmM = (ch['Світловий потік'] || '').match(/(\d[\d\s]{1,6})/) || all.match(/(\d{2,5})\s*(?:лм|lm|lumen|люмен)/i);
+    var lm = lmM ? parseInt(lmM[1].replace(/\s/g, ''), 10) : 0, est = '';
+    var LMB = { E27: 800, E14: 470, GU10: 400, 'GU5.3': 400, G9: 350, G4: 150, GX53: 600, R7S: 1500 };
+    if (!lm && base && LMB[base]) { lm = LMB[base] * n; est = 'base'; }
+    if (!lm && led) {
+      var wm = (ch['MAX потужність ламп/діодів, Вт'] || '').match(/(\d+(?:[.,]\d)?)/) || src.match(/(\d{1,2})\s*[xх×]\s*(\d+(?:[.,]\d)?)\s*W/i) || all.match(/Потужність\s*:?\s*(\d+(?:[.,]\d)?)\s*(?:Вт|W)/i);
+      if (wm) { var W = wm[2] ? +wm[1] * parseFloat(wm[2].replace(',', '.')) : parseFloat(wm[1].replace(',', '.')); if (W > 0 && W < 300) { lm = Math.round(W * 90); est = 'led'; } }
+    }
+    var ipAll = all.match(/IP\s?(\d)(\d)/g) || [], ip = 0;
+    ipAll.forEach(function (x) { var v = +x.replace(/\D/g, ''); if (v > ip) ip = v; });
+    var incl = /Лампи у комплекті\s*:?\s*Так|лампи (?:входять|в комплекті)(?! не)/i.test(all) ? 1 : /Купуються окремо|лампи не входять|не входять до комплекту/i.test(all) ? -1 : 0;
+    var dim = /Димірув|диммер|діммер|dimmable|з регулюванням яскравості/i.test(all);
+    var kind = /Вуличн/.test(crumbs) ? 'out' : /Точков|Спрямоване|Трек|Вбудован/.test(crumbs) ? 'spot' : /Бра|Настінн|Торшер|Настільн/.test(crumbs) ? 'acc' : /Люстр|Підвіс|Стельов/.test(crumbs) ? 'main' : 'main';
+    function f(x) { return String(x).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+    var rows = [], OK = '✓', I = '●', W8 = '⚠';
+    if (lm) {
+      var how = est === 'base' ? ' (орієнтовно, з ' + (n > 1 ? n + ' лампами ' : 'лампою ') + base + ' по ~' + LMB[base] + ' лм, як стара ' + (base === 'E27' ? '60' : '40') + ' Вт)' : est === 'led' ? ' (орієнтовно за потужністю)' : '';
+      if (kind === 'main') {
+        var a = Math.floor(lm / 150), a2 = Math.floor(lm / 250);
+        if (a >= 4) rows.push([I, 'Світло <b>~' + f(lm) + ' лм</b>' + how + '. Як основне світло вистачить на кімнату до <b>~' + (a > 50 ? '50+' : a) + ' м²</b> (вітальня, спальня)' + (a2 >= 3 ? ', для кухні чи кабінету — до ~' + a2 + ' м²' : '') + '.']);
+        else rows.push([I, 'Світло <b>~' + f(lm) + ' лм</b>' + how + ' — це м’яке декоративне світло. Для основного освітлення кімнати додайте ще світильник.']);
+      } else if (kind === 'spot') {
+        if (lm >= 150) rows.push([I, 'Один світильник дає <b>~' + f(lm) + ' лм</b>' + how + '. Для загального світла в кімнаті <b>15 м²</b> потрібно <b>~' + Math.ceil(15 * 150 / lm) + ' шт.</b>, у коридорі 5 м² — ~' + Math.max(1, Math.ceil(5 * 100 / lm)) + ' шт.']);
+        else rows.push([I, 'Світло <b>~' + f(lm) + ' лм</b> — це підсвітка (сходи, доріжка, ніша), а не освітлення приміщення.']);
+      } else if (kind === 'acc') {
+        rows.push([I, 'Світло <b>~' + f(lm) + ' лм</b>' + how + '. Це ' + (lm >= 600 ? 'яскраве додаткове світло — вистачить для читання' : 'м’яке додаткове світло для затишку') + '. Основне світло в кімнаті — люстра або стельовий світильник.']);
+      } else if (kind === 'out' && lm < 150) {
+        rows.push([I, 'Світло <b>~' + f(lm) + ' лм</b> — орієнтир і підсвітка доріжки чи фасаду, не для освітлення двору.']);
+      }
+    }
+    if (incl === 1) rows.push([OK, '<b>Лампи в комплекті</b> — можна вмикати одразу.']);
+    else if (led && incl !== -1) rows.push([OK, '<b>Вбудовані світлодіоди</b> — лампи окремо купувати не потрібно.']);
+    else if (base && incl === -1) rows.push([W8, 'Лампи купуються окремо: потрібно <b>' + (n > 1 ? n + ' × ' : '') + base + '</b>.' + (document.querySelector('.npw-bulbs') ? ' Підібрали лампи з наявності — <a href="#" data-npw-bl style="color:#9C8C5C">дивіться нижче</a>.' : '')]);
+    if (ip) {
+      var IPs = 'IP' + ip;
+      if (kind === 'out') rows.push(ip >= 65 ? [OK, '<b>' + IPs + '</b> — для вулиці в будь-яку погоду, не боїться дощу й снігу.'] : ip >= 54 ? [OK, '<b>' + IPs + '</b> — для вулиці: витримує дощ і пил.'] : ip >= 44 ? [W8, '<b>' + IPs + '</b> — для вулиці лише <b>під навісом</b> (ганок, тераса), не під прямим дощем.'] : [W8, '<b>' + IPs + '</b> — для вулиці не підходить, лише для приміщень.']);
+      else rows.push(ip >= 65 ? [OK, '<b>' + IPs + '</b> — можна у ванній, навіть у душовій зоні.'] : ip >= 44 ? [OK, '<b>' + IPs + '</b> — можна у ванній (над дзеркалом, на стелі поза душем) і на кухні.'] : [I, '<b>' + IPs + '</b> — для сухих кімнат. <b>У ванну не підходить</b> — там потрібен IP44 і вище.']);
+    }
+    if (dim) rows.push([OK, '<b>Працює з діммером</b> — яскравість можна регулювати.']);
+    if (rows.length < 2) return;
+    var b = el('div', 'npw-fit');
+    b.setAttribute('style', 'margin:16px 0;padding:16px 18px;border:1px solid #e4ded1;border-left:2px solid #C5B584;background:#fff;font-size:14px;line-height:1.55;color:#333');
+    b.innerHTML = '<div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#1d1d1b;margin-bottom:8px"><span style="line-height:0">' + NPW_ICO('tip', 24) + '</span>Чи підійде вам</div>' +
+      rows.map(function (r) { return '<div style="display:flex;gap:10px;padding:5px 0"><span style="flex:none;width:16px;text-align:center;color:' + (r[0] === W8 ? '#B8860B' : r[0] === OK ? '#5E8C61' : '#C5B584') + '">' + r[0] + '</span><span>' + r[1] + '</span></div>'; }).join('') +
+      '<div style="margin-top:8px;padding-top:8px;border-top:1px dashed #e3dccd;font-size:13px;color:#555">Сумніваєтесь? Надішліть фото чи план кімнати — <a href="#pidbir" style="color:#9C8C5C">підберемо світло безкоштовно</a>.</div>';
+    var adv = document.querySelector('.npw-adv'), after = document.querySelector('.npw-dwhy') || [].filter.call(document.querySelectorAll('.good-page-btn-wrap'), function (w) { return !w.closest('.mobile-price-fixed'); })[0];
+    if (adv) adv.parentNode.insertBefore(b, adv);
+    else if (after) after.parentNode.insertBefore(b, after.nextSibling);
+    else return;
+    var bl = b.querySelector('[data-npw-bl]');
+    if (bl) bl.onclick = function (e) { e.preventDefault(); var x = document.querySelector('.npw-bulbs'); if (x) x.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
   }
 
   /* ---------- обидва сайти: «Порадник» — нюанси, про які клієнт не знає, перш ніж купити ---------- */
@@ -4153,7 +4228,7 @@
 
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); setTimeout(initDecoFit, 1500); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
