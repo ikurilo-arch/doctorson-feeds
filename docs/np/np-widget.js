@@ -3070,6 +3070,18 @@
       var t = x.querySelector('.goods-characteristics-title'), v = x.querySelector('.goods-characteristics-name');
       if (t && v) ch[t.textContent.replace(/[:\s]+$/, '').trim()] = v.textContent.replace(/\s+/g, ' ').trim();
     });
+    if (Object.keys(ch).length >= 3) return fitGo(ch);
+    // таблиця на сторінці порожня → характеристики з офіційного сайту бренду (tools/brand_chars.py → np/deco_chars.json)
+    fetch('https://ikurilo-arch.github.io/doctorson-feeds/np/deco_chars.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(function (j) {
+      var path = location.pathname.replace(/^\/(uk|ru)(?=\/)/, ''), v = j[path] || [];
+      v.forEach(function (x) { if (!ch[x[0]]) ch[x[0]] = x[1]; });
+      fitGo(ch);
+    }).catch(function () { fitGo(ch); });
+  }
+  function fitGo(ch) {
+    if (document.querySelector('.npw-fit')) return;
+    var crumbs = ((document.querySelector('.breadcrumbs, [class*="bread"]') || {}).textContent || '').replace(/\s+/g, ' ');
+    var h1 = ((document.querySelector('h1') || {}).textContent || '').replace(/\s+/g, ' ');
     var desc = [].map.call(document.querySelectorAll('.good-page-desc'), function (x) { return x.textContent; }).join(' ').replace(/\s+/g, ' ');  // лише опис товару, не сусідні картки
     var all = (h1 + ' | ' + Object.keys(ch).map(function (k) { return k + ': ' + ch[k]; }).join(' | ') + ' | ' + desc).replace(/Е(?=\d)/g, 'E');
     var src = (ch['Джерело світла'] || (all.match(/(?:Цоколь \/ джерело світла|цоколь)\s*:?\s*([^.|]{1,40})/i) || [])[1] || '');

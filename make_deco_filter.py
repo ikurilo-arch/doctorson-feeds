@@ -33,6 +33,12 @@ def main(src, out, catalog='docs/np/deco_catalog.json'):
         return ch
     try:
         enr = json.load(open('docs/deco/enrich.json', encoding='utf-8')).get('chars', {})
+        try:  # + характеристики з офіційних сайтів брендів (tools/brand_chars.py)
+            for k, v in json.load(open('docs/deco/brand_chars.json', encoding='utf-8')).items():
+                have = {n for n, _ in enr.get(k, [])}
+                enr[k] = list(enr.get(k, [])) + [x for x in v if x[0] not in have]
+        except Exception:
+            pass
     except Exception:
         enr = {}
     items = []

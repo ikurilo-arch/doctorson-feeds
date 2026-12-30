@@ -57,6 +57,9 @@ jobs:
           if [ -s docs/deco/rozetka_uk.xml ]; then
             python3 -m pip install --quiet pillow || true
             timeout 900 python3 deco_enrich.py docs/deco/rozetka_uk.xml docs/deco/enrich.json 120 || echo "enrich: пропущено"
+            # характеристики з офіційних сайтів брендів (TK Lighting) для карток без характеристик; лише нові товари
+            timeout 1200 python3 tools/brand_chars.py docs/deco/rozetka_uk.xml docs/deco/brand_chars.json || echo "brand chars: пропущено"
+            python3 tools/brand_chars.py --widget docs/deco/rozetka_uk.xml docs/deco/brand_chars.json docs/np/deco_chars.json || echo "deco chars: пропущено"
           fi
           python3 merge_feeds.py docs/rozetka_uk.xml docs/deco/rozetka_uk.xml docs/rozetka_uk.xml
           python3 rozetka_clean.py docs/rozetka_uk.xml docs/rozetka_uk.xml docs/deco/enrich.json
@@ -102,7 +105,7 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/rozetka_uk.xml docs/son/prom_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/deco/pic_sizes.json docs/np/stock.json docs/np/recs.json docs/np/gift_fdm.json docs/np/popular.json docs/np/gifts.json docs/np/pic_check.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/epicentr_stock.xml epicentr/deco_seen.json epicentr/img_colors.json docs/prom_son_uk.xml docs/np/deco_index.json docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json docs/google_son.xml docs/google_deco.xml docs/llms
+          git add docs/rozetka_uk.xml docs/son/prom_uk.xml docs/monomarket_offers.json docs/prom_uk.xml docs/monomarket_catalog.xml docs/deco/rozetka_uk.xml docs/deco/prom_uk.xml docs/deco/monomarket_catalog.xml docs/deco/monomarket_offers.json docs/deco/enrich.json docs/deco/brand_chars.json docs/np/deco_chars.json docs/deco/pic_sizes.json docs/np/stock.json docs/np/recs.json docs/np/gift_fdm.json docs/np/popular.json docs/np/gifts.json docs/np/pic_check.json docs/np/reviews.json docs/np/specs.json docs/np/quiz_catalog.json docs/np/compare.json docs/epicentr_uk.xml docs/epicentr_stock.xml epicentr/deco_seen.json epicentr/img_colors.json docs/prom_son_uk.xml docs/np/deco_index.json docs/np/deco_lights.json docs/np/deco_rooms.json docs/np/deco_filter.json docs/google_son.xml docs/google_deco.xml docs/llms
           git diff --cached --quiet || git commit -m "Оновлення фідів"
           git stash -q -u || true
           ok=0; for i in 1 2 3 4; do git pull -q --rebase -X theirs origin main && git push -q && { ok=1; break; }; sleep 15; done; test $ok = 1

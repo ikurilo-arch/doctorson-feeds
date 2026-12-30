@@ -478,6 +478,13 @@ def build(src, dst, enrich_path=None):
     enrich = {}
     if enrich_path and os.path.exists(enrich_path):
         enrich = json.load(open(enrich_path, encoding="utf-8"))
+        # характеристики з офіційних сайтів брендів (tools/brand_chars.py) — лише ті, яких немає зі сторінки сайту
+        bp = os.path.join(os.path.dirname(enrich_path), "brand_chars.json")
+        if os.path.exists(bp):
+            ch = enrich.setdefault("chars", {})
+            for k, v in json.load(open(bp, encoding="utf-8")).items():
+                have = {n for n, _ in ch.get(k, [])}
+                ch[k] = list(ch.get(k, [])) + [x for x in v if x[0] not in have]
     tree = ET.parse(src)
     root = tree.getroot()
     cats = {c.get("id"): c for c in root.iter("category")}

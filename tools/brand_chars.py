@@ -75,17 +75,33 @@ def main(feed, out):
         for oid, code in todo:
             u = idx.get(re.sub(r"\D", "", code))
             if not u:
+                res[oid] = []   # немає на сайті бренду — не шукаємо щоразу
                 continue
             try:
                 ch = tk_chars(u)
             except Exception:
                 ch = []
-            if ch:
-                res[oid] = ch; n += 1
+            res[oid] = ch; n += bool(ch)
             time.sleep(1.1)
         print("TK:", len(todo), "нових, з характеристиками", n)
     json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 
+def widget_map(feed, chars_path, out):
+    """Для блоку «Чи підійде вам»: шлях сторінки товару → характеристики (docs/np/deco_chars.json)."""
+    ch = json.load(open(chars_path, encoding="utf-8")) if os.path.exists(chars_path) else {}
+    res = {}
+    for o in ET.parse(feed).getroot().iter("offer"):
+        v = ch.get(o.get("id"))
+        u = re.sub(r"^https?://[^/]+(/uk|/ru)?", "", o.findtext("url") or "")
+        if v and u:
+            res[u] = v
+    json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("deco_chars:", len(res))
+
+
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    if sys.argv[1] == "--widget":
+        widget_map(*sys.argv[2:5])
+    else:
+        main(sys.argv[1], sys.argv[2])
