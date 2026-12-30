@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-29 13:00">
+<yml_catalog date="2026-12-30 13:00">
  <shop>
   <name>doctorson.com.ua</name>
   <company>doctorson.com.ua</company>
   <url>https://doctorson.com.ua</url>
   <currencies>
    <currency id="UAH" rate="1" />
-   <currency id="USD" rate="45.3" />
-   <currency id="EUR" rate="49" />
+   <currency id="USD" rate="45.55" />
+   <currency id="EUR" rate="48.85" />
    <currency id="EUR-KARIBIAN" rate="53" />
   </currencies>
   <categories>
@@ -35,7 +35,7 @@
   <offers>
    <offer id="38" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-ipoallergico</url>
-    <price>3920</price>
+    <price>3908</price>
     <stock_quantity>6</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -53,8 +53,8 @@
    <vendor_code>DS-38</vendor_code></offer>
    <offer id="60" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matras-lordflexs-lady-memory-160-x-200</url>
-    <price>103331.2</price>
-    <price_old>129164</price_old>
+    <price>103014.88</price>
+    <price_old>128768.6</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
@@ -74,8 +74,8 @@
    </offer>
    <offer id="68" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matras-lordflexs-lady-piu-160-x-200</url>
-    <price>94628.8</price>
-    <price_old>118286</price_old>
+    <price>94339.12</price>
+    <price_old>117923.9</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
@@ -95,8 +95,8 @@
    </offer>
    <offer id="70" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matras-lordflexs-lady-piu-200-x-200</url>
-    <price>118305.6</price>
-    <price_old>147882</price_old>
+    <price>117943.44</price>
+    <price_old>147429.3</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
@@ -116,8 +116,8 @@
    </offer>
    <offer id="92" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matras-lordflexs-lady-soft-180-x-200-2d</url>
-    <price>79164.4</price>
-    <price_old>113092</price_old>
+    <price>78922.06</price>
+    <price_old>112745.8</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
@@ -137,8 +137,8 @@
    </offer>
    <offer id="107" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matras-lordflexs-oblio-mp-160-x-200</url>
-    <price>78713.6</price>
-    <price_old>98392</price_old>
+    <price>78472.64</price>
+    <price_old>98090.8</price_old>
     <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
@@ -158,8 +158,8 @@
    </offer>
    <offer id="172" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-memory-180-x-200</url>
-    <price>141590.4</price>
-    <price_old>176988</price_old>
+    <price>141156.96</price>
+    <price_old>176446.2</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -179,8 +179,8 @@
    </offer>
    <offer id="196" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-melody-180-x-200</url>
-    <price>58996</price>
-    <price_old>84280</price_old>
+    <price>58815.4</price>
+    <price_old>84022</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -200,8 +200,8 @@
    </offer>
    <offer id="211" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-fitness-160-x-200</url>
-    <price>100195.2</price>
-    <price_old>125244</price_old>
+    <price>99888.48</price>
+    <price_old>124860.6</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -221,8 +221,8 @@
    </offer>
    <offer id="216" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-marianas-90-x-200</url>
-    <price>20540.8</price>
-    <price_old>25676</price_old>
+    <price>20477.92</price>
+    <price_old>25597.4</price_old>
     <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -242,8 +242,8 @@
    </offer>
    <offer id="218" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-marianas-140-x-200</url>
-    <price>31908.8</price>
-    <price_old>39886</price_old>
+    <price>31811.12</price>
+    <price_old>39763.9</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -263,8 +263,8 @@
    </offer>
    <offer id="220" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-marianas-180-x-200</url>
-    <price>41081.6</price>
-    <price_old>51352</price_old>
+    <price>40955.84</price>
+    <price_old>51194.8</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -284,7 +284,7 @@
    </offer>
    <offer id="379" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-molle-indipendenti</url>
-    <price>6321</price>
+    <price>6301.65</price>
     <stock_quantity>11</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -303,7 +303,7 @@
    <vendor_code>DS-379</vendor_code></offer>
    <offer id="380" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-cervicale</url>
-    <price>6321</price>
+    <price>6301.65</price>
     <stock_quantity>4</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -321,7 +321,7 @@
    <vendor_code>DS-380</vendor_code></offer>
    <offer id="381" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-lattice</url>
-    <price>13230</price>
+    <price>13189.5</price>
     <stock_quantity>7</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -337,7 +337,7 @@
    <vendor_code>DS-381</vendor_code></offer>
    <offer id="382" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-lattice-piu</url>
-    <price>9114</price>
+    <price>9086.1</price>
     <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -353,7 +353,7 @@
    <vendor_code>DS-382</vendor_code></offer>
    <offer id="383" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-memory</url>
-    <price>7595</price>
+    <price>7571.75</price>
     <stock_quantity>11</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -372,7 +372,7 @@
    <vendor_code>DS-383</vendor_code></offer>
    <offer id="384" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-lordflexs-memory</url>
-    <price>7399</price>
+    <price>7376.35</price>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -392,7 +392,7 @@
    <vendor_code>DS-384</vendor_code></offer>
    <offer id="385" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-memo-ipo</url>
-    <price>5880</price>
+    <price>5862</price>
     <stock_quantity>10</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -410,7 +410,7 @@
    <vendor_code>DS-385</vendor_code></offer>
    <offer id="472" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/namatrasnik-lordflexs-spugna-160-h-200</url>
-    <price>7791</price>
+    <price>7767.15</price>
     <stock_quantity>9</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
@@ -426,7 +426,7 @@
    </offer>
    <offer id="475" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/namatrasnik-lordflexs-spugna-180-h-200</url>
-    <price>7791</price>
+    <price>7767.15</price>
     <stock_quantity>9</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
@@ -442,7 +442,7 @@
    </offer>
    <offer id="1132" available="true">
     <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-classico-220-h-200-sm</url>
-    <price>36015</price>
+    <price>35904.75</price>
     <stock_quantity>7</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>25</categoryId>
@@ -457,7 +457,7 @@
    </offer>
    <offer id="1133" available="true">
     <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-classico-220-h-250-sm</url>
-    <price>42630</price>
+    <price>42499.5</price>
     <stock_quantity>4</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>25</categoryId>
@@ -472,7 +472,7 @@
    </offer>
    <offer id="1135" available="true">
     <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-leggero-220-h-250-sm</url>
-    <price>13671</price>
+    <price>13629.15</price>
     <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>25</categoryId>
@@ -1149,8 +1149,8 @@
    </offer>
    <offer id="1535" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-lordflexs-marianas-80-h-190</url>
-    <price>18228</price>
-    <price_old>22785</price_old>
+    <price>18172.2</price>
+    <price_old>22715.25</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -1171,7 +1171,7 @@
    </offer>
    <offer id="1887" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matras-tammy-90-x-200</url>
-    <price>36554</price>
+    <price>36442.1</price>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
@@ -1190,8 +1190,8 @@
    </offer>
    <offer id="1888" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matras-tammy-160-x-200</url>
-    <price>89140.8</price>
-    <price_old>111426</price_old>
+    <price>88867.92</price>
+    <price_old>111084.9</price_old>
     <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -1210,7 +1210,7 @@
    </offer>
    <offer id="1892" available="true">
     <url>https://doctorson.com.ua/catalog/namatracniki/namatrasnik-lordflexs-spugna-200-x-200</url>
-    <price>7791</price>
+    <price>7767.15</price>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>26</categoryId>
@@ -1446,8 +1446,8 @@
    </offer>
    <offer id="2325" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-tammy-love-90-x-200</url>
-    <price>50176</price>
-    <price_old>62720</price_old>
+    <price>50022.4</price>
+    <price_old>62528</price_old>
     <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -1466,8 +1466,8 @@
    </offer>
    <offer id="2330" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-tammy-love-160-x-200</url>
-    <price>89140.8</price>
-    <price_old>111426</price_old>
+    <price>88867.92</price>
+    <price_old>111084.9</price_old>
     <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
@@ -1486,7 +1486,7 @@
    </offer>
    <offer id="2348" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-memory-eco</url>
-    <price>5439</price>
+    <price>5422.35</price>
     <stock_quantity>11</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -1504,7 +1504,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-sonlayn-artist-hilma-160-x-200</url>
     <price>14760</price>
     <price_old>22707</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/mdortopedichniy-matrac-sonlayn-artist-hilma-doctorson-com-ua-cover.jpg</picture>
@@ -1522,7 +1522,7 @@
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-artist-pikasso-160-x-200</url>
     <price>14515</price>
     <price_old>16878</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/2xortopedichniy-matrac-artist-pikasso-doctorson-com-ua-cover.jpg</picture>
@@ -1539,7 +1539,7 @@
    <offer id="2553" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-ortopedichniy-matras-arabeska-tiara-160-x-200</url>
     <price>18443</price>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>2</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/xymatrac-ortopedichniy-matras-arabeska-tiara-doctorson-com-ua-cover.jpg</picture>
@@ -1554,27 +1554,9 @@
     <param name="Розмір матраца" unit="см">160 x 200</param>
     <param name="Жорсткість матраца">жорсткий</param>
    </offer>
-   <offer id="2570" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-arabeska-boho-160-x-200</url>
-    <price>14259</price>
-    <stock_quantity>5</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/n6ortopedichniy-matrac-arabeska-boho-doctorson-com-ua-cover.jpg</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Ортопедичний матрац Arabeska Boho 160 x 200</name>
-    <vendor>EMM Ukraine</vendor>
-    <vendor_code>DS-2570</vendor_code>
-    <description />
-    <param name="Тип матраца">Безпружинний</param>
-    <param name="Висота матраца" unit="см">23</param>
-    <param name="Розмір матраца" unit="см">160 x 200</param>
-    <param name="Жорсткість матраца">жорсткий</param>
-   </offer>
    <offer id="2575" available="true">
     <url>https://doctorson.com.ua/catalog/podushki/podushka-lordflexs-suite</url>
-    <price>11711</price>
+    <price>11675.15</price>
     <stock_quantity>12</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>9</categoryId>
@@ -4019,7 +4001,7 @@
     <description />
     <param name="Тип товару">Матрац</param>
     <param name="Розмір">160 х 190</param>
-    <param name="Висота матраца" unit="см">5</param>
+    <param name="Висота матраца" unit="см">7</param>
    </offer>
    <offer id="2921" available="true">
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrats-brn-royal-vogue-200-x-200</url>
@@ -4363,7 +4345,7 @@
    </offer>
    <offer id="2960" available="true">
     <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-classico-220-x-155</url>
-    <price>28665</price>
+    <price>28577.25</price>
     <stock_quantity>5</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>25</categoryId>
@@ -4377,7 +4359,7 @@
    </offer>
    <offer id="2965" available="true">
     <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-leggero-200-x-135</url>
-    <price>9261</price>
+    <price>9232.65</price>
     <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>25</categoryId>
@@ -4391,7 +4373,7 @@
    </offer>
    <offer id="2966" available="true">
     <url>https://doctorson.com.ua/catalog/kovdri/kovdra-puhova-dorelan-clio-leggero-220-x-155</url>
-    <price>9996</price>
+    <price>9965.4</price>
     <stock_quantity>3</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>25</categoryId>
@@ -4422,30 +4404,11 @@
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
-   <offer id="2968" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-evolution-advance-160200-sm</url>
-    <price>22284</price>
-    <price_old>37139</price_old>
-    <stock_quantity>5</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-advance-160200-sm-doctorson-com-ua-cover.jpg</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Безпружинний матрац EMM Evolution ADVANCE 160×200 см</name>
-    <vendor>EMM Ukraine</vendor>
-    <vendor_code>DS-2968</vendor_code>
-    <description />
-    <param name="Тип матраца">Безпружинний</param>
-    <param name="Висота матраца" unit="см">21</param>
-    <param name="Жорсткість матраца">середня</param>
-    <param name="Ценовая категория">Недорогие</param>
-   </offer>
    <offer id="2969" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-evolution-ambition-160200-sm</url>
     <price>22156</price>
     <price_old>36926</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>8</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-evolution-ambition-160200-sm-doctorson-com-ua-cover.png</picture>
@@ -4460,30 +4423,11 @@
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
-   <offer id="2970" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-takego-big-roll-160200-sm</url>
-    <price>16388</price>
-    <price_old>25213</price_old>
-    <stock_quantity>5</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-takego-big-roll-160200-sm-doctorson-com-ua-cover.png</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Безпружинний матрац EMM Take&amp;Go BIG ROLL 160×200 см</name>
-    <vendor>EMM Ukraine</vendor>
-    <vendor_code>DS-2970</vendor_code>
-    <description />
-    <param name="Тип матраца">Безпружинний</param>
-    <param name="Висота матраца" unit="см">20</param>
-    <param name="Жорсткість матраца">жорсткий</param>
-    <param name="Ценовая категория">Недорогие</param>
-   </offer>
    <offer id="2971" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-emm-diamond-160200-sm</url>
     <price>14201</price>
     <price_old>18935</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-diamond-160200-sm-doctorson-com-ua-cover.png</picture>
@@ -4502,7 +4446,7 @@
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-emm-geometry-160200-sm</url>
     <price>16113</price>
     <price_old>21483</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-emm-geometry-160200-sm-doctorson-com-ua-cover.png</picture>
@@ -4521,7 +4465,7 @@
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/prughinniy-matrac-emm-melange-2-v-1-160200-sm</url>
     <price>12631</price>
     <price_old>16404</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-emm-melange-2-v-1-160200-sm-doctorson-com-ua-cover.png</picture>
@@ -4556,30 +4500,11 @@
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Ценовая категория">Недорогие</param>
    </offer>
-   <offer id="2975" available="true">
-    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-melange-kokos-160200-sm</url>
-    <price>14639</price>
-    <price_old>20332</price_old>
-    <stock_quantity>5</stock_quantity>
-    <currencyId>UAH</currencyId>
-    <categoryId>4</categoryId>
-    <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-kokos-160200-sm-doctorson-com-ua-cover.png</picture>
-    <pickup>true</pickup>
-    <delivery>true</delivery>
-    <name>Безпружинний матрац EMM Melange KOKOS 160×200 см</name>
-    <vendor>EMM Ukraine</vendor>
-    <vendor_code>DS-2975</vendor_code>
-    <description />
-    <param name="Тип матраца">Безпружинний</param>
-    <param name="Висота матраца" unit="см">20</param>
-    <param name="Жорсткість матраца">жорсткий</param>
-    <param name="Ценовая категория">Недорогие</param>
-   </offer>
    <offer id="2976" available="true">
     <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/bezprughinniy-matrac-emm-melange-memory-160200-sm</url>
     <price>13971</price>
     <price_old>19958</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>4</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>4</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/bezprughinniy-matrac-emm-melange-memory-160200-sm-doctorson-com-ua-cover.png</picture>
@@ -4598,7 +4523,7 @@
     <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/prughinniy-matrac-emm-melange-pocket-160200-sm</url>
     <price>11240</price>
     <price_old>14986</price_old>
-    <stock_quantity>5</stock_quantity>
+    <stock_quantity>1</stock_quantity>
     <currencyId>UAH</currencyId>
     <categoryId>3</categoryId>
     <picture>https://doctorson.com.ua/storage/market/small/prughinniy-matrac-emm-melange-pocket-160200-sm-doctorson-com-ua-cover.png</picture>
@@ -5280,6 +5205,2075 @@
     <vendor_code>FDM-ECOMOD-200x200</vendor_code>
     <description />
    </offer>
+   <offer id="4161" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-evolution-advance-180200-sm-skrucheniy</url>
+    <price>21111</price>
+    <price_old>42221</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2045411802001-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Evolution ADVANCE 180×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2045411802001-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4162" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-evolution-advance-80190-sm-skrucheniy</url>
+    <price>10056</price>
+    <price_old>20111</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2045410801906-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Evolution ADVANCE 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2045410801906-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   <offer id="4169" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-evolution-ambition-90200-sm-skrucheniy</url>
+    <price>13455</price>
+    <price_old>22427</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2045590902004-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Evolution AMBITION 90×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2045590902004-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   <offer id="4172" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-evolution-ambition-pro-160200-sm-skrucheniy</url>
+    <price>20586</price>
+    <price_old>34308</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507181602002-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Evolution AMBITION PRO 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507181602002-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4173" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-evolution-ambition-pro-180200-sm-skrucheniy</url>
+    <price>23401</price>
+    <price_old>39003</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507181802006-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Evolution AMBITION PRO 180×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507181802006-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4186" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-balance-roll-140200-sm-skrucheniy</url>
+    <price>13916</price>
+    <price_old>21409</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507581402004-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go Balance Roll 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507581402004-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4187" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-balance-roll-200200-sm-skrucheniy</url>
+    <price>19496</price>
+    <price_old>29994</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507582002005-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go Balance Roll 200×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507582002005-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4197" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-big-roll-140200-sm-skrucheniy</url>
+    <price>14913</price>
+    <price_old>22943</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2008061402007-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go BIG ROLL 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2008061402007-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4304" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-artist-furini-160200-sm-skrucheniy</url>
+    <price>10611</price>
+    <price_old>16326</price_old>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2503561602006-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist FURINI 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2503561602006-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4305" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-artist-furini-180200-sm-skrucheniy</url>
+    <price>12061</price>
+    <price_old>18556</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2503561802000-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist FURINI 180×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2503561802000-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4306" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-artist-furini-90190-sm-skrucheniy</url>
+    <price>6351</price>
+    <price_old>9772</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2503560901902-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist FURINI 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2503560901902-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4315" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-geometry-180200-sm-skrucheniy</url>
+    <price>18318</price>
+    <price_old>24425</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504331802008-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Geometry 180×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504331802008-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4316" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-geometry-80200-sm-skrucheniy</url>
+    <price>8862</price>
+    <price_old>11816</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504330802009-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Geometry 80×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504330802009-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4325" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-artist-hilma-80200-sm-skrucheniy</url>
+    <price>8116</price>
+    <price_old>12485</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2503580802005-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist HILMA 80×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2503580802005-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4337" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-emm-melange-2-v-1-150200-sm-skrucheniy</url>
+    <price>12083</price>
+    <price_old>15691</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507121502003-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Матрац EMM Melange 2 в 1 150×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507121502003-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   <offer id="4340" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/matrac-emm-melange-balance-80200-sm-skrucheniy</url>
+    <price>6967</price>
+    <price_old>10719</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507130802002-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Матрац EMM Melange Balance 80×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507130802002-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   <offer id="4347" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/matrac-emm-melange-pocket-hard-160200-sm-skrucheniy</url>
+    <price>11965</price>
+    <price_old>15539</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507111602003-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Матрац EMM Melange Pocket Hard 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507111602003-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4378" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-artist-paolo-80190-sm-skrucheniy</url>
+    <price>7769</price>
+    <price_old>11952</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507370801902-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist Paolo 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507370801902-R</vendor_code>
+    <description />
+   </offer>
+   
+   <offer id="4380" available="true">
+    <url>https://doctorson.com.ua/catalog/prughinnye-matrasy/ortopedichniy-matrac-emm-artist-pikasso-180200-sm-skrucheniy</url>
+    <price>16500</price>
+    <price_old>19185</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>3</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2503591802001-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Artist PIKASSO 180×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2503591802001-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   <offer id="4386" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-relax-roll-160200-sm-skrucheniy</url>
+    <price>13752</price>
+    <price_old>21158</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2504241602002-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go RELAX ROLL 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2504241602002-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   <offer id="4389" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-slim-roll-120200-sm-skrucheniy</url>
+    <price>7678</price>
+    <price_old>11812</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2008071202000-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go SLIM ROLL 120×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2008071202000-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4390" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-slim-roll-140200-sm-skrucheniy</url>
+    <price>8789</price>
+    <price_old>13523</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2008071402004-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go SLIM ROLL 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2008071402004-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4391" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-takego-slim-roll-80190-sm-skrucheniy</url>
+    <price>5229</price>
+    <price_old>8044</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2008070801907-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Take&amp;Go SLIM ROLL 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2008070801907-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   <offer id="4397" available="true">
+    <url>https://doctorson.com.ua/catalog/matrasy-iz-waterform/ortopedichniy-matrac-emm-arabeska-tiara-90200-sm-skrucheniy</url>
+    <price>11202</price>
+    <price_old>13179</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>4</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2501430902004-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний матрац EMM Arabeska Tiara 90×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2501430902004-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   <offer id="4424" available="true">
+    <url>https://doctorson.com.ua/catalog/podushki/podushka-emm-daynight-klasichna-memory</url>
+    <price>1467</price>
+    <price_old>1835</price_old>
+    <stock_quantity>9</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>9</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2041960550370.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Подушка EMM Day&amp;Night класична Memory</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2041960550370</vendor_code>
+    <description />
+   </offer>
+   <offer id="4425" available="true">
+    <url>https://doctorson.com.ua/catalog/podushki/minipodushka-emm-daynight-memory</url>
+    <price>1167</price>
+    <price_old>1458</price_old>
+    <stock_quantity>8</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>9</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2041960500337.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініподушка EMM Day&amp;Night Memory</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2041960500337</vendor_code>
+    <description />
+   </offer>
+   <offer id="4426" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-bento-140200-sm-skrucheniy</url>
+    <price>5454</price>
+    <price_old>6818</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506371402001-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Bento 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506371402001-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4427" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-bento-80190-sm-skrucheniy</url>
+    <price>3248</price>
+    <price_old>4059</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506370801904-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Bento 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506370801904-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4428" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-bento-90190-sm-skrucheniy</url>
+    <price>3583</price>
+    <price_old>4479</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506370901901-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Bento 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506370901901-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4429" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-bonbon-120190-sm-skrucheniy</url>
+    <price>4290</price>
+    <price_old>5364</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506361201904-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Bonbon 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506361201904-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4430" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-bonbon-140190-sm-skrucheniy</url>
+    <price>4907</price>
+    <price_old>6134</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506361401908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Bonbon 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506361401908-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4431" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-bonbon-160200-sm-skrucheniy</url>
+    <price>5468</price>
+    <price_old>6835</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506361602008-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Bonbon 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506361602008-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4432" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-120190-sm-skrucheniy</url>
+    <price>3827</price>
+    <price_old>4784</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506331201903-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506331201903-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4433" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-140190-sm-skrucheniy</url>
+    <price>4377</price>
+    <price_old>5470</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506331401907-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506331401907-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4434" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-140200-sm-skrucheniy</url>
+    <price>4437</price>
+    <price_old>5547</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506331402003-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506331402003-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4435" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-150190-sm-skrucheniy</url>
+    <price>4604</price>
+    <price_old>5755</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506331501904-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 150×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506331501904-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4436" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-80190-sm-skrucheniy</url>
+    <price>2641</price>
+    <price_old>3301</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506330801906-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506330801906-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4437" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-90190-sm-skrucheniy</url>
+    <price>2924</price>
+    <price_old>3656</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506330901903-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506330901903-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4438" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-caramel-90200-sm-skrucheniy</url>
+    <price>2966</price>
+    <price_old>3707</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506330902009-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Caramel 90×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506330902009-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   <offer id="4441" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-2v1-kokos-120190-sm-skrucheniy</url>
+    <price>6446</price>
+    <price_old>7161</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003671201902-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX 2в1 KOKOS 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003671201902-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4442" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-2v1-kokos-150190-sm-skrucheniy</url>
+    <price>7757</price>
+    <price_old>8619</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003671501903-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX 2в1 KOKOS 150×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003671501903-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4443" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-2v1-kokos-160190-sm-skrucheniy</url>
+    <price>8121</price>
+    <price_old>9023</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003671601900-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX 2в1 KOKOS 160×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003671601900-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4444" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-2v1-kokos-160200-sm-skrucheniy</url>
+    <price>8222</price>
+    <price_old>9135</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003671602006-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX 2в1 KOKOS 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003671602006-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4445" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-2v1-kokos-70190-sm-skrucheniy</url>
+    <price>3969</price>
+    <price_old>4410</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003670701908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX 2в1 KOKOS 70×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003670701908-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4446" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-2v1-kokos-80190-sm-skrucheniy</url>
+    <price>4451</price>
+    <price_old>4946</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003670801905-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX 2в1 KOKOS 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003670801905-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4447" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-kokos-160190-sm-skrucheniy</url>
+    <price>8825</price>
+    <price_old>10382</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003661601903-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX KOKOS 160×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003661601903-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4448" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-kokos-70190-sm-skrucheniy</url>
+    <price>4314</price>
+    <price_old>5075</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003660701901-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX KOKOS 70×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003660701901-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4449" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-kokos-80190-sm-skrucheniy</url>
+    <price>4841</price>
+    <price_old>5696</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003660801908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX KOKOS 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003660801908-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4450" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-kokos-80200-sm-skrucheniy</url>
+    <price>4910</price>
+    <price_old>5775</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003660802004-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX KOKOS 80×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003660802004-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4451" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-mini-140200-sm-skrucheniy</url>
+    <price>5466</price>
+    <price_old>6833</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003651402008-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX MINI 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003651402008-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4452" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-mini-150190-sm-skrucheniy</url>
+    <price>5670</price>
+    <price_old>7088</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003651501909-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX MINI 150×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003651501909-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4453" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-flex-mini-80200-sm-skrucheniy</url>
+    <price>3302</price>
+    <price_old>4127</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003650802007-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini FLEX MINI 80×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003650802007-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4454" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-120190-sm-skrucheniy</url>
+    <price>2849</price>
+    <price_old>3560</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502591201905-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502591201905-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4455" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-140190-sm-skrucheniy</url>
+    <price>3262</price>
+    <price_old>4077</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502591401909-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502591401909-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4456" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-140200-sm-skrucheniy</url>
+    <price>3309</price>
+    <price_old>4136</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502591402005-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502591402005-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4457" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-150190-sm-skrucheniy</url>
+    <price>3426</price>
+    <price_old>4282</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502591501906-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 150×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502591501906-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4458" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-80190-sm-skrucheniy</url>
+    <price>1968</price>
+    <price_old>2461</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502590801908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502590801908-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4459" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-80200-sm-skrucheniy</url>
+    <price>1998</price>
+    <price_old>2498</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502590802004-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 80×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502590802004-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4460" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-90190-sm-skrucheniy</url>
+    <price>2172</price>
+    <price_old>2715</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502590901905-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502590901905-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4461" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-freedom-mini-90200-sm-skrucheniy</url>
+    <price>2206</price>
+    <price_old>2757</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502590902001-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Freedom mini 90×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502590902001-R</vendor_code>
+    <description />
+   </offer>
+   
+   <offer id="4463" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-horten-120190-sm-skrucheniy</url>
+    <price>6147</price>
+    <price_old>7684</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502391201907-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi HORTEN 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502391201907-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4464" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-horten-140200-sm-skrucheniy</url>
+    <price>7131</price>
+    <price_old>8913</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502391402007-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi HORTEN 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502391402007-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4465" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-horten-160200-sm-skrucheniy</url>
+    <price>7836</price>
+    <price_old>9795</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3502391602001-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi HORTEN 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3502391602001-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4466" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-marzipan-140190-sm-skrucheniy</url>
+    <price>6568</price>
+    <price_old>8209</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506791401905-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Marzipan 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506791401905-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4467" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-marzipan-90190-sm-skrucheniy</url>
+    <price>4377</price>
+    <price_old>5470</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506790901901-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Marzipan 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506790901901-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   <offer id="4471" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-super-flex-120190-sm-skrucheniy</url>
+    <price>5877</price>
+    <price_old>7347</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003681201909-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini SUPER FLEX 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003681201909-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4472" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sleepfly-mini-super-flex-140190-sm-skrucheniy</url>
+    <price>6734</price>
+    <price_old>8417</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3003681401903-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sleep&amp;Fly mini SUPER FLEX 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3003681401903-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4473" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-tart-120190-sm-skrucheniy</url>
+    <price>4919</price>
+    <price_old>6149</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506321201906-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Tart 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506321201906-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4474" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-tart-140190-sm-skrucheniy</url>
+    <price>5635</price>
+    <price_old>7043</price_old>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506321401900-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Tart 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506321401900-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4475" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-sweets-tart-140200-sm-skrucheniy</url>
+    <price>5701</price>
+    <price_old>7127</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506321402006-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Sweets Tart 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506321402006-R</vendor_code>
+    <description />
+   </offer>
+   
+   
+   <offer id="4478" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-120190-sm-skrucheniy</url>
+    <price>3221</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505711201908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505711201908-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4479" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-140190-sm-skrucheniy</url>
+    <price>3700</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505711401902-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505711401902-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4480" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-140200-sm-skrucheniy</url>
+    <price>3748</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505711402008-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505711402008-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4481" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-160200-sm-skrucheniy</url>
+    <price>4112</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505711602002-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505711602002-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4482" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-180200-sm-skrucheniy</url>
+    <price>4668</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505711802006-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist 180×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505711802006-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4483" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-90190-sm-skrucheniy</url>
+    <price>2463</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505710901908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505710901908-R</vendor_code>
+    <description />
+   </offer>
+   
+   <offer id="4485" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-cocos-120200-sm-skrucheniy</url>
+    <price>4824</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506841202001-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist Cocos 120×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506841202001-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4486" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-cocos-150190-sm-skrucheniy</url>
+    <price>5712</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506841501906-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist Cocos 150×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506841501906-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4487" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-cocos-160200-sm-skrucheniy</url>
+    <price>6061</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506841602009-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist Cocos 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506841602009-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4488" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-twist-cocos-80190-sm-skrucheniy</url>
+    <price>3286</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3506840801908-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Twist Cocos 80×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3506840801908-R</vendor_code>
+    <description />
+   </offer>
+   
+   <offer id="4490" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-viking-120190-sm-skrucheniy</url>
+    <price>5326</price>
+    <price_old>6657</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505441201902-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi Viking 120×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505441201902-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4491" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-viking-140190-sm-skrucheniy</url>
+    <price>6094</price>
+    <price_old>7618</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505441401906-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi Viking 140×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505441401906-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4492" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-viking-140200-sm-skrucheniy</url>
+    <price>6180</price>
+    <price_old>7724</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505441402002-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi Viking 140×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505441402002-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4493" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-viking-160200-sm-skrucheniy</url>
+    <price>6790</price>
+    <price_old>8488</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505441602006-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi Viking 160×200 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505441602006-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4494" available="true">
+    <url>https://doctorson.com.ua/catalog/topperi/minimatrac-emm-scandi-viking-90190-sm-skrucheniy</url>
+    <price>4069</price>
+    <price_old>5085</price_old>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>27</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-3505440901902-r.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мініматрац EMM Scandi Viking 90×190 см, скручений</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-3505440901902-R</vendor_code>
+    <description />
+   </offer>
+   <offer id="4495" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-120200-sm</url>
+    <price>1079</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507031202000.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 120×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507031202000</vendor_code>
+    <description />
+   </offer>
+   <offer id="4496" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-140200-sm</url>
+    <price>1229</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507031402004.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 140×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507031402004</vendor_code>
+    <description />
+   </offer>
+   <offer id="4497" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-160200-sm</url>
+    <price>1349</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507031602008.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507031602008</vendor_code>
+    <description />
+   </offer>
+   <offer id="4498" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-180200-sm</url>
+    <price>1531</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507031802002.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507031802002</vendor_code>
+    <description />
+   </offer>
+   <offer id="4499" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-80190-sm</url>
+    <price>733</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507030801907.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 80×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507030801907</vendor_code>
+    <description />
+   </offer>
+   <offer id="4500" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-80200-sm</url>
+    <price>744</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507030802003.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 80×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507030802003</vendor_code>
+    <description />
+   </offer>
+   <offer id="4501" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-90190-sm</url>
+    <price>810</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507030901904.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 90×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507030901904</vendor_code>
+    <description />
+   </offer>
+   <offer id="4502" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-90200-sm</url>
+    <price>819</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507030902000.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop 90×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507030902000</vendor_code>
+    <description />
+   </offer>
+   <offer id="4503" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-120190-sm</url>
+    <price>1293</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507041201901.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 120×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507041201901</vendor_code>
+    <description />
+   </offer>
+   <offer id="4504" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-120200-sm</url>
+    <price>1316</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507041202007.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 120×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507041202007</vendor_code>
+    <description />
+   </offer>
+   <offer id="4505" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-140200-sm</url>
+    <price>1509</price>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507041402001.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 140×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507041402001</vendor_code>
+    <description />
+   </offer>
+   <offer id="4506" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-160200-sm</url>
+    <price>1650</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507041602005.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507041602005</vendor_code>
+    <description />
+   </offer>
+   <offer id="4507" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-180200-sm</url>
+    <price>1875</price>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507041802009.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507041802009</vendor_code>
+    <description />
+   </offer>
+   <offer id="4508" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-70190-sm</url>
+    <price>798</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507040701907.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 70×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507040701907</vendor_code>
+    <description />
+   </offer>
+   <offer id="4509" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-80190-sm</url>
+    <price>895</price>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507040801904.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 80×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507040801904</vendor_code>
+    <description />
+   </offer>
+   <offer id="4510" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-90190-sm</url>
+    <price>992</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507040901901.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 90×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507040901901</vendor_code>
+    <description />
+   </offer>
+   <offer id="4511" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-aquastop-luxe-90200-sm</url>
+    <price>1003</price>
+    <stock_quantity>5</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507040902007.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night AquaStop Luxe 90×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507040902007</vendor_code>
+    <description />
+   </offer>
+   <offer id="4512" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-120190-sm</url>
+    <price>884</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011201900.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 120×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011201900</vendor_code>
+    <description />
+   </offer>
+   <offer id="4513" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-120200-sm</url>
+    <price>895</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011202006.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 120×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011202006</vendor_code>
+    <description />
+   </offer>
+   <offer id="4514" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-140190-sm</url>
+    <price>1003</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011401904.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 140×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011401904</vendor_code>
+    <description />
+   </offer>
+   <offer id="4515" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-140200-sm</url>
+    <price>1025</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011402000.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 140×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011402000</vendor_code>
+    <description />
+   </offer>
+   <offer id="4516" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-160190-sm</url>
+    <price>1111</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011601908.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 160×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011601908</vendor_code>
+    <description />
+   </offer>
+   <offer id="4517" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-160200-sm</url>
+    <price>1122</price>
+    <stock_quantity>10</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011602004.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011602004</vendor_code>
+    <description />
+   </offer>
+   <offer id="4518" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-180200-sm</url>
+    <price>1273</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507011802008.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507011802008</vendor_code>
+    <description />
+   </offer>
+   <offer id="4519" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-80190-sm</url>
+    <price>605</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507010801903.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 80×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507010801903</vendor_code>
+    <description />
+   </offer>
+   <offer id="4520" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-80200-sm</url>
+    <price>614</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507010802009.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 80×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507010802009</vendor_code>
+    <description />
+   </offer>
+   <offer id="4521" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-classic-90200-sm</url>
+    <price>680</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507010902006.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Classic 90×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507010902006</vendor_code>
+    <description />
+   </offer>
+   <offer id="4522" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-120200-sm</url>
+    <price>1079</price>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507021202003.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 120×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507021202003</vendor_code>
+    <description />
+   </offer>
+   <offer id="4523" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-140200-sm</url>
+    <price>1241</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507021402007.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 140×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507021402007</vendor_code>
+    <description />
+   </offer>
+   <offer id="4524" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-160200-sm</url>
+    <price>1359</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507021602001.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 160×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507021602001</vendor_code>
+    <description />
+   </offer>
+   <offer id="4525" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-180200-sm</url>
+    <price>1542</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507021802005.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 180×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507021802005</vendor_code>
+    <description />
+   </offer>
+   <offer id="4526" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-80190-sm</url>
+    <price>733</price>
+    <stock_quantity>3</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507020801900.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 80×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507020801900</vendor_code>
+    <description />
+   </offer>
+   <offer id="4527" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-80200-sm</url>
+    <price>744</price>
+    <stock_quantity>1</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507020802006.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 80×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507020802006</vendor_code>
+    <description />
+   </offer>
+   <offer id="4528" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-90190-sm</url>
+    <price>810</price>
+    <stock_quantity>2</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507020901907.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 90×190 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507020901907</vendor_code>
+    <description />
+   </offer>
+   <offer id="4529" available="true">
+    <url>https://doctorson.com.ua/catalog/namatracniki/namatracnik-emm-daynight-luxe-90200-sm</url>
+    <price>830</price>
+    <stock_quantity>4</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>26</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2507020902003.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Наматрацник EMM Day&amp;Night Luxe 90×200 см</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2507020902003</vendor_code>
+    <description />
+   </offer>
+   <offer id="4530" available="true">
+    <url>https://doctorson.com.ua/catalog/podushki/podushka-emm-daynight-ortopedichna-memory</url>
+    <price>1401</price>
+    <price_old>1752</price_old>
+    <stock_quantity>8</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>9</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2041960570378.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Подушка EMM Day&amp;Night ортопедична Memory</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2041960570378</vendor_code>
+    <description />
+   </offer>
+   <offer id="4531" available="true">
+    <url>https://doctorson.com.ua/catalog/podushki/podushka-emm-klasichna-verde-classic</url>
+    <price>2145</price>
+    <price_old>2523</price_old>
+    <stock_quantity>8</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>9</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2505760600401.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Подушка EMM класична VERDE CLASSIC</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2505760600401</vendor_code>
+    <description />
+   </offer>
+   <offer id="4532" available="true">
+    <url>https://doctorson.com.ua/catalog/podushki/podushka-emm-ortopedichna-verde-ortho</url>
+    <price>2145</price>
+    <price_old>2523</price_old>
+    <stock_quantity>12</stock_quantity>
+    <currencyId>UAH</currencyId>
+    <categoryId>9</categoryId>
+    <picture>https://doctorson.com.ua/storage/market/small/emm-2505750370581.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Подушка EMM ортопедична VERDE ORTHO</name>
+    <vendor>EMM Ukraine</vendor>
+    <vendor_code>EMM-2505750370581</vendor_code>
+    <description />
+   </offer>
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
   </offers>
  </shop>
 </yml_catalog>
