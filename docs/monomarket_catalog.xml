@@ -4794,36 +4794,8 @@
     <param name="Ценовая категория">Недорогие</param>
    <param name="Розмір матраца">190 x 200</param><param name="Спальний розмір">190 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>190.0</width></offer>
-  <offer>
-   <id>3083</id>
-   <code>3083</code>
-   <vendor_code>Silence Безпружинний Vellure см</vendor_code>
-   <title>Silence Безпружинний матрац Vellure см Doctorson</title>
-   <category>Безпружинні матраци</category>
-   <category_id>4</category_id>
-   <brand>Silence</brand>
-   <availability>Є в наявності</availability>
-   <description>&lt;p&gt;Silence Vellure — безпружинний матрац висотою 26 см з м'якою комфортною поверхнею та гелевим шаром Memory, що не перегрівається.&lt;/p&gt; &lt;ul&gt;&lt;li&gt;Висота: 26 см&lt;/li&gt;&lt;li&gt;Чохол: тканина Tencel + 2 см Soft foam&lt;/li&gt;&lt;li&gt;3 см Blue Memory Gel&lt;/li&gt;&lt;li&gt;3 см Memory Foam&lt;/li&gt;&lt;li&gt;5 см Hyper Soft Foam&lt;/li&gt;&lt;li&gt;12 см High Density Foam (основа)&lt;/li&gt;&lt;li&gt;Низ: трикотажна тканина + 1 см Hyper Soft Foam&lt;/li&gt;&lt;/ul&gt;</description>
-   <image_link>
-    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-vellure-160200-sm-doctorson-com-ua-cover.jpg</picture>
-   </image_link>
-   <tags><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
-  </offer>
-  <offer>
-   <id>3084</id>
-   <code>3084</code>
-   <vendor_code>Silence Безпружинний Vellure см</vendor_code>
-   <title>Silence Безпружинний матрац Vellure см Doctorson</title>
-   <category>Безпружинні матраци</category>
-   <category_id>4</category_id>
-   <brand>Silence</brand>
-   <availability>Є в наявності</availability>
-   <description>&lt;p&gt;Silence Vellure — безпружинний матрац висотою 26 см з м'якою комфортною поверхнею та гелевим шаром Memory, що не перегрівається.&lt;/p&gt; &lt;ul&gt;&lt;li&gt;Висота: 26 см&lt;/li&gt;&lt;li&gt;Чохол: тканина Tencel + 2 см Soft foam&lt;/li&gt;&lt;li&gt;3 см Blue Memory Gel&lt;/li&gt;&lt;li&gt;3 см Memory Foam&lt;/li&gt;&lt;li&gt;5 см Hyper Soft Foam&lt;/li&gt;&lt;li&gt;12 см High Density Foam (основа)&lt;/li&gt;&lt;li&gt;Низ: трикотажна тканина + 1 см Hyper Soft Foam&lt;/li&gt;&lt;/ul&gt;</description>
-   <image_link>
-    <picture>https://doctorson.com.ua/storage/market/big/bezprughinniy-matrac-silence-vellure-180200-sm-doctorson-com-ua-cover.jpg</picture>
-   </image_link>
-   <tags><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
-  </offer>
+  
+  
   <offer>
    <id>3085</id>
    <code>3085</code>
