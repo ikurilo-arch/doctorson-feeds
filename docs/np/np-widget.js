@@ -2850,7 +2850,7 @@
       var st = document.querySelector('.good-page .good_status, .good_status');
       var inStock = !st || /status_available/.test(st.className);
       var b = brand.toLowerCase();
-      var term = /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /schuller/.test(b) ? 'до 1,5 місяця'
+      var term = /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /samoa/.test(b) ? 'близько 2 місяців' : /schuller/.test(b) ? 'до 1,5 місяця'
         : /eglo|nomon|ideal/.test(b) ? 'до 1 місяця' : 'строк назве менеджер';
       d.innerHTML = inStock
         ? '<i>✓</i><span><b>Безкоштовна доставка — отримаєте ' + npwDeliveryDate(brand) + '</b><small>Товар на складі в Україні. Не встигли вчасно — даруємо 5% на наступну покупку</small></span>'
@@ -3394,7 +3394,7 @@
         if (x.u.indexOf('http') !== 0) x.u = 'https://doctordeco.com.ua/uk/' + x.u;
         if (x.i && x.i.indexOf('http') !== 0) x.i = 'https://doctordeco.com.ua/storage/market/' + x.i;
       });
-      function term(b) { b = String(b || '').toLowerCase(); return /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /schuller/.test(b) ? 'до 1,5 місяця' : /eglo|nomon|ideal/.test(b) ? 'до 1 місяця' : 'строк назве менеджер'; }
+      function term(b) { b = String(b || '').toLowerCase(); return /laskasas|domkapa/.test(b) ? 'орієнтовно 2,5–3 місяці' : /samoa/.test(b) ? 'близько 2 місяців' : /schuller/.test(b) ? 'до 1,5 місяця' : /eglo|nomon|ideal/.test(b) ? 'до 1 місяця' : 'строк назве менеджер'; }
       if (all.length < 6) return;
       var root = all[0].c[all[0].c.length - 1], light = root === 3, furn = root === 2;
       // одна кнопка «Фільтри» — штатна кнопка сайту відкриває наші фільтри (штатні — за посиланням усередині)
