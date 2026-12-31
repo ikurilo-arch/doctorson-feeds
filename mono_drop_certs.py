@@ -22,7 +22,9 @@ for cat, off in zip(args[0::2], args[1::2]):
         # Karibian без даних про навантаження Monomarket не приймає — не відправляємо (Ігор, 30.12.2026)
         tl = re.sub(r"наматрац\w*", "", t.lower())  # наматрацникам навантаження не потрібне
         no_load = "karibian" in title.lower() and "матрац" in tl and load_for(title) is None
-        if is_cert(t) or no_load:
+        # порожні службові картки сайту «new» (без назви й фото) — Monomarket їх не приймає (474 «Не завантажились», 31.12.2026)
+        junk = re.search(r"<category>\s*new\s*</category>", b) is not None
+        if is_cert(t) or no_load or junk:
             c = re.search(r"<code>(.*?)</code>", b)
             if c: codes.add(c.group(1).strip())
             return ""
