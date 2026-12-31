@@ -115,6 +115,12 @@ LEGS = {"Метал", "Дерево", "МДФ", "Пластик", "Мармур"
 SEAT = {"Тканина", "Екошкіра", "Шкіра", "Велюр", "Букле", "Пластик", "Дерево"}
 
 
+# Характеристики, яких немає в описі, підтверджені Ігорем (код картки → параметри)
+MANUAL_PARAMS = {
+    "18179": {"Матеріал стільниці": "МДФ фарбований"},  # Nicolas AMSTERDAM, Ігор 31.12.2026
+}
+
+
 def furniture_tags(o):
     import re as _re, html as _html
     title = (o.findtext("title") or "").lower()
@@ -130,6 +136,9 @@ def furniture_tags(o):
         if value and name not in have:
             ET.SubElement(tags, "param", name=name).text = value
             have.add(name)
+
+    for name, value in MANUAL_PARAMS.get(o.findtext("code") or "", {}).items():
+        put(name, value)
 
     def about(allowed, *keys):
         """Матеріал, згаданий найближче до слова-ключа: після нього (до 80 знаків) або прямо перед ним
