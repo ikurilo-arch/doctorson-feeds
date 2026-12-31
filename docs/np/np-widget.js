@@ -4257,9 +4257,64 @@
     if ($s.selectric) try { $s.selectric('refresh'); } catch (e) {}
   }
 
+
+  /* ---------- обидва сайти: перемикач Doctor Son ↔ DoctorDeco (варіант B) + блок у картці (варіант C), затвердив Ігор 31.12.2026 ---------- */
+  function initCrossSites() {
+    var son = /doctorson\.com\.ua$/.test(location.hostname), deco = /doctordeco\.com\.ua$/.test(location.hostname);
+    if ((!son && !deco) || document.querySelector('.npw-xsite') || /\/(cart|order|checkout|success-purchase|order_confirmed)/.test(location.pathname)) return;
+    var ru = /^\/ru(\/|$)/.test(location.pathname);
+    function u(base, place) { return base + (base.indexOf('?') < 0 ? '?' : '&') + 'utm_source=' + (son ? 'doctorson' : 'doctordeco') + '&utm_medium=crosslink&utm_campaign=' + place; }
+    function track(a, place) { a.addEventListener('click', function () { if (typeof gtag === 'function') try { gtag('event', 'npw_crosslink', { place: place, to: son ? 'deco' : 'son' }); } catch (e) {} }); }
+    var st = el('style');
+    st.textContent = '.npw-xsite{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;padding:7px 12px;font:13px/1.35 Arial,sans-serif;text-align:center;text-decoration:none;position:relative;z-index:5}' +
+      '.npw-xsite.s{background:#14213d;color:#fff}.npw-xsite.d{background:#f3f1ec;color:#222}.npw-xsite b{font-weight:700}' +
+      '.npw-xsite i{font-style:normal;border-radius:12px;padding:3px 11px;font-weight:600;white-space:nowrap}.npw-xsite.s i{background:#c8b583;color:#000}.npw-xsite.d i{background:#111;color:#c8b583}' +
+      '.npw-xcard{margin:16px 0;padding:16px;border-radius:12px;background:#f7f4ec;border:1px solid #c8b583;color:#222;font-family:Arial,sans-serif}' +
+      '.npw-xcard h4{font:600 16px Arial,sans-serif;margin:0 0 10px;color:#111}.npw-xcard .c{display:flex;gap:8px;flex-wrap:wrap}' +
+      '.npw-xcard .c a{border:1px solid #c8b583;border-radius:20px;padding:8px 12px;font-size:14px;color:#222;background:#fff;text-decoration:none}' +
+      '.npw-xcard p{margin:10px 0 0;font-size:13px;color:#555}.npw-xcard p b{color:#111}';
+    document.head.appendChild(st);
+
+    /* B: смужка зверху */
+    var bar = el('a', 'npw-xsite ' + (son ? 's' : 'd'));
+    if (son) { bar.href = u('https://doctordeco.com.ua/' + (ru ? 'ru' : 'uk'), 'top'); bar.innerHTML = ru ? '<span>Ещё у нас: <b>DoctorDeco</b> — свет, мебель и декор для спальни</span><i>Перейти →</i>' : '<span>Ще в нас: <b>DoctorDeco</b> — світло, меблі й декор для спальні</span><i>Перейти →</i>'; }
+    else { bar.href = u('https://doctorson.com.ua/' + (ru ? 'ru' : 'uk'), 'top'); bar.innerHTML = ru ? '<span>Ещё у нас: <b>Doctor Son</b> — итальянские матрасы и подушки</span><i>Перейти →</i>' : '<span>Ще в нас: <b>Doctor Son</b> — італійські матраци й подушки</span><i>Перейти →</i>'; }
+    track(bar, 'top');
+    if (deco) {
+      var hd = document.querySelector('header.header'), mw = document.querySelector('.main-wrap');
+      /* як у initDecoTopBar: на телефоні іконки шапки рахуються від її верху, тому — під шапкою */
+      if (hd && innerWidth > 767) hd.insertBefore(bar, hd.firstChild);
+      else if (mw) mw.insertBefore(bar, mw.firstChild);
+      else document.body.insertBefore(bar, document.body.firstChild);
+    } else document.body.insertBefore(bar, document.body.firstChild);
+
+    /* C: блок у картці */
+    var box = el('div', 'npw-xcard'), L = 'https://doctordeco.com.ua/' + (ru ? 'ru' : 'uk') + '/';
+    if (son) {
+      var chars = document.querySelector('.good-page__chars');
+      if (!chars || !document.querySelector('.good-page__price')) return;
+      var links = ru ? [['🛏 Кровати', 'krovaty'], ['🗄 Тумбочки', 'tumbochka'], ['💡 Настольные лампы', 'nastolynye-lampy'], ['🕯 Бра', 'bra'], ['🪞 Зеркала', 'zerkala']]
+                     : [['🛏 Ліжка', 'krovaty'], ['🗄 Тумби', 'tumbochka'], ['💡 Настільні лампи', 'nastolynye-lampy'], ['🕯 Бра', 'bra'], ['🪞 Дзеркала', 'zerkala']];
+      box.innerHTML = '<h4>' + (ru ? 'Для спальни с этим матрасом' : 'До спальні з цим матрацом') + '</h4><div class="c">' +
+        links.map(function (x) { return '<a href="' + u(L + x[1], 'card') + '">' + x[0] + '</a>'; }).join('') + '</div><p>' +
+        (ru ? 'Свет и мебель в нашем магазине <b>DoctorDeco</b>' : 'Світло й меблі в нашому магазині <b>DoctorDeco</b>') + '</p>';
+      chars.parentNode.insertBefore(box, chars.nextSibling);
+    } else {
+      var h1 = document.querySelector('h1.good-page-title'), info = document.querySelector('.good-page-info');
+      var bc = (document.querySelector('.breadcrumbs') || {}).textContent || '';
+      if (!h1 || !info || !/ліжк|кроват|\bbed\b/i.test(bc + ' ' + h1.textContent + ' ' + location.pathname.replace(/-/g, ' '))) return;
+      var S = 'https://doctorson.com.ua/' + (ru ? 'ru' : 'uk');
+      box.innerHTML = '<h4>' + (ru ? 'Матрас под эту кровать' : 'Матрац під це ліжко') + '</h4><div class="c">' +
+        '<a href="' + u(S, 'card') + '">' + (ru ? '🧠 Подобрать матрас за 30 секунд' : '🧠 Підібрати матрац за 30 секунд') + '</a></div><p>' +
+        (ru ? 'Итальянские матрасы в нашем магазине <b>Doctor Son</b>' : 'Італійські матраци в нашому магазині <b>Doctor Son</b>') + '</p>';
+      info.appendChild(box);
+    }
+    [].forEach.call(box.querySelectorAll('a'), function (a) { track(a, 'card'); });
+  }
+
   function init() {
     if (/order_confirmed|success-purchase/.test(location.pathname)) { try { sessionStorage.removeItem('npw_son_form'); } catch (e) {} }
-    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initDescHeadings(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); setTimeout(initDecoFit, 1500); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); }
+    initDeco(); initSon(); initSonProduct(); initDecoMono(); initPriceBadges(); initSonCards(); initSonSchema(); initDecoSchema(); initTextFixes(); initDescHeadings(); initTgCompact(); initSonPolish(); initSonShare(); initDecoTryon(); initDecoXsell(); initLazyTawk(); initStockLeft(); initSonRecs(); initSonGift(); initSonCartBundle(); initSonNoDupSlider(); initSonPopular(); initSonHome(); initSonSizeLabels(); initRecent(); initSonWhy(); initSonStickyBuy(); initOrderNotify(); initCare(); initReferral(); initSonMonthly(); initQuizV4(); initCompare(); initLeads(); initFooterLegal(); initSonFaq(); initSonEmptyPages(); initDecoWhy(); initDecoAbout(); initDecoClocks(); initDecoSlider(); initDecoType(); initDecoBulbs(); initDecoTileStock(); initDecoLightQuiz(); initGiftQuiz(); initSonGiftSlide(); initDecoAccLast(); initDecoRooms(); initDecoCartTrust(); initDecoCheckout(); initDecoTopBar(); initBlackout(); initValues(); initDecoOnline(); initPolicyPages(); setTimeout(initAdvisor, 400); setTimeout(initDecoFit, 1500); initDecoFilter(); initDecoStyle(); initDecoMenu(); initDecoAdsConv(); initBiz(); initCrossSites(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
