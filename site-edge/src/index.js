@@ -94,7 +94,35 @@ async function page(req, url) {
   const base = url.origin;
   const uk = base + '/uk' + rest, ru = base + '/ru' + rest;
   let had = false;
+  const deco = url.hostname.endsWith('doctordeco.com.ua');
+  let gpt = 0, mst = 0;
+  // Doctor Son (uk): старий шаблон «Купити X всього за 28963. Тривала…» / «за 0» → як у ru-версії (затвердив Ігор 31.12.2026)
+  const fixTitle = (t) => {
+    const mt = t.match(/^\s*Купити\s+(.+?)\s+всього за\s+[\d.,\s]*\.\s*Тривала гарантія.*$/s);
+    return mt ? mt[1].trim() + ' — купити з доставкою по Україні | Doctor Son' : null;
+  };
+  const fixDesc = (t) => {
+    const mt = t.match(/^\s*Замовити\s+(.+?)\s+за вигідною ціною в\s+[\d.,\s]*\s+з можливістю повернення/s);
+    return mt ? 'Купити ' + mt[1].trim() + ' за вигідною ціною ⭐ Офіційна гарантія ✅ Доставка по всій Україні Новою поштою ✔ Оплата частинами ☎ +38 (050) 403-33-44' : null;
+  };
+  let titleBuf = '';
   return new HTMLRewriter()
+    .on('title', {
+      text(t) {
+        if (deco) return;
+        titleBuf += t.text;
+        if (!t.lastInTextNode) { t.remove(); return; }
+        const f = fixTitle(titleBuf);
+        t.replace(f || titleBuf, { html: false });
+        titleBuf = '';
+      },
+    })
+    .on('meta[property="og:title"]', { element(el) { if (deco) return; const f = fixTitle(el.getAttribute('content') || ''); if (f) el.setAttribute('content', f); } })
+    .on('meta[name="description"]', { element(el) { if (deco) return; const f = fixDesc(el.getAttribute('content') || ''); if (f) el.setAttribute('content', f); } })
+    .on('meta[property="og:description"]', { element(el) { if (deco) return; const f = fixDesc(el.getAttribute('content') || ''); if (f) el.setAttribute('content', f); } })
+    // DoctorDeco: лише один H1 (картка товару — 2-й заголовок видимий і на телефоні, і на комп’ютері; головна — 1-й слайд)
+    .on('h1.good-page-title', { element(el) { if (deco && ++gpt !== 2) el.tagName = 'div'; } })
+    .on('h1.main-slider-title', { element(el) { if (deco && ++mst !== 1) el.tagName = 'div'; } })
     .on('link[hreflang]', {
       element(el) {
         had = true;
