@@ -805,6 +805,8 @@ async function visit(req, env, origin) {
   if (!(await tryonBump(env, 'visit:' + ip, 6))) return json({ ok: true }, 200, origin);
   if (/^\s*404\b|не існує|не существует/i.test(String(b.now || ''))) return json({ ok: true }, 200, origin);
   const cf = req.cf || {};
+  // боти з дата-центрів (Frankfurt тощо) — не покупці, не шлемо
+  if (/amazon|google|microsoft|azure|hetzner|digitalocean|ovh|linode|akamai|vultr|oracle|alibaba|tencent|contabo|leaseweb|m247|datacamp|cloudflare|scaleway|choopa|hosting|server|data ?cent/i.test(String(cf.asOrganization || ''))) return json({ ok: true }, 200, origin);
   const pages = (Array.isArray(b.pages) ? b.pages : []).slice(-12).map((p) => '• ' + esc(clean(p.t, 120)) + (p.s ? ' (' + Math.round(p.s) + ' с)' : ''));
   const why = { cart: '🛒 додав у кошик', views: '👀 переглянув кілька товарів', long: '⏱ довго дивиться товар', back: '🔁 повернувся на сайт', quiz: '🧭 пройшов підбір' }[b.why] || '👀 активний відвідувач';
   await tg(env, '🔥 <b>Гарячий відвідувач</b> ' + (/doctordeco/.test(origin) ? 'DoctorDeco' : 'Doctor Son') + ' — ' + why + '\n' +
