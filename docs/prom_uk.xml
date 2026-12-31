@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 13:00">
+<yml_catalog date="2026-12-31 13:00">
   <shop>
     <name>doctorson.com.ua</name>
     <company>doctorson.com.ua</company>
@@ -13513,7 +13513,7 @@
       <offer id="D10149" available="true">
         <url>https://doctordeco.com.ua/uk/tronco-pt1-h60-black</url>
         <price>6762</price>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100096</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/tronco-pt1-h60-black-doctordeco-com-ua-cover.jpg</picture>
@@ -34597,7 +34597,7 @@ KENINGAU</name>
         <url>https://doctordeco.com.ua/uk/nastilyna-lampa-eglo-solo-1-87256</url>
         <price>2598</price>
         <price_old>3248</price_old>
-        <stock_quantity>12</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100094</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-87256.jpg</picture>
@@ -35454,19 +35454,6 @@ KENINGAU</name>
         <vendor_code>EGLO-901782</vendor_code>
         <description>&lt;p&gt;Настінний світильник EGLO OLIVANDINO 1, артикул 901782.&lt;/p&gt;&lt;p&gt;Бра/1 3,8W LED білий з USB входом "Олівандіно 1".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
       </offer>
-      <offer id="D18972" available="true">
-        <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-olivandino-901818</url>
-        <price>2005</price>
-        <price_old>2469</price_old>
-        <stock_quantity>4</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>100033</categoryId>
-        <picture>https://doctordeco.com.ua/storage/market/big/eglo-901818.jpg</picture>
-        <name>Настінний світильник EGLO OLIVANDINO 901818</name>
-        <vendor>EGLO</vendor>
-        <vendor_code>EGLO-901818</vendor_code>
-        <description>&lt;p&gt;Настінний світильник EGLO OLIVANDINO, артикул 901818.&lt;/p&gt;&lt;p&gt;Бра/1 3,8W LED чорний з USB входом "Олівандіно".&lt;/p&gt;&lt;p&gt;Виробник: EGLO (Австрія).&lt;/p&gt;</description>
-      </offer>
       <offer id="D18973" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-olivandino-901819</url>
         <price>2000</price>
@@ -36250,7 +36237,7 @@ KENINGAU</name>
       <offer id="D19041" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-pasteri-94924</url>
         <price>2541</price>
-        <stock_quantity>28</stock_quantity>
+        <stock_quantity>30</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-94924.jpg</picture>
@@ -36262,7 +36249,7 @@ KENINGAU</name>
       <offer id="D19042" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-eglo-pasteri-94925</url>
         <price>2541</price>
-        <stock_quantity>32</stock_quantity>
+        <stock_quantity>36</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-94925.jpg</picture>
@@ -36410,7 +36397,7 @@ KENINGAU</name>
         <url>https://doctordeco.com.ua/uk/torsher-eglo-conesa-95686</url>
         <price>6351</price>
         <price_old>7057</price_old>
-        <stock_quantity>17</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100088</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-95686.jpg</picture>
@@ -36823,7 +36810,7 @@ KENINGAU</name>
       <offer id="D19088" available="true">
         <url>https://doctordeco.com.ua/uk/stelyoviy-svitilynik-eglo-pasteri-97611</url>
         <price>6234</price>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100085</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-97611.jpg</picture>
@@ -37351,7 +37338,7 @@ KENINGAU</name>
       <offer id="D19132" available="true">
         <url>https://doctordeco.com.ua/uk/pidsvichuvannya-dlya-dzerkala-eglo-pandella-1-98677</url>
         <price>4572</price>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100038</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-98677.jpg</picture>
@@ -37780,7 +37767,7 @@ KENINGAU</name>
         <url>https://doctordeco.com.ua/uk/nakladniy-svitilynik-eglo-fueva-5-99226</url>
         <price>1322</price>
         <price_old>1652</price_old>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100021</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/eglo-99226.jpg</picture>
@@ -39121,7 +39108,7 @@ KENINGAU</name>
       <offer id="D19290" available="true">
         <url>https://doctordeco.com.ua/uk/vrizniy-svitilynik-azzardo-hugo-1-downlight-chorniy-az1736</url>
         <price>621</price>
-        <stock_quantity>58</stock_quantity>
+        <stock_quantity>57</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100020</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/az1736.jpg</picture>
@@ -39157,7 +39144,7 @@ KENINGAU</name>
       <offer id="D19293" available="true">
         <url>https://doctordeco.com.ua/uk/vrizniy-svitilynik-azzardo-hugo-2-downlight-chorniy-az1740</url>
         <price>1090</price>
-        <stock_quantity>42</stock_quantity>
+        <stock_quantity>40</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100020</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/az1740.jpg</picture>
@@ -39645,18 +39632,6 @@ KENINGAU</name>
         <vendor>Azzardo</vendor>
         <vendor_code>AZ4706</vendor_code>
         <description>&lt;p&gt;Настінний світильник Azzardo Halo 40 золотий AZ4706 — польський бренд освітлення Azzardo. Офіційна гарантія, товар у наявності на складі в Києві, відправка 1–2 дні.&lt;/p&gt;</description>
-      </offer>
-      <offer id="D19334" available="true">
-        <url>https://doctordeco.com.ua/uk/pidvisniy-svitilynik-azzardo-halo-1008060-zolotiy-az4708</url>
-        <price>33796</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>100082</categoryId>
-        <picture>https://doctordeco.com.ua/storage/market/big/az4708.jpg</picture>
-        <name>Підвісний світильник Azzardo Halo 100+80+60 золотий AZ4708</name>
-        <vendor>Azzardo</vendor>
-        <vendor_code>AZ4708</vendor_code>
-        <description>&lt;p&gt;Підвісний світильник Azzardo Halo 100+80+60 золотий AZ4708 — польський бренд освітлення Azzardo. Офіційна гарантія, товар у наявності на складі в Києві, відправка 1–2 дні.&lt;/p&gt;</description>
       </offer>
       <offer id="D19335" available="true">
         <url>https://doctordeco.com.ua/uk/pidvisniy-svitilynik-azzardo-halo-80-chorniy-az4960</url>
@@ -40543,7 +40518,7 @@ KENINGAU</name>
       <offer id="D19396" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-tk-lighting-lagos-1-usb-chorniy-10200</url>
         <price>3206</price>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/10200.jpg</picture>
@@ -42208,7 +42183,7 @@ KENINGAU</name>
       <offer id="D19473" available="true">
         <url>https://doctordeco.com.ua/uk/stelyoviy-svitilynik-tk-lighting-top-1xgx53-biliy-11061</url>
         <price>1174</price>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100085</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/11061.jpg</picture>
@@ -43675,7 +43650,7 @@ KENINGAU</name>
       <offer id="D19557" available="true">
         <url>https://doctordeco.com.ua/uk/stelyoviy-svitilynik-tk-lighting-kantoor-4-520-chorniy-1567</url>
         <price>6649</price>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100085</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/1567.jpg</picture>
@@ -46783,7 +46758,7 @@ KENINGAU</name>
       <offer id="D19719" available="true">
         <url>https://doctordeco.com.ua/uk/pidvisniy-svitilynik-tk-lighting-esme-1-350-biliy-5671</url>
         <price>7189</price>
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100082</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/5671.jpg</picture>
@@ -47049,7 +47024,7 @@ KENINGAU</name>
       <offer id="D19733" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-tk-lighting-harmony-nature-1-5950</url>
         <price>3158</price>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/5950.jpg</picture>
@@ -47209,7 +47184,7 @@ KENINGAU</name>
       <offer id="D19740" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-tk-lighting-luna-200-2xg9-biliy-6009</url>
         <price>3206</price>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/6009.jpg</picture>
@@ -49223,18 +49198,6 @@ KENINGAU</name>
         <vendor_code>19600P-BK</vendor_code>
         <description>&lt;p&gt;Підвісний світильник Zuma Line Erda 19600P-BK. Бренд Zuma Line (Польща). Офіційна гарантія, товар у наявності на складі в Києві, відправка 1–2 дні.&lt;/p&gt;</description>
       </offer>
-      <offer id="D19879" available="true">
-        <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-zuma-line-erda-19600w-bk</url>
-        <price>2878</price>
-        <stock_quantity>1</stock_quantity>
-        <currencyId>UAH</currencyId>
-        <categoryId>100033</categoryId>
-        <picture>https://doctordeco.com.ua/storage/market/big/19600w-bk.jpg</picture>
-        <name>Настінний світильник Zuma Line Erda 19600W-BK</name>
-        <vendor>Zuma Line</vendor>
-        <vendor_code>19600W-BK</vendor_code>
-        <description>&lt;p&gt;Настінний світильник Zuma Line Erda 19600W-BK. Бренд Zuma Line (Польща). Офіційна гарантія, товар у наявності на складі в Києві, відправка 1–2 дні.&lt;/p&gt;</description>
-      </offer>
       <offer id="D19880" available="true">
         <url>https://doctordeco.com.ua/uk/stelyoviy-svitilynik-zuma-line-paul-19602c-bk</url>
         <price>4775</price>
@@ -49694,7 +49657,7 @@ KENINGAU</name>
       <offer id="D19918" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-zuma-line-sandy-wl-round-chorniy-92696-n</url>
         <price>1287</price>
-        <stock_quantity>25</stock_quantity>
+        <stock_quantity>24</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/92696-n.jpg</picture>
@@ -50918,7 +50881,7 @@ KENINGAU</name>
       <offer id="D20020" available="true">
         <url>https://doctordeco.com.ua/uk/pidvisniy-svitilynik-zuma-line-one-1xled-p0461-01e-f4f4</url>
         <price>4613</price>
-        <stock_quantity>11</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100082</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/p0461-01e-f4f4.jpg</picture>
@@ -51050,7 +51013,7 @@ KENINGAU</name>
       <offer id="D20031" available="true">
         <url>https://doctordeco.com.ua/uk/pidvisniy-svitilynik-zuma-line-sergio-1-x-e14-p0528-01f-f4ac</url>
         <price>5899</price>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100082</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/p0528-01f-f4ac.jpg</picture>
@@ -51962,7 +51925,7 @@ KENINGAU</name>
       <offer id="D20110" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-zuma-line-camara-w89949-8w-gd</url>
         <price>3456</price>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/w89949-8w-gd.jpg</picture>
@@ -51998,7 +51961,7 @@ KENINGAU</name>
       <offer id="D20113" available="true">
         <url>https://doctordeco.com.ua/uk/nastinniy-svitilynik-zuma-line-troy-w90477-90bk</url>
         <price>2878</price>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>100033</categoryId>
         <picture>https://doctordeco.com.ua/storage/market/big/w90477-90bk.jpg</picture>

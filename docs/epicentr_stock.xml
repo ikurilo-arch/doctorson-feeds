@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31 08:41">
+<yml_catalog date="2026-12-31 19:15">
 <offers>
 <offer id="38" available="true"><price>3908</price><availability>in_stock</availability></offer>
 <offer id="60" available="true"><price>103015</price><price_old>128769</price_old><availability>in_stock</availability></offer>
@@ -2368,7 +2368,6 @@
 <offer id="D18969" available="true"><price>13643</price><availability>in_stock</availability></offer>
 <offer id="D18970" available="true"><price>3387</price><availability>in_stock</availability></offer>
 <offer id="D18971" available="true"><price>3387</price><availability>in_stock</availability></offer>
-<offer id="D18972" available="true"><price>2005</price><price_old>2469</price_old><availability>in_stock</availability></offer>
 <offer id="D18973" available="true"><price>2000</price><price_old>2463</price_old><availability>in_stock</availability></offer>
 <offer id="D18974" available="true"><price>1677</price><availability>in_stock</availability></offer>
 <offer id="D18975" available="true"><price>1677</price><availability>in_stock</availability></offer>
@@ -2688,7 +2687,6 @@
 <offer id="D19331" available="true"><price>12903</price><availability>in_stock</availability></offer>
 <offer id="D19332" available="true"><price>9094</price><availability>in_stock</availability></offer>
 <offer id="D19333" available="true"><price>9094</price><availability>in_stock</availability></offer>
-<offer id="D19334" available="true"><price>33796</price><availability>in_stock</availability></offer>
 <offer id="D19335" available="true"><price>18616</price><availability>in_stock</availability></offer>
 <offer id="D19336" available="true"><price>19996</price><availability>in_stock</availability></offer>
 <offer id="D19337" available="true"><price>15856</price><availability>in_stock</availability></offer>
@@ -3206,7 +3204,6 @@
 <offer id="D19876" available="true"><price>8662</price><availability>in_stock</availability></offer>
 <offer id="D19877" available="true"><price>5770</price><availability>in_stock</availability></offer>
 <offer id="D19878" available="true"><price>5770</price><availability>in_stock</availability></offer>
-<offer id="D19879" available="true"><price>2878</price><availability>in_stock</availability></offer>
 <offer id="D19880" available="true"><price>4775</price><availability>in_stock</availability></offer>
 <offer id="D19881" available="true"><price>7216</price><availability>in_stock</availability></offer>
 <offer id="D19882" available="true"><price>3890</price><availability>in_stock</availability></offer>
@@ -6742,6 +6739,9 @@
 <offer id="D24540" available="true"><price>1670</price><availability>in_stock</availability></offer>
 <offer id="D24541" available="true"><price>3312</price><availability>in_stock</availability></offer>
 <offer id="D24542" available="true"><price>12213</price><availability>in_stock</availability></offer>
+<offer id="D18972" available="false"><price>2005</price><availability>out_of_stock</availability></offer>
+<offer id="D19334" available="false"><price>33796</price><availability>out_of_stock</availability></offer>
+<offer id="D19879" available="false"><price>2878</price><availability>out_of_stock</availability></offer>
 <offer id="D11029" available="false"><price>539</price><availability>out_of_stock</availability></offer>
 <offer id="D11031" available="false"><price>343</price><availability>out_of_stock</availability></offer>
 <offer id="D11033" available="false"><price>343</price><availability>out_of_stock</availability></offer>

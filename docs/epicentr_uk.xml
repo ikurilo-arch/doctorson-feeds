@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31 08:41">
+<yml_catalog date="2026-12-31 19:15">
 <offers>
 <offer id="38" available="true">
 <price>3908</price>
@@ -51880,39 +51880,6 @@
 <param paramcode="height" name="Висота упаковки"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага упаковки"><![CDATA[2000]]></param>
 </offer>
-<offer id="D18972" available="true">
-<price>2005</price>
-<price_old>2469</price_old>
-<availability>in_stock</availability>
-<category code="5628">Бра</category>
-<picture>https://doctordeco.com.ua/storage/market/big/eglo-901818.jpg</picture>
-<name lang="ua">Настінний світильник EGLO OLIVANDINO 901818</name>
-<description lang="ua"><![CDATA[<p>Настінний світильник EGLO OLIVANDINO, артикул 901818.</p><p>Бра/1 3,8W LED чорний з USB входом "Олівандіно".</p><p>Виробник: EGLO (Австрія).</p>]]></description>
-<attribute_set code="5628">Бра</attribute_set>
-<param paramcode="51" name="Вид" valuecode="u3cg2ok44llkzdty">бра</param>
-<param paramcode="brand" name="Бренд" valuecode="zpa5ip6sbd7oyyzm">Eglo</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aut">Австрія</param>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[EGLO-901818]]></param>
-<param paramcode="113" name="Гарантія"><![CDATA[12]]></param>
-<param paramcode="5609" name="Напруга"><![CDATA[220]]></param>
-<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
-<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
-<param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
-<param paramcode="587" name="Потужність лампи освітлення"><![CDATA[3.8]]></param>
-<param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
-<param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
-<param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
-<param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
-<param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
-<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
-<param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
-<param paramcode="height" name="Висота упаковки"><![CDATA[300]]></param>
-<param paramcode="weight" name="Вага упаковки"><![CDATA[2000]]></param>
-</offer>
 <offer id="D18973" available="true">
 <price>2000</price>
 <price_old>2463</price_old>
@@ -62085,40 +62052,6 @@
 <param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
-<param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
-<param paramcode="height" name="Висота упаковки"><![CDATA[300]]></param>
-<param paramcode="weight" name="Вага упаковки"><![CDATA[2000]]></param>
-</offer>
-<offer id="D19334" available="true">
-<price>33796</price>
-<availability>in_stock</availability>
-<category code="5627">Люстри</category>
-<picture>https://doctordeco.com.ua/storage/market/big/az4708.jpg</picture>
-<name lang="ua">Підвісний світильник Azzardo Halo 100+80+60 золотий AZ4708</name>
-<description lang="ua"><![CDATA[<p>Підвісний світильник Azzardo Halo 100+80+60 золотий AZ4708 — польський бренд освітлення Azzardo.</p>]]></description>
-<attribute_set code="5627">Люстри</attribute_set>
-<param paramcode="51" name="Вид" valuecode="2663918b4e1cd3fd39bfcb9119dc374d">підвіс</param>
-<param paramcode="12798" name="Тип люстри" valuecode="965e4a203c9f8b11c5ff5128f8f55e5b">підвісна</param>
-<param paramcode="brand" name="Бренд" valuecode="37b7048174ee430f8ba65011c2e08a3d">AZzardo</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="pol">Польща</param>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[AZ4708]]></param>
-<param paramcode="5609" name="Напруга"><![CDATA[220]]></param>
-<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
-<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
-<param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
-<param paramcode="78" name="Колір виробника" valuecode="m3wc1fyu">золотий</param>
-<param paramcode="13475" name="Призначення" valuecode="9001da00ec2d0f9174b76611b99152cb">для вітальні</param>
-<param paramcode="6286" name="Тип лампи" valuecode="7be0fcbd918ceafbb401bf0e4ae92371">вбудований LED-модуль (незмінний)</param>
-<param paramcode="12879" name="Кількість ламп освітлення" valuecode="f321598e9ec938e53908239277cf9bbe">1</param>
-<param paramcode="13474" name="Форма люстри" valuecode="8bef4595e71dcdbecb51dd739f373434">кругла</param>
-<param paramcode="3067" name="Вид люстри" valuecode="a385e58ecb8ee52133cd190c67a88d77">плафонна</param>
-<param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
-<param paramcode="11950" name="Колір плафонів і підвісок" valuecode="8b6feb0d4a9c51a988b2c98f62af5b1e">золотий</param>
-<param paramcode="12775" name="Колір основи" valuecode="54615a6e97ba87ddb45840d63eca22da">золотий</param>
-<param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
-<param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -79346,36 +79279,6 @@
 <param paramcode="12775" name="Колір основи" valuecode="7192a4de2b517425aa1ee458f0d00ce0">сірий</param>
 <param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
 <param paramcode="6246" name="Стиль" valuecode="oc8zzooi">модерн</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
-<param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
-<param paramcode="height" name="Висота упаковки"><![CDATA[300]]></param>
-<param paramcode="weight" name="Вага упаковки"><![CDATA[2000]]></param>
-</offer>
-<offer id="D19879" available="true">
-<price>2878</price>
-<availability>in_stock</availability>
-<category code="5628">Бра</category>
-<picture>https://doctordeco.com.ua/storage/market/big/19600w-bk.jpg</picture>
-<name lang="ua">Настінний світильник Zuma Line Erda 19600W-BK</name>
-<description lang="ua"><![CDATA[<p>Настінний світильник Zuma Line Erda 19600W-BK. Бренд Zuma Line (Польща).</p>]]></description>
-<attribute_set code="5628">Бра</attribute_set>
-<param paramcode="51" name="Вид" valuecode="u3cg2ok44llkzdty">бра</param>
-<param paramcode="brand" name="Бренд" valuecode="1e29ae81737340fd80f2d11a5ab50275">Zuma Line</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="pol">Польща</param>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[19600W-BK]]></param>
-<param paramcode="5609" name="Напруга"><![CDATA[220]]></param>
-<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
-<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
-<param paramcode="586" name="Кількість ламп освітлення"><![CDATA[1]]></param>
-<param paramcode="13475" name="Призначення" valuecode="a6fee821fea1c29c0d26c2eea17ede4c">для спальні</param>
-<param paramcode="5895" name="Вид вимикача" valuecode="2177c463666c715a3b26c5354dedeb69">без вимикача</param>
-<param paramcode="6042" name="Матеріал основи" valuecode="f7e8c425c1f26a21a4a082e8866c73a3">метал</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
-<param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
-<param paramcode="6065" name="Матеріал плафонів і підвісок" valuecode="6edf5f404811353065e18b9cb95e6492">метал</param>
-<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="width" name="Ширина упаковки"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина упаковки"><![CDATA[300]]></param>
@@ -187251,6 +187154,9 @@
 <param paramcode="height" name="Висота упаковки"><![CDATA[300]]></param>
 <param paramcode="weight" name="Вага упаковки"><![CDATA[2000]]></param>
 </offer>
+<offer id="D18972" available="false"><price>2005</price><availability>out_of_stock</availability><category code="5628">Бра</category><name lang="ua">Настінний світильник EGLO OLIVANDINO 901818</name></offer>
+<offer id="D19334" available="false"><price>33796</price><availability>out_of_stock</availability><category code="5627">Люстри</category><name lang="ua">Підвісний світильник Azzardo Halo 100+80+60 золотий AZ4708</name></offer>
+<offer id="D19879" available="false"><price>2878</price><availability>out_of_stock</availability><category code="5628">Бра</category><name lang="ua">Настінний світильник Zuma Line Erda 19600W-BK</name></offer>
 <offer id="D11029" available="false"><price>539</price><availability>out_of_stock</availability><category code="5891">Точкові світильники</category><name lang="ua">Точковий світильник врізний Ideal Lux Samba fi round d60</name></offer>
 <offer id="D11031" available="false"><price>343</price><availability>out_of_stock</availability><category code="5891">Точкові світильники</category><name lang="ua">Точковий світильник врізний Ideal Lux Jazz fi</name></offer>
 <offer id="D11033" available="false"><price>343</price><availability>out_of_stock</availability><category code="5891">Точкові світильники</category><name lang="ua">Точковий світильник врізний Ideal Lux Jazz fi Білий</name></offer>
