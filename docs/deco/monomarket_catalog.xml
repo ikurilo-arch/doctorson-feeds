@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Market date="2026-12-31 06:24">
+<Market date="2026-12-31 06:39">
   <offers>
     <offer>
       <id>48</id>
@@ -99123,6 +99123,7 @@ KENINGAU Doctordeco</title>
         <picture>https://doctordeco.com.ua/storage/market/big/md0000739.jpeg</picture>
       </image_link>
       <tags>
+        <param name="Матеріал стільниці">МДФ фарбований</param>
         <param name="Форма">Круглий</param>
         <param name="Матеріал ніжок">Метал</param>
         <param name="Глибина">81.6 cm</param>
