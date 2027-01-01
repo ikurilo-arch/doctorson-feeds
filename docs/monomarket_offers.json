@@ -1,6 +1,6 @@
 {
   "total": 784,
-  "updatedAt": "2027-01-01T17:27:03Z",
+  "updatedAt": "2027-01-01T23:40:03Z",
   "data": [
     {
       "code": "38",
@@ -3832,7 +3832,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -3867,7 +3867,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -3902,7 +3902,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -3937,7 +3937,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -3972,7 +3972,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4007,7 +4007,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4042,7 +4042,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4077,7 +4077,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4112,7 +4112,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4147,7 +4147,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4182,7 +4182,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4217,7 +4217,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4252,7 +4252,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4287,7 +4287,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4322,7 +4322,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4357,7 +4357,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4392,7 +4392,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4427,7 +4427,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4462,7 +4462,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4497,7 +4497,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4532,7 +4532,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4567,7 +4567,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4602,7 +4602,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4637,7 +4637,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4672,7 +4672,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4707,7 +4707,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4742,7 +4742,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4777,7 +4777,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4812,7 +4812,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4847,7 +4847,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4882,7 +4882,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4917,7 +4917,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4952,7 +4952,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -4987,7 +4987,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5022,7 +5022,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5057,7 +5057,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5092,7 +5092,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5127,7 +5127,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5162,7 +5162,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5197,7 +5197,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5232,7 +5232,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5267,7 +5267,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5302,7 +5302,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5337,7 +5337,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5372,7 +5372,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5407,7 +5407,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5442,7 +5442,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5477,7 +5477,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5512,7 +5512,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5547,7 +5547,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5582,7 +5582,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5617,7 +5617,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5652,7 +5652,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5687,7 +5687,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5722,7 +5722,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5757,7 +5757,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5792,7 +5792,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5827,7 +5827,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5862,7 +5862,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5897,7 +5897,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5932,7 +5932,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -5967,7 +5967,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6002,7 +6002,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6037,7 +6037,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6072,7 +6072,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6107,7 +6107,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6142,7 +6142,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6177,7 +6177,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6212,7 +6212,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6247,7 +6247,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6282,7 +6282,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6317,7 +6317,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6352,7 +6352,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6387,7 +6387,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6422,7 +6422,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6457,7 +6457,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6492,7 +6492,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6527,7 +6527,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6562,7 +6562,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6597,7 +6597,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6632,7 +6632,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6667,7 +6667,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -6702,7 +6702,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -9817,7 +9817,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -9852,7 +9852,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10377,7 +10377,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10412,7 +10412,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10447,7 +10447,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10482,7 +10482,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10517,7 +10517,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10552,7 +10552,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10587,7 +10587,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10622,7 +10622,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10657,7 +10657,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -10692,7 +10692,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -11567,7 +11567,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -11602,7 +11602,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -11637,7 +11637,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -11672,7 +11672,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -11707,7 +11707,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -12932,7 +12932,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -12967,7 +12967,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13002,7 +13002,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13037,7 +13037,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13072,7 +13072,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13107,7 +13107,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13142,7 +13142,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13177,7 +13177,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13212,7 +13212,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13247,7 +13247,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13282,7 +13282,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13317,7 +13317,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13352,7 +13352,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13387,7 +13387,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13422,7 +13422,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13457,7 +13457,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13492,7 +13492,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13527,7 +13527,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13562,7 +13562,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13597,7 +13597,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13632,7 +13632,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13667,7 +13667,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
@@ -13702,7 +13702,7 @@
       "warranty_type": "no",
       "warranty_period": 24,
       "max_pay_in_parts": 8,
-      "days_to_dispatch": 7,
+      "days_to_dispatch": 6,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
