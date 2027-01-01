@@ -79,6 +79,60 @@ async function llms(s, file) {
   return text(r.body, 3600);
 }
 
+
+/* ---------------- DoctorDeco: перший екран одразу в HTML (без «стрибків» від np-widget.js, PageSpeed) ----------------
+   Тексти мають ЗБІГАТИСЯ з np-widget.js (initDecoSlider, initDecoTopBar, initCrossSites) — скрипт їх лише «оживляє». */
+const NPB = 'https://ikurilo-arch.github.io/doctorson-feeds/np/banners/';
+function kyivToday() { const d = new Date(Date.now() + 2 * 3600e3); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())); }
+function occasion(ua) {
+  const T = (u, r) => (ua ? u : r), now = kyivToday(), y = now.getUTCFullYear();
+  const D = (m, d) => new Date(Date.UTC(y, m, d));
+  const nth = (m, wd, n) => { const d = D(m, 1); let c = 0; for (;;) { if (d.getUTCDay() === wd && ++c === n) return new Date(d); d.setUTCDate(d.getUTCDate() + 1); } };
+  const L = [
+    [D(0, 7), T('Різдва', 'Рождества')], [D(1, 14), T('Дня закоханих', 'Дня влюблённых')], [D(2, 8), T('8 Березня', '8 Марта')],
+    [nth(4, 0, 2), T('Дня матері', 'Дня матери')], [nth(5, 0, 3), T('Дня батька', 'Дня отца')], [D(9, 1), T('Дня захисників', 'Дня защитников')],
+    [D(11, 6), T('Миколая', 'Николая')], [D(11, 25), T('Різдва', 'Рождества')], [D(11, 31), T('Нового року', 'Нового года')],
+  ];
+  let best = null;
+  for (const o of L) { const d = Math.round((o[0] - now) / 864e5); if (d >= 0 && d <= 30 && (!best || d < best.days)) best = { gen: o[1], days: d }; }
+  return best;
+}
+function decoSlides(ua) {
+  const L = ua ? '/uk' : '/ru', OC = occasion(ua);
+  return {
+    'SUPERNOVA CHANDELIER': { img: 'eglo', href: L + '/eglo',
+      t: ua ? 'Світло EGLO зі складу в Києві' : 'Свет EGLO со склада в Киеве',
+      d: ua ? 'Люстри, бра, стельові та вуличні світильники австрійського бренду EGLO — сотні моделей у наявності, відправимо одразу.' : 'Люстры, бра, потолочные и уличные светильники австрийского бренда EGLO — сотни моделей в наличии, отправим сразу.',
+      b: ua ? 'Обрати світильник' : 'Выбрать светильник' },
+    'DIAMOND EMERALD SIDEBOARD': { img: 'gift', href: '#podarunok',
+      t: OC ? (ua ? 'Подарунок до ' : 'Подарок к ') + OC.gen + '?' : (ua ? 'Не знаєте, що подарувати?' : 'Не знаете, что подарить?'),
+      d: (OC ? (OC.days <= 3 ? (ua ? 'До свята ' + (OC.days ? OC.days + ' дн.' : 'сьогодні') + ' — подаруйте сертифікат: приходить одразу, отримувач обере сам. ' : 'До праздника ' + (OC.days ? OC.days + ' дн.' : 'сегодня') + ' — подарите сертификат: приходит сразу, получатель выберет сам. ')
+        : (ua ? 'До свята ' + OC.days + ' дн. — встигнемо доставити. ' : 'До праздника ' + OC.days + ' дн. — успеем доставить. ')) : '') +
+        (ua ? 'Оберіть, кому і на яку суму, — покажемо світильники, годинники й декор з наявності.' : 'Выберите, кому и на какую сумму, — покажем светильники, часы и декор из наличия.'),
+      b: ua ? 'Підібрати подарунок' : 'Подобрать подарок' },
+    'Fortuny': { img: 'calc', href: '#calc',
+      t: ua ? 'Безкоштовний розрахунок освітлення' : 'Бесплатный расчёт освещения',
+      d: ua ? 'Надішліть план або фото кімнати — підберемо світильники й порахуємо, скільки світла потрібно. У Києві та Харкові безкоштовно приїдемо на об’єкт.' : 'Пришлите план или фото комнаты — подберём светильники и рассчитаем, сколько нужно света. В Киеве и Харькове бесплатно приедем на объект.',
+      b: ua ? 'Замовити розрахунок' : 'Заказать расчёт' },
+  };
+}
+const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const DECO_CSS = '<style id="npw-edge-css">.npw-xsite{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;padding:7px 12px;font:13px/1.35 Arial,sans-serif;text-align:center;text-decoration:none;position:relative;z-index:5}' +
+  '.npw-xsite.d{background:#f3f1ec;color:#222}.npw-xsite b{font-weight:700}.npw-xsite i{font-style:normal;border-radius:12px;padding:3px 11px;font-weight:600;white-space:nowrap}.npw-xsite.d i{background:#111;color:#c8b583}' +
+  '.npw-tb{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 40px 9px 14px;background:#C5B584;color:#111;font-size:14px;line-height:1.35;position:relative;text-align:center}' +
+  '.npw-tb b{font-weight:700}.npw-tb-go{flex:0 0 auto;padding:7px 16px;border:0;border-radius:20px;background:#1d1d1b;color:#fff;font:inherit;font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap}' +
+  '.npw-tb-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:22px;line-height:1;color:#111;cursor:pointer;padding:4px 8px}' +
+  '.npw-tb-s{display:none}@media(max-width:767px){.npw-tb{font-size:13px;gap:10px;padding:8px 34px 8px 10px;text-align:left}.npw-tb-l{display:none}.npw-tb-s{display:inline}}</style>';
+function decoBars(ua, path) {
+  const sw = '<a class="npw-xsite d" data-edge="1" href="https://doctorson.com.ua/' + (ua ? 'uk' : 'ru') + '?utm_source=doctordeco&amp;utm_medium=crosslink&amp;utm_campaign=top">' +
+    (ua ? '<span>Ще в нас: <b>Doctor Son</b> — італійські матраци й подушки</span><i>Перейти →</i>' : '<span>Ещё у нас: <b>Doctor Son</b> — итальянские матрасы и подушки</span><i>Перейти →</i>') + '</a>';
+  const tb = /\/(cart|order|checkout)\/?$/.test(path) ? '' :
+    '<div class="npw-tb" data-edge="1"><span><span class="npw-tb-l"><b>Не обирайте з 6 000 світильників самі.</b> Розкажіть про кімнату й бюджет — підберемо світло за вас безкоштовно, з наявності та під замовлення.</span>' +
+    '<span class="npw-tb-s"><b>Підберемо світло за вас</b> — безкоштовно</span></span>' +
+    '<button type="button" class="npw-tb-go">Залишити заявку</button><button type="button" class="npw-tb-x" aria-label="Закрити">×</button></div>';
+  return sw + tb;
+}
+
 async function page(req, url) {
   const r = await fetch(req);
   // головна doctorson: тимчасовий 302 на /uk → постійний 301 (для пошуку)
@@ -106,7 +160,29 @@ async function page(req, url) {
     return mt ? 'Купити ' + mt[1].trim() + ' за вигідною ціною ⭐ Офіційна гарантія ✅ Доставка по всій Україні Новою поштою ✔ Оплата частинами ☎ +38 (050) 403-33-44' : null;
   };
   let titleBuf = '';
-  return new HTMLRewriter()
+  const ua = m[1] === 'uk';
+  const noBars = /\/(cart|order|checkout|success-purchase|order_confirmed)/.test(url.pathname);
+  const isHome = rest === '' || rest === '/';
+  const SL = deco && isHome ? decoSlides(ua) : null;
+  let cur = null, slideTitle = '', inTitle = false, firstImg = true;
+  const rw = new HTMLRewriter();
+  if (deco) {
+    rw.on('head', { element(el) { el.append(DECO_CSS, { html: true });
+        if (SL) el.append('<link rel="preload" as="image" href="' + NPB + 'eglo-m.webp" media="(max-width: 639px)" fetchpriority="high"><link rel="preload" as="image" href="' + NPB + 'eglo-d.webp" media="(min-width: 640px)" fetchpriority="high">', { html: true }); } })
+      .on('div.main-wrap', { element(el) { if (!noBars) el.prepend(decoBars(ua, url.pathname), { html: true }); } });
+    if (SL) {
+      rw.on('.main-slider-item', { element() { cur = null; slideTitle = ''; } })
+        .on('.main-slider-title', { element(el) { inTitle = true; el.onEndTag(() => { inTitle = false; }); },
+          text(t) { slideTitle += t.text; if (!t.lastInTextNode) { t.remove(); return; }
+            const k = slideTitle.trim(); cur = SL[k] || null; t.replace(cur ? cur.t : slideTitle, { html: false }); slideTitle = ''; } })
+        .on('.main-slider-text', { element(el) { if (cur) el.setInnerContent('<p>' + esc(cur.d) + '</p>', { html: true }); } })
+        .on('a.slider-btn', { element(el) { if (cur) { el.setAttribute('href', cur.href); el.setAttribute('target', '_self'); el.setInnerContent(cur.b); } } })
+        .on('a.slider-img-link', { element(el) { if (cur) { el.setAttribute('href', cur.href); el.setAttribute('aria-label', cur.t); } } })
+        .on('.main-slider-item picture source', { element(el) { if (cur) el.setAttribute('srcset', NPB + cur.img + '-d.webp'); } })
+        .on('.main-slider-item picture img', { element(el) { if (cur) { el.setAttribute('src', NPB + cur.img + '-m.webp'); el.setAttribute('alt', cur.t); el.removeAttribute('srcset'); } } });
+    }
+  }
+  return rw
     .on('title', {
       text(t) {
         if (deco) return;

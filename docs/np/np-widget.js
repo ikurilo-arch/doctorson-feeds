@@ -2635,10 +2635,11 @@
     function apply() {
       [].forEach.call(document.querySelectorAll('.main-slider-item'), function (it) {
         var h = it.querySelector('.main-slider-title'); if (!h) return;
-        var c = S[h.getAttribute('data-npw-k') || h.textContent.trim()]; if (!c) return;
+        var tx = h.textContent.trim();
+        var c = S[h.getAttribute('data-npw-k') || tx] || Object.keys(S).map(function (k) { return S[k]; }).filter(function (x) { return x.t === tx; })[0]; if (!c) return;
         h.setAttribute('data-npw-k', Object.keys(S).filter(function (k) { return S[k] === c; })[0]);
-        h.textContent = c.t;
-        var d = it.querySelector('.main-slider-text'); if (d) d.innerHTML = '<p>' + c.d + '</p>';
+        if (h.textContent !== c.t) h.textContent = c.t;
+        var d = it.querySelector('.main-slider-text'); if (d && d.textContent.trim() !== c.d.trim()) d.innerHTML = '<p>' + c.d + '</p>';
         [].forEach.call(it.querySelectorAll('a.slider-btn, a.slider-img-link'), function (a) {
           a.href = c.href; a.target = '_self'; if (a.classList.contains('slider-btn')) a.textContent = c.b;
           a.setAttribute('aria-label', c.t);
@@ -2646,8 +2647,8 @@
           if (c.href === '#calc') a.onclick = function (e) { e.preventDefault(); if (window.npwLightQuiz) window.npwLightQuiz(); else if (window.npwChatOpen) window.npwChatOpen(ua ? 'Хочу безкоштовний розрахунок освітлення' : 'Хочу бесплатный расчёт освещения'); };
         });
         var src = it.querySelector('picture source'), img = it.querySelector('picture img');
-        if (src) src.srcset = IMG + c.img + '-d.webp';
-        if (img) { img.src = IMG + c.img + '-m.webp'; img.alt = c.t; img.removeAttribute('srcset'); }
+        if (src && src.getAttribute('srcset') !== IMG + c.img + '-d.webp') src.srcset = IMG + c.img + '-d.webp';
+        if (img && img.getAttribute('src') !== IMG + c.img + '-m.webp') { img.src = IMG + c.img + '-m.webp'; img.alt = c.t; img.removeAttribute('srcset'); }
       });
     }
     apply(); setTimeout(apply, 1500); setTimeout(apply, 4000);
@@ -2987,9 +2988,20 @@
   }
 
   /* ---------- DoctorDeco: смуга вгорі «Не обирайте з 6 000 самі — підберемо за вас» (Ігор, 30.12) → форма підбору (Telegram) ---------- */
+  function bindTb(bar) {
+    bar.querySelector('.npw-tb-go').addEventListener('click', function () {
+      npwLead('pidbir');
+      if (typeof gtag === 'function') try { gtag('event', 'npw_topbar_click'); } catch (e) {}
+    });
+    bar.querySelector('.npw-tb-x').addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('npw_tb_x', '1'); } catch (e) {} });
+  }
   function initDecoTopBar() {
-    if (!/doctordeco/.test(location.hostname) || document.querySelector('.npw-tb') || /\/(cart|order|checkout)\/?$/.test(location.pathname)) return;
-    try { if (sessionStorage.getItem('npw_tb_x')) return; } catch (e) {}
+    if (!/doctordeco/.test(location.hostname)) return;
+    var pre = document.querySelector('.npw-tb[data-edge]');   // смуга вже в HTML (site-edge) — лише «оживляємо»
+    var closed = false; try { closed = !!sessionStorage.getItem('npw_tb_x'); } catch (e) {}
+    if (pre && (closed || /\/(cart|order|checkout)\/?$/.test(location.pathname))) { pre.remove(); return; }
+    if (pre) { bindTb(pre); return; }
+    if (document.querySelector('.npw-tb') || /\/(cart|order|checkout)\/?$/.test(location.pathname) || closed) return;
     var st = el('style');
     st.textContent = '.npw-tb{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 40px 9px 14px;background:#C5B584;color:#111;font-size:14px;line-height:1.35;position:relative;text-align:center}' +
       '.npw-tb b{font-weight:700}.npw-tb-go{flex:0 0 auto;padding:7px 16px;border:0;border-radius:20px;background:#1d1d1b;color:#fff;font:inherit;font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap}' +
@@ -3000,11 +3012,7 @@
     bar.innerHTML = '<span><span class="npw-tb-l"><b>Не обирайте з 6 000 світильників самі.</b> Розкажіть про кімнату й бюджет — підберемо світло за вас безкоштовно, з наявності та під замовлення.</span>' +
       '<span class="npw-tb-s"><b>Підберемо світло за вас</b> — безкоштовно</span></span>' +
       '<button type="button" class="npw-tb-go">Залишити заявку</button><button type="button" class="npw-tb-x" aria-label="Закрити">×</button>';
-    bar.querySelector('.npw-tb-go').addEventListener('click', function () {
-      npwLead('pidbir');
-      if (typeof gtag === 'function') try { gtag('event', 'npw_topbar_click'); } catch (e) {}
-    });
-    bar.querySelector('.npw-tb-x').addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('npw_tb_x', '1'); } catch (e) {} });
+    bindTb(bar);
     var hd = document.querySelector('header.header');
     /* комп’ютер — над шапкою (всередині неї); телефон — одразу під шапкою: там іконки шапки позиціоновані від її верху */
     if (hd && innerWidth > 767) hd.insertBefore(bar, hd.firstChild);
@@ -4261,7 +4269,7 @@
   /* ---------- обидва сайти: перемикач Doctor Son ↔ DoctorDeco (варіант B) + блок у картці (варіант C), затвердив Ігор 31.12.2026 ---------- */
   function initCrossSites() {
     var son = /doctorson\.com\.ua$/.test(location.hostname), deco = /doctordeco\.com\.ua$/.test(location.hostname);
-    if ((!son && !deco) || document.querySelector('.npw-xsite') || /\/(cart|order|checkout|success-purchase|order_confirmed)/.test(location.pathname)) return;
+    if ((!son && !deco) || document.querySelector('.npw-xsite:not([data-edge])') || document.querySelector('.npw-xcard') || /\/(cart|order|checkout|success-purchase|order_confirmed)/.test(location.pathname)) return;
     var ru = /^\/ru(\/|$)/.test(location.pathname);
     function u(base, place) { return base + (base.indexOf('?') < 0 ? '?' : '&') + 'utm_source=' + (son ? 'doctorson' : 'doctordeco') + '&utm_medium=crosslink&utm_campaign=' + place; }
     function track(a, place) { a.addEventListener('click', function () { if (typeof gtag === 'function') try { gtag('event', 'npw_crosslink', { place: place, to: son ? 'deco' : 'son' }); } catch (e) {} }); }
@@ -4279,8 +4287,11 @@
     var bar = el('a', 'npw-xsite ' + (son ? 's' : 'd'));
     if (son) { bar.href = u('https://doctordeco.com.ua/' + (ru ? 'ru' : 'uk'), 'top'); bar.innerHTML = ru ? '<span>Ещё у нас: <b>DoctorDeco</b> — свет, мебель и декор для спальни</span><i>Перейти →</i>' : '<span>Ще в нас: <b>DoctorDeco</b> — світло, меблі й декор для спальні</span><i>Перейти →</i>'; }
     else { bar.href = u('https://doctorson.com.ua/' + (ru ? 'ru' : 'uk'), 'top'); bar.innerHTML = ru ? '<span>Ещё у нас: <b>Doctor Son</b> — итальянские матрасы и подушки</span><i>Перейти →</i>' : '<span>Ще в нас: <b>Doctor Son</b> — італійські матраци й подушки</span><i>Перейти →</i>'; }
-    track(bar, 'top');
-    if (deco) {
+    var preBar = document.querySelector('.npw-xsite[data-edge]');   // DoctorDeco: смужка вже в HTML (site-edge)
+    if (preBar) track(preBar, 'top');
+    else track(bar, 'top');
+    if (preBar) {}
+    else if (deco) {
       var hd = document.querySelector('header.header'), mw = document.querySelector('.main-wrap');
       /* як у initDecoTopBar: на телефоні іконки шапки рахуються від її верху, тому — під шапкою */
       if (hd && innerWidth > 767) hd.insertBefore(bar, hd.firstChild);
