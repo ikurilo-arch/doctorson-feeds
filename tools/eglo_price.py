@@ -1,5 +1,5 @@
 """EGLO: нова роздрібна ціна (прайс з 01.01.27) -> файл імпорту DoctorDeco (id, price_1, curr_code_1).
-python3 eglo_price.py price27.xlsx site.xml old_site.pkl out.xls"""
+python3 eglo_price.py price27.xlsx site.xml old_site.pkl|- out.xls"""
 import sys, re, collections, xml.etree.ElementTree as ET
 import pandas as pd, xlwt
 price, site, oldpkl, out = sys.argv[1:5]
@@ -12,8 +12,10 @@ pl = pd.read_excel(price)
 for a, p in zip(pl.iloc[:, 0], pl.iloc[:, 2]):
     try: P[nk(a)] = int(round(float(p)))
     except Exception: pass
-old = pd.read_pickle(oldpkl); old = old[old.vendor == 'EGLO']
-cards = {int(r.id): (str(r.code), float(r.price_old or r.price or 0)) for r in old.itertuples()}
+cards = {}
+if oldpkl not in ('-', '') and __import__('os').path.exists(oldpkl):   # pkl старого сайту необов'язковий
+    old = pd.read_pickle(oldpkl); old = old[old.vendor == 'EGLO']
+    cards = {int(r.id): (str(r.code), float(r.price_old or r.price or 0)) for r in old.itertuples()}
 for o in ET.parse(site).getroot().iter('offer'):
     if (o.findtext('vendor') or '').upper() == 'EGLO':
         cards[int(o.get('id'))] = (o.findtext('vendor_code') or '', float(o.findtext('price_old') or o.findtext('price') or 0))
