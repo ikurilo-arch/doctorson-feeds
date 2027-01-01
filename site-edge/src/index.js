@@ -116,7 +116,7 @@ function decoSlides(ua) {
       b: ua ? 'Замовити розрахунок' : 'Заказать расчёт' },
   };
 }
-const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const escH = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const DECO_CSS = '<style id="npw-edge-css">.npw-xsite{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;padding:7px 12px;font:13px/1.35 Arial,sans-serif;text-align:center;text-decoration:none;position:relative;z-index:5}' +
   '.npw-xsite.d{background:#f3f1ec;color:#222}.npw-xsite b{font-weight:700}.npw-xsite i{font-style:normal;border-radius:12px;padding:3px 11px;font-weight:600;white-space:nowrap}.npw-xsite.d i{background:#111;color:#c8b583}' +
   '.npw-tb{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 40px 9px 14px;background:#C5B584;color:#111;font-size:14px;line-height:1.35;position:relative;text-align:center}' +
@@ -175,7 +175,7 @@ async function page(req, url) {
         .on('.main-slider-title', { element(el) { inTitle = true; el.onEndTag(() => { inTitle = false; }); },
           text(t) { slideTitle += t.text; if (!t.lastInTextNode) { t.remove(); return; }
             const k = slideTitle.trim(); cur = SL[k] || null; t.replace(cur ? cur.t : slideTitle, { html: false }); slideTitle = ''; } })
-        .on('.main-slider-text', { element(el) { if (cur) el.setInnerContent('<p>' + esc(cur.d) + '</p>', { html: true }); } })
+        .on('.main-slider-text', { element(el) { if (cur) el.setInnerContent('<p>' + escH(cur.d) + '</p>', { html: true }); } })
         .on('a.slider-btn', { element(el) { if (cur) { el.setAttribute('href', cur.href); el.setAttribute('target', '_self'); el.setInnerContent(cur.b); } } })
         .on('a.slider-img-link', { element(el) { if (cur) { el.setAttribute('href', cur.href); el.setAttribute('aria-label', cur.t); } } })
         .on('.main-slider-item picture source', { element(el) { if (cur) el.setAttribute('srcset', NPB + cur.img + '-d.webp'); } })
