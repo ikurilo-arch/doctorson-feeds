@@ -27,6 +27,43 @@ FEAT_RX = {"removable": r"знімн\w* чох|чохол\W+(?:легко )?зн
 FEAT_NO = {"sirius": {"removable", "two_sided"}, "elara": {"removable", "two_sided"}}
 
 
+# --- Monomarket «Не завантажились» (скрин Ігоря 01.01.2027): жорсткість, наповнювач, тип — лише з опису самого товару ---
+import html as _html
+def _desc(o):
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", o.findtext("description") or "")))
+
+def firmness(d):
+    """EMM: «Жорсткість: 4/4» (шкала 1–5) → м'який/середня/жорсткий; інші бренди — слова в описі."""
+    m = re.search(r"Жорсткість:\s*([1-5](?:\s*/\s*[1-5])?)", d)
+    if m:
+        lab = {1: "м'який", 2: "м'який", 3: "середня", 4: "середня", 5: "жорсткий"}
+        vals = []
+        for x in re.findall(r"[1-5]", m.group(1)):
+            v = lab[int(x)]
+            if v not in vals: vals.append(v)
+        return ", ".join(vals)
+    low = d.lower()
+    if re.search(r"(помірн|середн)\w* жорстк", low): return "середня"
+    if re.search(r"(висок|підвищен)\w* жорстк|жорсткий матрац", low): return "жорсткий"
+    if re.search(r"м['’]як\w* (?:модель|матрац)|низьк\w* жорстк", low): return "м'який"
+    return None
+
+FILL_RX = [(r"пам['’]ят|visco|memory", "Піна з пам'яттю форми"), (r"\bHR\b|високоеластичн", "Високоеластична піна HR"),
+           (r"латекс", "Латекс"), (r"кокос", "Кокосова койра"), (r"ортопедичн\w* пін|пінополіуретан|\bППУ\b", "Ортопедична піна")]
+
+def fillers(d):
+    found = re.findall(r"Наповнювач(?: №\d)?:\s*([^:]+?)(?=\s+[А-ЯІЇЄA-Z][а-яіїєa-z’'№\d ]{2,40}:|$)", d)
+    out = []
+    for f in found:
+        for x in f.split(","):
+            x = x.strip(" .")
+            if x and x not in out and len(x) < 60: out.append(x)
+    if not out:
+        for rx, lab in FILL_RX:
+            if re.search(rx, d, re.I): out.append(lab)
+    return out
+
+
 def _norm(s):
     s = (s or "").lower().replace("’", "'")
     s = re.sub(r"\d{2,3}\s*[x×х]\s*\d{2,3}.*$", "", s)
@@ -171,7 +208,28 @@ def build(live_path, prom_path, out_path):
         # Monomarket вимагає спальний розмір і навантаження для матраців
         tags = o.find("tags")
         names = {p.get("name") for p in o.iter("param")}
-        is_matt = "матрац" in (o.findtext("category") or "").lower()
+        catl = (o.findtext("category") or "").lower()
+        is_matt = "матрац" in catl and "наматрац" not in catl
+        is_top = "топер" in catl
+        if tags is not None and (is_matt or is_top):
+            d = _desc(o)
+            fm = firmness(d)
+            if fm and "Жорсткість матраца" not in names:
+                ET.SubElement(tags, "param", name="Жорсткість матраца").text = fm
+            if fm and "Вид жорсткості" not in names:
+                ET.SubElement(tags, "param", name="Вид жорсткості").text = fm
+            fl = fillers(d)
+            if fl and "Матеріал наповнювача" not in names:
+                ET.SubElement(tags, "param", name="Матеріал наповнювача").text = ", ".join(fl)
+            if fl and "Вид наповнювача" not in names:
+                ET.SubElement(tags, "param", name="Вид наповнювача").text = ", ".join(fl)
+            if "Тип матраца" not in names:
+                ET.SubElement(tags, "param", name="Тип матраца").text = "Пружинний" if ("пружинні" in catl and "безпружинні" not in catl) else "Безпружинний"
+            if is_top and "Тип" not in names:
+                ET.SubElement(tags, "param", name="Тип").text = "Топер"
+            if is_top and "Спальний розмір" not in names and w and l:
+                ET.SubElement(tags, "param", name="Спальний розмір").text = f"{w} x {l}"
+            names = {p.get("name") for p in o.iter("param")}
         if tags is not None and is_matt:
             if "Розмір матраца" not in names and w and l:
                 ET.SubElement(tags, "param", name="Розмір матраца").text = f"{w} x {l}"
