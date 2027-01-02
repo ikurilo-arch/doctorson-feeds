@@ -9,6 +9,7 @@
 """
 import re
 from mattress_load import load_for, PARAM
+from emm_load import emm_load
 import sys
 import xml.etree.ElementTree as ET
 
@@ -236,6 +237,8 @@ def build(live_path, prom_path, out_path):
             if "Спальний розмір" not in names and w and l:  # саме цю назву вимагає Monomarket (скрин Ігоря 30.12)
                 ET.SubElement(tags, "param", name="Спальний розмір").text = f"{w} x {l}"
             kg = load_for(o.findtext("title"))
+            if not kg and "EMM" in (o.findtext("brand") or ""):
+                kg = emm_load(o.findtext("title"))  # навантаження з emm.ua
             if kg and PARAM not in names:
                 ET.SubElement(tags, "param", name=PARAM).text = str(kg)
             if FEAT not in names:
