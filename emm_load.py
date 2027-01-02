@@ -12,3 +12,16 @@ def emm_load(title):
         k2 = " ".join(k.split()[1:])
         if len(k2.split()) >= 2 and not re.fullmatch(r"[\d\sв]+", k2) and " " + k2 + " " in n: return _M[k]
     return None
+
+
+_F = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "emm_feat.json"), encoding="utf-8"))
+_FK = sorted(_F, key=len, reverse=True)
+def emm_feat(title):
+    """Ознаки моделі з emm.ua: removable (Тип чохла: Знімний), two_sided (жорсткість сторін різна), zones, memory."""
+    n = " " + _n(title or "") + " "
+    for k in _FK:
+        if " " + k + " " in n: return set(_F[k])
+    for k in _FK:
+        k2 = " ".join(k.split()[1:])
+        if len(k2.split()) >= 2 and " " + k2 + " " in n: return set(_F[k])
+    return set()

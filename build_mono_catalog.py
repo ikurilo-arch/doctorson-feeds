@@ -9,7 +9,7 @@
 """
 import re
 from mattress_load import load_for, PARAM
-from emm_load import emm_load
+from emm_load import emm_load, emm_feat
 import sys
 import xml.etree.ElementTree as ET
 
@@ -21,7 +21,7 @@ FEAT_UA = [("removable", "Знімний чохол"), ("two_sided", "Двост
 FEAT_RX = {"removable": r"знімн\w* чох|чохол\W+(?:легко )?зніма|чохол на блискавці",
            "two_sided": r"двосторон|зима[- /]літо|зимов\w* (?:і|та) літн",
            "zones": r"\d\s*зон|зональн",
-           "memory": r"пам'ят|memory|меморі"}
+           "memory": r"пам'ят|memor|меморі"}
 
 
 # Підтвердив Ігор 30.12.2026: у цих моделей чохол НЕ знімний і вони НЕ двосторонні
@@ -106,6 +106,8 @@ def features_for(o, by_id, by_name):
             if nn and (k == nn or re.search(r"\b" + re.escape(k) + r"\b", nn)):
                 f = set(v)
                 break
+    if "EMM" in (o.findtext("brand") or ""):
+        f |= emm_feat(o.findtext("title"))  # характеристики з emm.ua
     d = re.sub(r"<[^>]+>", " ", _h.unescape(o.findtext("description") or "")).lower().replace("’", "'")
     for k, rx in FEAT_RX.items():
         if re.search(rx, d):
