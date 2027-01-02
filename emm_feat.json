@@ -1,110 +1,147 @@
 {
 "lotos amulet": [
-"zones"
+"zones",
+"edge"
 ],
 "lotos asana": [
-"zones"
+"zones",
+"edge"
 ],
-"lotos aura": [],
-"lotos eterno": [],
+"lotos aura": [
+"edge"
+],
+"lotos eterno": [
+"edge"
+],
 "lotos guru": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "melange 2 в 1": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "melange balance": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "melange kokos": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "melange memory": [
 "two_sided",
-"memory"
+"memory",
+"edge"
 ],
-"melange pocket": [],
-"melange pocket hard": [],
+"melange pocket": [
+"edge"
+],
+"melange pocket hard": [
+"edge"
+],
 "palmera alma": [
-"zones"
+"zones",
+"edge"
 ],
 "palmera aventura": [
-"zones"
+"zones",
+"edge"
 ],
 "palmera brisa": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "palmera isla": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "palmera marina": [
-"zones"
+"zones",
+"edge"
 ],
 "palmera ola": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "palmera playa": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "palmera reina": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "palmera selva": [
-"zones"
+"zones",
+"edge"
 ],
 "lotos veda": [
-"zones"
+"zones",
+"edge"
 ],
 "fashion gala": [
 "two_sided"
 ],
 "arabeska boho": [
-"zones"
+"zones",
+"edge"
 ],
 "arabeska boho pro": [
 "zones"
 ],
 "arabeska damask": [
-"zones"
+"zones",
+"edge"
 ],
 "arabeska organza": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "arabeska sonora": [
-"zones"
+"zones",
+"edge"
 ],
 "arabeska tiara": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "artist belini": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "artist furini": [
-"zones"
+"zones",
+"edge"
 ],
 "artist hilma": [
-"zones"
+"zones",
+"edge"
 ],
 "artist matis": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "artist paolo": [
 "two_sided",
-"memory"
+"memory",
+"edge"
 ],
 "artist pikasso": [
-"zones"
+"zones",
+"edge"
 ],
 "artist santi": [
-"zones"
+"zones",
+"edge"
 ],
 "belsonno argento": [],
 "belsonno oro": [],
@@ -112,51 +149,70 @@
 "memory"
 ],
 "belsonno vivere": [],
-"comfort comfort hard": [],
-"comfort comfort зима літо": [],
+"comfort comfort hard": [
+"edge"
+],
+"comfort comfort зима літо": [
+"edge"
+],
 "denim bermuda": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "denim capri": [
 "two_sided",
-"memory"
+"memory",
+"edge"
 ],
 "denim dandy": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "denim indigo": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "denim original": [
-"two_sided"
+"two_sided",
+"edge"
 ],
-"еко еко 41": [],
-"еко еко 42": [],
+"еко еко 41": [
+"edge"
+],
+"еко еко 42": [
+"edge"
+],
 "emm diamond": [
 "removable",
-"two_sided"
+"two_sided",
+"edge"
 ],
 "emm geometry": [
 "removable",
 "two_sided",
-"memory"
+"memory",
+"edge"
 ],
 "emm koral": [
-"removable"
+"removable",
+"edge"
 ],
 "мініматрац emm twist": [
 "removable"
 ],
 "evolution advance": [
 "removable",
-"memory"
+"memory",
+"edge"
 ],
 "evolution advance pro": [
 "removable",
-"memory"
+"memory",
+"edge"
 ],
 "evolution ambition": [
-"removable"
+"removable",
+"edge"
 ],
 "evolution ambition pro": [
 "removable"
@@ -164,64 +220,103 @@
 "evolution fantasy duo": [
 "removable",
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "evolution relax duo": [
 "removable",
 "two_sided",
 "zones",
-"memory"
+"memory",
+"edge"
 ],
 "fashion allur": [
 "two_sided"
 ],
 "fashion elan": [],
 "fashion glem": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "fashion mode": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "fashion monami": [
 "two_sided"
 ],
-"fashion nova": [],
+"fashion nova": [
+"edge"
+],
 "fashion petit": [],
-"fashion vela": [],
+"fashion vela": [
+"edge"
+],
 "freedom 2 в 1": [
-"two_sided"
+"two_sided",
+"edge"
 ],
-"freedom basic": [],
-"freedom bonnel": [],
+"freedom basic": [
+"edge"
+],
+"freedom bonnel": [
+"edge"
+],
 "freedom flex": [
-"two_sided"
+"two_sided",
+"edge"
 ],
-"freedom foam": [],
-"freedom hard": [],
+"freedom foam": [
+"edge"
+],
+"freedom hard": [
+"edge"
+],
 "мініматрац freedom mini": [],
-"freedom pocket": [],
+"freedom pocket": [
+"edge"
+],
 "primavera avanti": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "primavera bella": [
-"two_sided"
+"two_sided",
+"edge"
 ],
-"primavera fiore": [],
-"primavera mio": [],
-"primavera viola": [],
+"primavera fiore": [
+"edge"
+],
+"primavera mio": [
+"edge"
+],
+"primavera viola": [
+"edge"
+],
 "шанс кокос": [
-"two_sided"
+"two_sided",
+"edge"
 ],
-"шанс шанс престиж": [],
-"sleep fly organic delta": [],
-"sleep fly organic epsilon": [],
-"sleep fly organic omega": [],
+"шанс шанс престиж": [
+"edge"
+],
+"sleep fly organic delta": [
+"edge"
+],
+"sleep fly organic epsilon": [
+"edge"
+],
+"sleep fly organic omega": [
+"edge"
+],
 "sleep fly organic verso": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "sleep fly sf comby new": [
 "two_sided",
-"memory"
+"memory",
+"edge"
 ],
 "sleep fly sf comby pro": [
 "two_sided",
@@ -229,27 +324,41 @@
 ],
 "sleep fly sf daily 2в1": [
 "two_sided",
-"zones"
+"zones",
+"edge"
 ],
 "sleep fly sf optima": [
-"zones"
+"zones",
+"edge"
 ],
-"sleep fly sf standart plus": [],
-"take go balance roll": [],
-"take go big roll": [],
+"sleep fly sf standart plus": [
+"edge"
+],
+"take go balance roll": [
+"edge"
+],
+"take go big roll": [
+"edge"
+],
 "take go big roll pro": [],
 "take go maxi roll": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "take go multi roll": [
-"two_sided"
+"two_sided",
+"edge"
 ],
 "take go relax roll": [
-"memory"
+"memory",
+"edge"
 ],
-"take go slim roll": [],
+"take go slim roll": [
+"edge"
+],
 "take go ultra roll": [
 "two_sided",
-"memory"
+"memory",
+"edge"
 ]
 }
