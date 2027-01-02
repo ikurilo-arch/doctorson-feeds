@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Market date="2027-01-02 09:25">
+<Market date="2027-01-02 15:25">
  <offers>
   <offer>
    <id>38</id>
@@ -4920,7 +4920,7 @@
     <param name="Висота матраца">21</param>
     <param name="Жорсткість матраца">середня</param>
     <param name="Ценовая категория">Недорогие</param>
-   <param name="Матеріал наповнювача">Ортопедична піна</param><param name="Вид наповнювача">Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <param name="Матеріал наповнювача">Ортопедична піна</param><param name="Вид наповнювача">Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Знімний чохол</param></tags>
   </offer>
   <offer>
    <id>2971</id>
@@ -4944,7 +4944,7 @@
     <param name="Висота матраца">18</param>
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Ценовая категория">Недорогие</param>
-   <param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param></tags>
+   <param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param></tags>
   </offer>
   <offer>
    <id>2972</id>
@@ -4968,7 +4968,7 @@
     <param name="Висота матраца">20</param>
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Ценовая категория">Недорогие</param>
-   <param name="Матеріал наповнювача">Піна з пам'яттю форми</param><param name="Вид наповнювача">Піна з пам'яттю форми</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <param name="Матеріал наповнювача">Піна з пам'яттю форми</param><param name="Вид наповнювача">Піна з пам'яттю форми</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   </offer>
   <offer>
    <id>2973</id>
@@ -4993,7 +4993,7 @@
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Розмір">160 х 200</param>
     <param name="Ценовая категория">Недорогие</param>
-   <param name="Матеріал наповнювача">Латекс, Кокосова койра, Ортопедична піна</param><param name="Вид наповнювача">Латекс, Кокосова койра, Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param></tags>
+   <param name="Матеріал наповнювача">Латекс, Кокосова койра, Ортопедична піна</param><param name="Вид наповнювача">Латекс, Кокосова койра, Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Двосторонній</param></tags>
   </offer>
   <offer>
    <id>2974</id>
@@ -5017,7 +5017,7 @@
     <param name="Висота матраца">19</param>
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Ценовая категория">Недорогие</param>
-   <param name="Матеріал наповнювача">Ортопедична піна</param><param name="Вид наповнювача">Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <param name="Матеріал наповнювача">Ортопедична піна</param><param name="Вид наповнювача">Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   </offer>
   <offer>
    <id>2976</id>
@@ -5041,7 +5041,7 @@
     <param name="Висота матраца">20</param>
     <param name="Жорсткість матраца">жорсткий</param>
     <param name="Ценовая категория">Недорогие</param>
-   <param name="Матеріал наповнювача">Піна з пам'яттю форми, Ортопедична піна</param><param name="Вид наповнювача">Піна з пам'яттю форми, Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <param name="Матеріал наповнювача">Піна з пам'яттю форми, Ортопедична піна</param><param name="Вид наповнювача">Піна з пам'яттю форми, Ортопедична піна</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
   </offer>
   <offer>
    <id>2977</id>
@@ -5955,7 +5955,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506491202001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>200.0</length></offer>
   <offer>
    <id>4165</id>
@@ -5970,7 +5970,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506491602009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4166</id>
@@ -5985,7 +5985,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506490801908.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4167</id>
@@ -6000,7 +6000,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506490802004.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4168</id>
@@ -6015,7 +6015,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506490902001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4169</id>
@@ -6240,7 +6240,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2505401602009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4184</id>
@@ -6255,7 +6255,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2505400801908.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4185</id>
@@ -6315,7 +6315,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507361602006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Вид наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Вид наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4189</id>
@@ -6330,7 +6330,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507361801904.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Вид наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 190</param><param name="Спальний розмір">180 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Вид наповнювача">Латексована кокосова койра, ортопедична піна Smart foam®, піна Ergoflex, піна Sky Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 190</param><param name="Спальний розмір">180 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Двосторонній</param></tags>
   <width>180.0</width><length>190.0</length></offer>
   <offer>
    <id>4190</id>
@@ -6345,7 +6345,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2503751402003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>200.0</length></offer>
   <offer>
    <id>4191</id>
@@ -6360,7 +6360,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2503750801906.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4192</id>
@@ -6375,7 +6375,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2503750902009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4193</id>
@@ -6525,7 +6525,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506731602004.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4203</id>
@@ -7005,7 +7005,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504341602001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4235</id>
@@ -7020,7 +7020,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504340902003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4236</id>
@@ -7185,7 +7185,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2006141602002.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Вид наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Вид наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4247</id>
@@ -7200,7 +7200,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2006141802006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Вид наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Вид наповнювача">Кокосова койра, Латекс натуральний, Латексована кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4248</id>
@@ -7305,7 +7305,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502941202003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>200.0</length></offer>
   <offer>
    <id>4255</id>
@@ -7320,7 +7320,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502941401901.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 190</param><param name="Спальний розмір">140 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 190</param><param name="Спальний розмір">140 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>190.0</length></offer>
   <offer>
    <id>4256</id>
@@ -7335,7 +7335,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502941402007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>200.0</length></offer>
   <offer>
    <id>4257</id>
@@ -7350,7 +7350,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502941601905.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 190</param><param name="Спальний розмір">160 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 190</param><param name="Спальний розмір">160 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>190.0</length></offer>
   <offer>
    <id>4258</id>
@@ -7365,7 +7365,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502941602001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4259</id>
@@ -7380,7 +7380,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502940801900.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4260</id>
@@ -7395,7 +7395,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502940802006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4261</id>
@@ -7410,7 +7410,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502940901907.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>190.0</length></offer>
   <offer>
    <id>4262</id>
@@ -7425,7 +7425,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502940902003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4263</id>
@@ -7665,7 +7665,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502931202006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>200.0</length></offer>
   <offer>
    <id>4279</id>
@@ -7680,7 +7680,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502931401904.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">140 x 190</param><param name="Спальний розмір">140 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">140 x 190</param><param name="Спальний розмір">140 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>190.0</length></offer>
   <offer>
    <id>4280</id>
@@ -7695,7 +7695,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502931602004.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4281</id>
@@ -7710,7 +7710,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502930801903.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4282</id>
@@ -7725,7 +7725,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502930802009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4283</id>
@@ -7740,7 +7740,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2502930902006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Вид наповнювача">Ортопедична піна, Піна, Піна з масажним ефектом</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4284</id>
@@ -8145,7 +8145,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506461602008.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param></tags>
+   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4311</id>
@@ -8160,7 +8160,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506462002005.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">200 x 200</param><param name="Спальний розмір">200 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param></tags>
+   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">200 x 200</param><param name="Спальний розмір">200 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param><param name="Особливості">Двосторонній</param></tags>
   <width>200.0</width><length>200.0</length></offer>
   <offer>
    <id>4312</id>
@@ -8175,7 +8175,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506460701900.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">70 x 190</param><param name="Спальний розмір">70 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param></tags>
+   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">70 x 190</param><param name="Спальний розмір">70 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param><param name="Особливості">Двосторонній</param></tags>
   <width>70.0</width><length>190.0</length></offer>
   <offer>
    <id>4313</id>
@@ -8190,7 +8190,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506460802003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param></tags>
+   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4314</id>
@@ -8205,7 +8205,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506460902000.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param></tags>
+   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">100</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4315</id>
@@ -8220,7 +8220,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504331802008-r.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4316</id>
@@ -8235,7 +8235,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504330802009-r.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4317</id>
@@ -8250,7 +8250,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504331602004.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4318</id>
@@ -8265,7 +8265,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504331802008.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Memory Foam, Ortho Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4319</id>
@@ -8280,7 +8280,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506451202003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>200.0</length></offer>
   <offer>
    <id>4320</id>
@@ -8295,7 +8295,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506451402007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>200.0</length></offer>
   <offer>
    <id>4321</id>
@@ -8310,7 +8310,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506451602001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4322</id>
@@ -8325,7 +8325,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506450802006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4323</id>
@@ -8340,7 +8340,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506450901907.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>190.0</length></offer>
   <offer>
    <id>4324</id>
@@ -8355,7 +8355,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2504511602008.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Air fabric, Coconut double coir, Protect felt</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Air fabric, Coconut double coir, Protect felt</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Air fabric, Coconut double coir, Protect felt</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Air fabric, Coconut double coir, Protect felt</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4325</id>
@@ -8460,7 +8460,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507611602008.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Protect fabric</param><param name="Вид наповнювача">Ортопедична піна, Protect fabric</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param></tags>
+   <tags><param name="Жорсткість матраца">середня</param><param name="Вид жорсткості">середня</param><param name="Матеріал наповнювача">Ортопедична піна, Protect fabric</param><param name="Вид наповнювача">Ортопедична піна, Protect fabric</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Знімний чохол</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4332</id>
@@ -8520,7 +8520,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507351602009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">піна Sky Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Вид наповнювача">піна Sky Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">піна Sky Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Вид наповнювача">піна Sky Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4336</id>
@@ -8550,7 +8550,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507121502003-r.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">150 x 200</param><param name="Спальний розмір">150 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">150 x 200</param><param name="Спальний розмір">150 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Двосторонній</param></tags>
   <width>150.0</width><length>200.0</length></offer>
   <offer>
    <id>4338</id>
@@ -8565,7 +8565,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507121602000.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4339</id>
@@ -8580,7 +8580,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507120902002.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4340</id>
@@ -8595,7 +8595,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507130802002-r.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4341</id>
@@ -8610,7 +8610,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507131602007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4342</id>
@@ -8625,7 +8625,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507130801906.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4343</id>
@@ -8640,7 +8640,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507161602008.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Піна Flexy Foam, Латексована кокосова койра, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Латексована кокосова койра, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Піна Flexy Foam, Латексована кокосова койра, Ортопедична піна</param><param name="Вид наповнювача">Піна Flexy Foam, Латексована кокосова койра, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4344</id>
@@ -8655,7 +8655,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507141602004.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Memory Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Memory Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Memory Foam, Ортопедична піна</param><param name="Вид наповнювача">Піна Memory Foam, Ортопедична піна</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4345</id>
@@ -8790,7 +8790,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506421402006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>200.0</length></offer>
   <offer>
    <id>4354</id>
@@ -8805,7 +8805,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506421602000.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть, Латексована кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4355</id>
@@ -8820,7 +8820,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506501202007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>200.0</length></offer>
   <offer>
    <id>4356</id>
@@ -8835,7 +8835,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506501802009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4357</id>
@@ -8850,7 +8850,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506500902007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Вид наповнювача">Ортопедична піна, Піна Elastic Foam, Піна Flexy Foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4358</id>
@@ -8940,7 +8940,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506651602009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">140</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4364</id>
@@ -9090,7 +9090,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501411602008.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Ultra protect layer</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Ultra protect layer</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Ultra protect layer</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Ultra protect layer</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4374</id>
@@ -9165,7 +9165,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507370801902-r.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Вид наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Вид наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4379</id>
@@ -9180,7 +9180,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2507371602003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Вид наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Вид наповнювача">Піна Memory Foam, піна Ergoflex, ортопедична піна Smart foam®</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">160</param><param name="Особливості">Двосторонній</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4380</id>
@@ -9225,7 +9225,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506741602001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Термоповсть</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">Без обмежень</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4383</id>
@@ -9240,7 +9240,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2006201402009.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">м'який, середня</param><param name="Вид жорсткості">м'який, середня</param><param name="Матеріал наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Вид наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">м'який, середня</param><param name="Вид жорсткості">м'який, середня</param><param name="Матеріал наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Вид наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>140.0</width><length>200.0</length></offer>
   <offer>
    <id>4384</id>
@@ -9255,7 +9255,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2006201602003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">м'який, середня</param><param name="Вид жорсткості">м'який, середня</param><param name="Матеріал наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Вид наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">м'який, середня</param><param name="Вид жорсткості">м'який, середня</param><param name="Матеріал наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Вид наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4385</id>
@@ -9270,7 +9270,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2006201802007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">м'який, середня</param><param name="Вид жорсткості">м'який, середня</param><param name="Матеріал наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Вид наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
+   <tags><param name="Жорсткість матраца">м'який, середня</param><param name="Вид жорсткості">м'який, середня</param><param name="Матеріал наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Вид наповнювача">Піна Memory Foam, Латекс натуральний, Ортопедична піна Ergoflex</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4386</id>
@@ -9435,7 +9435,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506091602003.jpg</picture>
    </image_link>
-   <tags><param name="Матеріал наповнювача">Ортопедична піна, Шар-дуо Tuffo Memoria</param><param name="Вид наповнювача">Ортопедична піна, Шар-дуо Tuffo Memoria</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">200</param></tags>
+   <tags><param name="Матеріал наповнювача">Ортопедична піна, Шар-дуо Tuffo Memoria</param><param name="Вид наповнювача">Ортопедична піна, Шар-дуо Tuffo Memoria</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">200</param><param name="Особливості">З ефектом пам'яті</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4397</id>
@@ -9450,7 +9450,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501430902004-r.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4398</id>
@@ -9465,7 +9465,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501431502005.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">150 x 200</param><param name="Спальний розмір">150 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">150 x 200</param><param name="Спальний розмір">150 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>150.0</width><length>200.0</length></offer>
   <offer>
    <id>4399</id>
@@ -9480,7 +9480,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501431602002.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4400</id>
@@ -9495,7 +9495,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501430901908.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Зональний</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Coconut coir, Support foam</param><param name="Тип матраца">Безпружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Знімний чохол</param><param name="Особливості">Двосторонній</param><param name="Особливості">Зональний</param></tags>
   <width>90.0</width><length>190.0</length></offer>
   <offer>
    <id>4401</id>
@@ -9540,7 +9540,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501341802004.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Двосторонній</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4404</id>
@@ -9555,7 +9555,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2501340801909.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param></tags>
+   <tags><param name="Жорсткість матраца">середня, жорсткий</param><param name="Вид жорсткості">середня, жорсткий</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра, Bio cocos, Bio fiber</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 190</param><param name="Спальний розмір">80 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">150</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>190.0</length></offer>
   <offer>
    <id>4405</id>
@@ -11490,7 +11490,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506291201907.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 190</param><param name="Спальний розмір">120 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 190</param><param name="Спальний розмір">120 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>190.0</length></offer>
   <offer>
    <id>4534</id>
@@ -11505,7 +11505,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506291202003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">120 x 200</param><param name="Спальний розмір">120 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>120.0</width><length>200.0</length></offer>
   <offer>
    <id>4535</id>
@@ -11520,7 +11520,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506291402007.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">140 x 200</param><param name="Спальний розмір">140 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>140.0</width><length>200.0</length></offer>
   <offer>
    <id>4536</id>
@@ -11535,7 +11535,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506291601905.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 190</param><param name="Спальний розмір">160 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 190</param><param name="Спальний розмір">160 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>190.0</length></offer>
   <offer>
    <id>4537</id>
@@ -11550,7 +11550,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506291602001.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">160 x 200</param><param name="Спальний розмір">160 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>160.0</width><length>200.0</length></offer>
   <offer>
    <id>4538</id>
@@ -11565,7 +11565,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506291802005.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">180 x 200</param><param name="Спальний розмір">180 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>180.0</width><length>200.0</length></offer>
   <offer>
    <id>4539</id>
@@ -11580,7 +11580,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506290802006.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">80 x 200</param><param name="Спальний розмір">80 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>80.0</width><length>200.0</length></offer>
   <offer>
    <id>4540</id>
@@ -11595,7 +11595,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506290901907.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 190</param><param name="Спальний розмір">90 x 190</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>190.0</length></offer>
   <offer>
    <id>4541</id>
@@ -11610,7 +11610,7 @@
    <image_link>
     <picture>https://doctorson.com.ua/storage/market/big/emm-2506290902003.jpg</picture>
    </image_link>
-   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param></tags>
+   <tags><param name="Жорсткість матраца">жорсткий, середня</param><param name="Вид жорсткості">жорсткий, середня</param><param name="Матеріал наповнювача">Ортопедична піна, Кокосова койра</param><param name="Вид наповнювача">Ортопедична піна, Кокосова койра</param><param name="Тип матраца">Пружинний</param><param name="Розмір матраца">90 x 200</param><param name="Спальний розмір">90 x 200</param><param name="Максимальне навантаження на одне спальне місце, кг">130</param><param name="Особливості">Двосторонній</param></tags>
   <width>90.0</width><length>200.0</length></offer>
   <offer>
    <id>4542</id>
